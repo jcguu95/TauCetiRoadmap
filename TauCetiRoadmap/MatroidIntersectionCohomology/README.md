@@ -29,7 +29,7 @@ superscript/subscript names differ from EPW's names.
 | Flat intervals as the flats of (M|G)/F | MatroidKazhdanLusztigPolynomials §0.1 |
 | Left finite incidence/Mobius cancellation | Mathlib `IncidenceAlgebra.sum_Icc_mu_left` |
 | Ordinary Chow presentation and perfect pairing | MatroidZetaFunctions §2.2 |
-| Normalized ordinary degree and specialized star pullback | MatroidHodgeTheory §§3.1,1.3 |
+| Normalized ordinary degree and specialized star pullback | MatroidHodgeTheory §§3.1, 1.3 |
 | Ordinary ample classes, primitive decomposition and HL/HR | MatroidHodgeTheory §2.2 |
 | Characteristic-coefficient log-concavity | MatroidHodgeTheory §3.2 |
 | The integer EPW polynomial P_M with rank zero/half-degree/recursion and interval invariance | MatroidKazhdanLusztigPolynomials §1.2 |
@@ -263,7 +263,7 @@ rev_d Z_M=Z_M. Prove the alternate rank zero/strict-half-degree/palindromic-Z
 characterization is unique by lower-rank induction. This identifies the
 same EPW family, not a second polynomial with merely matching examples.
 
-*Needs:* §2.2, §1.2 (all-flat contraction pair, E included), MatroidKazhdanLusztigPolynomials §§0.1 (flat intervals),1.2 (EPW recursion), and Mathlib `IncidenceAlgebra.sum_Icc_mu_left`.
+*Needs:* §2.2, §1.2 (all-flat contraction pair, E included), MatroidKazhdanLusztigPolynomials §§0.1 (flat intervals), 1.2 (EPW recursion), and Mathlib `IncidenceAlgebra.sum_Icc_mu_left`.
 *Sources:* BHMPW Proposition 1.7, proof §12.3; BV20 Lemma 2.1/Theorem 2.2;
 the EPW-to-Z finite cancellation is an explicit derived adapter.
 
@@ -311,11 +311,10 @@ monotonicity to the middle. These are unproved specifications, not
 alternative definitions of the desired positive family.
 
 The recursively constructed IH families, the §2.2 joint package and the
-two §3.2 graded-dimension equalities still need IH module carriers before
+two §3.2 graded-dimension equalities need IH module carriers before
 they can be stated in this file. Acceptance includes those constructions,
 the entire joint induction and the coefficient comparison, not merely
-quotient identities or dimensions. Every native theorem body remains
-unproved; source review and hosted elaboration do not discharge it.
+quotient identities or dimensions.
 
 ## Public sources
 
