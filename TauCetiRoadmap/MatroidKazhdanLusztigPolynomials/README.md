@@ -76,7 +76,7 @@ instances. They supply the hypotheses of MobiusFunctionsOfLattices §2.3.
 For F≤G, construct the rank-preserving order isomorphism between [F,G]
 and the flat lattice of `(M↾G)／F`; compare nested minor maps and their
 actual ground sets. For direct sums, construct the product flat-lattice
-isomorphism and additive rank comparison. A contraction by a flat is
+isomorphism and additive rank comparison for arbitrary subsets of the two ground sets. A contraction by a flat is
 loopless on its resulting ground set; restrictions of loopless matroids
 remain loopless. Retain empty ground and rank-zero intervals.
 
