@@ -244,7 +244,7 @@ comparison. Use the existing bounded-charge finiteness before the sum
 and tensor dimension laws. The charge cocycle affects multiplication,
 not the graded vector-space basis. Include rank zero, constant coefficient
 1 and zero negative pieces. Π is the inverse of the positive Euler tail;
-the full q-Pochhammer product at parameter1 instead has zero constant
+the full q-Pochhammer product at parameter 1 instead has zero constant
 factor and cannot be used as its inverse.
 
 *Needs:* 0.3a–0.3c; AffineLieAlgebras A6.2 and A7.1's PBW/Fock carriers;
@@ -276,21 +276,27 @@ Finally use 5.1's actual self-module trace and evaluator dictionary: h=0, c=24, 
 *Needs:* Rank24LatticeConstructions Layer 6 for the actual Leech lattice and its form-preserving scalar-extension comparison with Λ; 0.2a, 0.3c, the actual fixed/twisted-plus carrier and four-block intertwiners, their full locality/Jacobi and selected grading/ideal proofs; normalized formal/native E₄, Δ, j suppliers; 5.1 only for the analytic trace consumer. No dependency runs from the trace evaluator or geometry back to construction.
 
 *Construction sources:* Huang, *A nonmeromorphic extension of the moonshine
-module vertex operator algebra*, hep-th/9406190v7 (1995), §1.5 p.10、
-§3.4 pp.22–23 Theorem 3.8、§4.1 p.24 Theorem 4.1，直接供應四-block
-候選場、四-sector intertwining algebra 與限制到 U⊕T⁺ 的 VOA 路線。
-候選場的定義追溯 FHL；FLM (1988), Chapters 9–13，供應 lattice／twisted
-結構、配對、grading 及原 triality 證明路線。保留同一 canonical carrier
-上的 A／B normalization、all-state locality／Jacobi、selected grading 與
-simplicity 的接合證明。Huang 的 tensor associativity 路線保留其 rationality、
-四-sector、有限生成 lower-truncated generalized modules 為 modules，以及
-intertwiner products／iterates 的 convergence／extension 輸入；四-block
-公式本身不推出無條件 VOA extension。
+module vertex operator algebra*, hep-th/9406190v7 (1995), §1.5 p. 10,
+§3.4 pp. 22–23 Theorem 3.8, and §4.1 p. 24 Theorem 4.1 supply the
+four-block candidate fields, four-sector intertwining algebra and restriction
+route to the VOA on U⊕T⁺. The candidate-field definitions refer back to
+Frenkel–Huang–Lepowsky, *On axiomatic approaches to vertex operator algebras
+and modules*. Frenkel–Lepowsky–Meurman, *Vertex Operator Algebras and the
+Monster* (1988), Chapters 9–13, supplies the lattice and twisted structures,
+pairings, grading and original triality route. Prove the A/B normalization,
+all-state locality/Jacobi, selected grading and simplicity comparisons on the
+same canonical carrier. Huang's tensor-associativity route retains its
+rationality, four-sector fusion, the condition that finitely generated
+lower-truncated generalized modules are modules, and convergence/extension
+inputs for intertwiner products and iterates. The four-block formula alone
+does not give an unconditional VOA extension.
 
-完整 twisted ground 權重為 3/2，選定的 lifted θ 在 k 個振子上乘
-(−1)^(k+1)，故 T⁺ 為整數 grading、最低權重 2 的 sector。完整四-sector
-A／B 使用 exp(πi) 分支；限制到 T⁺ 後才比較 p.10 的負號公式。保留原
-full grading、simplicity、全係數與同一 vacuum trace HasSum 目標。
+The full twisted module has ground weight 3/2, and the chosen lift of θ
+multiplies a vector with k oscillators by (−1)^(k+1). Hence T⁺ is integrally
+graded with lowest weight 2. The full four-sector A/B fields use the branch
+exp(πi); only after restriction to T⁺ compare Huang p. 10's formulas with −x.
+Retain the full grading, simplicity, all-coefficient and same-vacuum trace
+HasSum targets.
 
 
 ## Layer 1: modules, categories and contragredients
@@ -801,7 +807,7 @@ Needs: 1.1–1.2's all-state subquotient/morphism structures and 4.0c's actual q
 
 For the same arbitrary V, M, prove gr_E(M) is generated as an associative gr_E(V)-module by Q_M in degree zero. For p≥1 use E_p(M)=span{u_(−2−i)m : 0≤i≤p−1,m∈E_(p−1−i)(M)} and the exact quotient identity [u_(−2−i)m]=∂^(i+1)[u]/(i+1)!·[m]. Induction yields the natural graded surjection gr_E(V)⊗_(R_V)Q_M→gr_E(M), with [a]⊗[m]↦[a]·[m]. The balanced tensor product has its actual R_V action and Q_M has degree zero. Prove balancing, naturality and surjectivity; retain its kernel and do not claim freeness or a vertex-Poisson module structure on this tensor presentation without a separate construction. Source: Li Lemma 4.2 and equation 4.7.
 
-Under the two hypotheses dimℂ(V/C₂(V))<∞ and dimℂ(M/C₂(M))<∞, derive finite-dimensional Li graded pieces and finite-dimensional M/E_p(M) for every p. For n≥2 set b_n=1+(n−2)·2^(n−2), and prove the safe positive bound E_(b_n)(M)⊆C_n(M), hence the inclusion for every p≥b_n by decreasingness. Retain C_n(M)⊆E_(n−1)(M), and treat n=2 using E₁(M)=C₂(M). Use Li Lemma 2.9 to replace positive Li pieces by nonempty words with every excess k_i≥1. For these words either some k_i≥n−1 or, since all k_i≤n−2 and their sum exceeds(n−2)·2^(n−2), there are at least 2^(n−2) positive-excess factors; apply Li Proposition 3.4 and its stability/reordering lemmas. Li v1 equation 3.12 prints a threshold 0 at n=2; do not infer E₀(M)=M⊆C₂(M) from that unqualified endpoint. Its proof uses a nonempty positive-excess word, which covers positive Li degree. The safe positive threshold and separate E₁ comparison retain the all-n conclusion without that false zero-degree claim. Thus dimℂ(M/C_n(M))<∞ for every n≥2. State C_n(M)=span{u_(−n)m} with all u∈V,m∈M. Provide the analogous adjoint result for V. These are Li Propositions 4.4–4.5, valid for arbitrary VA/weak modules under their stated cofiniteness assumptions. A hypothesis on V alone does not supply module C₂-cofiniteness. Use 4.1 only to derive the independent module cofiniteness input in its selected VOA finite-theory application, and retain general all-state/zero-conformal-weight representatives.
+Under the two hypotheses dimℂ(V/C₂(V))<∞ and dimℂ(M/C₂(M))<∞, derive finite-dimensional Li graded pieces and finite-dimensional M/E_p(M) for every p. For n≥2 set b_n=1+(n−2)·2^(n−2), and prove the safe positive bound E_(b_n)(M)⊆C_n(M), hence the inclusion for every p≥b_n by decreasingness. Retain C_n(M)⊆E_(n−1)(M), and treat n=2 using E₁(M)=C₂(M). Use Li Lemma 2.9 to replace positive Li pieces by nonempty words with every excess k_i≥1. For these words either some k_i≥n−1 or, since all k_i≤n−2 and their sum exceeds (n−2)·2^(n−2), there are at least 2^(n−2) positive-excess factors; apply Li Proposition 3.4 and its stability/reordering lemmas. Li v1 equation 3.12 prints a threshold 0 at n=2; do not infer E₀(M)=M⊆C₂(M) from that unqualified endpoint. Its proof uses a nonempty positive-excess word, which covers positive Li degree. The safe positive threshold and separate E₁ comparison retain the all-n conclusion without that false zero-degree claim. Thus dimℂ(M/C_n(M))<∞ for every n≥2. State C_n(M)=span{u_(−n)m} with all u∈V,m∈M. Provide the analogous adjoint result for V. These are Li Propositions 4.4–4.5, valid for arbitrary VA/weak modules under their stated cofiniteness assumptions. A hypothesis on V alone does not supply module C₂-cofiniteness. Use 4.1 only to derive the independent module cofiniteness input in its selected VOA finite-theory application, and retain general all-state/zero-conformal-weight representatives.
 
 Acceptance: full graded-module actions/morphism naturality, intrinsic-versus-induced filtration comparison and exact quotient sequence, natural degree zero-generated surjection, and all-n cofiniteness with exact filtration indices. The adjoint/weak-module generic routes precede the conformal/Huang and tensor branches. Existing arc-to-Li/classical-freeness targets remain separate; no claimed injectivity/freeness or global module translation is introduced.
 
@@ -1921,7 +1927,7 @@ is right exact, and prove the corresponding sequence with X in the first variabl
 
 For every target N, prove that precomposition with q identifies LogIntertwining_V(C,X;N) with the kernel of precomposition with f on LogIntertwining_V(B,X;N). An operator vanishing on f(A) factors uniquely through the actual quotient C=B/im(f). Descend every coefficient, every log power, all-state Jacobi, derivative, truncation and maximal generalized-weight conditions; check independence of quotient representatives. Transfer the exact sequence of operator spaces through 1.7's full branch-matched P(z) correspondence and 7.2's all-target representing bijection. Yoneda/cokernel uniqueness then identifies C⊠_z X with the actual cokernel of f⊠_z id_X, including the comparison of quotient projections. Repeat in the other input; do not use braiding to replace that proof before coherence exists.
 
-Keep the selected category's subquotient closure and 7.2's actual representability as prerequisites. No numerical fusion formula, finite-dimensional log-zero restriction, analytic continuation, rigidity or flatness supplies this descent. The target proves right exactness only; preservation of kernels, tensoring projectives and rigid exactness require their separate later hypotheses/proofs. Theorem 3.24 establishes finite abelian structure and does not assert this tensor theorem. This is an owned formal quotient/universal-property deduction from 1.1–1.2,1.6–1.7 and 7.2, not an additional source theorem attributed to Huang.
+Keep the selected category's subquotient closure and 7.2's actual representability as prerequisites. No numerical fusion formula, finite-dimensional log-zero restriction, analytic continuation, rigidity or flatness supplies this descent. The target proves right exactness only; preservation of kernels, tensoring projectives and rigid exactness require their separate later hypotheses/proofs. Theorem 3.24 establishes finite abelian structure and does not assert this tensor theorem. This is an owned formal quotient/universal-property deduction from 1.1–1.2, 1.6–1.7 and 7.2, not an additional source theorem attributed to Huang.
 
 Acceptance: two actual cokernel-preservation comparisons, all-mode/log quotient descent, naturality and finite biproducts on canonical carriers. No assertion of full exactness or finite tensor category in the rigid sense is made before Layer 10.
 
@@ -2907,8 +2913,8 @@ convention. This does not construct lattice or twisted vertex fields.
 ### From QSeriesPartitionsAndMockModularForms
 
 [QSeriesPartitionsAndMockModularForms](../QSeriesPartitionsAndMockModularForms/README.md)
-§§1.4,1.6,3.5 supplies formal Euler products, locally uniform finite-prefix
-limits and the ordinary partition series for 0.3d. Its §§8.1,8.4a supplies
+§§1.4, 1.6, 3.5 supplies formal Euler products, locally uniform finite-prefix
+limits and the ordinary partition series for 0.3d. Its §§8.1, 8.4a supplies
 the actual automorphic spaces, weight-only cusp slash and monodromy/Laurent
 expansions used by 5.3d. Subgroup cusp slashes do not evaluate a representation
 outside its domain. Use Mathlib `ModularForm.eta` and its nonvanishing and
@@ -2917,8 +2923,8 @@ comparisons remain here.
 
 ### From ThetaSeries
 
-[ThetaSeries](../ThetaSeries/README.md) §§2.4,2.7 supplies the rational/real
-lattice dictionary and finite shell coefficients; §§3.1,3.3 supplies actual
+[ThetaSeries](../ThetaSeries/README.md) §§2.4, 2.7 supplies the rational/real
+lattice dictionary and finite shell coefficients; §§3.1, 3.3 supplies actual
 theta convergence and q-expansion identification. Use the half-norm/even-
 lattice indexing to prove 0.3d's charge-series identity and the subsequent
 actual character comparison. Generic shell and theta constructions retain
@@ -2926,7 +2932,7 @@ their supplier, including positive-definite and dual-coset hypotheses.
 
 ### From JetSchemesAndArcSpaces
 
-[JetSchemesAndArcSpaces](../JetSchemesAndArcSpaces/README.md) §§0.2,1.1–1.5,2.4
+[JetSchemesAndArcSpaces](../JetSchemesAndArcSpaces/README.md) §§0.2, 1.1–1.5, 2.4
 supplies Hasse–Schmidt derivations, jet/arc algebras, their universal maps,
 truncations, weight grading and canonical arc derivation. Use those actual
 objects in 4.0d's Li associated-graded surjection and its differential-
@@ -2946,7 +2952,7 @@ projective cover. The generic finite-category model retains its owner.
 ### From VectorValuedModularFunctions
 
 [VectorValuedModularFunctions](../VectorValuedModularFunctions/README.md)
-§§1.1–1.4,2.1 supplies integral-weight carriers, value-span central parity,
+§§1.1–1.4, 2.1 supplies integral-weight carriers, value-span central parity,
 Hermitian transport and actual cusp coefficients. §§4.1–4.2 supplies
 independent-kernel, all-cusp discriminant clearing and finite equality
 through `compare_via_scalar_sturm`. For 5.3d–5.3e prove the actual trace
@@ -3294,8 +3300,8 @@ and branch-dependent completed evaluation on their matched CFT/generalized
 modules. Their finite-weight and global lower-bound hypotheses remain explicit.
 The canonical two-sided correspondence, local grading and actual tensor
 universal property are separate targets. The primary correspondence is HLZ
-[II1012.4196v2](https://arxiv.org/abs/1012.4196v2), Definition 3.10, and
-[III1012.4197v2](https://arxiv.org/abs/1012.4197v2), Definition 4.2,
+[II: 1012.4196v2](https://arxiv.org/abs/1012.4196v2), Definition 3.10, and
+[III: 1012.4197v2](https://arxiv.org/abs/1012.4197v2), Definition 4.2,
 equations (4.15)/(4.18), Proposition 4.8 and Remark 4.11.
 
 For 3.0a–3.3a, qualify Zhu/Modules/ZhuVermaAnArchDLM3Induced,
@@ -3542,16 +3548,18 @@ bound, actual analytic spanning or rationality.
 
 ### Moonshine and logarithmic analytic construction provenance
 
-0.3e 的四-block 路線以 Huang hep-th/9406190v7 §1.5 p.10 的 A／B
-候選場、§3.4 Theorem 3.8 的四-sector intertwining algebra 及 §4.1
-Theorem 4.1 的 U⊕T⁺ 限制為來源。p.10 的場定義追溯 FHL。FLM,
-Vertex Operator Algebras and the Monster (1988), Chapters 9–13，仍供應
-lattice／twisted 空間、場與配對、grading 及 triality 路線；Chapter 9
-p.255、10 p.297、11 p.341、12 p.373、13 p.417。
-Theorem 3.8 的 tensor associativity、rationality、四-sector fusion 及
-convergence／extension 輸入須接到同一 canonical 構造。field 定義與
-restriction 不替代 all-state closure、selected grading、simplicity 或
-完整 formal coefficient／analytic HasSum 比較。
+For 0.3e's four-block route, use Huang hep-th/9406190v7 §1.5 p. 10's
+A/B candidate fields, §3.4 Theorem 3.8's four-sector intertwining algebra,
+and §4.1 Theorem 4.1's restriction to U⊕T⁺. The field definitions on p. 10
+refer back to Frenkel–Huang–Lepowsky. Frenkel–Lepowsky–Meurman,
+*Vertex Operator Algebras and the Monster* (1988), Chapters 9–13, still
+supplies the lattice/twisted spaces, fields and pairings, grading and triality
+route: Chapter 9 p. 255, Chapter 10 p. 297, Chapter 11 p. 341,
+Chapter 12 p. 373 and Chapter 13 p. 417. Compare Theorem 3.8's tensor
+associativity, rationality, four-sector fusion and convergence/extension
+inputs with the same canonical construction. Field definitions and
+restriction do not replace all-state closure, selected grading, simplicity
+or complete formal-coefficient/analytic HasSum comparisons.
 
 For 0.3e, maintained 72b VnatCarrier.lean defines the finite sum of the fixed lattice sector and the twisted plus sector, the vacuum/conformal vectors and the product grading. VnatAxioms.lean's mode_YN gives precisely the four blocks used above, with the genuine adjoint map. TopPairs.lean's topPairs_one supplies its triality premise to MainTopPairs; the final theorem gives a selected constructed object, while a separate grading identity is required when identifying its pieces with the product grading. Earlier VnatGenuine reconstruction retains locality/spanning inputs. These source declarations are proof material for the canonical construction, not library object names in its specification. Character/JFunction/CharacterDelta supply formal series material. Use the pinned native named JInputs HasSum/product statements rather than an old source line range.
 
@@ -3678,7 +3686,7 @@ result alone does not discharge those canonical construction targets.
   differential equations*, [1610.05865v4](https://arxiv.org/abs/1610.05865v4),
   Definition 2.1, Theorems 2.2/4.1/5.1/5.7, Proposition 5.2 and Lemmas 5.3–5.6.
 - Etingof–Schedler, *Poisson traces and D-modules on Poisson varieties*,
-  Geom. Funct. Anal.20(4) (2010),958–987, with an appendix by Ivan Losev;
+  Geom. Funct. Anal. 20(4) (2010), 958–987, with an appendix by Ivan Losev;
   finite Poisson traces and the filtered-quantization result cited separately
   in Arakawa–Kawasetsu Theorems 2.2 and 4.1.
 
@@ -3686,13 +3694,14 @@ result alone does not discharge those canonical construction targets.
   (1996), §§1–5.
 - Frenkel–Lepowsky–Meurman, *Vertex Operator Algebras and the Monster*,
   Academic Press, 1988, first edition, Pure and Applied Mathematics 134,
-  Chapters 9–13 (pp.255, 297, 341, 373 and 417 respectively).
+  Chapters 9–13 (pp. 255, 297, 341, 373 and 417 respectively).
 - Huang, *A nonmeromorphic extension of the moonshine module vertex operator
   algebra*, [hep-th/9406190v7](https://arxiv.org/abs/hep-th/9406190v7),
-  1995年6月15日；§1.5 p.10（四-block candidate fields）、§3.4 pp.22–23
-  Theorem 3.8（四-sector intertwining algebra）、§4.1 p.24 Theorem 4.1
-  （U⊕T⁺ 的 VOA restriction）。原場定義追溯 FHL，外部 rationality／
-  associativity／convergence 輸入依其完整假設。
+  15 June 1995; §1.5 p. 10 (four-block candidate fields), §3.4 pp. 22–23
+  Theorem 3.8 (four-sector intertwining algebra), and §4.1 p. 24 Theorem 4.1
+  (VOA restriction to U⊕T⁺). The original field definitions refer back to
+  Frenkel–Huang–Lepowsky; external rationality, associativity and convergence
+  inputs retain their complete hypotheses.
 - Frenkel–Huang–Lepowsky, *On axiomatic approaches to vertex operator algebras
   and modules*, Mem. AMS 104 (1993), no. 494.
 - Li, *Local systems of vertex operators, vertex superalgebras and modules*,
