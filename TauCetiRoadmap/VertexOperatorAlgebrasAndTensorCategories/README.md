@@ -275,13 +275,22 @@ Finally use 5.1's actual self-module trace and evaluator dictionary: h=0, c=24, 
 
 *Needs:* Rank24LatticeConstructions Layer 6 for the actual Leech lattice and its form-preserving scalar-extension comparison with Λ; 0.2a, 0.3c, the actual fixed/twisted-plus carrier and four-block intertwiners, their full locality/Jacobi and selected grading/ideal proofs; normalized formal/native E₄, Δ, j suppliers; 5.1 only for the analytic trace consumer. No dependency runs from the trace evaluator or geometry back to construction.
 
-*Construction source:* Frenkel–Lepowsky–Meurman, Vertex Operator Algebras
-and the Monster, Chapters 9–13: twisted vertex operators, the Moonshine
-module, triality, the main theorem and completion of its proof. The
-chapter locators are listed in References; the full construction proofs
-remain required source obligations for the fixed/twisted-plus sectors,
-genuine adjoint block, all-state locality, selected grading and simplicity.
-Only the public contents and edition metadata were checked here.
+*Construction sources:* Huang, *A nonmeromorphic extension of the moonshine
+module vertex operator algebra*, hep-th/9406190v7 (1995), §1.5 p.10、
+§3.4 pp.22–23 Theorem 3.8、§4.1 p.24 Theorem 4.1，直接供應四-block
+候選場、四-sector intertwining algebra 與限制到 U⊕T⁺ 的 VOA 路線。
+候選場的定義追溯 FHL；FLM (1988), Chapters 9–13，供應 lattice／twisted
+結構、配對、grading 及原 triality 證明路線。保留同一 canonical carrier
+上的 A／B normalization、all-state locality／Jacobi、selected grading 與
+simplicity 的接合證明。Huang 的 tensor associativity 路線保留其 rationality、
+四-sector、有限生成 lower-truncated generalized modules 為 modules，以及
+intertwiner products／iterates 的 convergence／extension 輸入；四-block
+公式本身不推出無條件 VOA extension。
+
+完整 twisted ground 權重為 3/2，選定的 lifted θ 在 k 個振子上乘
+(−1)^(k+1)，故 T⁺ 為整數 grading、最低權重 2 的 sector。完整四-sector
+A／B 使用 e^{πi} 分支；限制到 T⁺ 後才比較 p.10 的負號公式。保留原
+full grading、simplicity、全係數與同一 vacuum trace HasSum 目標。
 
 
 ## Layer 1: modules, categories and contragredients
@@ -428,7 +437,7 @@ under the matched ordinary hypotheses; log-zero injectivity alone is not
 an existence theorem for an arbitrary proposed zeroth-mode family.
 The conformal specialization derives the sl(2) brackets from full Jacobi;
 the general Möbius variant retains them as separate defining conditions.
-Source: HLZ II Definition3.10 and Remarks 3.11–3.13 and Definition 3.14, with trivial auxiliary
+Source: HLZ II Definition 3.10 and Remarks 3.11–3.13 and Definition 3.14, with trivial auxiliary
 grading here. General strong-grading compatibility remains part of 9.1.
 
 1.7 For z≠0 and a specified logarithm branch, construct weight completions,
@@ -556,7 +565,7 @@ The full Ω_n action is needed for higher universal induction; a quotient
 action alone is not that supplier. Prove the stated level-n correspondence; A_0 alone
 does not replace the higher-level conditions.
 Source: Dong–Li–Mason, equations (2.1)–(2.2) and Theorem 2.3;
-Huang, 0712.4109v1, Theorem3.3 for the full Ω_n action.
+Huang, 0712.4109v1, Theorem 3.3 for the full Ω_n action.
 
 ## Layer 3: mode Lie algebra, induction and correspondence
 
@@ -608,8 +617,8 @@ Prove quotient descent, balancing and all-state mode preservation, then
 uniqueness from actual generation. This universal property includes every
 weak target W; any separately constructed admissibly graded specialization
 must agree with it on their common domain.
-Source: Dong–Jiang math/0601626v2, Lemma4.1, Corollary4.2,
-Theorem4.13 and Corollary4.14, specialized to level zero. Keep its higher
+Source: Dong–Jiang math/0601626v2, Lemma 4.1, Corollary 4.2,
+Theorem 4.13 and Corollary 4.14, specialized to level zero. Keep its higher
 level nonfactoring restriction in 3.4; no A_(−1) is introduced at zero.
 Zero input is handled directly, without a nonzero-bottom conclusion.
 
@@ -664,7 +673,7 @@ in 4.3b, prove the precise unit/bottom embedding, generalized grading,
 finite-length and weight comparisons before invoking projectivity.
 Do not assert nonzero bottom or a level-isomorphism for every abstract
 input without the matching hypotheses. Source: Huang, 0712.4109v1,
-Theorem3.5/Remark3.6, Propositions 3.7/3.21 and Corollary 3.17 and Theorem3.22;
+Theorem 3.5/Remark 3.6, Propositions 3.7/3.21 and Corollary 3.17 and Theorem 3.22;
 M_n there denotes the VOA quotient called barred M_n in DLM.
 **Needs:** 2.4's actual Ω_n action and 3.0's higher parabolic/PBW
 induction; finite-length specialization additionally uses 4.1.
@@ -715,7 +724,7 @@ symplectic leaves, dim_ℂ(R/{R,R}) is finite. Specialize it to R_V and feed
 4.0a. The geometric theorem, strong-generation bridge and leaf/closed-point
 comparison remain explicit suppliers, not consequences of the maintained
 finite-dimensionality predicate. Source: Arakawa–Kawasetsu, Definition 2.1
-and Theorem2.2. This geometric route does not require tensor products.
+and Theorem 2.2. This geometric route does not require tensor products.
 
 4.0c Construct the canonical decreasing Li filtration for any complex formal
 VA and weak module M: E_p(M) is spanned by
@@ -733,10 +742,10 @@ truncation, sesquilinearity, Leibniz, skew and Jacobi on the actual quotients.
 If using λ-brackets, prove [a_λb]=Σ_(n≥0)λ^n(a_(n)b)/n! and its
 compatibility with the mode identities; truncation makes this a polynomial.
 Identify Li degree zero with R_V as a Poisson algebra using the descended
-(−1)-product and zero mode. This degree is distinct from conformal weight0.
+(−1)-product and zero mode. This degree is distinct from conformal weight 0.
 Build naturality for VA morphisms and the induced gr_E(V)-module action on
-gr_E(M). Source: Li, Definition 2.7, Proposition2.11, Theorem2.12,
-Proposition2.13, Corollary3.6 and Proposition3.8.
+gr_E(M). Source: Li, Definition 2.7, Proposition 2.11, Theorem 2.12,
+Proposition 2.13, Corollary 3.6 and Proposition 3.8.
 
 In the matched conformally graded CFT specialization, construct the fixed-weight
 bigrading of the same Li associated graded. Product adds Li and conformal
@@ -766,7 +775,7 @@ existence theorem. Generic jet/arc constructions remain on their canonical
 supplier carriers; this target owns their VOA comparison.
 
 Prove gr_E(V) is generated as a differential algebra by Li degree zero,
-using Li Lemma4.2 and Corollary4.3. Deduce the generic arc-to-Li map is
+using Li Lemma 4.2 and Corollary 4.3. Deduce the generic arc-to-Li map is
 surjective over ℂ, without a C₂-cofiniteness or classical-freeness assumption.
 Treat injectivity/classical freeness as a separate theorem for each stated
 class of VOAs. A presentation map or a Hilbert-series bound does not establish
@@ -777,7 +786,7 @@ generation and no-extra-relations providers before specializing it.
 
 4.0e Construct the full Li associated-graded module and its natural quotient comparisons.
 
-For every complex formal vertex algebra V and actual weak module M, construct gr_E(M)=⊕_(p≥0)E_p(M)/E_(p+1)(M) over the existing gr_E(V), using 4.0c's all-state decreasing Li filtration. Prove the associative-module action [u]·[m]=[u_(−1)m] at degree r+s and the nonnegative vertex-Lie modes [u]_(n)[m]=[u_(n)m] at degree r+s−n. Negative graded pieces are zero. Establish representative independence using both Li mode bounds, unit/associativity, eventual truncation, the state-translation derivative law, the vertex-Lie commutator and the compatibility with associative multiplication. Use Li Definition2.3's vertex-Poisson module convention. M needs no additional translation operator; a module-side sesquilinearity/derivation axiom requiring such an operator is a separate strengthened structure, not supplied by arbitrary weak modules. State any extra modern Poisson-vertex module convention and prove its comparison separately.
+For every complex formal vertex algebra V and actual weak module M, construct gr_E(M)=⊕_(p≥0)E_p(M)/E_(p+1)(M) over the existing gr_E(V), using 4.0c's all-state decreasing Li filtration. Prove the associative-module action [u]·[m]=[u_(−1)m] at degree r+s and the nonnegative vertex-Lie modes [u]_(n)[m]=[u_(n)m] at degree r+s−n. Negative graded pieces are zero. Establish representative independence using both Li mode bounds, unit/associativity, eventual truncation, the state-translation derivative law, the vertex-Lie commutator and the compatibility with associative multiplication. Use Li Definition 2.3's vertex-Poisson module convention. M needs no additional translation operator; a module-side sesquilinearity/derivation axiom requiring such an operator is a separate strengthened structure, not supplied by arbitrary weak modules. State any extra modern Poisson-vertex module convention and prove its comparison separately.
 
 Identify the degree-zero associative R_V-module with Q_M=M/C₂(M), using E₁(M)=C₂(M). Descend the zero-mode Lie action on Q_M and prove its Poisson-module Leibniz/compatibility identities. Compare both actual quotient actions with gr_E(M)'s degree-zero action. Do not assert C₂(M) stable under every VOA mode. Positive nonnegative products at Li degree zero vanish in the associated graded; this does not say the original higher VOA modes vanish.
 
@@ -785,14 +794,14 @@ Every actual module morphism preserves E_p by its all-state mode formula; constr
 
 Check the strictness boundary on the commutative differential-algebra VA of R=ℂ[x] with D=x·d/dx, its multiplication module M=R and the invariant submodule K=xR. Here the actual fields are Y_M(a,z)m=(exp(zD)a)m. The negative-two action is D(a)m, so E₁(M)=xR while intrinsic E₁(K)=x²R and K∩E₁(M)=xR. Thus degree-zero gr_E(K)=xR/x²R is nonzero, but its inclusion-induced map to gr_E(M)_0=R/xR is zero. This explicitly rules out a general injectivity claim for the intrinsic associated-graded map. No module-side translation or conformal structure is used.
 
-Needs: 1.1–1.2's all-state subquotient/morphism structures and 4.0c's actual quotient mode bounds. No conformal weights, C₂-cofiniteness, finite pieces, semisimplicity, tensor objects or independent translation on M. Generic vertex-Poisson APIs retain canonical ownership; this target owns the VA/module comparison. Source: Li Definitions2.2–2.3, Proposition2.13, Corollary3.6. The filtration-exactness comparison is a formal quotient deduction, not a separate exactness theorem attributed to Li.
+Needs: 1.1–1.2's all-state subquotient/morphism structures and 4.0c's actual quotient mode bounds. No conformal weights, C₂-cofiniteness, finite pieces, semisimplicity, tensor objects or independent translation on M. Generic vertex-Poisson APIs retain canonical ownership; this target owns the VA/module comparison. Source: Li Definitions 2.2–2.3, Proposition 2.13, Corollary 3.6. The filtration-exactness comparison is a formal quotient deduction, not a separate exactness theorem attributed to Li.
 
 
 4.0f Prove degree-zero generation and the uniform all-C_n cofiniteness consequence.
 
-For the same arbitrary V, M, prove gr_E(M) is generated as an associative gr_E(V)-module by Q_M in degree zero. For p≥1 use E_p(M)=span{u_(−2−i)m : 0≤i≤p−1,m∈E_(p−1−i)(M)} and the exact quotient identity [u_(−2−i)m]=∂^(i+1)[u]/(i+1)!·[m]. Induction yields the natural graded surjection gr_E(V)⊗_(R_V)Q_M→gr_E(M), with [a]⊗[m]↦[a]·[m]. The balanced tensor product has its actual R_V action and Q_M has degree zero. Prove balancing, naturality and surjectivity; retain its kernel and do not claim freeness or a vertex-Poisson module structure on this tensor presentation without a separate construction. Source: Li Lemma4.2 and equation4.7.
+For the same arbitrary V, M, prove gr_E(M) is generated as an associative gr_E(V)-module by Q_M in degree zero. For p≥1 use E_p(M)=span{u_(−2−i)m : 0≤i≤p−1,m∈E_(p−1−i)(M)} and the exact quotient identity [u_(−2−i)m]=∂^(i+1)[u]/(i+1)!·[m]. Induction yields the natural graded surjection gr_E(V)⊗_(R_V)Q_M→gr_E(M), with [a]⊗[m]↦[a]·[m]. The balanced tensor product has its actual R_V action and Q_M has degree zero. Prove balancing, naturality and surjectivity; retain its kernel and do not claim freeness or a vertex-Poisson module structure on this tensor presentation without a separate construction. Source: Li Lemma 4.2 and equation 4.7.
 
-Under the two hypotheses dimℂ(V/C₂(V))<∞ and dimℂ(M/C₂(M))<∞, derive finite-dimensional Li graded pieces and finite-dimensional M/E_p(M) for every p. For n≥2 set b_n=1+(n−2)·2^(n−2), and prove the safe positive bound E_(b_n)(M)⊆C_n(M), hence the inclusion for every p≥b_n by decreasingness. Retain C_n(M)⊆E_(n−1)(M), and treat n=2 using E₁(M)=C₂(M). Use Li Lemma2.9 to replace positive Li pieces by nonempty words with every excess k_i≥1. For these words either some k_i≥n−1 or, since all k_i≤n−2 and their sum exceeds(n−2)·2^(n−2), there are at least 2^(n−2) positive-excess factors; apply Li Proposition3.4 and its stability/reordering lemmas. Li v1 equation3.12 prints a threshold 0 at n=2; do not infer E₀(M)=M⊆C₂(M) from that unqualified endpoint. Its proof uses a nonempty positive-excess word, which covers positive Li degree. The safe positive threshold and separate E₁ comparison retain the all-n conclusion without that false zero-degree claim. Thus dimℂ(M/C_n(M))<∞ for every n≥2. State C_n(M)=span{u_(−n)m} with all u∈V,m∈M. Provide the analogous adjoint result for V. These are Li Propositions4.4–4.5, valid for arbitrary VA/weak modules under their stated cofiniteness assumptions. A hypothesis on V alone does not supply module C₂-cofiniteness. Use 4.1 only to derive the independent module cofiniteness input in its selected VOA finite-theory application, and retain general all-state/zero-conformal-weight representatives.
+Under the two hypotheses dimℂ(V/C₂(V))<∞ and dimℂ(M/C₂(M))<∞, derive finite-dimensional Li graded pieces and finite-dimensional M/E_p(M) for every p. For n≥2 set b_n=1+(n−2)·2^(n−2), and prove the safe positive bound E_(b_n)(M)⊆C_n(M), hence the inclusion for every p≥b_n by decreasingness. Retain C_n(M)⊆E_(n−1)(M), and treat n=2 using E₁(M)=C₂(M). Use Li Lemma 2.9 to replace positive Li pieces by nonempty words with every excess k_i≥1. For these words either some k_i≥n−1 or, since all k_i≤n−2 and their sum exceeds(n−2)·2^(n−2), there are at least 2^(n−2) positive-excess factors; apply Li Proposition 3.4 and its stability/reordering lemmas. Li v1 equation 3.12 prints a threshold 0 at n=2; do not infer E₀(M)=M⊆C₂(M) from that unqualified endpoint. Its proof uses a nonempty positive-excess word, which covers positive Li degree. The safe positive threshold and separate E₁ comparison retain the all-n conclusion without that false zero-degree claim. Thus dimℂ(M/C_n(M))<∞ for every n≥2. State C_n(M)=span{u_(−n)m} with all u∈V,m∈M. Provide the analogous adjoint result for V. These are Li Propositions 4.4–4.5, valid for arbitrary VA/weak modules under their stated cofiniteness assumptions. A hypothesis on V alone does not supply module C₂-cofiniteness. Use 4.1 only to derive the independent module cofiniteness input in its selected VOA finite-theory application, and retain general all-state/zero-conformal-weight representatives.
 
 Acceptance: full graded-module actions/morphism naturality, intrinsic-versus-induced filtration comparison and exact quotient sequence, natural degree zero-generated surjection, and all-n cofiniteness with exact filtration indices. The adjoint/weak-module generic routes precede the conformal/Huang and tensor branches. Existing arc-to-Li/classical-freeness targets remain separate; no claimed injectivity/freeness or global module translation is introduced.
 
@@ -833,11 +842,11 @@ Source: Dong–Li–Mason, Theorems 4.10–4.11. Semisimplicity of A_0 alone
 is not substituted for the all-n characterization.
 
 4.2c Under the quasi-lisse conformal hypotheses of Arakawa–Kawasetsu
-Theorem4.1, prove finitely many isomorphism classes of simple ordinary
+Theorem 4.1, prove finitely many isomorphism classes of simple ordinary
 modules. Construct the filtered Zhu algebra and the Poisson surjection
 R_V→gr A(V), inherit finite symplectic leaves on its associated variety,
 and supply the filtered-quantization finite-simple-representation theorem
-used there (Etingof–Schedler Theorem1.4). Combine it with the actual ordinary
+used there (Etingof–Schedler Theorem 1.4). Combine it with the actual ordinary
 Zhu correspondence. This quantization supplier is distinct from 4.0a's
 finite-dimensional HP₀ theorem. Preserve ordinary semisimple L(0), finite
 weight pieces and lower truncation on each weight coset; do not infer
@@ -858,7 +867,7 @@ of the future tensor object.
 
 Also prove the finite-data criterion on canonical carriers. Require finite input weight sets F₁,F₂ such that outside them the actual input weight spaces lie in their C₂ parts; a real threshold b such that any stable output submodule with all projections at real weights below b zero is zero; and a finite F₃ containing all nonzero output weights with real part below b. For each triple (α₁,α₂,α₃) derive the needed uniform logarithmic-degree cutoff from the actual generalized-weight nilpotence/truncation inputs. Restriction of an operator at mode `α₁+α₂−α₃−1` and those log degrees defines a linear evaluation map into the finite product of bilinear maps `A_[α₁]×B_[α₂]→C_[α₃]`. Prove its injectivity by C₂ reduction, full logarithmic Jacobi/derivative identities and the stable-image argument: vanishing of the finite restrictions forces every mode/log coefficient to vanish. Finite restrictions alone do not give injectivity without these hypotheses.
 
-Use 4.1 to derive the finite-generation/length premises for the selected canonical category. Retain its independent general nonnegative-grading proof; the CFT/global-real-bound specialization above does not replace that broader branch. When the target is a finitely generated restricted contragredient, first identify its actual restricted dual. Transfer finiteness to P(z)-maps through 1.7's full all-log reconstruction equivalence, not merely the log-zero part. No future tensor object, analytic convergence or semisimplicity is assumed. *Needs:* 0.1–0.2, 1.2–1.3, 1.6b–1.7, 4.1 and 4.3's finite evaluation suppliers. Source: Huang 0712.4109v1 Proposition4.4, with category hypotheses explicitly retained and derived through Proposition 4.1.
+Use 4.1 to derive the finite-generation/length premises for the selected canonical category. Retain its independent general nonnegative-grading proof; the CFT/global-real-bound specialization above does not replace that broader branch. When the target is a finitely generated restricted contragredient, first identify its actual restricted dual. Transfer finiteness to P(z)-maps through 1.7's full all-log reconstruction equivalence, not merely the log-zero part. No future tensor object, analytic convergence or semisimplicity is assumed. *Needs:* 0.1–0.2, 1.2–1.3, 1.6b–1.7, 4.1 and 4.3's finite evaluation suppliers. Source: Huang 0712.4109v1 Proposition 4.4, with category hypotheses explicitly retained and derived through Proposition 4.1.
 
 4.3b Construct actual projective covers for the simple modules needed in
 7.2's logarithmic category. For each simple L, construct an object P_L
@@ -880,7 +889,7 @@ then prove finite length and the
 full-category lifting and cover properties. Consume 3.3's actual induction
 only for its level-zero specialization; the cover construction uses
 2.4's higher algebra/Ω_N action, 3.4a's M_N(E) and 4.1's
-spectral/finite-length suppliers. Theorem3.22's projectivity applies to
+spectral/finite-length suppliers. Theorem 3.22's projectivity applies to
 that selected E, not every projective A_N-module. Do not identify M_N(E)
 with the restricted L_N(E) of 3.4 without its separate comparisons.
 On the positive-energy C₂
@@ -903,7 +912,7 @@ Use 4.3b's simple projective covers and finite-length induction to construct an 
 
 Consume the generic finite-algebra comparison of FiniteTensorAndExactModuleCategories §0.1, without redefining its progenerator equivalence. This target owns its actual VOA specialization, ℂ-linearity, finite-dimensional algebra E=End_C(P), and the comparison of finite-length objects, all-mode morphisms, projectives and essential epimorphisms. Hom(P,M) is a right E-module by precomposition, f·a=f∘a; identify multiplication/composition conventions and the opposite algebra before using a left-module implementation. The finite algebra model is a consequence of the finite abelian structure, not a prerequisite used to circularly prove the VOA projective covers.
 
-Needs: 1.1–1.2's actual abelian/weight closure,4.1's length/types,4.3b's covers, finite biproducts/linear Hom; FiniteTensorAndExactModuleCategories0.1 only for the final generic finite-algebra equivalence. No tensor object, semisimplicity, simple vacuum, rigidity or analytic convergence is used. Acceptance: actual category instances, finite generator-evaluation injection, finite-sum projective epimorphisms, finite algebra and natural equivalence on the same module/morphism carriers. Source: Huang 0712.4109v1 Theorem3.24; finite algebra supplier EGNO§1.8/DSPS Proposition1.4 as qualified by its canonical owner.
+Needs: 1.1–1.2's actual abelian/weight closure, 4.1's length/types, 4.3b's covers, finite biproducts/linear Hom; FiniteTensorAndExactModuleCategories 0.1 only for the final generic finite-algebra equivalence. No tensor object, semisimplicity, simple vacuum, rigidity or analytic convergence is used. Acceptance: actual category instances, finite generator-evaluation injection, finite-sum projective epimorphisms, finite algebra and natural equivalence on the same module/morphism carriers. Source: Huang 0712.4109v1 Theorem 3.24; finite algebra supplier EGNO §1.8/DSPS Proposition 1.4 as qualified by its canonical owner.
 
 
 ## Layer 5: genus-one Zhu theory
@@ -919,7 +928,7 @@ identities, all-state coefficient growth and analytic block inclusion,
 retaining complex weights and q^h.
 
 5.1a Build the fixed-primary Arakawa–Kawasetsu common-MLDE route using 4.0a,
-without requiring the C₂/rationality branch5.2. For a matched CFT-type VOA V
+without requiring the C₂/rationality branch 5.2. For a matched CFT-type VOA V
 with finite-dimensional HP₀(R_V), fix a square-bracket primary state a of
 integer weight Δ. Construct C[E₄,E₆], its exact modular grading, the
 homogeneous square-bracket relation module and the common monic L[−2]
@@ -948,7 +957,7 @@ in several weight cosets, supply its finite decomposition and sum the actual
 trace blocks; a single h+ℕ support is not assumed for every ordinary module.
 A total tsum or a formal recurrence is insufficient. For the
 vacuum insertion obtain the weight-zero character equation. Source:
-Arakawa–Kawasetsu Proposition5.2, Lemmas5.3–5.6 and Theorems5.1/5.7.
+Arakawa–Kawasetsu Proposition 5.2, Lemmas 5.3–5.6 and Theorems 5.1/5.7.
 Their conical fractional-grading setting requires a separate extension of
 the maintained integer-graded comparison. Ordinary traces lie in the common
 solution space; neither equality with that space nor SL₂-stability follows
@@ -1906,13 +1915,13 @@ in a tensor record.
 
 7.3a Prove right exactness of the actual representing P(z)-tensor bifunctor.
 
-Fix z≠0 and the same branch and universal maps of1.7/7.2. For a morphism f:A→B in the selected abelian category, let q:B→C be its actual cokernel. Prove
+Fix z≠0 and the same branch and universal maps of 1.7/7.2. For a morphism f:A→B in the selected abelian category, let q:B→C be its actual cokernel. Prove
 A⊠_z X→B⊠_z X→C⊠_z X→0
 is right exact, and prove the corresponding sequence with X in the first variable. Construct the tensor maps by the same universal intertwining operators and prove identity/composition, ℂ-linearity and naturality in the fixed input and target. Derive finite biproduct preservation from the same full-operator decomposition.
 
-For every target N, prove that precomposition with q identifies LogIntertwining_V(C,X;N) with the kernel of precomposition withf on LogIntertwining_V(B,X;N). An operator vanishing on f(A) factors uniquely through the actual quotient C=B/im(f). Descend every coefficient, every log power, all-state Jacobi, derivative, truncation and maximal generalized-weight conditions; check independence of quotient representatives. Transfer the exact sequence of operator spaces through 1.7's full branch-matched P(z) correspondence and7.2's all-target representing bijection. Yoneda/cokernel uniqueness then identifies C⊠_z X with the actual cokernel of f⊠_z id_X, including the comparison of quotient projections. Repeat in the other input; do not use braiding to replace that proof before coherence exists.
+For every target N, prove that precomposition with q identifies LogIntertwining_V(C,X;N) with the kernel of precomposition with f on LogIntertwining_V(B,X;N). An operator vanishing on f(A) factors uniquely through the actual quotient C=B/im(f). Descend every coefficient, every log power, all-state Jacobi, derivative, truncation and maximal generalized-weight conditions; check independence of quotient representatives. Transfer the exact sequence of operator spaces through 1.7's full branch-matched P(z) correspondence and 7.2's all-target representing bijection. Yoneda/cokernel uniqueness then identifies C⊠_z X with the actual cokernel of f⊠_z id_X, including the comparison of quotient projections. Repeat in the other input; do not use braiding to replace that proof before coherence exists.
 
-Keep the selected category's subquotient closure and7.2's actual representability as prerequisites. No numerical fusion formula, finite-dimensional log-zero restriction, analytic continuation, rigidity or flatness supplies this descent. The target proves right exactness only; preservation of kernels, tensoring projectives and rigid exactness require their separate later hypotheses/proofs. Theorem 3.24 establishes finite abelian structure and does not assert this tensor theorem. This is an owned formal quotient/universal-property deduction from1.1–1.2,1.6–1.7 and7.2, not an additional source theorem attributed to Huang.
+Keep the selected category's subquotient closure and 7.2's actual representability as prerequisites. No numerical fusion formula, finite-dimensional log-zero restriction, analytic continuation, rigidity or flatness supplies this descent. The target proves right exactness only; preservation of kernels, tensoring projectives and rigid exactness require their separate later hypotheses/proofs. Theorem 3.24 establishes finite abelian structure and does not assert this tensor theorem. This is an owned formal quotient/universal-property deduction from 1.1–1.2,1.6–1.7 and 7.2, not an additional source theorem attributed to Huang.
 
 Acceptance: two actual cokernel-preservation comparisons, all-mode/log quotient descent, naturality and finite biproducts on canonical carriers. No assertion of full exactness or finite tensor category in the rigid sense is made before Layer 10.
 
@@ -2977,17 +2986,17 @@ this roadmap's obligations.
   the Hom bounds used in 7.2. Dual finite generation uses the proved dual closure.
 - Ordinary genus-one traces are independent of logarithmic coherence. 5.4
   supplies the rational-weight bridge of 5.5 used in 9.3.
-- 4.0a's Poisson trace quotient feeds5.1a directly. The geometric leaf theorem
-  of4.0b supplies its finite-dimensionality for quasi-lisse VOAs. The separate
-  filtered-Zhu quantization theorem feeds4.2c; it is not needed to choose the
+- 4.0a's Poisson trace quotient feeds 5.1a directly. The geometric leaf theorem
+  of 4.0b supplies its finite-dimensionality for quasi-lisse VOAs. The separate
+  filtered-Zhu quantization theorem feeds 4.2c; it is not needed to choose the
   common MLDE for already supplied analytic blocks. Actual ordinary trace
-  inclusion in5.1b still requires its convergence and module comparisons.
+  inclusion in 5.1b still requires its convergence and module comparisons.
 - 4.0c uses formal VA/weak-module identities and quotient APIs before Zhu
   induction or genus-one theory. 4.0d consumes canonical Hasse–Schmidt/arc
   suppliers and Li degree-zero generation. Classical freeness is downstream
   of its proved surjection and is not a prerequisite for the Li Poisson
   structure, C₂ quotient comparison, or common-MLDE branch.
-- 1.3a's restricted-dual pairing and full action precede5.1c's coefficient
+- 1.3a's restricted-dual pairing and full action precede 5.1c's coefficient
   trace comparison. Analytic equality additionally needs complete convergence;
   neither step requires tensor rigidity, a quasi-lisse theorem or an assumed
   equality of modules having the same character.
@@ -3285,9 +3294,9 @@ and branch-dependent completed evaluation on their matched CFT/generalized
 modules. Their finite-weight and global lower-bound hypotheses remain explicit.
 The canonical two-sided correspondence, local grading and actual tensor
 universal property are separate targets. The primary correspondence is HLZ
-[II1012.4196v2](https://arxiv.org/abs/1012.4196v2), Definition3.10, and
-[III1012.4197v2](https://arxiv.org/abs/1012.4197v2), Definition4.2,
-equations(4.15)/(4.18), Proposition4.8 and Remark4.11.
+[II1012.4196v2](https://arxiv.org/abs/1012.4196v2), Definition 3.10, and
+[III1012.4197v2](https://arxiv.org/abs/1012.4197v2), Definition 4.2,
+equations (4.15)/(4.18), Proposition 4.8 and Remark 4.11.
 
 For 3.0a–3.3a, qualify Zhu/Modules/ZhuVermaAnArchDLM3Induced,
 ZhuVermaAnArchUnivMap/LUUniversal/DLM3PBWAxiom, ZhuBottomSimple,
@@ -3297,8 +3306,8 @@ Jacobi-defect quotient, bottom survival, the all-weak-target universal map
 and abstract-simple realization. `ZhuInduced`/`ZhuInducedPointwise` supply
 conditional realization records, not the zero-inclusive induction functor.
 Source: Dong–Jiang, *Bimodules associated to vertex operator algebras*,
-[math/0601626v2](https://arxiv.org/abs/math/0601626v2), Lemma4.1,
-Corollary4.2, Theorem4.13 and Corollary4.14. The higher-level correspondence
+[math/0601626v2](https://arxiv.org/abs/math/0601626v2), Lemma 4.1,
+Corollary 4.2, Theorem 4.13 and Corollary 4.14. The higher-level correspondence
 retains 3.4's restrictions; source ordinary finiteness is a separate supplier.
 
 For Characters, a matched ordinary module with support in h+ℕ has coefficients
@@ -3333,7 +3342,7 @@ still require their exact source hypotheses and canonical comparison before use.
 adds the comparisons above while preserving all existing general and
 logarithmic endpoints.
 
-For4.0a and5.1a, also use Modules/Modules/PoissonTrace.lean,
+For 4.0a and 5.1a, also use Modules/Modules/PoissonTrace.lean,
 Characters/Modularity/AKMLDE.lean, EisensteinSerreClosure.lean and
 AKMLDEUnconditional.lean at the same maintained pin. Compare quotient maps,
 coefficient weights and complete analytic evaluations. The source finite
@@ -3345,13 +3354,13 @@ using it as associated-graded data. A full vertex-Poisson or associated-variety
 comparison requires its additional mode and filtration proofs, not just this
 algebra structure.
 
-For4.0c–4.0d, LiPoissonVertexAlgebra.lean supplies the genuine graded
+For 4.0c–4.0d, LiPoissonVertexAlgebra.lean supplies the genuine graded
 Poisson-vertex laws without classical freeness. LiC2Bridge.lean supplies
 E₁=C₂ and degree-zero mode formulas, with their weight-edge hypotheses.
 InfiniteLiPoisson.lean supplies an actual Poisson-vertex morphism from a
 normalized source structure. Compare all quotient and jet maps, retaining
 the divided-translation convention. The generic generation theorem is Li
-Corollary4.3; source support for a presentation-level map alone does not
+Corollary 4.3; source support for a presentation-level map alone does not
 replace it or an injectivity theorem.
 
 For 1.3a and 5.1c, read Contragredient/Modules/Contragredient.lean,
@@ -3458,7 +3467,7 @@ continuations. This roadmap owns those transports; no new VOA carrier
 or joint-growth proof is introduced. Prove the canonical coset, branch and actual-function transports.
 
 For 4.3a, read TensorCategories/Modules/LogTensorFinMain and
-LogTensorFinLength at72b113f91d3cf4a9e9ea24ea5ab9a711db2a36a1. The
+LogTensorFinLength at 72b113f91d3cf4a9e9ea24ea5ab9a711db2a36a1. The
 logFusionFiniteFact_of_c2Cofinite theorem body supplies the following source
 hypotheses; a named LogTensorTargets proposition alone does not supply them.
 The proof
@@ -3533,15 +3542,16 @@ bound, actual analytic spanning or rationality.
 
 ### Moonshine and logarithmic analytic construction provenance
 
-For 0.3e, the construction source is Frenkel–Lepowsky–Meurman,
-Vertex Operator Algebras and the Monster (1989), Chapters 9–13.
-Chapter 9 starts at p.255 (twisted vertex operators), Chapter 10 at p.297
-(the Moonshine module), Chapter 11 at p.341 (triality), Chapter 12 at p.373
-(the main theorem), and Chapter 13 at p.417 (completion of the proof).
-The public publisher/Google Books metadata and contents establish these
-chapter locators only; the full construction proofs are not qualified by
-that access. The fixed/twisted-plus sectors, genuine adjoint block, full
-locality, selected grading and simplicity remain 0.3e's construction targets.
+0.3e 的四-block 路線以 Huang hep-th/9406190v7 §1.5 p.10 的 A／B
+候選場、§3.4 Theorem 3.8 的四-sector intertwining algebra 及 §4.1
+Theorem 4.1 的 U⊕T⁺ 限制為來源。p.10 的場定義追溯 FHL。FLM,
+Vertex Operator Algebras and the Monster (1988), Chapters 9–13，仍供應
+lattice／twisted 空間、場與配對、grading 及 triality 路線；Chapter 9
+p.255、10 p.297、11 p.341、12 p.373、13 p.417。
+Theorem 3.8 的 tensor associativity、rationality、四-sector fusion 及
+convergence／extension 輸入須接到同一 canonical 構造。field 定義與
+restriction 不替代 all-state closure、selected grading、simplicity 或
+完整 formal coefficient／analytic HasSum 比較。
 
 For 0.3e, maintained 72b VnatCarrier.lean defines the finite sum of the fixed lattice sector and the twisted plus sector, the vacuum/conformal vectors and the product grading. VnatAxioms.lean's mode_YN gives precisely the four blocks used above, with the genuine adjoint map. TopPairs.lean's topPairs_one supplies its triality premise to MainTopPairs; the final theorem gives a selected constructed object, while a separate grading identity is required when identifying its pieces with the product grading. Earlier VnatGenuine reconstruction retains locality/spanning inputs. These source declarations are proof material for the canonical construction, not library object names in its specification. Character/JFunction/CharacterDelta supply formal series material. Use the pinned native named JInputs HasSum/product statements rather than an old source line range.
 
@@ -3649,35 +3659,40 @@ result alone does not discharge those canonical construction targets.
 
 - Huang, *Cofiniteness conditions, projective covers and the logarithmic
   tensor product theory*, [0712.4109v1](https://arxiv.org/abs/0712.4109v1),
-  Proposition3.8/Corollary3.9 (quasi-finite dimensionality), Theorem3.23
+  Proposition 3.8/Corollary 3.9 (quasi-finite dimensionality), Theorem 3.23
   (projective covers), Proposition 4.1 (positive-energy C₂ specialization),
-  Proposition4.4 (fusion finiteness), Theorem4.5/Corollary4.6
-  (compatible-object/tensor closure), and Propositions4.7–4.9/
-  Theorems4.10–4.11 (remaining logarithmic category suppliers).
+  Proposition 4.4 (fusion finiteness), Theorem 4.5/Corollary 4.6
+  (compatible-object/tensor closure), and Propositions 4.7–4.9/
+  Theorems 4.10–4.11 (remaining logarithmic category suppliers).
   The selected version's positive energy includes V₀=ℂ1; the roadmap's
   general nonnegative endpoint retains its independent source comparison.
 
 
 - Li, *Abelianizing vertex algebras*,
   [math/0409140v1](https://arxiv.org/abs/math/0409140v1), Definition 2.7,
-  Proposition2.11, Theorem2.12, Proposition2.13, Corollary3.6,
-  Proposition3.8, Lemma4.2 and Corollary4.3. The generic decreasing
-  filtration is distinct from the good increasing filtration of Theorem2.5.
+  Proposition 2.11, Theorem 2.12, Proposition 2.13, Corollary 3.6,
+  Proposition 3.8, Lemma 4.2 and Corollary 4.3. The generic decreasing
+  filtration is distinct from the good increasing filtration of Theorem 2.5.
 
 - Arakawa–Kawasetsu, *Quasi-lisse vertex algebras and modular linear
   differential equations*, [1610.05865v4](https://arxiv.org/abs/1610.05865v4),
-  Definition 2.1, Theorems2.2/4.1/5.1/5.7, Proposition5.2 and Lemmas5.3–5.6.
+  Definition 2.1, Theorems 2.2/4.1/5.1/5.7, Proposition 5.2 and Lemmas 5.3–5.6.
 - Etingof–Schedler, *Poisson traces and D-modules on Poisson varieties*,
   Geom. Funct. Anal.20(4) (2010),958–987, with an appendix by Ivan Losev;
   finite Poisson traces and the filtered-quantization result cited separately
-  in Arakawa–Kawasetsu Theorems2.2 and 4.1.
+  in Arakawa–Kawasetsu Theorems 2.2 and 4.1.
 
 - Zhu, *Modular invariance of characters of vertex operator algebras*, JAMS 9
   (1996), §§1–5.
 - Frenkel–Lepowsky–Meurman, *Vertex Operator Algebras and the Monster*,
-  Academic Press, 1989, first edition, Pure and Applied Mathematics 134,
-  Chapters 9–13 (pp.255, 297, 341, 373 and 417 respectively); public contents
-  establish chapter locators, not a completed source-proof qualification.
+  Academic Press, 1988, first edition, Pure and Applied Mathematics 134,
+  Chapters 9–13 (pp.255, 297, 341, 373 and 417 respectively).
+- Huang, *A nonmeromorphic extension of the moonshine module vertex operator
+  algebra*, [hep-th/9406190v7](https://arxiv.org/abs/hep-th/9406190v7),
+  1995年6月15日；§1.5 p.10（四-block candidate fields）、§3.4 pp.22–23
+  Theorem 3.8（四-sector intertwining algebra）、§4.1 p.24 Theorem 4.1
+  （U⊕T⁺ 的 VOA restriction）。原場定義追溯 FHL，外部 rationality／
+  associativity／convergence 輸入依其完整假設。
 - Frenkel–Huang–Lepowsky, *On axiomatic approaches to vertex operator algebras
   and modules*, Mem. AMS 104 (1993), no. 494.
 - Li, *Local systems of vertex operators, vertex superalgebras and modules*,
