@@ -319,8 +319,8 @@ Fubini, obtain
 If F̂ is L¹, dominated convergence makes this converge uniformly to the
 inverse integral; weighted L¹ convergence and a subsequence identify that
 same F almost everywhere. Derive the reproduction and mass-one inputs directly from survey
-Proposition 2.37(2), printed pp. 14–15: apply the proved Macdonald-type
-pairing identity at ia and −ib, then scale x=√(2t)y. For the moments use
+Proposition 2.37(2), printed pp. 14–15: apply its reproducing formula
+at ia and −ib, then substitute u=√(2t)y in the integral. For the moments use
 Proposition 2.37(1) with linear and quadratic polynomials to prove
 `∫z Γ_k(t,x,z)ω_k(z)dz=x` and
 `∫||z−x||² Γ_k(t,x,z)ω_k(z)dz=2t(n+2γ)`.
@@ -454,7 +454,7 @@ Laguerre–Selberg integral; d_n(k)=∏Γ(1+jk)/Γ(1+k) is essential.
 
 ## Normalization control
 
-At n=1 and k=0 prove `c_k=√(2π)`,
+At n=1 (where k does not enter) prove `c_k=√(2π)`,
 `Γ_k(t,x,z)=(4πt)^(−1/2)exp(−(x−z)²/(4t))`, and
 `c_k⁻²=1/(2π)` for the composed inversion constant. The transform itself
 uses c_k⁻¹; the normalization of c_k uses exp(−||x||²/2).
@@ -519,8 +519,11 @@ targets require substantive kernel and integrability development.
 - M. Rösler, *Dunkl operators: theory and applications*,
   [arXiv:math/0210366v1](https://arxiv.org/abs/math/0210366v1) (2002),
   §§2.3, 2.6 and Examples 3.5(3), pp. 7–9, 15–16, 20–21;
-  Proposition 2.37, pp. 14–15, proves the Macdonald-type pairing and
-  reproduction formulas used for the independent heat-kernel route.
+  Proposition 2.19 and the Macdonald-type formula (2.5), pp. 8–9,
+  supply the polynomial pairing identity. From (2.5), Proposition 2.37,
+  pp. 14–15, proves the reproducing formulas used for the independent
+  heat-kernel route; part (2) supplies reproduction and mass one, and
+  part (1) supplies the linear and quadratic moment inputs.
   Definition 2.38/Theorem 2.41(3) state weighted L¹ inversion without proof;
   Definition 4.12/Lemma 4.13, pp. 27–28, state heat-kernel inputs.
   Theorem 4.15 uses inversion and is not its independent proof.
@@ -547,11 +550,9 @@ targets require substantive kernel and integrability development.
   hypergeometric series*, [arXiv:2202.12164v2](https://arxiv.org/abs/2202.12164v2),
   Theorems 3.3 and 3.5, Lemmas 6.1–6.2, Theorem 7.1 and Lemma 7.2.
 - M. de Jeu, *The Dunkl transform*, Invent. Math. 113 (1993), 147–162,
-  alternative proof of Dunkl inversion; its full argument must be read
-  before using this alternative in place of the independent Gaussian route.
+  alternative proof of Dunkl inversion.
 - M. Rösler and M. Voit, *Markov processes related with Dunkl operators*,
   Adv. Appl. Math. 21 (1998), 575–643, alternative Lévy-continuity proof
-  provenance cited by Brennecken–Rösler Lemma 7.2; prove the primary
-  theorem’s complete hypotheses before using that alternative route.
+  provenance cited by Brennecken–Rösler Lemma 7.2.
 
 Authorship: Jin-Cheng Guu, sol 6.1, and the cited textbooks and mathematical sources.
