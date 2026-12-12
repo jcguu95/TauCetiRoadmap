@@ -22,7 +22,7 @@ and Stanley's textbook.
 | --- | --- |
 | Finite matroids, flat predicate/closure, ranks, restriction, contraction and direct sum | Mathlib Matroid API |
 | Ranked upper-semimodular flat lattice, interval minors and simplification comparison | §0.1 here, using Mathlib IsFlat/closure |
-| Integer characteristic polynomials and minor identities | TuttePolynomialAndArrangements §§2.1–2.2 |
+| Integer characteristic polynomials and minor identities | TuttePolynomialAndArrangements §2.1 |
 | Incidence algebra, integer Möbius function, interval/product invariance and Rota sign | Mathlib incidence algebra; MobiusFunctionsOfLattices §1 and §2.3, after §0.1 establishes its lattice hypotheses |
 | Cycle matroids of finite simple graphs and rank/component identity | TuttePolynomialAndArrangements §4.1; §3.3 here owns the complete-graph flat/partition and characteristic-product comparisons |
 | Set partitions, block multiplicities, binomial and Stirling numbers | Mathlib finite combinatorics and Stanley, EC1 |
@@ -155,14 +155,23 @@ comparison retains that supplier; the lattice/minor dictionary is owned here.
 
 ### 2.1 Direct sums and Boolean matroids
 
-Prove `P_(M₁⊕M₂)=P_M₁P_M₂` using the actual product of flat lattices,
-product characteristic polynomial, lower-rank recursion and uniqueness.
+First prove `χ_(M₁⊕M₂)=χ_M₁χ_M₂` here from the Whitney finite-subset
+formula of TuttePolynomialAndArrangements §2.1 and §0.1's additive rank
+comparison: every subset of the sum ground set uniquely splits into subsets
+of the two factors, so both the sign and the rank-complement exponent add
+and the finite sum factorizes. Retain loops, empty grounds and rank-zero
+factors in this characteristic identity. The native `charPoly_sum` target
+states it on the actual `Matroid.sum` and supplied Whitney interface.
+
+Then prove `P_(M₁⊕M₂)=P_M₁P_M₂` for loopless factors using the actual
+product of flat lattices, this characteristic identity, lower-rank recursion
+and uniqueness.
 Retain rank-zero factors and the empty direct sum. Compute the single-element
 rank-one polynomial directly from 1.2, then deduce `P_M=1` for Boolean
 matroids.
 Source: EPW Proposition 2.7 and Corollary 2.10, printed pp.7–8.
 
-*Needs:* §0.1’s product flat lattice, §1.2’s uniqueness and TuttePolynomialAndArrangements §2.2’s characteristic product; retain empty/rank-zero factors.
+*Needs:* §0.1’s product flat lattice and additive rank comparison, §1.2’s uniqueness and TuttePolynomialAndArrangements §2.1’s Whitney formula; the characteristic product is proved here, retaining loops and empty/rank-zero factors.
 
 ### 2.2 Constant and linear terms
 

@@ -1,4 +1,4 @@
-import Mathlib.Data.Finite.Sum
+import Mathlib.Basic.Finite.Sum
 import Mathlib.Combinatorics.Matroid.Minor.Contract
 import Mathlib.Combinatorics.Matroid.Sum
 import Mathlib.Combinatorics.Matroid.Loop
@@ -21,7 +21,7 @@ locally finite order. The braid family consumes the cycle-matroid supplier
 TuttePolynomialAndArrangements §4.1 and README §3.3’s partition-flat and
 characteristic-product targets. Direct-sum multiplicativity has a family
 on each of the two ambient types and their sum. Every theorem below is an
-unproved acceptance specification; source editing is not Lean validation.
+unproved acceptance specification.
 -/
 
 namespace TauCetiRoadmap.MatroidKazhdanLusztigPolynomials
@@ -35,6 +35,13 @@ noncomputable def charPoly [Finite α] (M : Matroid α) : ℤ[X] :=
   ∑ A ∈ M.ground_finite.toFinset.powerset,
     (-1 : ℤ[X]) ^ A.card *
       X ^ ((M.eRk M.E).toNat - (M.eRk (A : Set α)).toNat)
+
+/-- Whitney multiplicativity on the actual sum ground set, including loops and rank zero.
+The rank/subset decomposition is owned by README §§0.1 and 2.1. -/
+theorem charPoly_sum {β : Type*} [Finite α] [Finite β]
+    (M : Matroid α) (N : Matroid β) :
+    charPoly (M.sum N) = charPoly M * charPoly N := by
+  sorry
 
 /-- Rank-zero, strict half-degree and reflection recursion on loopless matroids. -/
 def IsKL [Finite α] (P : Matroid α → ℤ[X]) : Prop :=
