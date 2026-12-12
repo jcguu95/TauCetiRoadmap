@@ -114,8 +114,8 @@ Let X=P¹(ℂ)\{0,1,∞}, choose a basepoint, universal cover, oriented based
 local loops, and an identification of the fibre with ℂ^d, d>0. Let
 `m : π₁(X) → GL_d(ℂ)` be a specified representation. In the intended normalized
 modular-coordinate specialization require `M₀³=I` and `M₁²=I`, where
-`M_c=m(loop_c)`. This is a conservative special finite-order case, not the
-source's broader arbitrary-monodromy theorem. The two finite-order hypotheses
+`M_c=m(loop_c)`. This is a conservative special finite-order case, not an
+arbitrary-monodromy strong Riemann–Hilbert assertion. The two finite-order hypotheses
 imply semisimplicity at 0 and 1 over ℂ. A later adapter may use merely finite
 orders of both, but no arbitrary strong Riemann–Hilbert theorem is assumed.
 
@@ -131,6 +131,17 @@ by an arbitrary M does not preserve this same Ω unless it commutes with Ω.
 If a native convention uses a transpose or inverse representation, its adapter
 must be stated and proved, not silently absorbed into the phrase monodromy.
 
+For the explicit inverse-frame convention, start with a holomorphic invertible
+source matrix U satisfying `dU/dz=B(z)U` and continuation
+`U^loop=U M_loop⁻¹`, with the same chosen based loops. Set `Y=U⁻¹`.
+Differentiate `UU⁻¹=I` to obtain `dY/dz=−Y B(z)`; continuation gives
+`Y^loop=M_loop Y`. Thus residues change sign, while rank, invertibility and
+the pole set are preserved. A specified constant left change of Y transports
+the source monodromy conjugacy into the retained fibre identification without
+changing this right-system matrix. This algebraic adapter still requires the
+source's based-loop and chart conventions to be identified; it does not by
+itself supply the special global realization.
+
 At infinity use `u∞=1/z`. The residue of Ω(z)dz there is
 `A∞=−A₀−A₁`; changing to u gives the corresponding right system. The based
 loop relation and fibre conjugations must be specified. Values at infinity
@@ -141,7 +152,16 @@ modification. Arbitrarily prescribing canonical-strip residues in a trivial
 bundle would strengthen the target without justification.
 
 *Source:* Gannon Theorem 3.1 proof, p. 9, equation (21) and apparent-pole paragraph, p. 10
-modular specialization. *Needs:* exact three-puncture chart/cover and monodromy
+modular specialization; Bolibrukh 1990, §1.1, printed pp. 4–6, in the official
+English translation linked by MathNet rm4714. Its precise sufficient condition
+is that at least one small-loop monodromy matrix is diagonalizable, in arbitrary
+rank. Over ℂ the finite orders at 0 and 1 imply this condition, because the
+minimal polynomial divides a square-free polynomial `X^m−1`. The article
+first constructs a regular-singular system with the same monodromy and singular
+points, and then states the diagonalizable case for the final Fuchsian reduction.
+The last step refers to its [9], Arnol’d–Il’yashenko 1985, whose relevant proof
+has not been independently read here. Regular singularity alone does not supply
+the simple-pole conclusion; the special realization remains a proof target. *Needs:* exact three-puncture chart/cover and monodromy
 carriers; the specialized realization target itself, or the supplier/remaining
 trivialization route below. This layer owns the specialized global-trivialization target.
 
@@ -1811,9 +1831,24 @@ does not prove those wider principal-part results.
   [arXiv:0705.2467](https://arxiv.org/abs/0705.2467). This is Gannon's [5],
   whose restricted reconstruction
   results are prior work; use the 2013 correction of trace sufficiency.
-- Röhrl [30], Bolibruch [7,8], Kimura [16] and Levelt [20], as cited in
-  Gannon pp. 9–10, are external analytic existence/local-normal-form proof
-  obligations in §1.2. These citations do not themselves provide a native declaration or a checked supplier for the special targets above.
+- A. A. Bolibrukh, *The Riemann–Hilbert problem* (1990),
+  [official MathNet record rm4714](https://www.mathnet.ru/eng/rm4714),
+  [DOI 10.1070/RM1990v045n02ABEH002350](https://doi.org/10.1070/RM1990v045n02ABEH002350).
+  The official English PDF was read at printed pp. 4–6 for §1.1 and the
+  diagonalizable-monodromy sufficient condition. Its general Plemelj argument
+  has a gap at the last Fuchsian reduction; the special case cites [9],
+  V. I. Arnol’d and Yu. S. Il’yashenko, *Ordinary differential equations*,
+  VINITI, 1985. That proof dependency remains unread. The arbitrary-three-point
+  Theorem 2 on p. 3 is rank-three only and is not the all-rank input here.
+- Röhrl [30], Bolibruch [7], Kimura [16] and Levelt [20], as cited in
+  Gannon pp. 9–10, retain their external analytic existence/local-normal-form
+  proof obligations. The available UCSB Röhrl text is a translation marked
+  subject to correction; its meromorphic realization does not alone establish
+  an everywhere invertible frame with no apparent pole. The original Levelt
+  paper and the relevant Arnol’d–Il’yashenko proof have not been independently
+  read. None of these citations supplies a completed native theorem. In
+  particular, §1.2b's semisimple log-free local factorization and §1.2d's retained
+  diagonal-T cusp normalization remain distinct proof targets.
 - The existing main-roadmap contracts named in Scope provide the automorphic
   and Laurent vocabulary, while Mathlib finite-dimensional linear maps,
   quotients, polynomial modules, matrices and Laurent series provide the
