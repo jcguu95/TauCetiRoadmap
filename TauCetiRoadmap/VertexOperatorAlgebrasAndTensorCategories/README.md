@@ -289,7 +289,7 @@ intertwiner products／iterates 的 convergence／extension 輸入；四-block
 
 完整 twisted ground 權重為 3/2，選定的 lifted θ 在 k 個振子上乘
 (−1)^(k+1)，故 T⁺ 為整數 grading、最低權重 2 的 sector。完整四-sector
-A／B 使用 e^{πi} 分支；限制到 T⁺ 後才比較 p.10 的負號公式。保留原
+A／B 使用 exp(πi) 分支；限制到 T⁺ 後才比較 p.10 的負號公式。保留原
 full grading、simplicity、全係數與同一 vacuum trace HasSum 目標。
 
 
