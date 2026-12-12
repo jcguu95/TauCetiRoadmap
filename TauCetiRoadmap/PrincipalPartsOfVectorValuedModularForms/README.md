@@ -200,6 +200,34 @@ to a residue is not needed by this target and is not independently asserted.
 and this semisimple Levelt target. Do not cite ordinary ODE local existence as
 already proving Levelt factorization or prescribed monodromy.
 
+
+**Local proof source and remaining adapters.** Bolibrukh, *The Riemann–Hilbert
+problem* (1990), §§2.1–2.2, printed pp. 8–13, constructs the
+monodromy-stable valuation filtration and associated basis. Proposition 2.2
+proves `T_i=U_i u_i^A_i u_i^E_i`, with U_i single-valued and holomorphic;
+Proposition 2.3 proves that the regular-singular system is Fuchsian at the
+point exactly when `det U_i(a_i)≠0`. Both local proofs are present in that
+paper. The finite logarithmic-sum expansion (2.6) is an imported input from
+its [1], Coddington–Levinson; that input's full proof and the original Levelt
+paper remain unqualified here. This is an additional explicit proof route,
+not a claim to have read the Levelt original or proved the native targets.
+
+For semisimple local monodromy, supply the adapted-eigenbasis lemma for its
+stable valuation flag, including repeated eigenvalues and resonant differences.
+In this chosen basis A_i and E_i are diagonal and commute; no such commutation
+is asserted for a general associated basis. The integer entries of A_i are
+actual valuation shifts, not arbitrary prescribed representatives. The
+Fuchsian realization of §1.2a and Proposition 2.3 make U_i and its inverse
+holomorphic on a smaller whole disk. If `T_i=T C_i` is the constant basis
+change from the retained column frame, inversion gives
+`Y=T⁻¹=C_i u_i^(−A_i−E_i) U_i⁻¹`. Under the same source continuation the
+left monodromy is the inverse of the global column monodromy. Match the
+source inverse-deck/log-positive convention to the selected based loops
+before identifying P_c, L_c and M_c. These linear-algebra, logarithmic-sum,
+local analytic and loop adapters, together with §1.2d's retained diagonal-T
+normalization, remain proof obligations. This route imposes no unit-circle,
+finite-image, irreducibility, rank-three or nonresonance restriction.
+
 ### 1.2c Modular pullback, exact pole clearing, cusp factorization
 
 Specialize to the full-group integral-weight compatible representation ρ.
