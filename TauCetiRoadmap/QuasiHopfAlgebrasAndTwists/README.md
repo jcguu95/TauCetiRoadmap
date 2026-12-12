@@ -398,8 +398,7 @@ actual-category and normalization targets. Conditional on the general
 modular-category theorem [DLN] Theorem II(i)–(iv), deduce
 Γ(ord T)⊆kerρ and its signed-permutation/Galois laws on these same
 labels. That general theorem is an explicit independent input outside
-this roadmap; the certificate roadmaps take kernel containment and Galois
-laws as hypotheses. The conclusion here requires that theorem itself. This section owns the specialization and
+this roadmap. The conclusion here requires that theorem itself. This section owns the specialization and
 trace/model comparison. Neither finite-order generators nor a finite
 image supplies congruence.
 
@@ -414,8 +413,11 @@ with inverse b, G_(σ_a)=t^a s t^b s t^a s⁻¹. The preceding category
 and normalization comparisons identify this input with the same
 weighted S/T pair, not merely an abstract representation with equal rank.
 
-For α valued in μ_s and e=exp(G), use the finite central extensions to
-prove all S/T entries lie in ℚ(ζ_(se)). Since b_a(a,h)=b_a(h,a), ρ(a) is
+For α valued in μ_s, s≥1 and e=exp(G), form here the subgroup μ_s×H
+of InductionRestriction §7.4's E_(b_a), for each H=C_G(a). The subgroup
+is closed because b_a is μ_s-valued; it has order s|H| and exponent
+dividing s·exp(H). Use these finite groups to prove all S/T entries lie
+in ℚ(ζ_(se)). Since b_a(a,h)=b_a(h,a), ρ(a) is
 scalar and its ord(a)-th power lies in μ_s; prove T^(se)=1. Additional
 vacuum third-root scalars require their own field/order comparison.
 The C₃ twist α(a,h,g)=ζ₃^(a floor((h+g)/3)) has ord(T)=9 although
@@ -454,8 +456,8 @@ After the first j−1 terms the remaining positive rational is at least
 (k−j+1)/d_j, obtain d_j≤(k−j+1)d₁⋯d_(j−1).
 Induction gives d_j≤k^(2^(j−1)), including k=1, hence the bound.
 At α=1 this is the bound for the ordinary double D(kG) of
-HopfBraidingAndDoubles §§3.1–3.2. The proof here is the same independent
-class-equation argument for the complete projective-simple family.
+HopfBraidingAndDoubles §§3.1–3.2. The bound is proved here, for every α,
+by the independent class-equation argument for the complete projective-simple family.
 
 For every integer R≥1, prove that every pair consisting of a finite
 G and a class in H³(G,U(1)) with r_α≤R is isomorphic and cohomologous
@@ -559,10 +561,12 @@ argument, uniformly in the cocycle parameter.
 
 Sections 7.2–7.4 supply projective representations, normalized scalar
 2-cocycles, their Schur classes and actual twisted group-algebra modules.
-Section 7.4 supplies finite central-extension/factor-set and finite Schur-cover
-linearization comparisons; over ℂ the unrestricted ℂ× extension is not
-asserted finite. For finite-root factor sets use the corresponding finite
-central extension. The comparisons in 2.3 do not redefine or reclassify them.
+Section 7.4 supplies the scalar factor-set extension E_b=kˣ×H and finite
+Schur-cover linearization comparisons. The unrestricted ℂ× extension is
+infinite. For a μ_s-valued factor set with s≥1, §4.3 here forms the closed
+subgroup μ_s×H of E_b, of order s|H| and exponent dividing s·exp(H).
+This subgroup construction is distinct from the finite stem Schur cover;
+the comparisons in 2.3 do not redefine or reclassify either one.
 
 ### From CohomologyOfGroups
 
