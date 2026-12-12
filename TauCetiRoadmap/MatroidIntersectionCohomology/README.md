@@ -101,7 +101,7 @@ self-pairing compatibilities of BHMPW Lemmas 2.16–2.18, with the exact
 ordinary/augmented factor identifications. These are the maps used in the
 orthogonality and action-closure proofs of §2.1.
 
-*Needs:* §1.1, MatroidHodgeTheory §§1.3 (specialized ordinary pullback),3.1 (degree), and MatroidZetaFunctions §2.2 (ordinary minor perfect pairings).
+*Needs:* §1.1, MatroidHodgeTheory §§1.3 (specialized ordinary pullback), 3.1 (degree), and MatroidZetaFunctions §2.2 (ordinary minor perfect pairings).
 *Sources:* BHM20 Propositions 2.17–2.25, especially 2.20–2.22; BHMPW Definition 2.8, Proposition 2.9, Lemma 2.10, Proposition 2.11, Definition 2.12 and Lemmas 2.16–2.18.
 
 ### 1.3 Deletion decomposition and augmented Hodge supplier
@@ -122,7 +122,7 @@ inputs and source endpoint conventions. This ample cone is not yet the
 positive H-degree-one cone used for IH. Supply the actual cone comparison
 and deformation steps downstream rather than asserting they coincide.
 
-*Needs:* §§1.1–1.2, MatroidHodgeTheory §§2.2 (ordinary HL/HR),3.1 (normalized degree), and MatroidZetaFunctions §2.2 (ordinary pairing).
+*Needs:* §§1.1–1.2, MatroidHodgeTheory §§2.2 (ordinary HL/HR), 3.1 (normalized degree), and MatroidZetaFunctions §2.2 (ordinary pairing).
 *Sources:* BHM20 Theorems 1.2–1.3, Propositions 3.4–3.5 and §4.
 
 ## Layer 2: canonical IH modules and joint induction
