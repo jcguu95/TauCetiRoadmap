@@ -55,7 +55,7 @@ For finite-dimensional quasi-Hopf H prove H≅H* as left H-modules, with action 
 
 Source: EGNO Corollary 6.4.5. The additional comparisons and APIs stated here are roadmap targets.
 
-*Needs:* §§0.1, 1.1; QuasiHopfAlgebrasAndTwists §§0.1–0.2, 1.1–1.2, 2.1; Tau Ceti Frobenius functional APIs.
+*Needs:* §§0.1, 1.1; QuasiHopfAlgebrasAndTwists §§0.1–0.2, 1.1–1.2, 2.1; Tau Ceti LinearMap.IsFrobeniusFunctional.
 
 ### 2.2 Integrals and the distinguished character
 
@@ -129,21 +129,30 @@ Source: EGNO Propositions 7.18.9–7.18.15. The additional comparisons and APIs 
 
 This roadmap owns general finite distinguished objects and Radford duality, quasi-Hopf Frobenius/integral comparisons and the stated Cartan/trace consequences. HopfologicalAlgebra owns the ordinary Hopf integral and Nakayama API. PivotalSpherical owns the normalized fusion trace characterization. No general pivotal structure is assumed.
 
-Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 ## Exact supplier contracts
 
-### From finite tensor categories and Morita theory
+### From Mathlib and Tau Ceti
 
-Use actual projective covers, injective envelopes, finite Eilenberg–Watts, finite Deligne products, representable internal Homs and right-module reconstruction. §3.1 proves the regular-action and kernel-composition adapters without using a semisimple simple-object sum.
+Use projective objects, finite-dimensional duals and `LinearMap.trace`. Tau Ceti's `LinearMap.IsFrobeniusFunctional` supplies ordinary Frobenius functionals; `doubleDualTrace` supplies the categorical trace. `leftIntegral`, `finrank_leftIntegral`, `antipode_bijective` and `LinearMap.IsRightInvariantIntegral.apply_mul_eq_sum_modularCharacter` supply ordinary Hopf integral facts. The quasi-Hopf Frobenius/character comparison and the left-integral and dual-coproduct versions of EGNO Proposition 7.18.14 remain targets here.
 
-### From algebra and fusion suppliers
+### From FiniteTensorAndExactModuleCategories and ArtinAlgebras
 
-Use QuasiHopfAlgebrasAndTwists representation and twist data, and HopfologicalAlgebra integral lines and winding automorphisms. The finite quasi-Hopf Frobenius and character comparisons are targets here. The comparisons with PivotalSpherical §§6.5–6.7 preserve its canonical fusion normalization.
+FiniteTensorAndExactModuleCategories §§0.1–0.4, 2.1 and 3.1–3.2 supply finite abelian data, projective covers/envelopes, finite Deligne products, Eilenberg–Watts and representable internal Homs. §0.6 supplies multitensor blocks. ArtinAlgebras §2.3 supplies finite module envelopes. §0.1 here proves projective unit implies semisimplicity; §3.1 constructs kernel composition without a semisimple simple-object sum.
+
+### From TensorMoritaAndCentres
+
+§§0.1–0.2 supply right-module and balanced tensor conventions; §3.1 the central-algebra comparison. The canonical algebra, exact Hopf-bimodule equivalence and blockwise Frobenius maps remain here.
+
+### From QuasiHopfAlgebrasAndTwists and HopfologicalAlgebra
+
+QuasiHopfAlgebrasAndTwists §§0.1–0.2, 1.1–1.2 and 2.1 supply quasi-Hopf representation and twist data. HopfologicalAlgebra §§1.1–1.4 supplies ordinary integral/winding conventions. The categorical distinguished object is compared with the correctly handed ordinary modular character in §2.2.
+
+### From PivotalSpherical and HopfBraidingAndDoubles
+
+PivotalSpherical §§6.5–6.7 supplies the canonical fusion normalization used in the comparisons; it does not replace the nonsemisimple constructions. HopfBraidingAndDoubles §§3.1–3.2 supplies finite-double input to §4.2.
 
 ## References
 
 - Etingof, Gelaki, Nikshych and Ostrik, Tensor Categories, AMS, 2015, §§6.4–6.6 and 7.18–7.20, especially Theorems 6.6.1, 7.18.7 and 7.19.1.
-- Etingof, Nikshych and Ostrik, An analogue of Radford's S⁴ formula for finite tensor categories, International Mathematics Research Notices (2004).
-- Hausser and Nill, Integral theory for quasi-Hopf algebras, arXiv:math/9904164.
-- Shimizu, The monoidal center and the character algebra, Journal of Pure and Applied Algebra 221 (2017).
+- Etingof, Nikshych and Ostrik, [An analogue of Radford's S⁴ formula for finite tensor categories](https://arxiv.org/html/math/0404504), International Mathematics Research Notices (2004), Proposition 2.3 and Theorem 3.3.

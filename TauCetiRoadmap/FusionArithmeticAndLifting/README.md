@@ -127,7 +127,9 @@ Source: Etingof–Nikshych–Ostrik, On fusion categories, Theorem 9.3 and Corol
 
 Prove uniqueness of marked tensor lifts up to O-linear tensor equivalence and specify the reduction comparison by a monoidal natural isomorphism. For strong monoidal functors and tensor equivalences between separable fusion categories, construct compatible lifts with given special-fibre data and prove the corresponding uniqueness statements modulo their gauge and natural-isomorphism equivalences. Prove compatibility with composition, Deligne products, centres and duality. Specify the braided/ribbon versions on the lifted structures from §3.2.
 
-Source: Etingof–Nikshych–Ostrik, On fusion categories, Theorem 9.3 and Corollary 9.4 for category/functor lifting; Etingof, On faithfulness of the lifting for Hopf algebras and fusion categories, §§3–5 for faithfulness and descent of these comparisons. Its corrected reductive-group argument is a target here.
+Prove faithfulness of category lifting: if the characteristic-zero lifts of two separable fusion categories over k are tensor equivalent, then the original categories are tensor equivalent, with braided/symmetric versions (Etingof Theorem 4.1). Prove the integral factorization descent of Theorems 5.4–5.5 with their stated compatibility diagrams and, in the latter, the surjectivity hypothesis. These are the precise faithfulness results used here; arbitrary lifted tensor functors are not declared integral without those hypotheses.
+
+Source: Etingof–Nikshych–Ostrik, On fusion categories, Theorem 9.3 and Corollary 9.4 for category/functor lifting; Etingof, On faithfulness of the lifting for Hopf algebras and fusion categories, Theorem 4.1 and Theorems 5.4–5.5 for category faithfulness and the specified factorization descent. Its corrected reductive-group argument is a target here.
 
 *Needs:* §§3.1–3.2; OcneanuRigidity §§4.1–4.3, 6.1–6.6 for relative deformation and equivalence models; TensorMoritaAndCentres §§3.1–3.2 for centre comparison.
 
@@ -147,17 +149,32 @@ Source: EGNO Theorem 9.16.2. The additional comparisons and APIs stated here are
 
 This roadmap owns characteristic-zero arithmetic/closure and the stated recognition/classification theorems, Witt lifting and its Hopf comparison. FusionExtensionsAndBrauerPicard owns obstruction classification of G-extensions. ConcreteFusionCategories owns coordinate constructions. OcneanuRigidity owns the deformation complexes and vanishing. Modular congruence, Galois actions and quantum-group constructions retain their existing ownership.
 
-Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 ## Exact supplier contracts
 
-### From based rings, Morita theory and actions
+### From BasedRingsAndFusionGradings
 
-Use the positive character, normalized module dimensions, square-class and universal gradings, actual Morita witnesses, centre transport and coherent equivariantization/de-equivariantization. The arithmetic closure and recovery of extension towers are targets here.
+§§0.2, 1.2, 2.1, 3.1–3.3 and 4.1–4.2 supply positive characters, normalized module rays, faithful/universal/square-class gradings and character theory. Here the abstract dimension results are applied only with the specified categorification and field descent.
 
-### From centralizers and deformation theory
+### From Morita, action and extension roadmaps
 
-Use BraidedFusionAndModularData §§0.3, 4.2 for projective centralizers and its explicit hypotheses. Use OcneanuRigidity's nonzero-global-dimension vanishing and normalized coordinate schemes. §3.2 constructs the obstruction-to-cocycle comparison, completeness argument and lift, rather than treating vanishing alone as existence.
+TensorMoritaAndCentres §§2.1–2.2 and 3.1–3.3 supplies Morita witnesses and centre transport. TensorGroupActionsAndEquivariantization §§1.1–1.3, 2.1–2.2 and 3.2 supplies coherent actions, equivariantization and de-equivariantization. FusionExtensionsAndBrauerPicard §2.1 supplies extension data. These furnish the extension towers; arithmetic closure/recovery is proved here.
+
+### From concrete, braided and pivotal roadmaps
+
+ConcreteFusionCategories §§0.1–0.2, 1.1–1.3, 3.1–3.3 and 4.1 supplies pointed/Ising examples and the group-theoretical predicate. BraidedFusionAndModularData §§0.1, 0.3, 1.1–1.2, 2.3, 4.1–4.2 supplies centralizers, finite-order twists and the projective-centralization-or-zero dichotomy. PivotalSpherical §§6.3 and 6.7–6.9 supplies canonical structures once pseudo-unitarity is proved and the required nonvanishing. TannakianCategories §4.4 supplies Tannakian/super reductions; a symmetric self-centralizer alone is not Lagrangian.
+
+### From finite tensor and quasi-Hopf roadmaps
+
+FiniteTensorAndExactModuleCategories §§0.5, 1.1–1.2 and 2.1–2.2 supplies finite simple families and exact module categories. DistinguishedObjectsAndQuasiHopfIntegrals §§2.1–2.3, 3.2 and 4.2 supplies Frobenius, integral, Radford and semisimplicity comparisons. QuasiHopfAlgebrasAndTwists §§1.2 and 2.1 supplies quasi-Hopf representation/twist conventions.
+
+### From presentations and OcneanuRigidity
+
+PresentationsOfMonoidalCategories §§0.1–0.2, 1.1–1.3, 3.1–3.3 and 5.1–5.3 supplies normalized coherent coordinates. OcneanuRigidity §§3.1–3.4, 4.1–4.3, 5.2–5.7, 6.1–6.6 and 7.1–7.2 supplies deformation/relative complexes, nonzero-global-dimension vanishing and equivalence models. §3.2 here constructs obstruction-to-cocycle comparison, completeness and the lift; vanishing alone is not an existence proof.
+
+### From Mathlib, Tau Ceti and reconstruction
+
+Use `WittVector`, discrete valuation rings, finite free modules and matrices. Tau Ceti's `isSolvable_of_card_eq_prime_pow_mul_prime_pow` supplies finite-group Burnside. NonsymmetricTannakaReconstruction §§1.3 and 2.1–2.4, with HopfologicalAlgebra §§1.1–1.4, supplies finite Hopf reconstruction for Layer 4.
 
 ## References
 

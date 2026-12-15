@@ -117,17 +117,20 @@ Source: EGNO §8.27.3; DGNO Theorem 5.9, Proposition 5.14, Corollary 5.15 and §
 
 This roadmap owns categorical Witt equivalence, anisotropic representatives, braided cores and the finite-quadratic-module Witt quotient that IntegralLattices leaves to a successor. Its carriers and primary classification are the native Tau Ceti ones. FusionArithmeticAndLifting owns group-theoretical recognition. FusionExtensionsAndBrauerPicard owns Brauer–Picard and G-extension obstruction theory. Physical anyon models and general braid-image finiteness conjectures are outside these targets.
 
-Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 ## Exact supplier contracts
 
-### From modules, actions and centres
+### From Mathlib and Tau Ceti
 
-Use actual local right modules, balanced tensor products, coherent finite-group actions, centralizers and centre reconstruction. §§0.1 and 1.1 supply the separability and general-field refinements rather than inheriting the more restrictive Frobenius hypotheses of the complex local-module example.
+Use `CategoryTheory.MonObj` and `IsCommMonObj` for algebra objects; §0.1 constructs separability and general-field local right modules. Tau Ceti's `FiniteQuadraticModule`, `IsMetabolic`, `primaryDecomposition` and finite quadratic-module classification (the carriers used by IntegralLattices milestones 1G/1H) supply the pointed arithmetic side. §3.2 constructs its Witt quotient and comparison with metric categories, not another quadratic-module classification.
 
-### From concrete fusion and modular data
+### From finite tensor, Morita and action roadmaps
 
-Use metric pointed categories, Ising constructions and positive spherical Gauss sums under their real hypotheses. §3.2 constructs the quadratic-form quotient and the explicit Witt relations.
+FiniteTensorAndExactModuleCategories §§0.4–0.5 supplies finite Deligne products and FP dimension. TensorMoritaAndCentres §§0.1, 2.1–2.2 and 3.1–3.3 supplies balanced tensor products, Morita and centre reconstruction. TensorGroupActionsAndEquivariantization §§0.3, 2.1–2.2 and 3.1–3.2 supplies the complex local-module convention, de-equivariantization and its faithful neutral-component action. §0.1 here generalizes the local-module construction to algebraically closed characteristic-zero fields without importing extra Frobenius data as a hypothesis.
+
+### From concrete, braided and pivotal roadmaps
+
+ConcreteFusionCategories §§2.1–2.2 and 3.1–3.2 supplies metric pointed and Ising examples. BraidedFusionAndModularData §§0.1–0.2, 1.2, 2.3, 3.1 and 4.1–4.2 supplies centralizers, centre nondegeneracy, twists and Gauss data. PivotalSpherical §6.3 supplies canonical positive structures only in the complex comparison; the algebraic Ising Witt relation is proved separately. TannakianCategories §4.4 supplies Tannakian recognition for the core.
 
 ## References
 

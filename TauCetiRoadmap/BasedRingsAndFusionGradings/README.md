@@ -37,7 +37,7 @@ Source: EGNO Proposition 4.5.4, Remark 4.9.2 and Proposition 7.7.2.
 
 ### 1.1 Common positive characters and vectors
 
-Use Module.Basis.existsUnique_ringHom_nonneg in TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Character.lean for the unique nonnegative character χ. Its right-transitivity hypothesis is ∀j,l, Σ_i N_ji^l>0; obtain the left version through the opposite ring. Use Module.Basis.spectralRadius_leftMulMatrix for χ(b_i)=spectralRadius(L_i). Construct common regular eigenvectors and prove their involution and left/right comparisons.
+Use Module.Basis.existsUnique_ringHom_nonneg in TauCeti/LinearAlgebra/Matrix/PerronFrobenius/Character.lean for the unique nonnegative character χ. Its right-transitivity hypothesis is ∀j,l, Σ_i N_ji^l>0; obtain the left version through the opposite ring. Use Module.Basis.spectralRadius_leftMulMatrix for spectralRadius_ℂ(L_i)=ENNReal.ofReal(χ(b_i)). Construct common regular eigenvectors and prove their involution and left/right comparisons.
 
 Source: EGNO §§3.2–3.3.
 
@@ -125,17 +125,24 @@ Source: Ostrik, On formal codegrees of fusion categories, Lemmas 2.3 and 2.6; EG
 
 This roadmap owns the abstract based-ring and positive-module theory, ring gradings and categorical comparison, square classes, complexification and formal codegrees. PresentationsOfMonoidalCategories owns F- and R-symbols. FiniteTensorAndExactModuleCategories owns the projective Grothendieck module. FusionArithmeticAndLifting owns categorical closure and classification.
 
-Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 ## Exact supplier contracts
 
-### From Mathlib and PivotalSpherical
+### From Mathlib and Tau Ceti
 
-Use actual finite free modules, matrices, primitive Perron results and semisimple dimension APIs. General irreducible-matrix and abstract ring results are targets here. PivotalSpherical §§6.8, 11.1–11.5 supplies induction; §4.2 builds its additional character comparison.
+Use `Module.Basis`, `Matrix`, `TensorProduct`, `RingHom` and finite free ℤ-modules. Tau Ceti's `Module.Basis.existsUnique_ringHom_nonneg`, `ringHom_apply_pos_of_nonneg` and `spectralRadius_leftMulMatrix` supply the Perron character. `FusionRules` supplies the structure-constant carrier; `SplitK0.simpleBasis`, `fusionCoeff`, `fusionMatrix_dual` and `SplitK0.ringHom_apply_dual` supply the semisimple categorical comparison. General based-ring, module and arithmetic theorems are the targets here.
 
-### From FiniteTensorAndExactModuleCategories and categorical gradings
+### From FiniteTensorAndExactModuleCategories
 
-Use the existing finite Grothendieck objects and linear actions. The simple-basis/positive-module comparison is proved here. The ring grading comparison uses the existing categorical universal property rather than duplicating its category structures.
+§§0.5 and 1.1–1.2 supply finite simple families, ordinary Grothendieck rings and their actions. §0.2 here proves positivity/transitivity and the distinction from the fusion trace law. Categorical gradings use the existing coherent tensor-category structures; Layer 3 constructs the ring grading universal property and its comparison.
+
+### From PivotalSpherical
+
+§6.8 supplies the canonical spherical pivotalization and §§11.1–11.5 centre induction, finiteness and dimension formulas. §4.2 here constructs the character/induction comparison and its descent to the original ring.
+
+### From BraidedFusionAndModularData
+
+§§1.1–1.2 and 2.1–2.3 supply fusion characters and modular-centre identities. §§3.1–3.2 and 4.1–4.2 supply Gauss/modular data, finite-order twists and projective character estimates under their explicit hypotheses. They are inputs to the categorical cyclotomic theorem, not assertions about arbitrary based rings.
 
 ## References
 

@@ -348,7 +348,7 @@ assume characteristic-zero global-dimension nonvanishing.
 
 [EGNO] P. Etingof, S. Gelaki, D. Nikshych and V. Ostrik, *Tensor Categories*,
 Mathematical Surveys and Monographs 205, AMS, 2015, §§1.8, 1.11, 3.3,
-4.2, 4.5–4.6, 6.1–6.2, 7.1–7.3, 7.5–7.6, 7.8–7.10 and 7.12, with
+4.2–4.6, 6.1–6.2, 7.1–7.3, 7.5–7.6, 7.8–7.10 and 7.12, with
 [the authors’ corrections dated November 8, 2026](https://math.mit.edu/~etingof/EGNOcorr.pdf),
 especially the p. 9 correction to Definition 1.8.3.
 

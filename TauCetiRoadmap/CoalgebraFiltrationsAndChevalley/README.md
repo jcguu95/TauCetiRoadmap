@@ -144,23 +144,29 @@ Source: EGNO Theorem 5.10.2. The additional comparisons and APIs stated here are
 
 ## Scope and ownership
 
-This roadmap owns Loewy/coradical comparisons, pointed first layers, the Chevalley filtration and the specified graded comparisons. NonsymmetricTannakaReconstruction owns reconstruction and bosonization; §3.1 owns the Nichols algebra interface and HopfBraidingAndDoubles owns the ordinary finite double. The pointed-generation conjectures in EGNO §5.11 are source context, not unconditional theorem targets.
+This roadmap owns Loewy/coradical comparisons, pointed first layers, the Chevalley filtration and the specified graded comparisons. NonsymmetricTannakaReconstruction owns reconstruction and bosonization; §3.1 owns B(V) for arbitrary Yetter–Drinfeld modules, with HopfologicalAlgebra §7.3 supplying its diagonal cases and HopfBraidingAndDoubles owns the ordinary finite double. The pointed-generation conjectures in EGNO §5.11 are source context, not unconditional theorem targets.
 
-Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 ## Exact supplier contracts
 
-### From Tau Ceti and finite algebra models
+### From Mathlib and Tau Ceti
 
-Use native right comodules, subcoalgebras, matrix coefficients, finite-dimensional subcoalgebras and exact equivalences. Construct the coradical/Loewy adapters here. ArtinAlgebras supplies Jacobson-radical and finite envelope theory; §0.1 supplies its categorical transport.
+Use Mathlib subobjects, `Abelian`, `TensorProduct`, quotient modules, `DirectSum`, `Representation`, `LieModule` and `UniversalEnvelopingAlgebra`. `Coalgebra.IsSkewPrimitiveElem` and `Coalgebra.skewPrimitive` fix skew-primitive handedness. Tau Ceti's `Subcoalgebra`, `Subcoalgebra.exists_finiteDimensional_subcoalgebra_mem` and `Comodule.matrixCoefficientSubcoalgebra` supply finite coalgebra/matrix-coefficient carriers. `UniversalEnvelopingAlgebra.isPrimitiveElem_iff_mem_range_ι` and `primitiveEquiv` supply the enveloping primitive comparison. Coradical/wedge and Loewy adapters are constructed here.
 
-### From reconstruction and braided Hopf theory
+### From finite algebra and category roadmaps
 
-Use NonsymmetricTannakaReconstruction §§0.2–0.3, 5.3–5.4 and 6.2–6.4. The graded projection in §3.2 is constructed here before using bosonization. Use the native braided Hopf and centre structures and HopfBraidingAndDoubles §§3.1–3.2 for its finite-double comparison. §3.1 constructs the Nichols universal property and §3.2 its coradical-filtration comparison.
+FiniteTensorAndExactModuleCategories §§0.1–0.2 and 0.6 supply finite abelian tensor data, projective tensor exactness and multitensor blocks. ArtinAlgebras §2.3 supplies finite module envelopes. §0.1 here transports socle/radical filtrations, rather than identifying them with a chosen algebra presentation by definition.
+
+### From NonsymmetricTannakaReconstruction
+
+§§0.2–0.3 and 2.1–2.4 supply finite coalgebra reconstruction; §5.3 group-like/weight-line comparison; §5.4 general Yetter–Drinfeld modules; §§6.2–6.4 pointed reconstruction. The graded projection, coinvariant diagram and general Nichols quotient are constructed here.
+
+### From HopfBraidingAndDoubles and HopfologicalAlgebra
+
+HopfBraidingAndDoubles §§3.1–3.2 supply finite-double and braided Hopf conventions. HopfologicalAlgebra §7.3 supplies diagonal/bicharacter Nichols examples and Taft bosonization. §3.1 here owns B(V) for arbitrary Yetter–Drinfeld modules, with those diagonal cases as comparisons.
 
 ## References
 
-- Etingof, Gelaki, Nikshych and Ostrik, Tensor Categories, AMS, 2015, §§1.9, 1.12–1.13, 4.12 and 5.9–5.11, especially Propositions 5.10.1 and 1.13.8 and Theorem 5.10.2.
-- Taft and Wilson, On antipodes in pointed Hopf algebras, Journal of Algebra 29 (1974).
-- Montgomery, Hopf Algebras and Their Actions on Rings, CBMS 82 (1993), coalgebra and pointed Hopf chapters.
-- Andruskiewitsch and Schneider, Pointed Hopf algebras, New Directions in Hopf Algebras (2002).
+- Etingof, Gelaki, Nikshych and Ostrik, Tensor Categories, AMS, 2015, §§1.5, 1.9, 1.12–1.13, 4.12, 5.9–5.11 and 8.25, especially Propositions 5.10.1 and 1.13.8 and Theorem 5.10.2.
+- Montgomery, Hopf Algebras and Their Actions on Rings, CBMS 82 (1993), Theorems 5.3.1 and 5.4.1.
+- Andruskiewitsch and Schneider, Pointed Hopf algebras, New Directions in Hopf Algebras (2002), §§1–2, Definition 2.1 and Proposition 2.2.

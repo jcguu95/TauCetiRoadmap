@@ -24,6 +24,7 @@ mathematical sources. Drafting was AI-assisted.
 
 ## Conventions
 
+- Write L²(X)=Xᘁᘁ for the double left dual, with its specified tensorator.
 - Use the existing fusion, braided, pivotal and spherical APIs. A fusion
   subcategory is full and replete, closed under tensor, duals, finite sums
   and direct summands, and contains the unit.
@@ -75,7 +76,7 @@ For simple X,Y define projective centralization by double braiding being λ·id_
 
 **Check.** In a pointed braided category every pair of simples projectively centralizes; the ordinary centralizer still detects bicharacter value one.
 
-Source: [EGNO] §8.22; [DGNO] §§3–4.
+Source: [EGNO] §8.22; [DGNO] Lemma 3.15, Definitions 3.18–3.19 and Propositions 3.22 and 3.25.
 
 ## Layer 1: S-data and nondegeneracy
 
@@ -84,7 +85,7 @@ Source: [EGNO] §8.22; [DGNO] §§3–4.
 Under a spherical structure, construct `S`, prove symmetry, duality and
 unit-row formulas, and show independence of simple representatives.
 Establish the multiplicative character identities
-`h_j(i)=S_ij/d_j`, consuming `TauCeti.leftDim_ne_zero_of_simple` for nonvanishing and the
+`h_j(i)=S_ij/d_j`, using simple-dimension nonvanishing from PivotalSpherical §6.9 and the
 fusion-coefficient relation. Distinguish the ordinary trace-pairing
 nondegeneracy from invertibility of this matrix.
 *Needs:* Layer 0, existing spherical traces and split Grothendieck ring;
