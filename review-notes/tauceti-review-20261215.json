@@ -7,9 +7,15 @@
   },
   "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
   "lean_validation": {
-    "state": "pending",
+    "state": "prerequisite_failed_before_lean",
     "session": "tauceti-roadmaps-20261215",
-    "job": "signatures-review-wave1"
+    "job": "signatures-review-wave1",
+    "project": "/home/guujincheng/projects/tauceti-roadmaps-20261215/repo",
+    "reason": "Pinned Lean release download returned HTTP 407. No Lean process began.",
+    "started_utc": "2026-12-15T22:24:54Z",
+    "finished_utc": "2026-12-15T22:24:56Z",
+    "successful_signature_modules": null,
+    "lean_errors": null
   },
   "items": [
     {
@@ -1285,6 +1291,20 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ]
+    }
+  ],
+  "pr_branches": [
+    {
+      "number": 6418,
+      "head": "4741720a9bad9f237f2e6a205bece553154ecda7"
+    },
+    {
+      "number": 6419,
+      "head": "0f58e50244b5b74837bc32e9f17f3a21cc270413"
+    },
+    {
+      "number": 6420,
+      "head": "d796f35d5938aeb0a6855f101aee3cfed4db9d7b"
     }
   ]
 }
