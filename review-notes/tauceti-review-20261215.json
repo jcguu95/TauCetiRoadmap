@@ -1441,6 +1441,61 @@
   ],
   "additional_static_checks": {
     "codegree_adapter": "ModularDataClassificationCertificates 3.3 adapter cites existing BasedRingsAndFusionGradings 4.2; no return Needs edge.",
-    "diff_check": "passed"
+    "diff_check": "passed",
+    "primary_source_urls": {
+      "scope": "Twelve explicit hyperlinks in the seven new roadmaps; HTTP HEAD only, not source-content verification.",
+      "checked": 12,
+      "successful_http_status": 12,
+      "results": [
+        {
+          "url": "https://arxiv.org/html/0910.5695",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/1108.0652",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/math/0404504",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/1704.07855",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/1009.2117",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/0906.0620",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/1109.5558",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/q-alg/9506005",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/q-alg/9701038",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/html/math/0004042",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/abs/0707.2337",
+          "status": 200
+        },
+        {
+          "url": "https://arxiv.org/abs/math/9909071",
+          "status": 200
+        }
+      ]
+    }
   }
 }
