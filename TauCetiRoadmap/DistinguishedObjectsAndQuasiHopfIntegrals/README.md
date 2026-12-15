@@ -19,7 +19,9 @@ FiniteTensorAndExactModuleCategories supplies covers, tensor exactness and repre
 
 Using the finite algebra model, construct the permutation relating indecomposable projective covers to injective envelopes. Prove its independence of representatives and compute heads and socles. Identify the effects of L and R on covers and envelopes, and construct their permutation actions on simple classes. Define the finite-category Nakayama functor from the finite algebra model, with its representing Hom-dual comparison and equivalence independence.
 
-Source: EGNO §§6.1 and 6.4. The additional comparisons and APIs stated here are roadmap targets.
+Prove the projective-unit criterion: if 𝟙 is projective, then X≅𝟙⊗X is projective for every X, and the finite category is semisimple.
+
+Source: EGNO §§6.1 and 6.4 and Corollary 4.2.13.
 
 *Needs:* FiniteTensorAndExactModuleCategories §§0.1–0.3; Mathlib finite-dimensional linear duals; ArtinAlgebras §2.3.
 
@@ -29,7 +31,7 @@ Source: EGNO §§6.1 and 6.4. The additional comparisons and APIs stated here ar
 
 Construct the simple class ρ appearing in the duality/Nakayama permutation and prove it is tensor-invertible. Prove the projective-cover and simple-object identities of EGNO Lemma 6.4.2 and Corollary 6.4.3, with both left and right dual permutations explicitly written. Prove
 soc(P_i)≅L(ρ)⊗R²(S_i)≅L²(S_i)⊗L(ρ).
-Use these identities to characterize ρ and D independently of choices and compare the finite-algebra Nakayama functor with tensoring and double duality.
+Use these identities to characterize ρ and D independently of choices and prove the finite-algebra Nakayama comparison ν≅ρ⊗L²(−)≅R²(−)⊗ρ.
 
 Source: EGNO Lemma 6.4.2, Corollary 6.4.3 and Definition 6.4.4. The additional comparisons and APIs stated here are roadmap targets.
 
@@ -43,7 +45,7 @@ Source: EGNO Definition 6.5.7 and Remark 6.5.9. The additional comparisons and A
 
 *Needs:* §1.1; FiniteTensorAndExactModuleCategories §0.4; PivotalSpherical §6.6 for its fusion construction.
 
-**Check.** The distinguished object of a nonunimodular Taft category is a nontrivial one-dimensional representation. Finite tensor categories are not all unimodular.
+**Check.** In the Taft algebra g³=1, x³=0, gx=q xg with q a primitive cube root, Λ=(1+g+g²)x² is a left integral and Λg=qΛ. Thus ρ is g↦q; soc(P_j)=χ_(j−1) and ν(P_j)=P_(j+1).
 
 ## Layer 2: quasi-Hopf Frobenius and integral theory
 
@@ -65,11 +67,11 @@ Source: EGNO Definition 6.5.1 and Propositions 6.5.3 and 6.5.5. The additional c
 
 ### 2.3 Semisimplicity and trace criteria
 
-For a nonzero left integral Λ prove Λ²=ε(Λ)Λ and equivalence of semisimplicity, ε(Λ)≠0, Λ²≠0 and the existence of a scalar normalization making Λ idempotent. Construct the projection onto the trivial representation. For ordinary finite Hopf algebras prove Tr(S²)≠0 implies both semisimplicity and cosemisimplicity, with the trace pairing and dual-algebra comparison.
+For a nonzero left integral Λ prove Λ²=ε(Λ)Λ and equivalence of semisimplicity, ε(Λ)≠0, Λ²≠0 and the existence of a scalar normalization making Λ idempotent. Construct the projection onto the trivial representation.
 
-Source: EGNO Proposition 6.5.6 and Corollary 7.18.10. The additional comparisons and APIs stated here are roadmap targets.
+Source: EGNO Proposition 6.5.6. The ordinary Hopf trace criterion is proved in §4.2 after its categorical trace input.
 
-*Needs:* §2.2; HopfologicalAlgebra §§1.1–1.3; linear traces and projectivity of the tensor unit.
+*Needs:* §§0.1, 2.2; HopfologicalAlgebra §§1.1–1.3; Mathlib linear traces and projective objects.
 
 **Check.** In k[C_p] with characteristic p, Λ=Σ_g g is nonzero and Λ²=0. Existence of a nonzero integral does not imply semisimplicity.
 
@@ -81,9 +83,9 @@ For B=C⊠Cᴹᵒᵖ construct the action (X⊠Y)⋅Z=X⊗Z⊗Y and A=internalEn
 
 Construct the right A-module category 𝓗 and the strong monoidal equivalences
 F_l(V)=(V⊠𝟙)⊗A and F_r(V)=(𝟙⊠V)⊗A
-from C to (𝓗,⊙), together with the monoidal natural isomorphism ρ_V:F_l(V)≅F_r(V). Prove all exactness and reconstruction hypotheses in the finite nonsemisimple setting. Compare the construction with PivotalSpherical §6.5 only after proving the general result.
+from C to (𝓗,⊙), together with the monoidal natural isomorphism η_V:F_l(V)≅F_r(V). Prove all exactness and reconstruction hypotheses in the finite nonsemisimple setting. Compare the construction with PivotalSpherical §6.5 only after proving the general result.
 
-Source: EGNO Definition 7.18.1 and Proposition 7.18.5. The additional comparisons and APIs stated here are roadmap targets.
+Source: EGNO Definition 7.18.1 and Proposition 7.18.5; Etingof–Nikshych–Ostrik, An analogue of Radford's S⁴ formula for finite tensor categories, §2 and Proposition 2.3.
 
 *Needs:* FiniteTensorAndExactModuleCategories §§0.3–0.4, 2.1, 3.1–3.2; TensorMoritaAndCentres §§0.1–0.2 for right-module comparisons; PivotalSpherical §6.5 for its fusion comparison.
 
@@ -91,17 +93,17 @@ Source: EGNO Definition 7.18.1 and Proposition 7.18.5. The additional comparison
 
 Construct the dual right A-module and prove (D⊠𝟙)⊗A≅L(A), with D identified with L(ρ). Use §3.1's faithful reconstruction to construct the natural tensor isomorphism
 δ_X:L²(X)≅D⊗R²(X)⊗D⁻¹.
-State the unit and tensor diagrams and prove independence of module-isomorphism choices. Derive the fourth-dual conjugation formula through left/right cancellation, and prove that some positive powers of the left and right double-dual functors are monoidally isomorphic. Recover the ordinary Hopf S⁴ formula by computing the categorical comparison on actual representations. Recover the canonical fusion comparison without replacing it by an arbitrary fourth-dual trivialization.
+State the unit and tensor diagrams and prove independence of module-isomorphism choices. Derive the fourth-dual conjugation formula through left/right cancellation, and prove that there is one positive integer N with (L²)^N≅(R²)^N as monoidal functors (EGNO Corollary 7.19.2). Recover the ordinary Hopf S⁴ formula by computing the categorical comparison on actual representations. Recover the canonical fusion comparison without replacing it by an arbitrary fourth-dual trivialization.
 
-Source: EGNO Theorem 7.18.7 and Theorem 7.19.1. The additional comparisons and APIs stated here are roadmap targets.
+Source: EGNO Theorem 7.18.7, Theorem 7.19.1 and Corollary 7.19.2; Etingof–Nikshych–Ostrik, An analogue of Radford's S⁴ formula for finite tensor categories, Theorem 3.3.
 
 *Needs:* §§1.1, 3.1; HopfologicalAlgebra §1.3 for integral/winding conventions; PivotalSpherical §§6.6–6.7 for the canonical fusion comparison.
 
 ### 3.3 Canonical Frobenius algebra in the unimodular case
 
-For unimodular C construct the module isomorphism A≅L(A), its scalar-choice torsor and the induced Frobenius counit and comultiplication. Prove the two counit laws and Frobenius identities, with equations corresponding to EGNO (7.67)–(7.68). Prove independence, rescaling rules and transport under tensor equivalences. Include finite multitensor categories by decomposing their unit blocks and specifying the corresponding unimodularity condition.
+For unimodular C construct the module isomorphism A≅L(A), its scalar-choice torsor and the induced Frobenius counit and comultiplication. Prove the two counit laws and Frobenius identities, with equations corresponding to EGNO (7.67)–(7.68). Prove independence, rescaling rules and transport under tensor equivalences. For finite multitensor categories apply this construction separately to each diagonal finite tensor category C_ii under the explicit hypothesis ρ_i≅𝟙_i. This is the blockwise Frobenius statement; no additional off-diagonal comparison is a target here.
 
-Source: EGNO Propositions 7.20.1–7.20.2. The additional comparisons and APIs stated here are roadmap targets.
+Source: EGNO Proposition 7.20.1, Exercise 7.20.2, Definition 7.20.3, Corollary 7.20.4 and Remark 7.20.5. The exercise supplies a proof target.
 
 *Needs:* §§1.2, 3.1–3.2; FiniteTensorAndExactModuleCategories §0.6; TensorMoritaAndCentres §3.1 for the central-algebra comparison.
 
@@ -113,15 +115,15 @@ For a nonsemisimple finite tensor category and an additive natural isomorphism u
 
 Source: EGNO Theorem 6.6.1. The additional comparisons and APIs stated here are roadmap targets.
 
-*Needs:* §§0.1, 3.1–3.2; finite-dimensional traces, projective multiplicities and linear algebra.
+*Needs:* §0.1; FiniteTensorAndExactModuleCategories §0.2 for tensoring projectives; Tau Ceti doubleDualTrace; Mathlib finite-dimensional traces and projective multiplicities.
 
 ### 4.2 Canonical-algebra trace and Hopf consequences
 
-For f:A→L²(A) prove that nonzero left double-dual trace implies semisimplicity of C. Give the projective-unit argument and compare with Tr_H(S²) on Hopf representations. Prove the twisted integral identities and their dual coproduct formulas used to show that the double of a semisimple and cosemisimple Hopf algebra is semisimple, retaining both hypotheses.
+For f:A→L²(A) prove that nonzero left double-dual trace implies semisimplicity of C, using §0.1's projective-unit criterion. Deduce for ordinary finite Hopf algebras that Tr(S²)≠0 implies semisimplicity and cosemisimplicity. Give the projective-unit argument and compare with Tr_H(S²) on Hopf representations. Use LinearMap.IsRightInvariantIntegral.apply_mul_eq_sum_modularCharacter for the right-invariant identity. Prove its left-integral counterpart and the dual coproduct formula of EGNO Proposition 7.18.14 used to show that the double of a semisimple and cosemisimple Hopf algebra is semisimple, retaining both hypotheses.
 
 Source: EGNO Propositions 7.18.9–7.18.15. The additional comparisons and APIs stated here are roadmap targets.
 
-*Needs:* §§2.2–2.3, 3.1–3.2; HopfBraidingAndDoubles §§3.1–3.2; native left double-dual trace.
+*Needs:* §§0.1, 2.2–2.3, 3.1–3.2; HopfBraidingAndDoubles §§3.1–3.2; Tau Ceti doubleDualTrace, finrank_leftIntegral, antipode_bijective and Integral.Modular.
 
 ## Scope and ownership
 
