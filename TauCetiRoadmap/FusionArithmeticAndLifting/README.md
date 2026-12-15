@@ -156,23 +156,23 @@ This roadmap owns characteristic-zero arithmetic/closure and the stated recognit
 
 §§0.2, 1.2, 2.1, 3.1–3.3 and 4.1–4.2 supply positive characters, normalized module rays, faithful/universal/square-class gradings and character theory. Here the abstract dimension results are applied only with the specified categorification and field descent.
 
-### From Morita, action and extension roadmaps
+### From TensorMoritaAndCentres, TensorGroupActionsAndEquivariantization and FusionExtensionsAndBrauerPicard
 
 TensorMoritaAndCentres §§2.1–2.2 and 3.1–3.3 supplies Morita witnesses and centre transport. TensorGroupActionsAndEquivariantization §§1.1–1.3, 2.1–2.2 and 3.2 supplies coherent actions, equivariantization and de-equivariantization. FusionExtensionsAndBrauerPicard §2.1 supplies extension data. These furnish the extension towers; arithmetic closure/recovery is proved here.
 
-### From concrete, braided and pivotal roadmaps
+### From ConcreteFusionCategories, BraidedFusionAndModularData, PivotalSpherical and TannakianCategories
 
 ConcreteFusionCategories §§0.1–0.2, 1.1–1.3, 3.1–3.3 and 4.1 supplies pointed/Ising examples and the group-theoretical predicate. BraidedFusionAndModularData §§0.1, 0.3, 1.1–1.2, 2.3, 4.1–4.2 supplies centralizers, finite-order twists and the projective-centralization-or-zero dichotomy. PivotalSpherical §§6.3 and 6.7–6.9 supplies canonical structures once pseudo-unitarity is proved and the required nonvanishing. TannakianCategories §4.4 supplies Tannakian/super reductions; a symmetric self-centralizer alone is not Lagrangian.
 
-### From finite tensor and quasi-Hopf roadmaps
+### From FiniteTensorAndExactModuleCategories, DistinguishedObjectsAndQuasiHopfIntegrals and QuasiHopfAlgebrasAndTwists
 
 FiniteTensorAndExactModuleCategories §§0.5, 1.1–1.2 and 2.1–2.2 supplies finite simple families and exact module categories. DistinguishedObjectsAndQuasiHopfIntegrals §§2.1–2.3, 3.2 and 4.2 supplies Frobenius, integral, Radford and semisimplicity comparisons. QuasiHopfAlgebrasAndTwists §§1.2 and 2.1 supplies quasi-Hopf representation/twist conventions.
 
-### From presentations and OcneanuRigidity
+### From PresentationsOfMonoidalCategories and OcneanuRigidity
 
 PresentationsOfMonoidalCategories §§0.1–0.2, 1.1–1.3, 3.1–3.3 and 5.1–5.3 supplies normalized coherent coordinates. OcneanuRigidity §§3.1–3.4, 4.1–4.3, 5.2–5.7, 6.1–6.6 and 7.1–7.2 supplies deformation/relative complexes, nonzero-global-dimension vanishing and equivalence models. §3.2 here constructs obstruction-to-cocycle comparison, completeness and the lift; vanishing alone is not an existence proof.
 
-### From Mathlib, Tau Ceti and reconstruction
+### From Mathlib, Tau Ceti, NonsymmetricTannakaReconstruction and HopfologicalAlgebra
 
 Use `WittVector`, discrete valuation rings, finite free modules and matrices. Tau Ceti's `isSolvable_of_card_eq_prime_pow_mul_prime_pow` supplies finite-group Burnside. NonsymmetricTannakaReconstruction §§1.3 and 2.1–2.4, with HopfologicalAlgebra §§1.1–1.4, supplies finite Hopf reconstruction for Layer 4.
 

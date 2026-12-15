@@ -124,11 +124,11 @@ This roadmap owns categorical Witt equivalence, anisotropic representatives, bra
 
 Use `CategoryTheory.MonObj` and `IsCommMonObj` for algebra objects; §0.1 constructs separability and general-field local right modules. Tau Ceti's `FiniteQuadraticModule`, `IsMetabolic`, `primaryDecomposition` and finite quadratic-module classification (the carriers used by IntegralLattices milestones 1G/1H) supply the pointed arithmetic side. §3.2 constructs its Witt quotient and comparison with metric categories, not another quadratic-module classification.
 
-### From finite tensor, Morita and action roadmaps
+### From FiniteTensorAndExactModuleCategories, TensorMoritaAndCentres and TensorGroupActionsAndEquivariantization
 
 FiniteTensorAndExactModuleCategories §§0.4–0.5 supplies finite Deligne products and FP dimension. TensorMoritaAndCentres §§0.1, 2.1–2.2 and 3.1–3.3 supplies balanced tensor products, Morita and centre reconstruction. TensorGroupActionsAndEquivariantization §§0.3, 2.1–2.2 and 3.1–3.2 supplies the complex local-module convention, de-equivariantization and its faithful neutral-component action. §0.1 here generalizes the local-module construction to algebraically closed characteristic-zero fields without importing extra Frobenius data as a hypothesis.
 
-### From concrete, braided and pivotal roadmaps
+### From ConcreteFusionCategories, BraidedFusionAndModularData, PivotalSpherical and TannakianCategories
 
 ConcreteFusionCategories §§2.1–2.2 and 3.1–3.2 supplies metric pointed and Ising examples. BraidedFusionAndModularData §§0.1–0.2, 1.2, 2.3, 3.1 and 4.1–4.2 supplies centralizers, centre nondegeneracy, twists and Gauss data. PivotalSpherical §6.3 supplies canonical positive structures only in the complex comparison; the algebraic Ising Witt relation is proved separately. TannakianCategories §4.4 supplies Tannakian recognition for the core.
 

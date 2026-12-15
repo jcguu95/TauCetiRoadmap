@@ -153,7 +153,7 @@ This roadmap owns Loewy/coradical comparisons, pointed first layers, the Chevall
 
 Use Mathlib subobjects, `Abelian`, `TensorProduct`, quotient modules, `DirectSum`, `Representation`, `LieModule` and `UniversalEnvelopingAlgebra`. `Coalgebra.IsSkewPrimitiveElem` and `Coalgebra.skewPrimitive` fix skew-primitive handedness. Tau Ceti's `Subcoalgebra`, `Subcoalgebra.exists_finiteDimensional_subcoalgebra_mem` and `Comodule.matrixCoefficientSubcoalgebra` supply finite coalgebra/matrix-coefficient carriers. `UniversalEnvelopingAlgebra.isPrimitiveElem_iff_mem_range_ι` and `primitiveEquiv` supply the enveloping primitive comparison. Coradical/wedge and Loewy adapters are constructed here.
 
-### From finite algebra and category roadmaps
+### From FiniteTensorAndExactModuleCategories and ArtinAlgebras
 
 FiniteTensorAndExactModuleCategories §§0.1–0.2 and 0.6 supply finite abelian tensor data, projective tensor exactness and multitensor blocks. ArtinAlgebras §2.3 supplies finite module envelopes. §0.1 here transports socle/radical filtrations, rather than identifying them with a chosen algebra presentation by definition.
 
