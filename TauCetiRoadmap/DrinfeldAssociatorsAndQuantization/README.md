@@ -6,19 +6,21 @@ QuasiHopfAlgebrasAndTwists supplies algebraic quasi-Hopf and gauge conventions; 
 
 ## Conventions
 
-- k has characteristic zero. Formal power-series constructions use the h-adic topology and completed tensor products; no convergence at a nonzero numerical value of h is assumed.
+- k has characteristic zero. Enveloping deformations use the h-adic topology and its completed tensor products; no convergence at a nonzero numerical value of h is assumed.
 - A quantum enveloping deformation is a topologically free k[[h]] Hopf algebra with specified reduction U(𝔤). Its quasiclassical cobracket is (Δ−Δ^op)/h modulo h.
 - The formal Lie-bialgebra category LBA₀(k[[h]]) consists of topologically free modules L with continuous bracket and cobracket δ₀, satisfying the Lie-bialgebra identities and δ₀(L)⊆h(L⊗̂L). Morphisms are continuous k[[h]]-linear Lie-bialgebra maps. Write δ₀=hδ; reduction of δ modulo h is the first-order cobracket of the quantization. The equivalence retains the entire bracket and δ₀, not only this reduction.
 - On the quantum side use continuous Hopf maps, with their induced maps between the classical enveloping algebras. A specified classical-reduction identification is transported by these maps; morphisms are not required to induce the identity on an arbitrarily fixed classical Lie algebra.
 - An associator is a group-like series Φ(x,y) with the normalization and pentagon/hexagon equations, and a specified nonzero parameter µ. Its braid category has R=exp(µh t/2) and associator Φ(h t_12,h t_23).
 - In the analytic comparison choose µ=1 and the KZ connection d−h/(2πi)Σ_(i<j) Ω_ij dlog(z_i−z_j). The half-monodromy convention gives exp(hΩ/2) and q=exp(h/2). Prove this normalization comparison and state the rescaling for other nonzero µ.
-- Infinite-dimensional constructions use complete topologically free modules or the universal multilinear presentation specified below. Finite duals are not substituted for continuous duals.
+- Infinite-dimensional enveloping constructions use complete topologically free modules or the universal multilinear presentation specified below. Quantum formal-series function carriers use the product/weak topology, identified with the augmentation-plus-h-adic topology under the finite-dimensional classical hypotheses in §4.2. Keep their completed tensor products and duals distinct.
 
 ## Layer 0: formal and infinitesimal structures
 
 ### 0.1 Adic modules, completions and complete tensor products
 
 Construct separated complete filtered modules, h-adic completion, topologically free modules, continuous maps and completed tensor products. Prove reduction, base change, completeness, associativity and exactness statements under explicit topological freeness. Construct completed tensor algebras and enveloping algebras, exponentials, group-like and primitive elements, and filtration-continuous algebra/coalgebra maps.
+
+Construct the product-topological modules k[[h]]^E, their continuous maps and product-completed tensor products. Construct continuous duality between the h-adically topologically free and product-topological carriers, including evaluation pairings and bidual comparisons. For formal-function algebras prove the weak/augmentation-plus-h-adic topology comparison under finite-dimensional classical hypotheses. State each reduction and tensor comparison on its own topology.
 
 Source: EGNO §5.16.1; complete formal structures. The cited papers supply the detailed targets.
 
@@ -104,7 +106,7 @@ Source: EGNO §5.16.1; Etingof–Kazhdan II, Theorem 2.1 and its dequantization 
 
 Compute abelian zero-cobracket examples, coboundary Lie bialgebras and the standard semisimple example. Compare with the actual h-adic finite-type quantum enveloping algebra, its coproduct, antipode and R, including the integral/generic model and q=exp(h/2) specialization. Give the formal quasi-Hopf comparison when the associator is retained.
 
-Construct the Drinfeld restricted subalgebra H′ using the conditions (id−ηε)^⊗n∘Δ^(n)(a)∈hⁿH⊗̂n for every n≥1. Prove its quantum-formal-series Hopf structure with the stated augmentation/h-adic topology and its commutative Poisson reduction. In the opposite direction, for a quantum formal-series Hopf algebra Q put I=ker(ε)+hQ and construct Q^∨ as the h-adic completion of Σ_(n≥0) h^−nIⁿ inside Q[h⁻¹], proving the complete Hopf structure. Prove the two inverse comparisons (H′)^∨≅H and (Q^∨)′≅Q. For finite-dimensional classical Lie bialgebras identify the resulting formal group of the dual Lie bialgebra. Construct the continuous Hopf pairings on their specified complete carriers. An unrestricted algebraic linear dual is not the formal-function carrier.
+For finite-dimensional classical Lie bialgebras construct the Drinfeld restricted subalgebra H′ using the conditions (id−ηε)^⊗n∘Δ^(n)(a)∈hⁿH⊗̂n for every n≥1. Prove its quantum-formal-series Hopf structure with the product/weak and augmentation-plus-h-adic topology comparison and its commutative Poisson reduction. In the opposite direction, for a quantum formal-series Hopf algebra Q put I=ker(ε)+hQ and construct Q^∨ as the h-adic completion of Σ_(n≥0) h^−nIⁿ inside Q[h⁻¹], proving the complete Hopf structure. Prove the two inverse comparisons (H′)^∨≅H and (Q^∨)′≅Q, and identify the resulting formal group of the dual Lie bialgebra. Construct the continuous Hopf pairings on their specified complete carriers. In the classical comparison realize formal functions as U(𝔤)* with the weak topology and prove the evaluation biduality with the discrete enveloping algebra.
 
 Source: EGNO §5.16.1; quantum/formal-group comparisons. The cited papers supply the detailed targets.
 
