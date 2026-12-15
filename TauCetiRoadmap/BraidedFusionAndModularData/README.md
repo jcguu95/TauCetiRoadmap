@@ -168,20 +168,11 @@ balancing; [EGNO] §8.15, especially Proposition 8.15.4.
 
 ### 3.2 Projective modular action
 
-For modular `C`, prove `(ST)^3 = τ- S²` and `S⁴ = dim(C)² I`, using the inverse-twist
-convention above. Construct the projective `SL₂(ℤ)` representation through
-its presentation, with `s ↦ S/sqrt(dim C)` and `t ↦ T`.
-Do not assert a canonical linear lift or congruence-kernel theorem.
-*Needs:* 3.1, FuchsianOrbifolds Layer 2 for the PSL₂ quotient, and the
-SL₂ presentation and central-extension comparison constructed in this target;
-[EGNO] Theorem 8.16.1. Construct the homomorphism to the projective linear group of
-`ℂ^(SimpleClasses C)`, prove its generators satisfy the group relations,
-and prove here the presentation
-`SL₂(ℤ)=⟨s,t | (st)³=s², s⁴=1⟩` of [EGNO] (8.63), using the
-PSL₂ quotient supplied by FuchsianOrbifolds Layer 2 and a central
-extension comparison. This is a definite target, not a conditional
-library assumption; a projective representation need not factor through
-PSL₂ since the dual permutation need not be scalar.
+For modular C, prove (ST)^3=τ₋S² and S⁴=dim(C)²I, using the inverse-twist convention. Use the native Tau Ceti presentation and lift of SL₂(ℤ) to construct the homomorphism to the projective linear group of ℂ^(SimpleClasses C), with s↦S/sqrt(dim C) and t↦T. Verify the presentation relations on these matrices. A projective representation need not factor through PSL₂ because the dual permutation need not be scalar; no canonical linear lift or congruence-kernel theorem is asserted.
+
+Source: [EGNO] Theorem 8.16.1 and presentation (8.63).
+
+*Needs:* §3.1; Tau Ceti `ModularGroup.slPresentation` and `ModularGroup.slLift`; the projectivization of the matrix action constructed here.
 
 ## Layer 4: finite-order twists and projective character estimates
 

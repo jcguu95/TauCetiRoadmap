@@ -12,7 +12,10 @@ The README is the specification. These signatures use a finite integral
 basis; every data field and axiom has its mathematical meaning spelled out.
 They cover fusion-ring arithmetic, module bounds, gradings and complex
 semisimplicity. Multifusion-unit and categorical cyclotomic comparisons need
-the categorical interfaces in README 0.2 and 4.2, rather than an arbitrary Prop.
+the finite fusion realization and irreducible-character/centre-induction
+comparison of README 0.2 and 4.2, including spherical-pivotalization descent.
+SplitK0 itself is native; those comparison interfaces are not supplied by
+this representative signature file and are not replaced by an arbitrary Prop.
 -/
 
 namespace TauCetiRoadmap.BasedRingsAndFusionGradings
