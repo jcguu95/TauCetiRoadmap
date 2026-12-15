@@ -5,7 +5,7 @@
     "corrections": 42,
     "format": 19
   },
-  "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+  "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
   "lean_validation": {
     "state": "prerequisite_failed_before_lean",
     "session": "tauceti-roadmaps-20261215",
@@ -26,7 +26,7 @@
       "title": "**F01** (P2) The folder has no `Suggested.lean`, and its headline theorems are statable at the pins",
       "status": "source_revised_validation_pending",
       "response": "Added genuine FusionRingData on Module.Basis and signatures for below-two, basis inverses, faithful grading dimension, square classes, odd total dimension, irreducible module bounds and complex semisimplicity. The docstring distinguishes native SplitK0 from the missing categorical character/centre-induction comparison. Lean validation remains pending.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -40,7 +40,7 @@
       "title": "**F02** (P2) \"Dimension-one basis elements are exactly the invertibles\" is false when \"invertible\" means a unit of the ring",
       "status": "source_revised",
       "response": "README 1.2 and dimension_one_iff_basis_inverse state b_i b_(i*)=b_(i*) b_i=1. The Fibonacci unit x has dimension φ, so ordinary ring units are not used.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -54,7 +54,7 @@
       "title": "**F03** (P2) Several targets name a result without stating it, so an implementer and the consuming roadmap cannot tell what is proved",
       "status": "source_revised",
       "response": "Made the eight targets explicit: removed unspecified spectral claims; stated regular eigenvector identities; separated dimension preservation from nonzero regular-image hypotheses; stated index-two grading; gave rank/entry bounds; imposed commutativity for commutators; stated transitive nonsemisimple K0; gave the trace nilpotence criterion.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -68,7 +68,7 @@
       "title": "**C01** The Summary says PresentationsOfMonoidalCategories \"consumes fusion rules\", but that roadmap is on main, defines its own, and does not cite this one",
       "status": "source_revised",
       "response": "Overview and README 0.1 now name native FusionRules; PresentationsOfMonoidalCategories is no longer described as consuming this new roadmap.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -82,7 +82,7 @@
       "title": "**C02** The supplier sections cited by 0.2 do not state what 0.2 uses",
       "status": "source_revised",
       "response": "README 0.2 names SplitK0.simpleBasis, fusionCoeff, fusionMatrix_dual and ringHom_apply_dual instead of treating unrelated pivotal sections as Grothendieck-ring suppliers.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -96,7 +96,7 @@
       "title": "**C03** Two source lines point at sections that do not contain the statement",
       "status": "source_revised",
       "response": "README 0.2 cites EGNO 4.5.4, 4.9.2 and 7.7.2; 4.2 cites Ostrik Lemmas 2.3 and 2.6 separately from categorical EGNO 9.3.11.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -110,7 +110,7 @@
       "title": "**C04** Positivity, multiplicativity and additivity in 1.2 ask for nothing once the carrier of 1.1 is adopted",
       "status": "source_revised",
       "response": "README 1.2 uses native ring-homomorphism laws and ringHom_apply_pos_of_nonneg.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -124,7 +124,7 @@
       "title": "**C05** The roadmap's positive modules are narrower than the modules for which its two module theorems hold",
       "status": "source_revised",
       "response": "Conventions and Layer 2 use general irreducible ℤ₊-modules; transpose duality is only an extra categorical property.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -138,7 +138,7 @@
       "title": "**N01** The link to the Frobenius–Perron character in 1.1 (line 40) carries a commit and a line number",
       "status": "source_revised",
       "response": "Removed the commit/line link; use declaration and module names.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -152,7 +152,7 @@
       "title": "**N02** The References (line 141) cite three Mathlib pull requests by number",
       "status": "source_revised",
       "response": "Removed dated Mathlib-PR and future-adoption references.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -166,7 +166,7 @@
       "title": "**N03** \"Nonnegative ring\" and \"positive module\" are not the literature's names",
       "status": "source_revised",
       "response": "Defined ℤ₊ terminology and added the BraidedFusionAndModularData contract with exact sections.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
@@ -180,7 +180,7 @@
       "title": "**F01** (P2) The folder has no `Suggested.lean`, and headline theorems of the roadmap are statable at the pins",
       "status": "source_revised_validation_pending",
       "response": "Added native Chevalley and primitive_eq_zero signatures; named the missing finite-tensor Loewy, general Yetter–Drinfeld/Nichols, bosonization and smash-product interfaces. Lean validation remains pending.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -194,7 +194,7 @@
       "title": "**F02** (P2) Section 3.1 uses a \"native Yetter–Drinfeld interface\" that the pinned libraries do not have; its owner, NonsymmetricTannakaReconstruction §5.4, is not cited",
       "status": "source_revised",
       "response": "README 3.1 now takes general Yetter–Drinfeld modules from NonsymmetricTannakaReconstruction 5.4 and constructs the general Nichols quotient; diagonal cases come from HopfologicalAlgebra 7.3.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -208,7 +208,7 @@
       "title": "**C01** The source line of 0.1 points at sections that contain no socle, radical or Loewy length",
       "status": "source_revised",
       "response": "README 0.1 cites EGNO 1.13, Definition 1.13.1 and the following Loewy discussion, with 1.5 only for length.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -222,7 +222,7 @@
       "title": "**C02** The bosonization of 3.2 is cited to EGNO §5.11, which does not contain it",
       "status": "source_revised",
       "response": "README 3.2 cites EGNO Theorem 8.25.3, Proposition 8.25.5 and the discussion before 8.25.9; references include 1.5 and 8.25.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -236,7 +236,7 @@
       "title": "**C03** In 3.2 the \"additional primitive-space condition Prim(R)=R₁\" always holds",
       "status": "source_revised",
       "response": "README 3.2 proves Prim(R)=R(1) for the coradically graded diagram and states the degree-one-generated Nichols isomorphism; the general pre-Nichols warning is kept distinct.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -250,7 +250,7 @@
       "title": "**C04** The \"equivalence\" of 2.1 between the Chevalley property and closure under tensor is the definition",
       "status": "source_revised",
       "response": "README 2.1 removes the tautological equivalence and states the converse Loewy bound for simple objects from EGNO Remark 4.12.7.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -264,7 +264,7 @@
       "title": "**C05** The Check of 2.2 computes nothing",
       "status": "source_revised",
       "response": "README 2.2 has the characteristic-two k^{S3} example whose two-dimensional simple tensor square is not semisimple.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -278,7 +278,7 @@
       "title": "**C06** The scope gives the Nichols algebra to 3.1 without saying how it relates to HopfologicalAlgebra §7.3",
       "status": "source_revised",
       "response": "Scope and contracts distinguish arbitrary Yetter–Drinfeld Nichols algebras from the diagonal/bicharacter examples supplied by HopfologicalAlgebra 7.3.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -292,7 +292,7 @@
       "title": "**C07** Library facts the layers rest on exist at the pins and are not named",
       "status": "source_revised",
       "response": "Needs/contracts name Subcoalgebra, finite-dimensional subcoalgebra existence, matrixCoefficientSubcoalgebra, skew primitives and the native enveloping primitive equivalence.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -306,7 +306,7 @@
       "title": "**C08** Three of the four references are never cited, and none has a locator",
       "status": "source_revised",
       "response": "Added Montgomery 5.3.1/5.4.1 and Andruskiewitsch–Schneider Definition 2.1/Proposition 2.2 at their targets; removed the unused Taft–Wilson reference.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -320,7 +320,7 @@
       "title": "**N01** Two terms are not the literature's",
       "status": "source_revised",
       "response": "Used Zariski algebraic envelope and infinitesimal braiding terminology.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -334,7 +334,7 @@
       "title": "**N02** A Check pinning the index shift in 0.2 would help",
       "status": "source_revised",
       "response": "README 0.2 explicitly checks Soc^(n+1)(C)=C_n and Soc^1(C)=C_0=C for a group coalgebra.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
@@ -348,7 +348,7 @@
       "title": "**F01** (P2) The folder has no `Suggested.lean`, while two headline theorems of §2.3 are statable at the pins",
       "status": "source_revised_validation_pending",
       "response": "Added ordinary Hopf Maschke and antipode-square trace signatures with leftIntegral and explicit finite-dimensional hypotheses. The docstring identifies missing quasi-Hopf, Hopf-bimodule, finite-category and Cartan interfaces. Lean validation remains pending.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -362,7 +362,7 @@
       "title": "**F02** (P2) \"A projective tensor unit forces semisimplicity\" is used in §§2.3, 4.1 and 4.2 and no cited section states it",
       "status": "source_revised",
       "response": "README 0.1 proves projective unit implies every object projective and hence semisimplicity, citing EGNO Corollary 4.2.13.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -376,7 +376,7 @@
       "title": "**C01** The locator \"Propositions 7.20.1–7.20.2\" in §3.3 names an exercise",
       "status": "source_revised",
       "response": "README 3.3 distinguishes Proposition 7.20.1, Exercise 7.20.2, Definition 7.20.3, Corollary 7.20.4 and Remark 7.20.5.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -390,7 +390,7 @@
       "title": "**C02** The Hopf twisted-integral identity of §4.2 and the Hopf integral facts behind §2.2 are in the pinned Tau Ceti and are not cited",
       "status": "source_revised",
       "response": "README 4.2 and contracts use native finrank_leftIntegral, antipode_bijective and the right-invariant modular-character identity; the left-integral/dual-coproduct version of EGNO 7.18.14 remains a target.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -404,7 +404,7 @@
       "title": "**C03** §1.1 asks to \"compare the Nakayama functor with tensoring and double duality\" without saying which comparison",
       "status": "source_revised",
       "response": "README 1.1 explicitly states ν≅ρ⊗L²(−)≅R²(−)⊗ρ.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -418,7 +418,7 @@
       "title": "**C04** The Check of §1.2 holds by definition",
       "status": "source_revised",
       "response": "README 1.2 computes the dimension-nine Taft integral Λg=qΛ, ρ(g)=q and soc(P_j)=χ_(j−1).",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -432,7 +432,7 @@
       "title": "**C05** The source cited for the trace criterion in §2.3 proves it through §4.2, which needs §2.3",
       "status": "source_revised",
       "response": "Moved the ordinary Hopf trace criterion from 2.3 to 4.2, after its categorical trace input. README 2.3 retains Maschke only.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -446,7 +446,7 @@
       "title": "**C06** The `*Needs:*` line of §4.1 lists §§3.1–3.2, which Cartan degeneracy does not use",
       "status": "source_revised",
       "response": "README 4.1 now needs projective unit/objects and doubleDualTrace, not Hopf-bimodule/Radford Layer 3.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -460,7 +460,7 @@
       "title": "**N01** Library inputs are named in words",
       "status": "source_revised",
       "response": "Named LinearMap.IsFrobeniusFunctional and doubleDualTrace and supplied actual roadmap sections in the contracts.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -474,7 +474,7 @@
       "title": "**N02** Two readings of notation",
       "status": "source_revised",
       "response": "Renamed the comparison isomorphism η_V; the periodicity statement uses the same positive exponent N for both double-dual functors.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -488,7 +488,7 @@
       "title": "**N03** Three references are cited by no target",
       "status": "source_revised",
       "response": "Cited Radford (2004), Proposition 2.3 and Theorem 3.3 at the relevant targets; removed unused Hausser–Nill and Shimizu entries.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
@@ -502,7 +502,7 @@
       "title": "**F01** (P2) §0.6 takes QuasiHopfAlgebrasAndTwists §1.2 as a supplier, while that section takes this roadmap's §0.1: the two roadmaps supply each other",
       "status": "source_revised",
       "response": "Removed the empty one-sided-rigidity comparison and the QuasiHopfAlgebrasAndTwists dependency. The cited roadmap-level mutual supply did not by itself form a section cycle (0.6→QuasiHopf 1.2→0.1), but the new edge supplied no second theorem and was correctly removed.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md",
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
@@ -516,7 +516,7 @@
       "title": "**F02** (P2) The \"native sum-of-units API\" is about direct sums of copies of `𝟙`, not about the summands `𝟙_i` of `𝟙`; there is no comparison to prove",
       "status": "source_revised",
       "response": "Removed IsSumOfUnits as a supplier/comparison for unit summands. The Vec⊕Vec check distinguishes a summand of the unit from copies of the whole unit.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md",
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
@@ -530,7 +530,7 @@
       "title": "**C01** [EGNO] §4.8 supports nothing in §0.6, and the component statements have exact locators",
       "status": "source_revised",
       "response": "README 0.6 now cites 4.3.1, 4.3.8, 4.4.1 and the exact block remarks/exercises; the irrelevant 4.8 citation was removed.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md",
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
@@ -544,7 +544,7 @@
       "title": "**C02** \"characterize indecomposable multitensor blocks\" names a theorem without stating it",
       "status": "source_revised",
       "response": "README 0.6 states that C_ij≠0 is an equivalence relation, its classes yield the indecomposable summands and indecomposability means every C_ij is nonzero.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md",
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
@@ -558,7 +558,7 @@
       "title": "**N01** Form of §0.6",
       "status": "source_revised",
       "response": "Unit/component formulas use code spans and the references now cover EGNO 4.3–4.4.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md",
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
@@ -572,7 +572,7 @@
       "title": "**F01** (P1) The coprime-dimension criterion of §4.2 is false: coprime simples may instead have vanishing S-entry",
       "status": "source_revised",
       "response": "README 4.2 and the signature give projective centralization OR s_XY=0, with Lemma 9.15.1 and the Z(Rep(S3)) counterexample.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -586,7 +586,7 @@
       "title": "**F02** (P2) The \"canonical positive spherical structure\" of an integral braided fusion category is used in §4.2 and supplied by nothing it cites",
       "status": "source_revised",
       "response": "README 4.2 proves weak integrality implies pseudo-unitarity over ℂ before using the canonical positive spherical structure. The prototype explicitly assumes the matching simple/FP dimensions.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -600,7 +600,7 @@
       "title": "**F03** (P2) The acceptance file states nothing of Layer 4, although Vafa's theorem is statable with the definitions the file already has",
       "status": "source_revised_validation_pending",
       "response": "Added finite-order-twist and coprime-dichotomy signatures and a genuine scalar-double-braiding definition; the docstring identifies missing fusion-subcategory and normalized-trace interfaces. Lean validation remains pending.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -614,7 +614,7 @@
       "title": "**C01** Three locators of the new sections point at the wrong place",
       "status": "source_revised",
       "response": "Corrected Vafa, centralizer and projective-centralizer locators, including EGNO 8.18.1/8.18.2(i) and DGNO Chapter 3 numbers.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -628,7 +628,7 @@
       "title": "**C02** The reference list does not cover what the new sections cite",
       "status": "source_revised",
       "response": "Added Vafa's publication and expanded EGNO/DGNO references to cover the new sections.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -642,7 +642,7 @@
       "title": "**C03** The opening overview describes the roadmap as it was before Layer 4",
       "status": "source_revised",
       "response": "Overview includes Layer 4 and distinguishes algebraically closed characteristic-zero fields from the positive spherical ℂ setting.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -656,7 +656,7 @@
       "title": "**C04** §4.3 asks for a proof that its source only asserts",
       "status": "source_revised",
       "response": "README 4.3 gives a proof target via canonical spherical pivotalization: T is the difference of multiplicities of the two signed lifts; the book's remark is explicitly described as an assertion without proof.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -670,7 +670,7 @@
       "title": "**C05** §4.3 asks to construct the Drinfeld natural isomorphism, which the pinned Tau Ceti has",
       "status": "source_revised",
       "response": "README 4.3 uses native drinfeldNatIso for right double duality and transports it to the specified left double dual; only the additional simple-choice extension is constructed.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -684,7 +684,7 @@
       "title": "**C06** Untouched text: README §1.1 (line 87) names a declaration the pinned Tau Ceti does not have",
       "status": "source_revised",
       "response": "Corrected the pre-existing nonexistent leftDim_ne_zero_of_simple pointer to the nonvanishing input supplied by PivotalSpherical 6.9.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -698,7 +698,7 @@
       "title": "**C07** Untouched text: README §3.2 (line 181) and the module docstring of `Suggested.lean` (lines 21–22) still plan the `SL₂(ℤ)` presentation that the pinned Tau Ceti proves",
       "status": "source_revised",
       "response": "Corrected the pre-existing SL₂ presentation pointer to native ModularGroup.slPresentation/slLift and the Suggested docstring; projectivizing the numerical action remains the construction.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -712,7 +712,7 @@
       "title": "**N01** One *Needs:* line in §4.2 covers results with different needs",
       "status": "source_revised",
       "response": "Removed Layer 3 from the 4.2 Needs; the union includes only the centralizer/character and Vafa inputs actually used by its results.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -726,7 +726,7 @@
       "title": "**N02** `L²(X)` in §4.3 is not defined",
       "status": "source_revised",
       "response": "Conventions explicitly define L²(X)=Xᘁᘁ with the chosen tensorator.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
@@ -740,7 +740,7 @@
       "title": "**F01** (P1) With \"Lagrangian\" defined as symmetric and self-centralizing, the criterion of 1.1 for centres of pointed fusion categories is false",
       "status": "source_revised",
       "response": "Lagrangian now means Tannakian and self-centralizing. README 1.1 keeps the weaker symmetric criterion only under integrality and includes Z(Ising) as a negative control.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FusionArithmeticAndLifting/README.md",
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
@@ -754,7 +754,7 @@
       "title": "**F02** (P2) The strong Frobenius property of 0.3 is not in the cited section of the source",
       "status": "source_revised",
       "response": "README 0.3 cites ENO (2011), Definition 1.4, Theorem 1.5 and §6 for the normalized strong Frobenius property, not EGNO's weak-integrality remark.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FusionArithmeticAndLifting/README.md",
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
@@ -768,7 +768,7 @@
       "title": "**F03** (P2) The group-theoretical predicate is defined here a second time; ConcreteFusionCategories §4.1 already owns it",
       "status": "source_revised",
       "response": "Use the group-theoretical predicate of ConcreteFusionCategories 4.1 rather than defining it a second time.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FusionArithmeticAndLifting/README.md",
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
@@ -782,7 +782,7 @@
       "title": "**F04** (P2) The folder has no `Suggested.lean`, while two headline theorems are statable at the pins",
       "status": "source_revised_validation_pending",
       "response": "Added finite-dimensional kacZhu and etingofGelaki Hopf signatures; missing categorical and Witt-lifting interfaces are named. Lean validation remains pending.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FusionArithmeticAndLifting/README.md",
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
@@ -796,7 +796,7 @@
       "title": "**C01** Two *Needs* lines omit an input that the cited route uses",
       "status": "source_revised",
       "response": "Needs 2.2/2.3 name native finite-group Burnside, and 1.1 includes de-equivariantization 3.2.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FusionArithmeticAndLifting/README.md",
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
@@ -810,7 +810,7 @@
       "title": "**C02** Several statements carry no locator, or one that does not reach them",
       "status": "source_revised",
       "response": "Added EGNO 9.14.16, ENO (2005) Theorem 9.3/Corollary 9.4, Ostrik's Main Theorem and Zhu. README 3.3 now explicitly states category faithfulness and the factorization-descent claims of Etingof Theorems 4.1, 5.4 and 5.5 with their hypotheses.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FusionArithmeticAndLifting/README.md",
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
@@ -824,7 +824,7 @@
       "title": "**N01** The supplier contracts name two of the fourteen suppliers",
       "status": "source_revised",
       "response": "Named all supplier roadmaps, exact sections and WittVector/native Burnside inputs in the contracts; related suppliers are grouped but individually identified.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/FusionArithmeticAndLifting/README.md",
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
@@ -838,7 +838,7 @@
       "title": "**F01** (P2) The centre decomposition of 1.2, the Witt relation of 2.1 and the dimension bound of 2.2 are stated with no hypothesis on C and fail for degenerate C",
       "status": "source_revised",
       "response": "Made nondegeneracy standing for Layers 1–3 and explicit at their main targets; Layers 0/4 remain at their stated generality.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -852,7 +852,7 @@
       "title": "**F02** (P2) The classification of connected étale algebras in C⊠D (0.2) is not stated, and neither cited source contains it",
       "status": "source_revised",
       "response": "README 0.2 states DNO's complete product-étale classification data, reversed braided matching, dimension and uniqueness, with Corollary 3.3, Lemma 3.5 and Theorem 3.6.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -866,7 +866,7 @@
       "title": "**F03** (P2) Layers 0–3 cite EGNO §8.27.1, a survey paragraph that contains none of the stated results, and cite DMNO by topic instead of by theorem",
       "status": "source_revised",
       "response": "Replaced broad survey citations by exact DMNO/DNO definitions and theorem numbers at the targets.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -880,7 +880,7 @@
       "title": "**F04** (P2) Section 3.2 constructs \"here\" the finite quadratic-module theory that the pinned Tau Ceti already has and that IntegralLattices records",
       "status": "source_revised",
       "response": "README 3.2 uses native FiniteQuadraticModule, IsMetabolic, primary decomposition and classification; this roadmap owns the Witt quotient/comparison.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -894,7 +894,7 @@
       "title": "**F05** (P2) The folder has no `Suggested.lean`",
       "status": "source_revised_validation_pending",
       "response": "Added a truthful no-declarations Suggested module naming missing local-module, braided Deligne, Witt and core interfaces. Lean validation remains pending.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -908,7 +908,7 @@
       "title": "**C01** Section 3.2 asks to \"compute\" the primary pieces of the pointed Witt group without saying what they are",
       "status": "source_revised",
       "response": "README 3.2 states W_pt(2)=ℤ/8⊕ℤ/2, the odd-prime ℤ/4 and ℤ/2⊕ℤ/2 cases and their generators.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -922,7 +922,7 @@
       "title": "**C02** The \"positive spherical Gauss sum\" of 3.2 exists only over ℂ, while the roadmap's field is any algebraically closed field of characteristic zero",
       "status": "source_revised",
       "response": "Separated the ℂ positive-Gauss comparison from the algebraic Ising order-16 route via its square's pointed order 8 and injectivity of W_pt→W.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -936,7 +936,7 @@
       "title": "**C03** Section 1.1 states nondegeneracy and the dimension of C_A^loc before the centre decomposition they are derived from",
       "status": "source_revised",
       "response": "README 1.1 keeps module dimension; 1.2 derives local-module nondegeneracy and the squared denominator after the centre decomposition.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -950,7 +950,7 @@
       "title": "**C04** The needs line of 0.1 names Mathlib \"separability APIs\" for algebra objects, which the pin does not have",
       "status": "source_revised",
       "response": "README 0.1 defines separability and uses existing MonObj/IsCommMonObj; it no longer claims a native separability API.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -964,7 +964,7 @@
       "title": "**C05** Section 4.1 asks to identify the neutral component with (E′)_G, which TensorGroupActionsAndEquivariantization §3.2 already states",
       "status": "source_revised",
       "response": "README 4.1 uses the neutral component theorem of TensorGroupActionsAndEquivariantization 3.2 and explicitly constructs the finite-group consequence of Tannakian fusion.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -978,7 +978,7 @@
       "title": "**N01** The supplier contracts and one needs line do not name their suppliers",
       "status": "source_revised",
       "response": "Named supplier roadmaps and sections in Needs/contracts; finite simple families/FP positivity cite FiniteTensorAndExactModuleCategories 0.5.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -992,7 +992,7 @@
       "title": "**N02** No definition carries a Check",
       "status": "source_revised",
       "response": "Added Z(Vec_G)/Fun(G) local dimension 1 and semion Witt order 8 checks.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
@@ -1006,7 +1006,7 @@
       "title": "**F01** (P2) Sections 0.2, 1.1, 3.1, 3.2 and 4.1 plan as their own several theories that roadmaps on main and the pinned Tau Ceti already own",
       "status": "source_revised",
       "response": "Reused native Brauer data and SchurWeyl 9.1–9.3/9.8, SchurWeyl Specht/hooks, TemperleyLieb cellular/envelope theory, ClassicalGroups dimensions/branching, and Hopfological/Tannakian super conventions. Only varying-size/oriented/interpolation/supergroup comparisons remain new.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1020,7 +1020,7 @@
       "title": "**F02** (P2) The universal property of §2.1 is attributed to EGNO Theorem 9.12.5, which does not state one",
       "status": "source_revised",
       "response": "Removed the false attribution to EGNO 9.12.5; the universal property is the special Frobenius diagram target, with Deligne §8.3 explicitly identified as the locator cited by Comes–Ostrik Definition 6.7, rather than claimed independently checked.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1034,7 +1034,7 @@
       "title": "**F03** (P2) The folder has no `Suggested.lean`",
       "status": "source_revised_validation_pending",
       "response": "Added a truthful no-declarations Suggested module naming the missing varying-size partition/oriented Brauer/interpolation carriers. Lean validation remains pending.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1048,7 +1048,7 @@
       "title": "**C01** \"Incompatibility with exponential growth\" in §4.2 names no statement",
       "status": "source_revised",
       "response": "README 4.2 states length(X^n)≥Bell_n, no exponential bound, failure of moderate growth and non-super-Tannakian consequence.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1062,7 +1062,7 @@
       "title": "**C02** The classical symplectic specialization promised in the conventions is not a target",
       "status": "source_revised",
       "response": "README 4.1 includes the classical Rep(Sp_(2n))→Rep_k(Sp_(2n)) specialization.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1076,7 +1076,7 @@
       "title": "**C03** \"Semisimple abelian\" in §§3.1–3.2 names no predicate and no route to abelianness",
       "status": "source_revised",
       "response": "Conventions and 3.1/3.2 state the infinite-simple-family abelian recognition criterion and cite TemperleyLieb 7.3.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1090,7 +1090,7 @@
       "title": "**C04** The contract with PivotalSpherical lists more than §2.1 states",
       "status": "source_revised",
       "response": "README 1.2 uses native arbitrary-endomorphism leftTrace/trace; PivotalSpherical 2.1 is only the scalar comparison.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1104,7 +1104,7 @@
       "title": "**N01** The line \"Contribution author: …\" inside Scope and ownership carries an e-mail address and the tools used; it is not part of the roadmap's text and belongs in the pull request.",
       "status": "source_revised",
       "response": "Removed the contribution footer from the roadmap; authorship/disclosure remains in commits and PR descriptions.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1118,7 +1118,7 @@
       "title": "**N02** Library inputs are named in words (\"Mathlib Mat_ and Karoubi\", \"Mathlib rigid categories\", \"Mathlib algebra and coalgebra objects\"); give the declarations (`CategoryTheory.Mat_`, `CategoryTheory.Idempotents.Karoubi`, `CategoryTheory.RigidCategory`, the monoid and comonoid objects of `Mathlib/CategoryTheory/Monoidal/`).",
       "status": "source_revised",
       "response": "Named native Mat_, Karoubi, RigidCategory, MonObj, ComonObj and symmetric category declarations.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1132,7 +1132,7 @@
       "title": "**N03** Five source lines cite the whole of EGNO §9.12, and the two Deligne papers have no locator",
       "status": "source_revised",
       "response": "Added exact composition/diagram/dimension/universal/restriction/growth locators and consolidated the repeated extra-API disclaimer.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1146,7 +1146,7 @@
       "title": "**N04** A Check for §2.1 would separate the stated relations from a plausible weaker set",
       "status": "source_revised",
       "response": "Added the dual-numbers Frobenius example whose μΔ≠id excludes the partition universal property.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
@@ -1160,7 +1160,7 @@
       "title": "**F01** (P1) The folder has no `Suggested.lean`, so no headline theorem is stated and none is declared not statable",
       "status": "source_revised_validation_pending",
       "response": "Added genuine LieBialgebraData with explicit skew, cyclic co-Jacobi and diagonal-adjoint cocycle equations; named missing completed/KZ/quantization interfaces. Lean validation remains pending.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1174,7 +1174,7 @@
       "title": "**F02** (P2) Most targets are named, not stated, and the locator given for every section is a survey paragraph that contains neither the statement nor a proof",
       "status": "source_revised",
       "response": "Added primary source locators and precise claims throughout: EK I/II, revised VI and Gavarini; the EGNO survey is not treated as a proof.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1188,7 +1188,7 @@
       "title": "**F03** (P2) Section 3.2 derives the universal presentation from the finite-dimensional Manin-double construction, which Etingof and Kazhdan say is not sufficient",
       "status": "source_revised",
       "response": "README 3.2 starts with the arbitrary-dimensional topological/equicontinuous construction (EK I 7–9, 9.6), derives universality 10.1 and functoriality 10.2, and compares the finite case only afterwards.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1202,7 +1202,7 @@
       "title": "**F04** (P2) Two comparison theorems are targets with no source that proves them",
       "status": "source_revised",
       "response": "Removed unsupported independence-of-associator natural isomorphisms. Added the verified standard quantization comparison using revised EK VI 3.7 and braided equivalence 4.1–4.2.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1216,7 +1216,7 @@
       "title": "**F05** (P2) The Drinfeld–Kohno section uses three inputs that no section, supplier or library provides",
       "status": "source_revised",
       "response": "Added formal Drinfeld–Jimbo/R 1.3 and complete representation comparison 4.3; 2.2 uses revised EK VI 4.4 with explicit acyclic forward input. The alternative source-proved route avoids assuming an unsourced general twist-uniqueness theorem; no new unproved Whitehead/twist dependency is invented.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1230,7 +1230,7 @@
       "title": "**F06** (P2) The supplier contracts name no section and no declaration, and two objects planned here already exist in the pinned libraries",
       "status": "source_revised",
       "response": "Contracts now name Mathlib adic-completion and Tau Ceti braid declarations and exact sections for all three suppliers; native objects are reused.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1244,7 +1244,7 @@
       "title": "**C01** \"The fixed invariant form\" of 2.2 is never fixed, and `q = exp(h/2)` is right for one normalisation only",
       "status": "source_revised",
       "response": "Fixed the short-root-square-length-2 normalization and the two fundamental sl₂ braid eigenvalues.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1258,7 +1258,7 @@
       "title": "**C02** Section 3.2 does not say which Lie algebra the reconstructed Hopf algebra quantizes",
       "status": "source_revised",
       "response": "README 3.2 distinguishes quantization of the double from the Hopf subalgebra quantizing the original Lie bialgebra.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1272,7 +1272,7 @@
       "title": "**C03** The torsor statement of 1.1 needs the existence theorem of 1.2",
       "status": "source_revised",
       "response": "README 1.1 states free/transitive action, and 1.2 adds nonemptiness/torsor after rational existence.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1286,7 +1286,7 @@
       "title": "**N01** A Check that pins the orientation of Φ would help",
       "status": "source_revised",
       "response": "README 1.2 checks the +h²/24 commutator convention for Φ and the opposite sign for Φ⁻¹.",
-      "source_head": "15bc662ec7676271847b0df10f6521b7723212c2",
+      "source_head": "c14cde336e44e681ea9fe4da17d30c24b6fdd329",
       "files": [
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
@@ -1306,5 +1306,141 @@
       "number": 6420,
       "head": "d796f35d5938aeb0a6855f101aee3cfed4db9d7b"
     }
-  ]
+  ],
+  "published_heads": {
+    "6418": "0ea673044b115a9f82b881c45b2ae3fd0f835a68",
+    "6419": "0f58e50244b5b74837bc32e9f17f3a21cc270413",
+    "6420": "fb24d57089d6e45c68aee3d3b5035bc55a01b448"
+  },
+  "static_validation": {
+    "scope": "Changed roadmaps and directly cited supplier headings; not a complete upstream dependency audit or mathematical proof check.",
+    "newRoadmaps": [
+      {
+        "name": "BasedRingsAndFusionGradings",
+        "sections": 11,
+        "bytes": 14361
+      },
+      {
+        "name": "CoalgebraFiltrationsAndChevalley",
+        "sections": 13,
+        "bytes": 16637
+      },
+      {
+        "name": "DeligneInterpolationCategories",
+        "sections": 10,
+        "bytes": 15380
+      },
+      {
+        "name": "DistinguishedObjectsAndQuasiHopfIntegrals",
+        "sections": 11,
+        "bytes": 14860
+      },
+      {
+        "name": "FusionArithmeticAndLifting",
+        "sections": 14,
+        "bytes": 21751
+      },
+      {
+        "name": "BraidedFusionWittAndCores",
+        "sections": 10,
+        "bytes": 13847
+      },
+      {
+        "name": "DrinfeldAssociatorsAndQuantization",
+        "sections": 12,
+        "bytes": 20908
+      }
+    ],
+    "supplierAmendments": 5,
+    "directSuppliers": [
+      "ArtinAlgebras",
+      "ClassicalGroups",
+      "ConcreteFusionCategories",
+      "FusionExtensionsAndBrauerPicard",
+      "GenericQuantumGroupTensorCategories",
+      "HopfBraidingAndDoubles",
+      "HopfologicalAlgebra",
+      "NonsymmetricTannakaReconstruction",
+      "OcneanuRigidity",
+      "PivotalSpherical",
+      "PresentationsOfMonoidalCategories",
+      "QuasiHopfAlgebrasAndTwists",
+      "SchurWeyl",
+      "TannakianCategories",
+      "TemperleyLieb",
+      "TensorGroupActionsAndEquivariantization",
+      "TensorMoritaAndCentres"
+    ],
+    "parsedGraphNodes": 509,
+    "issues": []
+  },
+  "published_responses": [
+    {
+      "roadmap": "BasedRingsAndFusionGradings",
+      "pr": 6418,
+      "head": "0ea673044b115a9f82b881c45b2ae3fd0f835a68",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752218523",
+      "state": "source_response_posted_elaboration_pending"
+    },
+    {
+      "roadmap": "CoalgebraFiltrationsAndChevalley",
+      "pr": 6418,
+      "head": "0ea673044b115a9f82b881c45b2ae3fd0f835a68",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752219145",
+      "state": "source_response_posted_elaboration_pending"
+    },
+    {
+      "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
+      "pr": 6418,
+      "head": "0ea673044b115a9f82b881c45b2ae3fd0f835a68",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752219726",
+      "state": "source_response_posted_elaboration_pending"
+    },
+    {
+      "roadmap": "FiniteTensorAndExactModuleCategories",
+      "pr": 6418,
+      "head": "0ea673044b115a9f82b881c45b2ae3fd0f835a68",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752220223",
+      "state": "source_response_posted_elaboration_pending"
+    },
+    {
+      "roadmap": "BraidedFusionAndModularData",
+      "pr": 6418,
+      "head": "0ea673044b115a9f82b881c45b2ae3fd0f835a68",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752220745",
+      "state": "source_response_posted_elaboration_pending"
+    },
+    {
+      "roadmap": "FusionArithmeticAndLifting",
+      "pr": 6418,
+      "head": "0ea673044b115a9f82b881c45b2ae3fd0f835a68",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752221266",
+      "state": "source_response_posted_elaboration_pending"
+    },
+    {
+      "roadmap": "BraidedFusionWittAndCores",
+      "pr": 6418,
+      "head": "0ea673044b115a9f82b881c45b2ae3fd0f835a68",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752221834",
+      "state": "source_response_posted_elaboration_pending"
+    },
+    {
+      "roadmap": "DeligneInterpolationCategories",
+      "pr": 6419,
+      "head": "0f58e50244b5b74837bc32e9f17f3a21cc270413",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419#issuecomment-7752222452",
+      "state": "source_response_posted_elaboration_pending"
+    },
+    {
+      "roadmap": "DrinfeldAssociatorsAndQuantization",
+      "pr": 6420,
+      "head": "fb24d57089d6e45c68aee3d3b5035bc55a01b448",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7752223277",
+      "state": "source_response_posted_elaboration_pending"
+    }
+  ],
+  "additional_static_checks": {
+    "codegree_adapter": "ModularDataClassificationCertificates 3.3 adapter cites existing BasedRingsAndFusionGradings 4.2; no return Needs edge.",
+    "diff_check": "passed"
+  }
 }
