@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T11:58:07.387Z",
+  "at": "2026-12-16T11:59:33.291Z",
   "pr": 6687,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6687",
   "head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b",
@@ -7,11 +7,46 @@
   "intention": 6686,
   "status": "published_open_roadmap",
   "branch_push": "confirmed",
-  "label_request": "awaiting-review sent separately; verify actual label",
-  "checks": [],
+  "label_request": {
+    "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6687#issuecomment-7769837192",
+    "status": "delivered; no label yet at observation"
+  },
+  "checks": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49791112715/job/153398659838",
+      "name": "build",
+      "startedAt": "2026-12-16T11:57:52Z",
+      "status": "QUEUED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49791112712/job/153398658682",
+      "name": "validate",
+      "startedAt": "2026-12-16T11:57:52Z",
+      "status": "QUEUED",
+      "workflowName": "Goals"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49791112712/job/153398659028",
+      "name": "sections",
+      "startedAt": "2026-12-16T11:57:52Z",
+      "status": "QUEUED",
+      "workflowName": "Goals"
+    }
+  ],
   "limits": [
-    "No current-head CI observation yet",
+    "Current head observed; all three required checks queued",
     "No proof completion or mathematical approval claim",
     "Partial G16 proposal, not the full general propertyF conjecture"
-  ]
+  ],
+  "labels": []
 }

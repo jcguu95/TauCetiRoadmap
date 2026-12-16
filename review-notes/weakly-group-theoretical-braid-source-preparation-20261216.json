@@ -4,7 +4,9 @@
   "source": {
     "url": "https://arxiv.org/html/1911.02633v1",
     "sha256": "2ba5b1d4229d6f7a59b1b3cef4a4263e3d1d196d63b99307e321e081fc9d8d4b",
-    "read_scope": "Introduction, §§2–4; §6 and Proposition7.1/Theorem7.2"
+    "read_scope": "Introduction, §§2–4; §6 and Proposition7.1/Theorem7.2",
+    "tex_url": "https://arxiv.org/src/1911.02633v1",
+    "tex_sha256": "8b3033b201929750c31bb81efb86d6e43d6ef6c7ec3df29d0fb61ea469b11425"
   },
   "headline": {
     "Theorem7_2": "Every weakly group-theoretical braided fusion category over an algebraically closed characteristic-zero field has propertyF",
@@ -32,7 +34,24 @@
       "location": "Remark4.5/4.6",
       "observation": "Remark4.5 states alpha_C(cocycle-twist omega)=alpha_C*omega^(D^4), while Remark4.6 asks t^D=r to obtain alpha_Cprime=alpha_C*delta(r)",
       "deduction": "Scaling by delta(t) changes alpha_C by delta(t)^(D^4); a direct cochain repair uses t^(D^4)=r rather than t^D=r",
-      "status": "Mismatch in the read HTML v1; actual TeX/latest publication comparison and a concrete gauge check required before asserting a published source defect"
+      "status": "Same mismatch independently verified in actual TeX v1; concrete scalar gauge sanity check below. No latest-version or published erratum claim.",
+      "concrete_check": {
+        "category": "Vec_C3^(delta q) Deligne-product Rep_C2 over C, with C3 grading",
+        "D": 2,
+        "q": "Normalized2cochain q(1,1)=2 and all other values1; all indicesmod3",
+        "at": [
+          1,
+          1,
+          2
+        ],
+        "delta_q": "1/2",
+        "alpha_C": "(delta q)^16",
+        "r": "q^-16 gives alpha_C*delta r=1",
+        "wrong_t": "q^-8 has t^D=r",
+        "wrong_alpha_Cprime": "(delta q)^-112=2^112, not a thirdrootofunity",
+        "correct_t": "q^-1 has t^(D^4)=r and gives alpha_Cprime=1",
+        "status": "Finite scalar check of the stated gauge computation, not a Lean formal proof of categorical constructions"
+      }
     },
     {
       "location": "Theorem7.2 nonintegral reduction",

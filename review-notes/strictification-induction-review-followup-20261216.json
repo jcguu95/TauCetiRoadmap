@@ -6,7 +6,7 @@
       "pr": 6630,
       "reviewed_head": "1f7347dd3b7d5f2de0a11f69a1348bebc601db0c",
       "previous_published_head": "dacf48011939d9698179dff8ed7a359000afa232",
-      "revision_head": "4e74d730",
+      "revision_head": "4e74d73009baec05736fee4ae6fb9cdf2194fb8d",
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630#issuecomment-7769370257",
       "response_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630#issuecomment-7769520732",
       "points": [
@@ -16,26 +16,98 @@
         "C03 supporting-result interface note",
         "N01 source key/link/pages"
       ],
-      "status": "revision_pushed_response_delivered_re_review_requested"
+      "status": "revision_pushed_response_delivered_re_review_requested",
+      "current_head_observed_at": "2026-12-16T12:00:27.079Z",
+      "checks": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "0001-01-01T00:00:00Z",
+          "conclusion": "",
+          "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49789105102/job/153391761511",
+          "name": "build",
+          "startedAt": "2026-12-16T11:54:15Z",
+          "status": "IN_PROGRESS",
+          "workflowName": "CI"
+        },
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-16T11:57:15Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49789105205/job/153391761377",
+          "name": "validate",
+          "startedAt": "2026-12-16T11:54:33Z",
+          "status": "COMPLETED",
+          "workflowName": "Goals"
+        },
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-16T11:55:36Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49789105205/job/153391761840",
+          "name": "sections",
+          "startedAt": "2026-12-16T11:55:02Z",
+          "status": "COMPLETED",
+          "workflowName": "Goals"
+        }
+      ],
+      "labels": [
+        "awaiting-review"
+      ]
     },
     {
       "pr": 6631,
       "reviewed_head": "d11144c7589b30908f32161e98f87c99c0b42521",
       "previous_published_head": "bfe91c02ed0e87f0055ee473f0849c743718fb09",
-      "revision_head": "789e66d6",
+      "revision_head": "789e66d6dd55e694ee104d42f1ec99ee44c08400",
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7769182343",
       "response_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7769521466",
       "points": [
         "C01 induction supplier contract",
         "C02 narrow centre sections"
       ],
-      "status": "revision_pushed_response_delivered_re_review_requested"
+      "status": "revision_pushed_response_delivered_re_review_requested",
+      "current_head_observed_at": "2026-12-16T12:00:27.084Z",
+      "checks": [
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-16T11:55:23Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49789121904/job/153391818972",
+          "name": "build",
+          "startedAt": "2026-12-16T11:55:05Z",
+          "status": "COMPLETED",
+          "workflowName": "CI"
+        },
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-16T11:58:17Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49789121895/job/153391819312",
+          "name": "validate",
+          "startedAt": "2026-12-16T11:56:14Z",
+          "status": "COMPLETED",
+          "workflowName": "Goals"
+        },
+        {
+          "__typename": "CheckRun",
+          "completedAt": "2026-12-16T11:52:06Z",
+          "conclusion": "SUCCESS",
+          "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49789121895/job/153391818876",
+          "name": "sections",
+          "startedAt": "2026-12-16T11:51:11Z",
+          "status": "COMPLETED",
+          "workflowName": "Goals"
+        }
+      ],
+      "labels": [
+        "awaiting-review"
+      ]
     }
   ],
   "checks": {
     "scoped_git_diff_check": "passed",
     "local_Lean_Lake_Python": false,
-    "latest_head_CI": "requires_fresh_observation",
+    "latest_head_CI": "Observed separately:6630 build in progress;6631 required checks all success",
     "historical_map_arrays": "unchanged"
   },
   "ai_assistance": "aided by Muse Spark and Codex"
