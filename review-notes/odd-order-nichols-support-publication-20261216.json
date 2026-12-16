@@ -45,7 +45,7 @@
         "otherErrors": 0,
         "reason": "Only genuine unmerged #6822/#6418 supplier refs; full diagnostics inspected"
       },
-      "status": "queued at observation"
+      "status": "Build in progress; validate succeeded at 2026-12-16 17:17 UTC-6; sections has only genuine unmerged supplier references"
     }
   },
   "sources": [

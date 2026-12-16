@@ -31,3 +31,7 @@ The concrete next charter is DiagonalNicholsAlgebrasAndPointedGeneration: finite
 ## Published source-grounded G16 sequence
 
 #6822 now specifies diagonal presentation/generation, #6833 principal diagonal liftings and #6835 odd nonabelian support/diagonalization with its generic prime-characteristic and integral floor. The next source question is the unrestricted ambient-group bridge between the last two: an abelian normal support subgroup does not force G to be abelian or the realization to be principal over G. AHV's introduction cites AGI directly for cocycle deformation, but AGI's explicit principal hypothesis must be reconciled rather than silently dropped. No claim of a new counterexample to the AHV theorem is made. Keep full higher-groupoid, Deligne envelope and topological-computation proposals under their recorded scope and CI state.
+
+## Coherent folding follow-up
+
+#6838 now specifies the reusable finite bi-Galois/Hopf/graded-representation folding scope. It retains character-group indexing, actual coherent cotensor maps and a nonsemisimple finite Hopf coefficient category. Central-extension Nichols foldings and compatible filtered liftings are included. This does not remove the ambient-group principal-realization mismatch noted above. The next independent source queue remains the unrestricted bridge and the recent positive-characteristic exceptional-set/HH3 reduction, without inferring a theorem from an abstract.

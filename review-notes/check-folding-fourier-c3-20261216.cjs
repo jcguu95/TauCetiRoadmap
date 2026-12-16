@@ -1,0 +1,7 @@
+// Exact arithmetic in Z[zeta]/(zeta^2+zeta+1), with idempotents stored divided by 3.
+const fs=require('fs');const add=(x,y)=>[x[0]+y[0],x[1]+y[1]],scale=(n,x)=>x.map(a=>n*a),mul=(x,y)=>[x[0]*y[0]-x[1]*y[1],x[0]*y[1]+x[1]*y[0]-x[1]*y[1]],eq=(x,y)=>x.every((a,i)=>a===y[i]);const z=[[1,0],[0,1],[-1,-1]],mod=n=>(n%3+3)%3;
+const e=t=>[0,1,2].map(p=>z[mod(-t*p)]),wrong=t=>[0,1,2].map(p=>z[mod(t*p)]);
+function conv(a,b){const c=[[0,0],[0,0],[0,0]];for(let i=0;i<3;i++)for(let j=0;j<3;j++)c[mod(i+j)]=add(c[mod(i+j)],mul(a[i],b[j]));return c;}
+let products=0,eigenvalues=0;for(let t=0;t<3;t++){for(let u=0;u<3;u++){const p=conv(e(t),e(u)),want=t===u?e(t).map(x=>scale(3,x)):[[0,0],[0,0],[0,0]];if(!p.every((x,i)=>eq(x,want[i])))throw Error('Product');products++;}const rotated=[e(t)[2],e(t)[0],e(t)[1]],want=e(t).map(x=>mul(z[t],x));if(!rotated.every((x,i)=>eq(x,want[i])))throw Error('Eigenvalue');eigenvalues++;}
+const sum=[0,1,2].map(i=>e(0).map((_,t)=>e(t)[i]).reduce(add,[0,0]));if(!sum.every((x,i)=>eq(x,i===0?[3,0]:[0,0])))throw Error('Sum');const w=wrong(1),wrongInverseFails=![w[2],w[0],w[1]].every((x,i)=>eq(x,mul(z[1],w[i])));if(!wrongInverseFails)throw Error('Nonexample');
+console.log(JSON.stringify({group:'C3',arithmetic:'Exact integer pairs in Z[zeta]/(zeta^2+zeta+1); common denominators 3 and 9',orthogonalIdempotentProducts:products,characterEigenvalueChecks:eigenvalues,sumToUnit:true,oppositeCharacterConventionRejected:wrongInverseFails,limits:'Finite arithmetic sanity check, not a Lean proof of the general Fourier target'},null,2));

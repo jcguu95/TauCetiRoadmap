@@ -27,3 +27,7 @@ Two source-facing hazards must be resolved first:
 Generic NonsymmetricTannakaReconstruction already owns general bi-Galois/cotensor equivalence. Any contribution should construct the extra finite Hopf algebra and grading rather than duplicate that supplier, and distinguish Rep(H) module-category components from tensor autoequivalences of Comod(H). The known fusion-only Brauer–Picard homotopy charter must not be applied automatically to nonsemisimple Rep(H).
 
 No PDFs/images or local Lean/Lake/Python were used. This is a next-work note, not an unpublished theorem claimed proved. AI assistance: aided by Muse Spark and Codex.
+
+## Published reusable folding scope
+
+#6838 publishes the 17-target coherent folding charter. Its original-TeX and native-interface audit, exact C3 check and publication receipt are preserved alongside this note. The normative cocycle action is restricted to abelian Gamma; the general nonabelian literal source formula is not copied. The full nonprincipal ambient-group bridge remains independent work. No source statement has been promoted to an unrestricted proved theorem.

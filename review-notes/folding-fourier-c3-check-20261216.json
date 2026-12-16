@@ -1,0 +1,9 @@
+{
+  "group": "C3",
+  "arithmetic": "Exact integer pairs in Z[zeta]/(zeta^2+zeta+1); common denominators 3 and 9",
+  "orthogonalIdempotentProducts": 9,
+  "characterEigenvalueChecks": 3,
+  "sumToUnit": true,
+  "oppositeCharacterConventionRejected": true,
+  "limits": "Finite arithmetic sanity check, not a Lean proof of the general Fourier target"
+}
