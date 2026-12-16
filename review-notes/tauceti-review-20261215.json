@@ -7,7 +7,7 @@
   },
   "source_head": "d7f0b64f393434c26375391d2f0ce840fd3588c1",
   "lean_validation": {
-    "state": "original_od_job_failed_before_lean",
+    "state": "OD_wave2_failed_during_cache_download_before_signature_validation",
     "session": "tauceti-roadmaps-20261215",
     "job": "signatures-review-wave1",
     "project": "/home/guujincheng/projects/tauceti-roadmaps-20261215/repo",
@@ -16,7 +16,40 @@
     "finished_utc": "2026-12-15T22:24:56Z",
     "successful_signature_modules": null,
     "lean_errors": null,
-    "latest_od_retry": "Transport to 1860.od restored, but the fixed-version GitHub release still returns HTTP 407. No new Lean job was submitted."
+    "latest_od_retry": "Transport to 1860.od restored, but the fixed-version GitHub release still returns HTTP 407. No new Lean job was submitted.",
+    "wave2": {
+      "at": "2026-12-15T23:29:02.183Z",
+      "session": "tauceti-roadmaps-20261215",
+      "host": "1860.od",
+      "job_id": "signatures-review-wave2",
+      "project": "/home/guujincheng/projects/tauceti-roadmaps-20261215/repo",
+      "argv": [
+        "/usr/bin/python3.9",
+        "validate_roadmaps_wave2.py"
+      ],
+      "script_sha256": "1afb8d9dbd9ef43343a62c363e59b3538cadc8362b37e7c1f6dfdac78a82ef62",
+      "original_job_terminal_failure_confirmed": true,
+      "corrected_prerequisite": "Official fwdproxy-config release HEAD returned HTTP 200",
+      "runtime_release_sha256": "2e1bbb832870bb81b7131cb70b13aec2cc7ed9f22e2bdbb236b86076ae20382d",
+      "mathlib_compilation_forbidden": true,
+      "target_count": 8,
+      "status": "failed",
+      "submitted_observed_utc": "2026-12-15T23:30:01Z",
+      "submitted_observed_utc_minus6": "2026-12-15 17:30:01 UTC−6",
+      "source_head": "bebee5f54db0cc6b8b5bb0784309d546eefcb6be",
+      "elapsed_wrapper_seconds": 11.15,
+      "started_utc": "2026-12-15T23:30:00Z",
+      "finished_utc": "2026-12-15T23:49:14Z",
+      "exec_to_exit_seconds": 1153.33,
+      "runtime_version_and_release_sha_verified": true,
+      "pinned_dependency_sources_retrieved": true,
+      "failure_phase": "Mathlib cache download",
+      "reason": "Dedicated cache curl did not inherit the official proxy, and per-transfer next resets options. Repeated 407 downloads were stopped after exact owner/PPID checks; three owned children terminated.",
+      "lean_signature_successes": null,
+      "lean_signature_errors": null,
+      "signature_validation_started": false
+    },
+    "proxy_recovery": "Official short-option and CentOS CA paths corrected; two-transfer validation is in progress; next full batch not submitted yet."
   },
   "items": [
     {
@@ -1526,7 +1559,9 @@
       "head": "8990049142e8d2e07abf64bc1409a2634e3f4a84",
       "root_cause_count": 1,
       "repair": "The preceding revision failed CI on one direct cause: fpDimension depended on a noncomputable Finsupp instance. The revised signature is marked noncomputable; the mathematical statement is unchanged. CI on this head is pending.",
-      "state": "latest_head_ci_pending"
+      "state": "latest_head_CI_passed",
+      "ci_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49672018441",
+      "confirmed_root_cause_repaired": true
     },
     {
       "pr": 6419,
@@ -1534,7 +1569,9 @@
       "head": "592023e716cf43a8ef851832c307c9b632a10b87",
       "root_cause_count": 1,
       "repair": "The preceding revision failed CI on one direct cause: Mathlib.CategoryTheory.Monoidal.Basic does not exist at the pin. The import now uses Mathlib.CategoryTheory.Monoidal.Category. All 30 distinct direct imports in the eight changed prototype modules resolve to source files at the pins; this is not a transitive import or elaboration check. CI on this head is pending.",
-      "state": "latest_head_ci_pending"
+      "state": "latest_head_CI_passed",
+      "ci_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49669910464",
+      "confirmed_root_cause_repaired": true
     },
     {
       "pr": 6420,
@@ -1542,12 +1579,68 @@
       "head": "76b075d14db591d632f6873ebb7e8eb6fba65352",
       "root_cause_count": 1,
       "repair": "The preceding revision failed CI on one direct cause: the unnamed noncomputable section was left open before the named namespace end. It is now closed explicitly; the Lie-bialgebra data and equations are unchanged. CI on this head is pending.",
-      "state": "latest_head_ci_pending"
+      "state": "latest_head_CI_passed",
+      "ci_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49672025272",
+      "confirmed_root_cause_repaired": true
     }
   ],
   "internal_documentation_lookup": {
     "at": "2026-12-15T23:23:22.743Z",
     "state": "unavailable",
     "reason": "Meta CLI discovery failed because the local corporate certificate could not be loaded. No service, credentials or authentication state changed."
-  }
+  },
+  "ci_validation": {
+    "at": "2026-12-15T23:55:54.371Z",
+    "rows": [
+      {
+        "pr": 6418,
+        "id": 49672018441,
+        "head": "8990049142e8d2e07abf64bc1409a2634e3f4a84",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-15T23:51:50Z",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49672018441"
+      },
+      {
+        "pr": 6419,
+        "id": 49669910464,
+        "head": "592023e716cf43a8ef851832c307c9b632a10b87",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-15T23:48:25Z",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49669910464"
+      },
+      {
+        "pr": 6420,
+        "id": 49672025272,
+        "head": "76b075d14db591d632f6873ebb7e8eb6fba65352",
+        "status": "completed",
+        "conclusion": "success",
+        "updated_at": "2026-12-15T23:46:27Z",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49672025272"
+      }
+    ],
+    "state": "all_three_current_PR_head_builds_passed",
+    "scope": "Whole upstream build at each current PR head; not mathematical approval or proof completion"
+  },
+  "review_dispositions": [
+    {
+      "roadmap": "BraidedFusionWittAndCores",
+      "id": "F05",
+      "disposition": "prototype_request_addressed_with_missing_interface_note",
+      "reason": "Local-module categories, braided Deligne product, Witt quotient and core carriers still require new interfaces. Suggested.lean explains these boundaries rather than inventing a categorical carrier."
+    },
+    {
+      "roadmap": "DeligneInterpolationCategories",
+      "id": "F03",
+      "disposition": "prototype_request_addressed_with_missing_interface_note",
+      "reason": "Native fixed-size representation/diagram carriers do not provide varying-size partition, oriented Brauer or interpolation categories. The note names the missing constructions."
+    },
+    {
+      "roadmap": "DrinfeldAssociatorsAndQuantization",
+      "id": "F05",
+      "disposition": "alternative_source_proved_comparison_route",
+      "reason": "Revised EK VI supplies the quantum-group and Drinfeld–Kohno comparison. A new general twist-uniqueness/Whitehead hypothesis would lack a verified source, so the roadmap uses the cited source-proved route."
+    }
+  ]
 }
