@@ -26,5 +26,13 @@
   "review_and_dependency_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738#issuecomment-7777157895",
   "diagnostic_comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738#issuecomment-7777894108",
   "build_job": 153571090834,
-  "validate_job": 153571090534
+  "validate_job": 153571090534,
+  "latest_exact_head_observation": {
+    "recorded_utc": "2026-12-16T16:27:58.646Z",
+    "head": "b5daf0584c9f05722f1b4940ae0eca604e48fb90",
+    "validate": "success",
+    "build": "in_progress",
+    "sections": "failure",
+    "section_errors": "4 unmerged-supplier references; no other section errors"
+  }
 }
