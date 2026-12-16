@@ -55,12 +55,16 @@ consequences of scalar Hodge theory.
 
 ### 0.1 Flat bundles, local systems and finite extensions
 
-Construct flat bundle morphisms, sums, tensor connections, dual
-connections and pullbacks, with their curvature and composition
-identities. Construct monodromy and the equivalence with finite-rank
-complex local systems on connected smooth bases. Include basepoint
-change, parallel-transport conjugation and disconnected components.
-Prove compatibility with tensor, dual, sum and pullback.
+Consume flat bundle morphisms, sums, tensor/dual/Hom connections and
+pullbacks from SmoothBundlesConnections B3.3,B4.1. Consume B5.2's
+flat-frame/monodromy equivalence with `FundamentalGroupoid` representations,
+including its morphisms and inverse construction. Use
+ComplexKahlerGeometry §4.4 for the componentwise finite-rank assembly
+and its smooth/holomorphic/local-system comparisons, with no uniform
+rank bound imposed across disconnected components. Prove only the
+remaining comparison of these native equivalences with tensor, dual
+and finite extension filtrations needed below; retain their actual
+basepoint conjugation and pullback maps.
 
 Every finite-dimensional monodromy module has a finite composition
 filtration. Transport it to flat subbundles, choose smooth splittings
@@ -69,9 +73,11 @@ diagonal blocks and strictly triangular off-diagonal one-forms.
 The filtration and splitting are proof data; general flat morphisms
 are not required to preserve an arbitrary chosen filtration.
 
-*Needs:* SmoothBundlesConnections B3.3,B4.1,B5.0;
-native finite-dimensional modules, submodules and composition filtrations;
-the flat-frame and local-system realization constructions, owned here.
+*Needs:* SmoothBundlesConnections B3.3,B4.1,B5.2;
+ComplexKahlerGeometry §4.4; native finite-dimensional modules,
+submodules and composition filtrations. Those existing suppliers own
+the flat-frame/local-system dictionary; this section owns the finite
+extension adapters and their compatibility with the dictionary.
 
 ### 0.2 Harmonic metrics and metric-independent D′,D″
 
@@ -84,6 +90,28 @@ estimates and treatment of normalization by flat automorphisms.
 Do not infer existence from a scalar Green operator, and do not assert
 unqualified uniqueness of the metric itself.
 
+Use the explicit continuity-method route of Wu–Zhang 2304.10800v1
+§2, specialized to flat complex bundles, as follows. Construct the
+self-adjoint metric defect ψ_K and metric-compatible ∇_K=∇−ψ_K;
+harmonicity is ∇_H*ψ_H=0. Normalize the scalar direction by a
+Poisson solution with integral-zero right side. Solve
+∇_(Kf_ε)*ψ_(Kf_ε)=ε log f_ε for 0<ε≤1 on the
+positive-self-adjoint Sobolev cone, including the actual initial
+solution, elliptic linearization, Fredholm index-zero and openness.
+Prove C⁰ log bounds imply C¹ and higher elliptic bounds. If the L²
+log norm diverges on a simple bundle, normalize, take the weak H¹/
+strong L² limit, construct its spectral-gap projections, and bootstrap
+them to smooth invariant subbundles, contradicting simplicity. Prove
+closedness away from zero and convergence at ε=0; assemble the
+semisimple direct sum. For the converse use the second fundamental
+form and trace/integration to split each invariant subbundle.
+
+The [continuity source check](HARMONIC_METRIC_CONTINUITY_SOURCE_CHECK.md)
+expands these eight analytic targets and records the exact metric-change
+formulas and source shorthand corrections. It provides a read existence
+route; Simpson's metric-independent harmonic-bundle operators below
+still require their own Kähler proof and source comparison.
+
 From the metric construct D=D′+D″ with the ∂ and ∂̄ Leibniz symbols.
 Prove D²=D′²=D″²=0 and D′D″+D″D′=0 on forms. Prove the operators
 are independent of harmonic-metric choices and commute with flat
@@ -95,7 +123,8 @@ ordinary type components; the general case is not reduced to that case.
 ComplexKahlerGeometry §§5.7,5.10,6.1; native Hermitian forms and
 bundle-valued elliptic estimates. The harmonic existence and
 local-system Kähler identities are targets here, with Simpson 1992
-§§1–2 and Corlette 1988 as source contracts to inspect in full.
+§§1–2 and Corlette 1988 as source contracts to inspect in full;
+Wu–Zhang 2304.10800v1 §2 provides the independently read continuity route.
 
 ## Layer 1: formality and nilpotent extension completion
 
@@ -229,9 +258,15 @@ RepresentationTheory/InductionRestriction; Simpson 1010.3363v1
 
 For the polynomial family ∇_h on a fixed smooth bundle, prove
 continuous dependence of parallel transport along a fixed piecewise
-smooth path on h, uniformly on compact parameter sets. Work in finitely
-many bundle charts, use the finite-dimensional linear ODE integral
-equation and its norm estimates, and compare overlaps and endpoints.
+smooth path on h, uniformly on compact parameter sets. Reuse
+SmoothBundlesConnections B5.0's compact-interval evolution, smooth
+finite-dimensional parameter theorem, chart extension and patching.
+Specify there, in the same PR, its specialization to a smooth family
+of principal connections on a fixed bundle and a common path interval.
+In local frames the coefficient is A(h,γ(t))(γ̇(t)); include the
+parameter-augmented-field adapter and conjugation under changes of
+frame. Continuity for polynomial h follows from this smooth-family
+theorem. Do not rebuild the underlying group evolution here.
 Give the analogous statement on the stack realization through its
 étale charts and descent.
 
@@ -240,8 +275,9 @@ morphisms, gluing pullbacks, permutations and tensor products. For a
 geometric consumer this yields continuous associator matrices between
 fixed finite fibers. No polynomial assertion about the holonomy is made.
 
-*Needs:* §§0.1,2.2,3.1–3.2; SmoothBundlesConnections B5.0 and native
-finite-dimensional ODE/continuous-dependence estimates, constructed here.
+*Needs:* §§0.1,2.2,3.1–3.2; SmoothBundlesConnections B5.0 with the
+same-PR family-of-connections clarification. This section owns its
+application to the normalized deformation and stack descent.
 
 ## Scope and ownership
 

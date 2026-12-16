@@ -48,10 +48,16 @@
     "awaiting-review",
     "awaiting-dependencies"
   ],
-  "ci_observation_utc": null,
-  "ci_observation_utc_minus_6": null,
+  "ci_observation_utc": "2026-12-16T19:13:25Z",
+  "ci_observation_utc_minus_6": "2026-12-16T13:13:25-06:00",
   "checks": {
-    "observation": "New-head checks have not been read after the push; prior-head results are recorded separately."
+    "build": {"status": "IN_PROGRESS", "job": 153701333906},
+    "validate": {"status": "COMPLETED", "conclusion": "SUCCESS", "job": 153701333703},
+    "sections": {
+      "status": "COMPLETED", "conclusion": "FAILURE", "job": 153701334590,
+      "unresolved": 7, "cycles": 0, "other_format_errors": 0,
+      "finding": "All seven unresolved references are to unmerged suppliers #6687 and #6418; new-head log independently read."
+    }
   },
   "primary_source": "Galindo–Rowell–Ruan arXiv:2611.27972v2, Sections 2–3; EGNO AMS 2015",
   "mathlib_yang_baxter_prior_art": {

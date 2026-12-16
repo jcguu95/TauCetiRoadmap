@@ -25,12 +25,14 @@
   "observed_labels": [
     "awaiting-review"
   ],
-  "ci_observation_utc": null,
-  "ci_observation_utc_minus_6": null,
+  "ci_observation_utc": "2026-12-16T19:13:25Z",
+  "ci_observation_utc_minus_6": "2026-12-16T13:13:25-06:00",
   "checks": {
     "build": {
-      "status": "IN_PROGRESS",
-      "job": 153681983499
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "job": 153681983499,
+      "completed_at_utc": "2026-12-16T19:00:07Z"
     },
     "validate": {
       "status": "COMPLETED",
@@ -53,6 +55,6 @@
     "Vector-space fiber functor"
   ],
   "disclosure": "aided by Muse Spark and Codex",
-  "latest_observation_recorded_at_utc": "2026-12-16T18:50:29Z",
-  "observation_timestamp_precision": "Read earlier in this session; exact validate completion time retained below."
+  "latest_observation_recorded_at_utc": "2026-12-16T19:13:25Z",
+  "observation_timestamp_precision": "Read in the following tool batch; clock marks the beginning of the observation window."
 }

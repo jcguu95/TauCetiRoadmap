@@ -26,6 +26,13 @@ foundation/consumer charters. It is not a published roadmap or a proof.
   remains a primary dependency cited in the read Godfard text. Its full
   harmonic-metric existence and analytic proofs have not independently
   been read here. The stack-source checks do not discharge this limit.
+- Wu–Zhang, *Harmonic metrics and semi-simpleness*, arXiv:2304.10800v1,
+  original `HarmonicSemisimpleness.tex`, §2.1–2.3: independently read
+  metric decomposition, the continuity path, openness, C¹ estimates,
+  the spectral-projection contradiction and harmonicity/semisimplicity
+  converse. The [existence route](HARMONIC_METRIC_CONTINUITY_SOURCE_CHECK.md)
+  supplies explicit analytic targets and source corrections. This
+  second source does not imply Simpson 1992 or Corlette 1988 was read.
 
 All inspection used TeX; no PDF/image rendering or local Lean was used.
 
@@ -56,9 +63,11 @@ extensions and deforms arbitrary flat bundles to their semisimplifications.
 ### 0.1 Flat bundles, local systems and semisimplicity
 
 Use native smooth bundles, connections, differential forms, linear maps
-and flatness; construct the equivalence with local systems and monodromy
-on connected bases. Prove tensor, dual, sum, pullback and basepoint-change
-comparisons. Semisimplicity means semisimplicity of the finite-dimensional
+and flatness. Reuse SmoothBundlesConnections B5.2's flat-frame,
+fundamental-groupoid and monodromy dictionary and ComplexKahlerGeometry
+§4.4's componentwise finite-rank assembly. Prove the remaining tensor,
+dual and extension adapters against those equivalences. Semisimplicity
+means semisimplicity of the finite-dimensional
 monodromy module, not vanishing curvature or unitarity. Supply finite
 extension filtrations and nilpotent block connection matrices.
 
@@ -153,7 +162,9 @@ and the pullback comparison of §9.7.
 ### 4.1 Continuous monodromy families
 
 Prove continuity of parallel transport on a fixed loop for polynomial
-families of flat connections, with parameter-dependent ODE estimates and
+families of flat connections, reusing SmoothBundlesConnections B5.0's
+compact-interval evolution and smooth parameter theorem. Clarify its
+family-of-connections specialization there in the same PR, with
 basepoint/flat-frame comparisons. Construct the corresponding continuous
 matrix families for gluing, permutations and the associators extracted
 from a geometric fusion functor. Connection coefficients being polynomial
@@ -171,9 +182,12 @@ representations from RepresentationTheory/InductionRestriction §5.2,
 including native `TauCeti.Representation.isSemisimpleRepresentation_comp_subtype`.
 Construct finite-index ascent with invertible index by averaging an
 H-equivariant retraction over G/H; in characteristic zero the scalar is
-automatically invertible. Neither G nor H has to be finite. For descent
-along a finite-index subgroup that is not normal, pass through its
-finite-index normal core. This extra ascent/core contract is not stated
+automatically invertible. Neither G nor H has to be finite. For restriction
+along a finite-index subgroup that is not normal in characteristic zero,
+pass through its finite-index normal core K. In a general field, also
+require [H:K] invertible for the ascent from K to H; [G:H] being
+invertible alone is insufficient, as GL₂(𝔽₂) restricted to a unipotent
+order-two subgroup shows. This extra ascent/core contract is not stated
 in the inspected supplier's §5.2 or §5.3; add it there in the same PR.
 
 Transfer semisimplicity to the faithfully acting finite-dimensional
@@ -352,9 +366,12 @@ is the explicit functoriality needed for structural bundle maps.
 
 ## Publication work remaining
 
-1. Independently inspect the compact-Kähler harmonic-metric and DD′
-   analytic input in Simpson 1992, and state its elliptic/heat-flow
-   estimates over the actual native bundle APIs.
+1. Finish the local-system Kähler/DD′ source comparison and exact
+   operators over native bundle APIs. The independently read Wu–Zhang
+   continuity proof now supplies an existence route with eight explicit
+   analytic targets; it does not supply Simpson's metric-independent
+   D′/D″ identities. Preserve the primary-source limits on Simpson
+   1992 and Corlette 1988 while finishing those comparisons.
 2. Refine the paired nine-section
    [foundation draft](LOCAL_SYSTEM_TENSOR_DEFORMATIONS_CHARTER_DRAFT.md)
    and eleven-section
