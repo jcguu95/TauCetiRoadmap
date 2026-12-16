@@ -80,7 +80,8 @@
     },
     "validate": {
       "job": 153818445336,
-      "status": "in_progress_at_initial_observation"
+      "status": "completed",
+      "conclusion": "success"
     },
     "build": {
       "job": 153818444605,

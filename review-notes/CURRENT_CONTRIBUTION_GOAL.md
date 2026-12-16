@@ -4,6 +4,19 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [TopologicalQuantumOrderAndSpectralStability #6798](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6798)
+  publishes sixteen sections on the full local-perturbation theorem and exact
+  quasi-local band transport, with three generic OperatorAlgebraDynamics
+  suppliers and the preserved D9.Core. The targeted audit checks 72 edges,
+  51 original-TeX labels and zero new-target cycles. TQO-2 uses actual kernels
+  of native partial traces. The source spectral-flow i/sign error is corrected
+  by a 2×2 control. Initial validate passed; initial sections reports only six
+  genuine unmerged #6729 references and one D9 Needs warning, corrected in
+  head 1ceda9d6. Current-head checks remain pending. The
+  [receipt](topological-stability-publication-20261216.json) records the
+  source hash and assumptions. This is the G15 stability follow-up, not
+  universal computation, physical-phase classification or a completed proof.
+
 - [ModularFunctorsAndAnomalyReconstruction #6794](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6794)
   publishes the full twenty-five-section general modular-functor/weighted
   RT TQFT/genus-zero reconstruction charter. Four same-PR generic supplier
@@ -14,7 +27,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   The targeted audit checks 153 direct target edges, zero new-target cycles,
   seven supplier roadmaps and 43 original-TeX labels. Exact-head sections
   reports only six references to unmerged #6675, with zero cycles or other
-  findings; validate/build remain in progress at initial observation.
+  findings; validate passed and build remains in progress at observation.
   The [receipt](modular-functor-anomaly-publication-20261216.json) records
   the four primary-source versions, root/sign/field corrections and limits.
   This fills the general G11 specification left outside earlier charters;

@@ -1,0 +1,100 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that haven't been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "contribution": "TopologicalQuantumOrderAndSpectralStability",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6798",
+  "intention": 6796,
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "initialHead": "a3f369091f2b20848a0c61127dcc6671a8b5d064",
+  "head": "1ceda9d6225f84710ef7599a7380c85cef581fb2",
+  "branch": "jcguu95/topological-order-stability-roadmap-20261216",
+  "source": {
+    "arxiv": "1001.0344v1",
+    "author": "Bravyi–Hastings–Michalakis",
+    "member": "long_proof.tex",
+    "sha256": "cf98717eb21384fb0674747484942b3e62911c1757d675d592ed49a6a4634d23",
+    "formatRead": "original TeX only"
+  },
+  "nativePins": {
+    "TauCeti": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+    "Mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52"
+  },
+  "targetedAudit": {
+    "mainSections": 16,
+    "newGenericSections": 3,
+    "preservedCoreSupplier": 1,
+    "edges": 72,
+    "newTargetCycles": 0,
+    "supplierRoadmaps": 4,
+    "primaryLabels": 51,
+    "missingDirectHeadings": 0
+  },
+  "corrections": [
+    "TQO-2 is equality of reduced-projector kernels, not equality of density matrices",
+    "Positive commuting G_A with G_A squared >= G_A are distinguished from projectors with integer spectrum",
+    "The low-energy isolated band may split; its rank is preserved, not all ground eigenvalues",
+    "Native operator norm and local interaction strength replace an extensive global perturbation norm",
+    "For source Fourier convention Fhat=-1/omega, A is anti-Hermitian and U prime=A U; the published i-factor combination reverses projector differentiation",
+    "Exact continuation has superpolynomial, not exponential, tails",
+    "The existing D9 targets are retained under D9.Core; suppliers never depend on their enlarged parent layer"
+  ],
+  "checks": {
+    "initialSections": {
+      "job": 153827542964,
+      "status": "completed",
+      "conclusion": "failure",
+      "cycles": 0,
+      "unresolved": 6,
+      "held": 0,
+      "noNeeds": 1,
+      "reason": "All six errors refer to genuinely unmerged #6729; D9 Needs warning corrected in 1ceda9d6"
+    },
+    "initialValidate": {
+      "job": 153827543380,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "currentSections": {
+      "job": 153829731144,
+      "status": "queued_at_observation"
+    },
+    "currentValidate": {
+      "job": 153829730542,
+      "status": "queued_at_observation"
+    },
+    "initialBuild": {
+      "job": 153827545275,
+      "status": "not_rechecked_after_head_change"
+    },
+    "diffCheck": "passed",
+    "leanLocally": "not run",
+    "pythonLocally": "not run"
+  },
+  "dependencies": [
+    {
+      "pr": 6729,
+      "roadmap": "FiniteGroupLatticeAnyons",
+      "head": "d9e233c66d427a75b96d8386ac3b76920b3b8f16",
+      "status": "open; build/validate/sections successful at observation"
+    }
+  ],
+  "limits": [
+    "Roadmap specification, not proof completion",
+    "Original proof develops the 2D case; fixed-dimensional counting extensions remain targets",
+    "No all-anyon TQO-2 or physical-phase classification inferred",
+    "Gate compilation, thermal lifetimes and stochastic thresholds are separate subjects",
+    "Targeted static audit is not upstream global CI or independent expert review",
+    "No PDF or image viewed"
+  ],
+  "labels": [
+    "awaiting-review",
+    "awaiting-dependencies"
+  ],
+  "timelineUTCMinus6": {
+    "turnOpening": "2026-12-16 15:19:07",
+    "publicationCommit": "2026-12-16 15:42:07",
+    "formatRepair": "2026-12-16 15:45"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}
