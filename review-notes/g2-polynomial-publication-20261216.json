@@ -1,0 +1,117 @@
+{
+  "updated_utc": "2026-12-16T16:50:04Z",
+  "objective": "Tensor-category roadmap contributions beyond existing Tau Ceti coverage",
+  "pr": 6755,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6755",
+  "intention": 6753,
+  "claim_comment": 7778401684,
+  "base": "7971f07ffd51ea29bc588e45d21f539dba92e461",
+  "head": "815df09c67dc545f5ca2860318cb9863a9a5266f",
+  "branch": "jcguu95/g2-polynomial-recognition-20261216",
+  "worktree": "/private/tmp/tauceti-g2-polynomial-recognition-20261216",
+  "sections": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "2.3",
+    "3.1"
+  ],
+  "supplier_additions": [
+    "SpidersAndWebs 0.5",
+    "SpidersAndWebs 7.4"
+  ],
+  "shared_supplier": {
+    "pr": 6738,
+    "head": "b5daf0584c9f05722f1b4940ae0eca604e48fb90",
+    "build": "SUCCESS",
+    "validate": "SUCCESS",
+    "sections": "FAILURE: four references to unmerged DeligneInterpolationCategories #6419; no other recorded defect"
+  },
+  "sources": [
+    {
+      "id": "2609.19329v1",
+      "read": "Original TeX, Snyder-Spencer section 3"
+    },
+    {
+      "id": "q-alg/9712003",
+      "read": "Original TeX, Kuperberg section 4; no PDF/image viewing"
+    },
+    {
+      "id": "math/0609832",
+      "read": "Original TeX, G2 Definition 7.1 and Theorem 7.2"
+    },
+    {
+      "id": "math/9201302",
+      "read": "Original TeX coefficient equations; inconsistent printed pentagon equality is not assumed"
+    },
+    {
+      "id": "2510.09922v1",
+      "read": "Original HTML/MathML, reconstruction hypotheses and section 6.4 normalization"
+    }
+  ],
+  "checks": {
+    "git_diff_check": "PASS",
+    "numbered_sections": 8,
+    "Needs_paragraphs": 8,
+    "exact_circle_recovery_controls": 13,
+    "exact_Laurent_parameter_controls": 6,
+    "admitted_scalar_signatures": 2,
+    "local_Lean": false,
+    "local_Lake": false,
+    "local_Python": false,
+    "scope": "Static specification and finite scalar controls, not Lean proof or graph/subbasis certification"
+  },
+  "ci_at_observation": {
+    "build": "QUEUED",
+    "validate": "QUEUED",
+    "sections": "QUEUED",
+    "run_build": 49851168962,
+    "run_validate": 49851168830
+  },
+  "semantic_controls": [
+    "Specified graph bases, not ranks alone",
+    "Recognition full functor, not automatic equivalence",
+    "Arbitrary-ring basis via universal spanning, generic independence and nonflat presentation base change",
+    "Reduction markings preserved in deformation equivalences",
+    "Native parameter x=Q+Q^-1, Q=v^2",
+    "Transpose/input-order/pivotal-rotation bridge required in addition to scalar normalization"
+  ],
+  "remaining_construction_targets": [
+    "Actual universal graph/context quotient and base-change isomorphism",
+    "Relation/sign/boundary comparison to the localized two-colour spider and irreducible subbasis identification",
+    "Graph overlap equations and division-free coefficient recovery",
+    "All-Hom marked deformation and coherent formal tower equivalences",
+    "Native quantum vertex/tensor-order/braiding comparison"
+  ],
+  "scope_limits": [
+    "Full root-of-unity tilting equivalence is not supplied by a semisimple negligible quotient",
+    "General non-symmetric ribbon G2/G2,k reconstruction is separate from pivotal deformation",
+    "No original EGNO node equivalence or proof counts changed"
+  ],
+  "assistance": "aided by Muse Spark and Codex",
+  "latest_observation": {
+    "head": "815df09c67dc545f5ca2860318cb9863a9a5266f",
+    "labels": [
+      "awaiting-review",
+      "awaiting-dependencies"
+    ],
+    "label_comments": [
+      7778609130,
+      7778609250
+    ],
+    "build": "IN_PROGRESS",
+    "validate": "IN_PROGRESS",
+    "sections": {
+      "state": "FAILURE",
+      "cycle": 0,
+      "unresolved": 7,
+      "other_errors": 0,
+      "supplier_pr": 6738,
+      "job": 153610526830,
+      "log_utc": "2026-12-16T16:51:27.8408967Z"
+    }
+  }
+}
