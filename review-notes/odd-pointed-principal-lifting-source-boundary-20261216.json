@@ -1,0 +1,53 @@
+{
+  "goalStatus": "active",
+  "topic": "G16 odd pointed Hopf / principal diagonal lifting source boundary",
+  "sources": [
+    {
+      "arxiv": "2411.02304v1",
+      "sha256": "cb8f0c27e3b9b5e389d91abe02235bbeeec63e1de11213d13693885cf3e0adf5",
+      "format": "original TeX only"
+    },
+    {
+      "arxiv": "1605.03113v4",
+      "sha256": "6162fa00487b39bbc0cb762a3ce9d3545f250ecfe2a25fe4a71927dc371bdbe7",
+      "format": "original TeX only"
+    }
+  ],
+  "verifiedStatements": [
+    "AHV finite-dimensional Nichols algebra over odd-order G has abelian support rack; algebraically closed characteristic zero gives diagonal braiding",
+    "The ambient G need not be abelian",
+    "AHV pointed odd-dimensional theorem adds generation/cocycle deformation; Serre-linking-root presentation assumes gcd(dimH,105)=1",
+    "AGI lifting Theorem 1.1 explicitly assumes a principal realization, beyond diagonal braided vector space"
+  ],
+  "gaps": [
+    "Need nonabelian support-subgroup restriction/transport before reusing diagonal generation",
+    "Need explicit bridge from AHV odd-support generality to the principal-realization lifting theorem; do not silently infer it",
+    "Need type-C obstruction, solvable conjugacy-support classification, normal p-subgroup filtration, integral reduction and Hurwitz rank arguments",
+    "All cited decomposition/classification/lifting proofs are not independently audited"
+  ],
+  "principalCounterexampleCheck": {
+    "G": "(C5)^3 semidirect C3, cyclic permutation of the three factors",
+    "V": "Three basis vectors x_i in degrees a_i; a_j acts on x_i by zeta^(delta_ij), cyclic generator rotates the basis",
+    "braiding": "q_ii=zeta primitive fifth root, q_ij=1 for i!=j",
+    "nicholsDimension": 125,
+    "groupOrder": 375,
+    "bosonizationDimension": 46875,
+    "limitation": "Mathematical worked check, not Lean-verified; shows diagonal braiding does not imply principal realization over ambient G. It does not contradict the AHV cocycle conclusion (this example is already graded)."
+  },
+  "parameterBoundary": {
+    "sourceLabel": "thm:E",
+    "literalStatement": "E_q(lambda)!=0 iff lambda in R",
+    "issue": "The normalized lifting parameter condition lambda_r=0 when g_r=1 must not be identified with raw cleft algebra nonzeroness",
+    "rankOneCheck": "For Taft datum g^5=1 and chi^5=epsilon, normalized R sets root-power parameter zero, while the raw scalar algebra k[x]/(x^5-1) is nonzero by evaluation x=1",
+    "requiredRoadmap": "Use lambda in normalized R implies all E stages nonzero; prove no unrestricted converse. Keep principal realization explicit.",
+    "limitation": "Scope/normalization issue flagged for expert review, not a claim that all principal lifting classification conclusions are false"
+  },
+  "nextTargets": [
+    "Principal realization and relation weights",
+    "Hopf convolution cocycles / normal basis / bicleft reconstruction",
+    "Adapted relation strata and deformed scalar algebras",
+    "Certified nonzeroness for all appendix families, retaining parameter guards",
+    "Lifting construction, exhaustive classification and compatible isomorphism data"
+  ],
+  "assistance": "aided by Muse Spark and Codex"
+}

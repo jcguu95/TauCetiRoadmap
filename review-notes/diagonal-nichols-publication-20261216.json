@@ -75,7 +75,7 @@
     },
     "validate": {
       "job": 153856438569,
-      "status": "in_progress_at_observation"
+      "conclusion": "success"
     }
   },
   "sourceFindings": [

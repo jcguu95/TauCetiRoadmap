@@ -34,7 +34,22 @@
     "diffCheck": "passed",
     "upstream": "queued_at_publication",
     "leanLocally": "not run",
-    "pythonLocally": "not run"
+    "pythonLocally": "not run",
+    "sections": {
+      "job": 153865496340,
+      "conclusion": "failure",
+      "unresolved": 14,
+      "otherErrors": 0,
+      "reason": "All 14 refs to actual unmerged DeligneInterpolationCategories #6419; full section diagnostics inspected"
+    },
+    "validate": {
+      "job": 153865495845,
+      "conclusion": "success"
+    },
+    "build": {
+      "job": 153865496639,
+      "status": "in_progress_at_observation"
+    }
   },
   "sources": [
     {

@@ -337,3 +337,7 @@ charter, retaining the property-F conjecture's actual logical status.
 ## Deligne abelian envelopes: published #6828
 
 Published 15 envelope/ideal targets, 5 generic bounded tensor homotopy targets and 2 quantum SL2 supplier sections. Original TeX and native Mathlib sources inspected. Static audit: 22 targets, 101 direct edges, 40 source labels, no missing headings or new-target cycles. Genuine unmerged dependency #6419, not #6418; #6738 skein scope preserved. New-head CI queued, not claimed passed. Remaining G16 odd nonabelian rack gap is next.
+
+## Principal diagonal Hopf liftings: published #6833
+
+Published 18 targets with 116 direct prerequisite edges, 39 main/tools labels and 44 appendix case families. The genuine unmerged suppliers are #6822 and #6418; no supplier files were copied. Original TeX read; no local Lean/Lake/Python run. Scope retains principal realization, normalized parameters, corrected relations, repeated-weight linear isomorphisms and finite comodule tensor equivalence. Nonprincipal odd-order support and its lifting bridge remain separate work. Source normalization and ambient-group counterexamples are in the accompanying receipt. Upstream CI pending at publication. Goal remains active.

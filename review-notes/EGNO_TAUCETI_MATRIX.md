@@ -296,3 +296,5 @@ G16 known-case follow-up: [PR #6822](https://github.com/TauCetiProject/TauCetiRo
 ### G17: abelian envelopes and tensor ideals
 
 Added [#6828](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6828), consuming basic interpolation #6419 and keeping reduced skein #6738 separate. Covers integer symmetric-group blocks, Delta/relative modules, unique proper tensor ideal, the homotopy t-structure/heart, nonzero-Delta exact extension and compatible-internal-group dichotomy. This is roadmap scope, not Lean proof coverage. See deligne-envelopes-publication-20261216.json.
+
+G16 lifting follow-up: [#6833](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6833), PrincipalDiagonalHopfLiftings, adds 18 principal-realization targets and all 44 scalar-nonzeroness appendix families. It consumes #6822 and #6418, constructs cleft/cocycle liftings and full compatible isomorphisms, and gives finite comodule/center comparisons. This does not by itself prove the unrestricted nonabelian odd-order lifting result. See principal-diagonal-liftings-publication-20261216.json and odd-pointed-principal-lifting-source-boundary-20261216.json. Historical book-node counts unchanged.

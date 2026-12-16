@@ -1,0 +1,85 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that haven't been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6833",
+  "intention": 6832,
+  "head": "438c7077f4e81ca33ced9ece938713c2d77577a7",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "branch": "jcguu95/diagonal-hopf-liftings-roadmap-20261216",
+  "targets": 18,
+  "files": 3,
+  "insertedLines": 293,
+  "checks": {
+    "targetedStatic": {
+      "sections": {
+        "PrincipalDiagonalHopfLiftings": 18
+      },
+      "newTargets": 18,
+      "directEdges": 116,
+      "newTargetCycles": 0,
+      "supplierRoadmaps": 5,
+      "sourceLabels": 39,
+      "appendixFamilies": 44,
+      "missing": [],
+      "unmergedSuppliers": {
+        "DiagonalNicholsAlgebrasAndPointedGeneration": [
+          "e03c70e543fce0038aa6844e17fbdbae869554a5",
+          "TauCetiRoadmap/DiagonalNicholsAlgebrasAndPointedGeneration/README.md"
+        ],
+        "CoalgebraFiltrationsAndChevalley": [
+          "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+          "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md"
+        ]
+      },
+      "limits": "Targeted source and direct-dependency audit, not independent full proof audit or global upstream CI"
+    },
+    "diffCheck": "passed",
+    "leanLocally": "not run",
+    "pythonLocally": "not run",
+    "upstream": {
+      "build": 153872301931,
+      "validate": 153872301559,
+      "sections": 153872301246,
+      "status": "queued at observation"
+    }
+  },
+  "sources": [
+    {
+      "arxiv": "1605.03113v4",
+      "member": "liftings2v4.tex",
+      "sha256": "6162fa00487b39bbc0cb762a3ce9d3545f250ecfe2a25fe4a71927dc371bdbe7",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "1605.03113v4",
+      "member": "appendix.tex",
+      "sha256": "a5f2a7547cb12eb5e7b25dfd87e57fd2cdd1c02c6617b2d56b08c0e8b24a5026",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "1605.03113v4",
+      "member": "appendix-tools.tex",
+      "sha256": "b0154151588c48e3da1137cb5d7a273d9518255bf0831dd3083150b7b5f56505",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "2411.02304v1",
+      "member": "nocheinmal.tex",
+      "sha256": "cb8f0c27e3b9b5e389d91abe02235bbeeec63e1de11213d13693885cf3e0adf5",
+      "formatRead": "original TeX only"
+    }
+  ],
+  "limits": [
+    "Specification/admitted theorem targets, not a completed proof library",
+    "44 appendix family headings and targeted passages checked; no complete independent proof audit",
+    "Principal realization is explicit; no unrestricted odd ambient-group lifting conclusion",
+    "Normalized admissibility only implies scalar nonzeroness; no unrestricted converse",
+    "Finite comodule tensor equivalence distinguished from Hopf isomorphism"
+  ],
+  "timelineUTCMinus6": {
+    "finalStaticAndPublicationStart": "2026-12-16 16:47",
+    "publication": "2026-12-16 16:48"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}
