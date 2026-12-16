@@ -47,6 +47,16 @@ required Summary overview and gives the layer guide. At the
 and validate/sections were queued. The mathematical channel correction
 was explained on the original PR in comment 7780805886.
 
+Subsequent exact-head inspection found `validate` successful and the
+build still in progress. Sections job 153682938411 on b92a213305bc9d6e78499862f3a5edfe725d72b0
+reports exactly 17 UNRESOLVED, 0 CYCLE, 0 HELD, 0 NO-NEEDS,
+0 UNSECTIONED and 0 SLUG. Twelve references belong to the unmerged
+CubicBraidAlgebrasAndPathRigidity supplier #6759; the remaining five
+are SpidersAndWebs §7.4 and four G2PolynomialRecognitionAndDeformations
+sections supplied by #6755. The former title-parsing error is gone.
+These are current-head supplier findings, not mathematical reconstruction
+failures or evidence that its admitted signature has compiled.
+
 No Lean validation was run locally. A roadmap, a checked coefficient
 calculation and a compiled prototype are three different kinds of
 evidence; none is a proof of the reconstruction theorem.
