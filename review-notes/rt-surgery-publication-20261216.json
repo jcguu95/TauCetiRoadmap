@@ -32,5 +32,47 @@
     "Roadmap specifications are not completed Lean proofs",
     "Full mathematical approval still requires upstream reviewers"
   ],
-  "new_comments": []
+  "new_comments": [],
+  "last_observed_utc": "2026-12-16T12:18:49.347Z",
+  "current_head": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+  "current_head_checks": [
+    {
+      "name": "resolve",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED"
+    },
+    {
+      "name": "build",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "validate",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "enable",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "gate",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED"
+    },
+    {
+      "name": "sections",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "check",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED"
+    }
+  ],
+  "actual_labels": [
+    "awaiting-review"
+  ]
 }

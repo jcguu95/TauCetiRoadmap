@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-16T12:21:59.870Z",
+  "head": "cc4684538f038c84e6f11c8c122de401e357fe11",
+  "base": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "roadmap": "FiniteGroupCentralAlgebras",
+  "sections": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2"
+  ],
+  "readme_sha256": "1023ebcb8fd3e62121f3c4593954581fc204ed03c01eda71a2f4be8d4d2d1609",
+  "checks": {
+    "exact_supplier_headings": "all exist at pinned main",
+    "own_dependencies": "all earlier than consumers",
+    "section_needs_pairs": 6,
+    "scoped_staged_diff_check": "passed",
+    "scalar_cocycle_control": "729 triples and 81 commutativity pairs passed",
+    "lean": "not run; README/metadata only"
+  },
+  "convention_controls": [
+    "finite group untwisted scope",
+    "native separability vs arbitrary Frobenius pairing",
+    "coset product vs equality of arbitrary representatives",
+    "character epsilon_y(x) vs epsilon_x(y)",
+    "support equality plus gauge and conjugation",
+    "algebra classes not numerical characters"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

@@ -10,5 +10,50 @@
   "label_command_comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6689#issuecomment-7770187967",
   "label_state": "not yet observed",
   "ci": "not yet observed; no success claim",
-  "ai_assistance": "aided by Muse Spark and Codex"
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "last_observed_utc": "2026-12-16T12:18:49.355Z",
+  "current_head": "35749890cbbe387c7fe7467b470917b491bda5f5",
+  "current_head_checks": [
+    {
+      "name": "build",
+      "status": "QUEUED",
+      "conclusion": ""
+    },
+    {
+      "name": "validate",
+      "status": "QUEUED",
+      "conclusion": ""
+    },
+    {
+      "name": "intentions",
+      "status": "QUEUED",
+      "conclusion": ""
+    },
+    {
+      "name": "enable",
+      "status": "QUEUED",
+      "conclusion": ""
+    },
+    {
+      "name": "grant",
+      "status": "QUEUED",
+      "conclusion": ""
+    },
+    {
+      "name": "resolve",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED"
+    },
+    {
+      "name": "sections",
+      "status": "QUEUED",
+      "conclusion": ""
+    },
+    {
+      "name": "gate",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED"
+    }
+  ],
+  "actual_labels": []
 }

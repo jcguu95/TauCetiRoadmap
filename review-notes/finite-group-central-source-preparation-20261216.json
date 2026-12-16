@@ -1,0 +1,69 @@
+{
+  "at": "2026-12-16T12:19:16.318Z",
+  "gap": "G13",
+  "source": {
+    "url": "https://arxiv.org/src/0908.1044",
+    "kind": "actual TeX snapshot, no image rendering",
+    "sha256": "782677772b1fde7e88dd8df4d0762c34018ffe92793856a31556b2574f56b686",
+    "read": "§§3–4"
+  },
+  "coordinate_checks": [
+    {
+      "issue": "Character ratio direction",
+      "source": "§4.1 displayed character corollary and its action calculation",
+      "derived": "chi_x(y)=epsilon_y(x)=gamma(y,x)/gamma(x,y) for commuting x,y, from §3.3 action and braided commutativity",
+      "control": {
+        "group": "C3 x C3",
+        "gamma": "omega^(x1*y2)",
+        "x": [
+          1,
+          0
+        ],
+        "y": [
+          0,
+          1
+        ],
+        "actual_trace": "omega^2",
+        "displayed_ratio": "omega",
+        "checks": {
+          "cocycle_triples": 729,
+          "group_action_triples": 729,
+          "multiplicative_action_triples": 729,
+          "braided_commutativity_pairs": 81
+        },
+        "status": "passed scalar checks only"
+      }
+    },
+    {
+      "issue": "Induced multiplication depends on cosets",
+      "source": "§3.4 generators a_g,f for arbitrary g in G and displayed delta_g,gprime multiplication",
+      "derived": "[g,e_f][gh,e_fprime]=[g,e_f*(h.e_fprime)]; different cosets give zero",
+      "control": {
+        "G": "C2",
+        "H": "G",
+        "F": "{e}",
+        "B": "k",
+        "relation": "[e,1]=[s,1]",
+        "actual_product": "[e,1]",
+        "representative_delta_product": "0"
+      },
+      "interpretation": "Require coset representatives or transported-fibre multiplication; do not copy the arbitrary-representative delta as a quotient formula"
+    }
+  ],
+  "classification_targets": [
+    "connected separable commutative central algebras",
+    "quadruple data and support/gauge/conjugation relation",
+    "local category Vec iff F=H",
+    "induced characters and simple multiplicities",
+    "S3 eight algebra classes and four trivializing characters",
+    "product-group algebra classes and coefficient arrays"
+  ],
+  "limits": [
+    "No published erratum claim",
+    "Source typos are local printed-coordinate issues, not disproofs of the classification theorem",
+    "No local Lean/Lake/Python",
+    "No S3 or full category Lean verification claimed",
+    "Untwisted finite-group scope only; not full numerical modular-invariant classification"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

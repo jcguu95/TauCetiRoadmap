@@ -49,13 +49,8 @@
     "Partial G16 proposal, not the full general propertyF conjecture"
   ],
   "labels": [],
-  "last_observed_utc": "2026-12-16T12:12:17.358Z",
+  "last_observed_utc": "2026-12-16T12:18:49.355Z",
   "current_head_checks": [
-    {
-      "name": "intentions",
-      "status": "QUEUED",
-      "conclusion": ""
-    },
     {
       "name": "build",
       "status": "IN_PROGRESS",
@@ -68,6 +63,11 @@
     },
     {
       "name": "validate",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "intentions",
       "status": "COMPLETED",
       "conclusion": "SUCCESS"
     },
@@ -97,5 +97,8 @@
       "conclusion": "SKIPPED"
     }
   ],
-  "actual_labels": []
+  "actual_labels": [
+    "awaiting-review"
+  ],
+  "current_head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b"
 }

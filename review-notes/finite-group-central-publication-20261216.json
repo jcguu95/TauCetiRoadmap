@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-16T12:21:59.870Z",
+  "roadmap": "FiniteGroupCentralAlgebras",
+  "sections": 6,
+  "head": "cc4684538f038c84e6f11c8c122de401e357fe11",
+  "branch": "jcguu95/finite-group-central-algebras-20261216",
+  "fork": "jcguu95/TauCetiRoadmap",
+  "push": "confirmed",
+  "intention": 6690,
+  "claim_comment": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6690#issuecomment-7770341168",
+  "pr": null,
+  "status": "branch pushed; PR creation timed out; exact-head lookup required before retry",
+  "publication_limit": "GitHub GraphQL and REST timeouts do not prove whether a creation succeeded; no second creation attempted before checking",
+  "ci": "not measured",
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

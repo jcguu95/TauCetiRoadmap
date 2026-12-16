@@ -1,0 +1,23 @@
+# Tensor-category roadmap contribution goal
+
+Specify the tensor-category mathematics from EGNO and its references that Tau Ceti does not yet cover, using existing native APIs and exact supplier sections, and publish reviewable roadmap contributions. Keep the EGNO ledger as source evidence; it is not a statement of completed formalization.
+
+## Current concrete outputs
+
+- BraidImageFiniteness, PR #6687: six sections on actual braid images, finite monomial bounds, twisted doubles, braided group-theoretical categories and pure p-group images.
+- FullCentresAndModularInvariants, PR #6689: six sections on universal central maps, existence, module Morita transport, the doubled model, the Kong–Runkel criterion and categorical coefficient matrices.
+- FiniteGroupCentralAlgebras: six sections on untwisted finite-group central algebra classification, local modules and characters, with source-coordinate controls. Publication evidence is recorded separately.
+- Existing PR #6630 and #6631: all seven newly observed review points addressed and replied to at their new heads.
+
+## Work order
+
+1. Address new maintainer/reviewer feedback on published contributions before opening another mathematical scope. Verify the reviewed commit against the current head and answer each surviving point.
+2. Extend source preparation for the weakly group-theoretical property-F theorem. Keep the determinant-gauge D^4 correction and scalar-kernel transfer explicit. Resolve ownership with the existing crossed-category and Witt/core specifications before publication.
+3. Match the SL_n / Verlinde categorification question against Kazhdan–Wenzl, existing quantum-group and Temperley–Lieb scopes; specify missing equivalences rather than mere fusion-rule identities.
+4. Continue the remaining G09/G11/G14–G17 source gaps, taking only a scope with enough primary-source and supplier evidence to write definite targets. Do not claim general numerical realizability, complete TQFT comparison or physical applications from nearby definitions.
+
+## Completion evidence for each contribution
+
+Record source versions or read snapshots, mathematical hypotheses and conventions, actual supplier headings, scope boundaries, scoped Git checks, publication head and current-head CI/review observations. A roadmap merge is not a Lean proof or node-equivalence result. No local Lean/Lake/Python and no PDF/image rendering.
+
+Prepared aided by Muse Spark and Codex.

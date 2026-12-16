@@ -27,3 +27,6 @@ Latest source and review follow-ups:
 - [Full-centre and modular-invariant source preparation](full-centre-modular-invariant-source-preparation-20261216.json) pins the terminal universal property, Morita invariance and the epi-counit hypothesis.
 
 - [Full-centre source checks](full-centre-source-check-20261216.json) and [publication](full-centre-publication-20261216.json): PR #6689, six sections with explicit algebra and dual-index conventions.
+
+- [Current contribution goal](CURRENT_CONTRIBUTION_GOAL.md): published scopes and the next mathematical work order.
+- Finite-group central algebras: [source preparation](finite-group-central-source-preparation-20261216.json), [source checks](finite-group-central-source-check-20261216.json), and [publication state](finite-group-central-publication-20261216.json).
