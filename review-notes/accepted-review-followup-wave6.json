@@ -1,0 +1,55 @@
+{
+  "observed_utc": "2026-12-16T04:05:52.344Z",
+  "scope": "Seven README/comment/format files; no Lean declaration or term changed. No local Lean/Lake/Python executed.",
+  "changes": [
+    {
+      "path": "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
+      "before_sha256": "11fee034afc7c082ba694965fee31a479e338ab09059231c73cf23f672c34546",
+      "after_sha256": "f28ab644302d1428e9e89c9673674b3a9779538dac6c864010d8077940eadbb7"
+    },
+    {
+      "path": "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
+      "before_sha256": "15a1fcba07411bfb85d13b9ae237cf08d20506261b46e00a24d89dc09a0961cf",
+      "after_sha256": "08b1a30bab528605496f0df59de3d79c223130b90c2154f166878d6513818b74"
+    },
+    {
+      "path": "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean",
+      "before_sha256": "b15d4dffb7c1c5607778908b4818d666613aade8c3dcab8a51a43056d0604ff7",
+      "after_sha256": "b6070fbb99b51f413b53523a4725d689aa629318b32d85bdf1565826be50351d"
+    },
+    {
+      "path": "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean",
+      "before_sha256": "1b3fa2dbf12d5f875b13abb50775583358e7e7a79d2ef0101c304b771188cc7d",
+      "after_sha256": "ca57ffa6cd9eba4cfe2829ba2f9eabe0f55b0bdfff7bc1ee7bbcfc9d3bf0c474"
+    },
+    {
+      "path": "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
+      "before_sha256": "39e146f29f075ff1fca99f4e5073b22b3bfac998c9020499a3430b779c5d76bd",
+      "after_sha256": "958b2b94229a29a91d951fbd0a31ce76be8d7109c605cdade861ce4c08a8fdd8"
+    },
+    {
+      "path": "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
+      "before_sha256": "f885ca10db18168832eb537a8a41602a887a20a7d84762851a9cc25ddbd70498",
+      "after_sha256": "cc6d88915d2be45e49ea7a34290e3bbceb737f463c9e644689c8676afd37675c"
+    },
+    {
+      "path": "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md",
+      "before_sha256": "570b2d0d3d348d2d287e9cf194177ab79829fdca6c9d057d6ec1676d87c633a5",
+      "after_sha256": "40a092f4b64b6304db2e542363c5190e84ee147f4285dc28bbdef4d5a4fe206a"
+    }
+  ],
+  "lean_code_comparison": [
+    {
+      "path": "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean",
+      "before_code_sha256": "a99b3440518fc3a37749230c1fa8b284c15c7dd9b302dee7caf815d83ea0c4fb",
+      "after_code_sha256": "a99b3440518fc3a37749230c1fa8b284c15c7dd9b302dee7caf815d83ea0c4fb",
+      "code_unchanged": true
+    },
+    {
+      "path": "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean",
+      "before_code_sha256": "2488c017fffa09e0e0e8fde5e3f07011bd7a2adb0a39561161d3d79e037b873c",
+      "after_code_sha256": "2488c017fffa09e0e0e8fde5e3f07011bd7a2adb0a39561161d3d79e037b873c",
+      "code_unchanged": true
+    }
+  ]
+}
