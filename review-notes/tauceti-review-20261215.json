@@ -3981,5 +3981,12 @@
         "code_unchanged": true
       }
     ]
+  },
+  "accepted_review_independent_source_check": {
+    "receipt": "brochier-publisher-tex-source-check.json",
+    "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7758624319",
+    "review_item": "C01",
+    "result": "The new SIGMA/arXiv-v3 locators are independently confirmed. The old v2 numbering remains attributed to the EK I correction note, not to the published version.",
+    "observed_utc": "2026-12-16T04:27:07.987Z"
   }
 }

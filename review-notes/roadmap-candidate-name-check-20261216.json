@@ -1,0 +1,34 @@
+{
+  "observed_utc": "2026-12-16T04:27:08.089Z",
+  "pin": "f1961a49f2cd5f2a9138203564a3ae48158b8fd4",
+  "roadmap_readme_count": 1293,
+  "method": "Focused roadmap path-name metadata scan only; this is not a content search or absence certificate.",
+  "scans": [
+    {
+      "query_scope": "Crossed/two-group/Witt/TQFT/RT/anyon/homotopy and related names",
+      "matches": [
+        "TauCetiRoadmap/ChromaticHomotopyTheory/README.md",
+        "TauCetiRoadmap/EllAdicHomotopyTypesAndWeights/README.md",
+        "TauCetiRoadmap/EtaleHomotopyTypes/README.md",
+        "TauCetiRoadmap/GromovWittenTheory/README.md",
+        "TauCetiRoadmap/HomotopySpheres/README.md",
+        "TauCetiRoadmap/QWittVectors/README.md",
+        "TauCetiRoadmap/RationalHomotopyModels/README.md",
+        "TauCetiRoadmap/SeibergWittenTheory/README.md",
+        "TauCetiRoadmap/StableHomotopyKTheory/README.md",
+        "TauCetiRoadmap/StableHomotopyKTheoryPartII/README.md"
+      ]
+    },
+    {
+      "query_scope": "Topological field/quantum topology/ribbon/knot/braid/cobordism/categorical and related names",
+      "matches": [
+        "TauCetiRoadmap/BraidedFusionAndModularData/README.md",
+        "TauCetiRoadmap/CategoricalOperatorAlgebras/README.md",
+        "TauCetiRoadmap/FiniteTwoTransitiveGroups/README.md",
+        "TauCetiRoadmap/HopfBraidingAndDoubles/README.md",
+        "TauCetiRoadmap/RiemannHypothesisForDirichletLFunctions/TaylorBoundsAndDepthsOnHeightTwoFormalGroups/README.md"
+      ]
+    }
+  ],
+  "limit": "Names only. These results do not prove that any mathematical topic is absent from Tau Ceti or Mathlib."
+}

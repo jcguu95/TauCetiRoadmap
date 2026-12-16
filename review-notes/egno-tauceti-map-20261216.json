@@ -38788,6 +38788,36 @@
       "pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
       "source": "Mathlib/RepresentationTheory/Homological/GroupCohomology/Basic.lean",
       "result": "groupCohomologyIsoExt compares group cohomology with Abelian.Ext in Rep k G."
+    },
+    "brochier": {
+      "receipt": "brochier-publisher-tex-source-check.json",
+      "publication_url": "https://sigma-journal.com/2016/088/",
+      "source_url": "https://sigma-journal.com/2016/088/sigma16-088.zip",
+      "sha256": "53c5598159c2263fcde5c2ad788cf0910d1276f3836d03756a5a3872d1962c8b",
+      "locators": [
+        {
+          "kind": "subsection",
+          "number": "3.2",
+          "tex_line": 462
+        },
+        {
+          "kind": "proposition",
+          "number": "3.4",
+          "tex_line": 416
+        },
+        {
+          "kind": "proposition",
+          "number": "3.10",
+          "tex_line": 530
+        }
+      ],
+      "result": "The new SIGMA/arXiv-v3 locators are independently confirmed. The old v2 numbering remains attributed to the EK I correction note, not to the published version."
+    },
+    "broader_roadmap_names": {
+      "receipt": "roadmap-candidate-name-check-20261216.json",
+      "pin": "f1961a49f2cd5f2a9138203564a3ae48158b8fd4",
+      "readme_paths_examined": 1293,
+      "scope": "Focused path-name metadata scans for Gr-category/crossed-module/Witt/TQFT/RT/anyon and related charters. No global content-absence claim."
     }
   },
   "validation": {

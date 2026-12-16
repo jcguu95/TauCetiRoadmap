@@ -1,0 +1,50 @@
+{
+  "observed_utc": "2026-12-16T04:27:07.987Z",
+  "publication": {
+    "author": "Adrien Brochier",
+    "title": "A Duflo Star Product for Poisson Groups",
+    "journal": "SIGMA",
+    "volume": 12,
+    "year": 2016,
+    "article": "088",
+    "doi": "10.3842/SIGMA.2016.088",
+    "published_online": "2016-09-08",
+    "html_url": "https://sigma-journal.com/2016/088/",
+    "source_url": "https://sigma-journal.com/2016/088/sigma16-088.zip",
+    "zip_sha256": "204d1dcfabe2b84d3247b02e226fe371c87ae5bf8ea36107274429c2c2c3ee72",
+    "tex_file": "sigma16-088.tex",
+    "tex_sha256": "53c5598159c2263fcde5c2ad788cf0910d1276f3836d03756a5a3872d1962c8b"
+  },
+  "method": "Read publisher HTML and its 19 KB TeX source; no PDF/image/rendering/compilation.",
+  "locators": [
+    {
+      "kind": "subsection",
+      "number": "3.2",
+      "tex_line": 462,
+      "title": "Two fiber functors"
+    },
+    {
+      "kind": "proposition",
+      "number": "3.4",
+      "tex_line": 416,
+      "label": "prop:dual",
+      "statement": "For every associator, a modified duality can be chosen so that the canonical tensor-dual comparison is the identity."
+    },
+    {
+      "kind": "proposition",
+      "number": "3.10",
+      "tex_line": 530,
+      "label": "prop:monoidal",
+      "statement": "The displayed map induces a natural monoidal isomorphism between the two fiber functors."
+    }
+  ],
+  "numbering_check": "Theorem counter resets by section; proposition, corollary, lemma and remark share it (TeX lines 221–226). In section 3, prop:dual is item 4 and prop:monoidal item 10.",
+  "target_roadmap": "DrinfeldAssociatorsAndQuantization §3.2",
+  "target_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+  "result": "The new SIGMA/arXiv-v3 locators are independently confirmed. The old v2 numbering remains attributed to the EK I correction note, not to the published version.",
+  "source_typography_note": {
+    "tex_line": 464,
+    "text": "The displayed induction superscript for M_- is g in the publisher TeX, although the surrounding construction is induction from g* to the Manin double d. No such induction formula is copied into the roadmap.",
+    "status": "Observed source typo/interpretation; not a new formalization claim."
+  }
+}
