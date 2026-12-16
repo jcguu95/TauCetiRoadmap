@@ -67,7 +67,7 @@
     },
     "build": {
       "job": 153850537900,
-      "status": "in_progress_at_observation"
+      "conclusion": "success"
     }
   },
   "sourceFindings": [

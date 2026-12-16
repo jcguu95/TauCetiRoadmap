@@ -38,7 +38,13 @@
     "upstream": {
       "build": 153877948183,
       "validate": 153877949773,
-      "sections": 153877949033,
+      "sections": {
+        "job": 153877949033,
+        "conclusion": "failure",
+        "unresolved": 9,
+        "otherErrors": 0,
+        "reason": "Only genuine unmerged #6822/#6418 supplier refs; full diagnostics inspected"
+      },
       "status": "queued at observation"
     }
   },

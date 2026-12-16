@@ -6,7 +6,7 @@
   "intention": 6796,
   "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
   "initialHead": "a3f369091f2b20848a0c61127dcc6671a8b5d064",
-  "head": "1ceda9d6225f84710ef7599a7380c85cef581fb2",
+  "head": "9684c7a93099b54e32f6c79e9ea0ffc175473a9f",
   "branch": "jcguu95/topological-order-stability-roadmap-20261216",
   "source": {
     "arxiv": "1001.0344v1",
@@ -109,5 +109,21 @@
     "formatRepair": "2026-12-16 15:45"
   },
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
-  "assistance": "aided by Muse Spark and Codex"
+  "assistance": "aided by Muse Spark and Codex",
+  "repairs": [
+    {
+      "oldBuild": 153829877227,
+      "errors": 2,
+      "kind": "Missing PartialOrder Complex for Matrix.PosSemidef",
+      "fix": "Use native open scoped ComplexOrder",
+      "head": "9684c7a93099b54e32f6c79e9ea0ffc175473a9f",
+      "jobs": {
+        "build": 153882157210,
+        "validate": 153882163810,
+        "sections": 153882158460
+      },
+      "status": "new head queued",
+      "localLean": "not run"
+    }
+  ]
 }

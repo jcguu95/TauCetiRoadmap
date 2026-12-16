@@ -1,0 +1,23 @@
+{
+  "source": "Angiono–Lentner–Sanmarco arXiv:2206.10726v1 original TeX, categorical-action subsection",
+  "sourceSHA256": "5183794447b2946db53eba21ca2d0fed7e7e45ca3081e29434621a03482553eb",
+  "sourceLines": "736–758",
+  "group": "S3",
+  "g": "(12)",
+  "h": "(23)",
+  "a": "a((12))=2, a(other elements)=1",
+  "sigma": "sigma(x,y)=a(x)a(y)/a(xy), normalized coboundary",
+  "cocycleTriplesChecked": 216,
+  "printedFactor": "b_sigma(g,h)=sigma(hgh^-1,h)/sigma(h,g)",
+  "printedTwistedAction": "g acts on x_h by b_sigma(g,h) x_(ghg^-1)",
+  "firstFactor": 0.5,
+  "secondFactor": 0.5,
+  "gSquaredCoefficient": 0.25,
+  "requiredCoefficient": 1,
+  "tensorator": "J_sigma(x_g tensor x_h)=sigma(g,h)(x_g tensor x_h)",
+  "compatibleBraidedFactor": "sigma(g,h)/sigma(ghg^-1,g)",
+  "compatibleGSquaredCoefficient": 1,
+  "conclusion": "Literal printed action fails g^2=1 on the conjugation YD module. Recheck against published version/native Doi cocycle conventions before using this formula. This is not a claim that all folding/classification conclusions are false.",
+  "compute": "Tiny local JavaScript finite group check; no Lean/Lake/Python",
+  "assistance": "aided by Muse Spark and Codex"
+}

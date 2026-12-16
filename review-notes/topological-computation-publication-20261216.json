@@ -70,7 +70,7 @@
     },
     "build": {
       "job": 153837162342,
-      "status": "in_progress_at_observation"
+      "conclusion": "success"
     },
     "leanLocally": "not run",
     "pythonLocally": "not run"
