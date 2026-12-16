@@ -4,6 +4,23 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [UnipotentCharacterSheavesOverFiniteFields #6792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6792)
+  publishes the full eighteen-section arithmetic comparison for disconnected
+  perfect unipotent groups and all pure inner forms. The same PR adds five
+  supplier sections in CharacterTheory and EtaleDualityAndPerverseSheaves.
+  Head 9c01d3b7 has three admitted finite-sum signatures. A targeted audit
+  checks fifty-nine internal edges without a cycle, eight supplier roadmaps
+  and fifty-nine original-TeX labels. Weight-zero trace functions are
+  compared packetwise with ordinary characters, using the exact q^dim G
+  mass rescaling; no individual-function identification is claimed.
+  Original-source checks corrected a too-general localized Hermitian
+  lattice finiteness claim and replaced an unsupported orbit-descent
+  shortcut with finite-cover idempotent descent and the identity-stalk
+  trace argument. Intention #6791 is claimed. Fast CI and build are pending;
+  #6721 remains its explicit unmerged geometric supplier. The
+  [source queue](UNIPOTENT_FINITE_FIELDS_SOURCE_QUEUE.md) and
+  [receipt](unipotent-finite-fields-publication-20261216.json) record the
+  limits, including the not-independently-read original Gabber proof.
 - [SLTypeTensorReconstruction #6789](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6789)
   publishes sixteen targets for the general nonunitary infinite SL_N
   reconstruction and adds GenericQuantumGroupTensorCategories 0.3's
@@ -16,7 +33,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   inspection found its unknown-name parser missed acronym-led unmerged
   SUType references. Both Needs paragraphs now use the explicit package
   prefix. Exact-head sections now reads all six references to unmerged
-  #6723, with zero cycles or other findings; validate remains in progress.
+  #6723, with zero cycles or other findings; validate passed and build
+  remains in progress at job 153785620675.
   Do not treat the initial green result as proof that suppliers exist on main.
   The [receipt](sl-type-reconstruction-publication-20261216.json)
   records ownership and source limitations. The same source check also

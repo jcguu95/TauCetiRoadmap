@@ -26,8 +26,9 @@
     "scope": "Targeted static reference audit, not upstream parser or mathematical proof verification"
   },
   "exact_head_ci": {
-    "build": "pending_new_head_observation",
-    "validate": "in_progress",
+    "build": "in_progress",
+    "build_job": 153785620675,
+    "validate": "success",
     "sections": "failure_due_to_unmerged_supplier",
     "intentions": "success",
     "validate_job": 153785406604,
