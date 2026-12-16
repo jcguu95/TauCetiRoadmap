@@ -4,6 +4,23 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [SLTypeTensorReconstruction #6789](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6789)
+  publishes sixteen targets for the general nonunitary infinite SL_N
+  reconstruction and adds GenericQuantumGroupTensorCategories 0.3's
+  complex determinant/commutant model in the same PR. The source check
+  read Pinzari–Roberts's original opposite Hecke convention and general
+  dual-basis determinant calculation; it does not claim independent
+  inspection of the original KW volume. Head 04c6b6f8 has two admitted
+  native algebraic signatures, sixty internal edges without a cycle and
+  six checked supplier roadmaps. The initial CI passed but source
+  inspection found its unknown-name parser missed acronym-led unmerged
+  SUType references. Both Needs paragraphs now use the explicit package
+  prefix, and new exact-head CI remains in progress. Do not treat the
+  initial green result as proof that those suppliers exist on main.
+  The [receipt](sl-type-reconstruction-publication-20261216.json)
+  records ownership and source limitations. The same source check also
+  corrected the existing #6723's unverified all-twist scalar shortcut;
+  head 0fb6812d has successful validate and sections, with build pending.
 - [AccessibleTensorTowersAndCompactReconstruction #6785](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6785)
   publishes the full twenty-five-section localization-necessity and compact
   reconstruction charter. The same PR adds four supplier sections: SchurWeyl

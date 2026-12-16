@@ -100,3 +100,39 @@ This is source-backed construction work, not a new theorem proof or
 published general reconstruction charter. No local Lean/Lake/Python,
 heavy computation or PDF/image inspection was used.
 Prepared aided by Muse Spark and Codex.
+
+## Original correction source and published follow-up
+
+Pinzari–Roberts arXiv:1007.4480v2, `Braiding_final.tex`, SHA-256
+b8ed68250d6c0ff9fad2069dc25fc4b0460fcf15e8de994d4c09c33645d819ef,
+was read at §3 and the final characterization section. The explicit
+§3 generator satisfies h²=(1−κ)h+κ, not the native g²=(κ−1)g+κ.
+In the compared ordered-basis model h=qT⁻¹ while g=qT. The final
+section's introductory generator expression must therefore be compared
+against the explicit relation/operator rather than copied by name.
+The general vector-space/dual-basis computation gives the preferred
+h-block scalar q^{N(N−1)} and the untwisted contraction q^(N−1).
+The subsequent star-category relations have separate hypotheses.
+
+This source correction was applied to the existing unitary charter
+#6723 in commit 0fb6812d: the all-twist scalar shortcut is replaced
+by the actual inverse-generator, word-order and cyclic-phase adapter.
+Exact-head validate and sections passed; build remains in progress.
+
+The full queue now has the sixteen-section published follow-up
+[SLTypeTensorReconstruction #6789](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6789),
+with the complex model supplier GenericQuantumGroupTensorCategories
+0.3 in the same PR. Its two native algebraic signatures remain admitted
+and uncompiled. Static checks found sixty internal edges, no cycle and
+no missing checked supplier sections. The full original KW proof was
+not independently inspected; reconstruction is a target, not a completed
+formalization or proof-verification claim. The preparation history above
+is retained, and other tensor-category scopes remain part of the active goal.
+
+The first sections check passed but an audit of the checker source found
+that unknown names beginning with acronyms can be unread: the ordinary
+unknown-name regex requires an initial capital followed by lowercase.
+Commit 04c6b6f8 qualifies both unitary-supplier Needs paragraphs with
+TauCetiRoadmap.SUTypeUnitaryReconstruction. The independent static
+reader also now handles that prefix. Green CI does not establish
+dependency completeness when the relevant references were never read.
