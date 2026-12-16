@@ -97,10 +97,23 @@ BraidedFusionAndModularData §3.4 in the same PR. The
 records the actual heads, source corrections and CI limits. The full
 root-of-unity tilting bridge remains a distinct construction scope.
 
-Continue the [localization and unitarity construction queue](BRAID_LOCALIZATION_AND_UNITARITY_SOURCE_PREPARATION.md),
+The constructive sufficient localization theorem is now
+[TensorEndomorphismLocalizations #6764](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6764):
+ten sections, 21 local dependency edges without a cycle, and one admitted
+native algebra-kernel signature. It includes the actual M/η/Φₙ construction,
+tensor compatibility, normalized FP traces, regular-method dimension
+controls and unitary realizations. The [receipt](tensor-localization-publication-20261216.json)
+records head 3d9bbfa2, its unmerged #6687 supplier and queued current-head
+checks. No elaboration or proof is claimed.
+
+Continue the full [localization and unitarity construction queue](BRAID_LOCALIZATION_AND_UNITARITY_SOURCE_PREPARATION.md),
 using GRR 2611.27972v2, Godfard's semisimplicity theorem and the active
 Mathlib Yang–Baxter interface. Build its missing envelope and analytic
-suppliers explicitly before publication. The target includes the simple
+suppliers explicitly before publication. The [universal abelian tensor
+factorization plan](UNIVERSAL_ABELIAN_TENSOR_FACTORIZATION_SUPPLIER_PLAN.md)
+now identifies native RightFreyd and Serre localization at the actual
+Mathlib pin, with nine supplier targets and the precise difference from
+the existing Nori finite-vector-space scope. The target includes the simple
 localization criterion and property F's necessary conditions; it does
 not claim the open weak-integral property-F converse. This work complements
 the remaining G09/G11/G14–G17 and general SL_n branches; it does not

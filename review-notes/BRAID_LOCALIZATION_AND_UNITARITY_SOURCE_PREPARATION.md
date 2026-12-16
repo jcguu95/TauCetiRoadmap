@@ -21,12 +21,13 @@ WeaklyGroupTheoreticalBraidImages #6700 retain their finite-image scope.
   functors to semisimplification, functoriality and fusion rigidity;
   this substantial supplier cannot be replaced by the claim that a
   subalgebra of a semisimple algebra is semisimple.
-- Terenzi, arXiv:2401.13583, is cited for the free abelian category,
-  Serre quotient and tensor lifting. Its primary text still needs
-  independent examination before finalizing the envelope supplier.
-- Li–Ruan, arXiv:2611.06505, is cited for property F implying weak
-  integrality under a positive pivotal assumption on C′∩C_ad. Its
-  exact primary theorem should be independently checked. GRR's compact
+- Terenzi, arXiv:2401.13583, original `UnivAbCats.tex`, independently
+  confirms the free abelian hull as L(R(D)), its universal exact
+  extension, the Serre-kernel quotient, and the tensor/constraint lifting
+  constructions. The full envelope library remains to be specified.
+- Li–Ruan, arXiv:2611.06505, original `main.tex`, independently confirms
+  the main theorem's positive pivotal assumption on C′∩C_ad and its
+  property-F-to-weak-integrality conclusion. GRR's compact
   reconstruction supplies unitarity and hence a canonical positive
   pivotal structure; the assumption is discharged, not ignored.
 
@@ -86,6 +87,14 @@ CA1a and CA2a supply native C*-categories and unitary tensor duality.
 Every final reference must be checked against its actual heading.
 
 ## Construction queue
+
+The constructive sufficient part now has a ten-section charter in
+`TensorEndomorphismLocalizations`: kernel/image APIs, positive-power
+trace theory, the integral regular category, M, η, coherent Φₙ,
+localization/multiplicities, the regular-method minimum and unitarity.
+Its separate scope requires neither Godfard braid-image semisimplicity
+nor the free abelian envelope. The full necessity/compact queue below
+remains active; the constructive part does not replace it.
 
 1. Read Mathlib #40950 and build the Yang–Baxter/braid/image/kernel API.
    Faithful-image embeddings must preserve tensor juxtaposition; group

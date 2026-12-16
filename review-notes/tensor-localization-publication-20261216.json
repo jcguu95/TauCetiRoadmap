@@ -1,0 +1,33 @@
+{
+  "goal": "Contribute source-backed tensor-category roadmaps beyond existing EGNO coverage",
+  "goal_status": "active",
+  "roadmap": "TensorEndomorphismLocalizations",
+  "intention": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6763",
+  "claim": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6763#issuecomment-7780811075",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6764",
+  "head": "3d9bbfa2f8719a197e2180db80f267f42d1c1e99",
+  "worktree": "/private/tmp/tauceti-tensor-localizations-20261216",
+  "section_count": 10,
+  "static_local_dependency_edges": 21,
+  "static_local_dependency_cycles": 0,
+  "admitted_prototype_signatures": 1,
+  "local_lean_run": false,
+  "lean_elaboration_claimed": false,
+  "theorem_proof_claimed": false,
+  "unmerged_supplier": {"roadmap": "BraidImageFiniteness", "section": "0.1", "pr": 6687},
+  "requested_labels": ["awaiting-review", "awaiting-dependencies"],
+  "label_comments": [7780857276, 7780867095],
+  "observed_labels": [],
+  "ci_observation_utc": "2026-12-16T18:11:17Z",
+  "ci_observation_utc_minus_6": "2026-12-16T12:11:17-06:00",
+  "checks": {
+    "build": {"status": "QUEUED", "job": 153670563669},
+    "validate": {"status": "QUEUED", "job": 153670563584},
+    "sections": {"status": "QUEUED", "job": 153670562665}
+  },
+  "primary_source": "Galindo–Rowell–Ruan arXiv:2611.27972v2, Sections 2–3; EGNO AMS 2015",
+  "mathlib_yang_baxter_prior_art": {"pr": 40950, "head": "d5a9bc081af9d03c93256a937993e1224b38935a"},
+  "scope": "Constructive sufficient localization, full endomorphism towers, FP traces, regular-method dimension control and unitary realization",
+  "not_claimed": ["General necessity", "Compact reconstruction", "Finite braid images", "Weak integrality implies property F", "Globally minimal localization dimension"],
+  "disclosure": "aided by Muse Spark and Codex"
+}
