@@ -34,11 +34,18 @@ references to proposed suppliers #6759 and #6755, plus one title-parsing
 error, and no dependency cycle. Commit cec5681d changed the leading
 Unicode title so it is not parsed as a numbered section.
 
-Current published head: c690a9feb262b8a4c93c72e462af56db7c858a7b.
+Channel-correction head: c690a9feb262b8a4c93c72e462af56db7c858a7b.
 At the 2026-12-16T17:58Z observation, build, validate and sections were
 queued. Their initial-head results must not be reported as current-head
 results. The requested awaiting-review and awaiting-dependencies label
 comments were posted separately; the observed labels were still empty.
+
+Current published head: b92a213305bc9d6e78499862f3a5edfe725d72b0.
+This follow-up states the mathematical reconstruction scope in the
+required Summary overview and gives the layer guide. At the
+2026-12-16T18:26:43Z observation, current-head build was in progress
+and validate/sections were queued. The mathematical channel correction
+was explained on the original PR in comment 7780805886.
 
 No Lean validation was run locally. A roadmap, a checked coefficient
 calculation and a compiled prototype are three different kinds of

@@ -1,8 +1,11 @@
 # Universal abelian tensor factorization supplier
 
 Build the free abelian/Serre-factorization machinery needed by the full
-braid-localization necessity theorem. This is a source-backed supplier
-plan, not a published charter or an implementation claim.
+braid-localization necessity theorem. This plan now has the nine-section
+charter [PR #6766](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6766)
+at head 55c9e68c7c6d166a6248311a09abf85b2a6fcd3b. The
+[publication receipt](abelian-factorization-publication-20261216.json)
+records static and queued CI evidence. It is not an implementation claim.
 
 ## Native pin and existing scope
 
@@ -89,8 +92,22 @@ comparison. The dependency direction cannot be reversed.
 
 ## Remaining source and API checks
 
-Read the native RightFreyd comparison and Serre universal-property
-signatures in full, and search open Mathlib PRs for free abelian hulls.
+The initial open Mathlib searches for Freyd, free abelian and universal
+abelian developments did not identify a free-abelian-hull PR. They
+returned unrelated to_additive, FreeAbelianGroup and sheaf PRs. This is
+a search snapshot, not proof that no overlapping work exists.
+
+Terenzi's universal property supplies a negative control: Ab(C) need
+not be C even when C is abelian. Their canonical embedding is an
+equivalence precisely when every additive functor out of C into an
+abelian category is exact. Testing Hom(C₀,−) excludes nonsplit abelian
+categories. Do not identify the free hull with its original category
+or with a particular Serre factorization.
+
+Implement the specified native RightFreyd comparison and Serre
+factorization against the checked supplier interfaces. The initial
+open Mathlib PR search is recorded above; keep checking new upstream
+API developments when implementing.
 Check the relevant Terenzi multilinear and constraint proofs rather than
 infer them from the existence of Ab(D). Read the geometric-functor and
 functorial semisimplification suppliers needed by Godfard separately;

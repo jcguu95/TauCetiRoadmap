@@ -24,7 +24,9 @@ WeaklyGroupTheoreticalBraidImages #6700 retain their finite-image scope.
 - Terenzi, arXiv:2401.13583, original `UnivAbCats.tex`, independently
   confirms the free abelian hull as L(R(D)), its universal exact
   extension, the Serre-kernel quotient, and the tensor/constraint lifting
-  constructions. The full envelope library remains to be specified.
+  constructions. The full envelope library is now specified by the
+  nine-section UniversalAbelianTensorFactorizations charter #6766;
+  it is not claimed implemented.
 - Li–Ruan, arXiv:2611.06505, original `main.tex`, independently confirms
   the main theorem's positive pivotal assumption on C′∩C_ad and its
   property-F-to-weak-integrality conclusion. GRR's compact
@@ -95,6 +97,14 @@ localization/multiplicities, the regular-method minimum and unitarity.
 Its separate scope requires neither Godfard braid-image semisimplicity
 nor the free abelian envelope. The full necessity/compact queue below
 remains active; the constructive part does not replace it.
+
+The general abelian factorization supplier now has
+[PR #6766](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6766).
+Use its nine sections for the free hull, Serre realization, multilinear
+lifting, braided coherence, grading and compatible natural idempotents.
+The consumer still constructs the rectangular category and proves
+rigidity and finite-core generation; these are not conclusions of the
+supplier alone.
 
 1. Read Mathlib #40950 and build the Yang–Baxter/braid/image/kernel API.
    Faithful-image embeddings must preserve tensor juxtaposition; group

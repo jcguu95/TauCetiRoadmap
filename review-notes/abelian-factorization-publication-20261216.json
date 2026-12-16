@@ -1,0 +1,35 @@
+{
+  "goal_status": "active",
+  "roadmap": "UniversalAbelianTensorFactorizations",
+  "intention": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6765",
+  "claim": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6765#issuecomment-7781229586",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6766",
+  "head": "55c9e68c7c6d166a6248311a09abf85b2a6fcd3b",
+  "worktree": "/private/tmp/tauceti-abelian-factorizations-20261216",
+  "sections": 9,
+  "static_local_dependency_edges": 21,
+  "static_local_dependency_cycles": 0,
+  "admitted_prototype_signatures": 0,
+  "prototype_scope": "Existing native RightFreyd cokernel instance; not a free-hull proof",
+  "local_lean_run": false,
+  "lean_elaboration_claimed": false,
+  "new_theorem_proof_claimed": false,
+  "mathlib_pin_checked": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+  "native_suppliers": [
+    "CategoryTheory.Preadditive.FreydCategory.RightFreyd",
+    "CategoryTheory.Abelian.SerreClass.Localization"
+  ],
+  "primary_source": "Terenzi arXiv:2401.13583, Sections 1–4; GRR arXiv:2611.27972v2, Section 5",
+  "requested_label": "awaiting-review",
+  "label_comment": 7781321337,
+  "observed_labels": [],
+  "ci_observation_utc": "2026-12-16T18:26:43Z",
+  "ci_observation_utc_minus_6": "2026-12-16T12:26:43-06:00",
+  "checks": {
+    "build": {"status": "QUEUED", "job": 153681983499},
+    "validate": {"status": "QUEUED", "job": 153681983581},
+    "sections": {"status": "QUEUED", "job": 153681982675}
+  },
+  "not_claimed": ["Rigidity", "Fusion", "Semisimplicity", "Finite simple-object set", "Full realization", "Vector-space fiber functor"],
+  "disclosure": "aided by Muse Spark and Codex"
+}

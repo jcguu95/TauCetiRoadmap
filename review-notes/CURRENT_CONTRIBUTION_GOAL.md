@@ -113,7 +113,13 @@ suppliers explicitly before publication. The [universal abelian tensor
 factorization plan](UNIVERSAL_ABELIAN_TENSOR_FACTORIZATION_SUPPLIER_PLAN.md)
 now identifies native RightFreyd and Serre localization at the actual
 Mathlib pin, with nine supplier targets and the precise difference from
-the existing Nori finite-vector-space scope. The target includes the simple
+the existing Nori finite-vector-space scope. Its charter is published as
+[UniversalAbelianTensorFactorizations #6766](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6766),
+with nine sections, 21 local edges without a cycle, and a prototype of an
+existing native cokernel instance. The [receipt](abelian-factorization-publication-20261216.json)
+records head 55c9e68c and queued checks. This removes a specification
+gap; it does not complete the implementation or localization necessity.
+The target includes the simple
 localization criterion and property F's necessary conditions; it does
 not claim the open weak-integral property-F converse. This work complements
 the remaining G09/G11/G14–G17 and general SL_n branches; it does not
