@@ -5,7 +5,7 @@
   "intention": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6763",
   "claim": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6763#issuecomment-7780811075",
   "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6764",
-  "head": "3d9bbfa2f8719a197e2180db80f267f42d1c1e99",
+  "head": "ac909ef4803204be035a8928ad6bee231a563032",
   "worktree": "/private/tmp/tauceti-tensor-localizations-20261216",
   "section_count": 10,
   "static_local_dependency_edges": 21,
@@ -14,20 +14,90 @@
   "local_lean_run": false,
   "lean_elaboration_claimed": false,
   "theorem_proof_claimed": false,
-  "unmerged_supplier": {"roadmap": "BraidImageFiniteness", "section": "0.1", "pr": 6687},
-  "requested_labels": ["awaiting-review", "awaiting-dependencies"],
-  "label_comments": [7780857276, 7780867095],
-  "observed_labels": [],
-  "ci_observation_utc": "2026-12-16T18:11:17Z",
-  "ci_observation_utc_minus_6": "2026-12-16T12:11:17-06:00",
+  "unmerged_suppliers": [
+    {
+      "roadmap": "BraidImageFiniteness",
+      "section": "0.1",
+      "pr": 6687,
+      "head_checked": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b"
+    },
+    {
+      "roadmap": "BasedRingsAndFusionGradings",
+      "sections": [
+        "1.1",
+        "1.2",
+        "3.1",
+        "3.2",
+        "3.3"
+      ],
+      "pr": 6418,
+      "head_checked": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+      "readme_blob_checked": "e501853623573d25a6540e2429490b17aa2e033b"
+    }
+  ],
+  "requested_labels": [
+    "awaiting-review",
+    "awaiting-dependencies"
+  ],
+  "label_comments": [
+    7780857276,
+    7780867095
+  ],
+  "dependency_correction_comment": 7781520920,
+  "observed_labels": [
+    "awaiting-review",
+    "awaiting-dependencies"
+  ],
+  "ci_observation_utc": null,
+  "ci_observation_utc_minus_6": null,
   "checks": {
-    "build": {"status": "QUEUED", "job": 153670563669},
-    "validate": {"status": "QUEUED", "job": 153670563584},
-    "sections": {"status": "QUEUED", "job": 153670562665}
+    "observation": "New-head checks have not been read after the push; prior-head results are recorded separately."
   },
   "primary_source": "Galindo–Rowell–Ruan arXiv:2611.27972v2, Sections 2–3; EGNO AMS 2015",
-  "mathlib_yang_baxter_prior_art": {"pr": 40950, "head": "d5a9bc081af9d03c93256a937993e1224b38935a"},
+  "mathlib_yang_baxter_prior_art": {
+    "pr": 40950,
+    "head": "d5a9bc081af9d03c93256a937993e1224b38935a"
+  },
   "scope": "Constructive sufficient localization, full endomorphism towers, FP traces, regular-method dimension control and unitary realization",
-  "not_claimed": ["General necessity", "Compact reconstruction", "Finite braid images", "Weak integrality implies property F", "Globally minimal localization dimension"],
-  "disclosure": "aided by Muse Spark and Codex"
+  "not_claimed": [
+    "General necessity",
+    "Compact reconstruction",
+    "Finite braid images",
+    "Weak integrality implies property F",
+    "Globally minimal localization dimension"
+  ],
+  "disclosure": "aided by Muse Spark and Codex",
+  "previous_head_checks": {
+    "head": "3d9bbfa2f8719a197e2180db80f267f42d1c1e99",
+    "observed_at_utc": "2026-12-16T18:48:59Z",
+    "build": {
+      "status": "COMPLETED",
+      "conclusion": "FAILURE",
+      "job": 153670563669,
+      "error": "Dot notation selected MonoidHom.ker instead of RingHom.ker in Suggested.lean:23."
+    },
+    "validate": {
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "job": 153670563584
+    },
+    "sections": {
+      "status": "COMPLETED",
+      "conclusion": "FAILURE",
+      "job": 153670562665,
+      "unresolved": 7,
+      "cycles": 0,
+      "other_format_errors": 0
+    }
+  },
+  "kernel_fix": {
+    "head": "ac909ef4803204be035a8928ad6bee231a563032",
+    "comment": 7781999439,
+    "source_pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "source": "Mathlib/RingTheory/Ideal/Maps.lean",
+    "native_definition": "RingHom.ker f = Ideal.comap f ⊥",
+    "change": "Explicit import and RingHom.ker qualification; same mathematical statement and one admitted proof.",
+    "git_diff_check": true,
+    "local_lean_run": false
+  }
 }

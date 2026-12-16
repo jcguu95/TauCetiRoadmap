@@ -22,14 +22,37 @@
   "primary_source": "Terenzi arXiv:2401.13583, Sections 1–4; GRR arXiv:2611.27972v2, Section 5",
   "requested_label": "awaiting-review",
   "label_comment": 7781321337,
-  "observed_labels": [],
-  "ci_observation_utc": "2026-12-16T18:26:43Z",
-  "ci_observation_utc_minus_6": "2026-12-16T12:26:43-06:00",
+  "observed_labels": [
+    "awaiting-review"
+  ],
+  "ci_observation_utc": null,
+  "ci_observation_utc_minus_6": null,
   "checks": {
-    "build": {"status": "QUEUED", "job": 153681983499},
-    "validate": {"status": "QUEUED", "job": 153681983581},
-    "sections": {"status": "QUEUED", "job": 153681982675}
+    "build": {
+      "status": "IN_PROGRESS",
+      "job": 153681983499
+    },
+    "validate": {
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "job": 153681983581,
+      "completed_at_utc": "2026-12-16T18:32:32Z"
+    },
+    "sections": {
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "job": 153681982675
+    }
   },
-  "not_claimed": ["Rigidity", "Fusion", "Semisimplicity", "Finite simple-object set", "Full realization", "Vector-space fiber functor"],
-  "disclosure": "aided by Muse Spark and Codex"
+  "not_claimed": [
+    "Rigidity",
+    "Fusion",
+    "Semisimplicity",
+    "Finite simple-object set",
+    "Full realization",
+    "Vector-space fiber functor"
+  ],
+  "disclosure": "aided by Muse Spark and Codex",
+  "latest_observation_recorded_at_utc": "2026-12-16T18:50:29Z",
+  "observation_timestamp_precision": "Read earlier in this session; exact validate completion time retained below."
 }

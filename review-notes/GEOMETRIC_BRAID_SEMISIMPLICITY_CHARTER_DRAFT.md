@@ -1,0 +1,280 @@
+# Roadmap draft: geometric braided functors and braid semisimplicity
+
+**Summary.** This roadmap constructs geometric braided functors from complex
+braided fusion categories and proves that every colored pure-braid
+representation on a tensor-product multiplicity space is semisimple.
+It imposes neither a pivotal structure nor a unitary structure. The proof
+deforms all the geometric functor's flat bundles and structural maps
+simultaneously to their semisimplifications, then uses fusion-category
+rigidity and full faithfulness to identify the original functor with
+the semisimple one. Consequently the full braid representations of an
+arbitrary tensor power, and their finite-dimensional image algebras,
+are semisimple.
+
+PivotalSpherical and BraidedFusionAndModularData supply finite monodromy
+levels. SchemeAndStackFoundations and StableReduction supply twisted
+stable-curve stacks and gluing maps. The proposed local-system tensor
+deformation foundation supplies the analytic deformation and its descent;
+OcneanuRigidity supplies rigidity of the resulting associator family.
+The result feeds accessible braid towers and localization necessity.
+
+Layer 0 fixes the representation transfer and finite-level inputs.
+Layer 1 constructs the geometric spaces and flat bundles. Layer 2
+constructs geometric functors and their fusion-category equivalence.
+Layer 3 performs deformation and proves colored semisimplicity.
+Layer 4 transfers the result to full braid image algebras.
+
+This is an unpublished working draft. The paired analytic foundation's
+exact supplier names and native prototypes still need to be completed
+before this text is submitted as a definitive roadmap. Its foundation
+section IDs below refer to the nine numbered targets in
+GEOMETRIC_FUSION_SEMISIMPLICITY_SOURCE_PREPARATION.md.
+
+## Conventions
+
+- The field is ℂ. Fusion means finite semisimple, rigid, ℂ-linear,
+  abelian, simple unit, and finite-dimensional Hom spaces. No positive
+  dimensions, pivotal structure or dagger are part of the hypothesis.
+- Use native `Category`, `Linear`, `MonoidalCategory`, `BraidedCategory`,
+  `RigidCategory`, `Iso`, `ModuleCat`, `LinearMap`, `AlgHom` and the
+  finite-semisimple/simple-family interfaces. Finite-dimensional
+  multiplicity representations use `FDRep`/`Representation`, with
+  semisimplicity of their group-algebra modules.
+- Λ is a finite set of simple labels, with distinguished unit 0 and
+  dual-label involution. The model linear category consists of finite
+  families of finite-dimensional complex vector spaces indexed by Λ.
+  Transport arbitrary fusion categories to this model by a chosen
+  simple family and retain the equivalence and reindexing maps.
+- Pₙ is the pure braid group, normal in Bₙ with quotient Sₙ. For a
+  fixed colored tuple, use Pₙ; arbitrary Bₙ elements permute colors.
+  The full Bₙ action is on powers of one object or on the direct sum
+  over its permuted colored tuples, not on an arbitrary single tuple.
+- Mₙᵇ(r) is the smooth proper stack of stable genus-zero r-twisted
+  curves with n non-stacky marked points, one output stacky point of
+  order r, and a section at that output. Set M₁ᵇ(r)=point.
+  In particular M₂ᵇ(r)=Bμᵣ; it is not an ordinary point.
+- A flat bundle is semisimple when its finite-dimensional monodromy
+  representation is semisimple. A stack's properness or a connection's
+  flatness alone does not imply that assertion.
+
+## Layer 0: algebraic inputs
+
+### 0.1 Semisimplicity transfer and faithful image algebras
+
+Reuse normal-subgroup restriction over arbitrary fields from
+RepresentationTheory/InductionRestriction §5.2. Add finite-index ascent
+to that supplier in the same PR: if H≤G has finite index invertible in
+k, and a finite-dimensional k-representation restricts semisimply to
+H, every G-subrepresentation has an H-equivariant retraction. Average
+its conjugates over G/H to obtain a G-equivariant retraction. Prove
+independence of coset representatives and the retraction identity.
+For restriction to a nonnormal finite-index H, first use the normal
+core K and then ascend from K to H. These statements do not require
+G finite. Specialize to characteristic zero and Pₙ≤Bₙ of index n!.
+
+If A⊂Endₖ(V) is the image algebra of a finite-dimensional semisimple
+representation, prove that its Jacobson radical annihilates all simple
+constituents of V, hence V, and is zero by faithful action. Use the
+finite-dimensional radical criterion and Artin–Wedderburn to construct
+the split matrix-block presentation over ℂ, its positive block sizes,
+central idempotents and invariant projections.
+
+*Needs:* RepresentationTheory/InductionRestriction §5.2 and the new
+finite-index ascent/core subsection; RepresentationTheory/SemisimpleAlgebras
+§§0.1,2.1; native group-algebra, subgroup, finite-index and representation APIs.
+
+**Checks.** In characteristic p the two-dimensional unipotent representation
+of Cₚ restricts semisimply to its trivial subgroup but is not semisimple.
+The upper-triangular subalgebra of M₂(ℂ) has nonzero radical; the
+semisimplicity of the ambient endomorphism algebra proves nothing about it.
+
+### 0.2 One finite level without an initial pivotal structure
+
+Construct the finite sphericalization and faithful braided forgetful
+functor, apply Vafa's finite-order theorem there, and descend the
+monodromy identities faithfully to the original category. For unequal
+colors the double braiding is c_(Y,X)∘c_(X,Y). Produce one common
+positive exponent r working for all the simple-label twists in the
+sphericalization and for all the boundary-Dehn-twist relations needed
+in every tensor arity. Prove the passage from simple labels to composite
+tensor products by their finite simple decompositions; do not replace
+this by a separate unrelated exponent at each arity.
+
+*Needs:* PivotalSpherical §6.8; BraidedFusionAndModularData §4.1;
+native finite simple families, balanced/ribbon equations and faithful functors.
+
+## Layer 1: twisted curves and geometric realization
+
+### 1.1 Root stacks, output sections and structural maps
+
+Construct Mₙᵇ(r) by the boundary-divisor root construction and the
+output tangent-root gerbe. Prove smoothness, properness and the
+stated low-arity identifications. Construct gluing a second output
+into one input, forgetting a unit-labeled input, and permutation of
+inputs. Record their actual pullback comparisons, repeated-gluing
+identities and interaction with forgetting and permutation. For a
+multiple of r, construct the level-change map and all these comparisons.
+
+*Needs:* SchemeAndStackFoundations §§1.18,1.19,1.21,4.15;
+StableReduction §§3.3,3.6–3.10; native 2-fibre products and line-bundle roots.
+
+### 1.2 Fundamental groupoids with boundary-level relations
+
+Identify the orbifold fundamental groupoid of Mₙᵇ(r) with that of
+n-point disk configurations modulo the normal closure of Tδʳ for
+the specified boundary Dehn twists. Construct path comparisons
+compatible with gluing, forgetting, permutation and level change.
+Prove the root-stack van Kampen calculation and identify Pₙ as the
+pure mapping-class group of the punctured disk. Do not confuse an
+output section with a forgotten tangent direction.
+
+*Needs:* §1.1; native fundamental groupoids and braid/pure-braid APIs;
+the orbifold van Kampen and groupoid-descent constructions, to be
+specified in the same paired foundation before publication.
+
+### 1.3 Flat bundles from finite-level representations
+
+Construct the local-system/flat-bundle correspondence on these stacks,
+including finite stabilizer actions and the analytic/differentiable
+realization of the algebraic stacks. Apply §0.2 to extend the pure-braid
+multiplicity representations across the boundary. Prove pullback,
+tensor, sum and dual compatibility, and descent of equivariant bundles
+under the permutation action. This controls finite orders of boundary
+monodromies; it does not claim that the whole braid image is finite.
+
+*Needs:* §§0.2,1.1–1.2; local-system foundation §§0.1,3.1–3.2.
+
+## Layer 2: geometric braided functors
+
+### 2.1 The full bundle-valued data and coherence
+
+For each n≥1, μ∈Λ and tuple (λ₁,…,λₙ), supply a flat bundle
+N(μ;λ₁,…,λₙ) on Mₙᵇ(r). For n=n₁+n₂, specify the connection-preserving
+gluing isomorphism on M_(n₁+1)ᵇ(r)×M_n₂ᵇ(r):
+
+q* N(μ;λ₁,…,λₙ) ≅
+⊕ν N(μ;λ₁,…,λ_n₁,ν)⊗N(ν;λ_(n₁+1),…,λₙ).
+
+Specify the inverse, the forgetting comparison
+f* N(μ;λ₁,…,λₙ)≅N(μ;λ₁,…,λₙ,0), the fixed trivializations
+N(λ;λ)≅𝒪, and the permutation comparisons with pullback.
+Impose the unique dual-label condition N(0;λ,μ)≠0 exactly for
+μ=λ†. Expand repeated gluing, permutation composition, forgetting
+and their mixed commutative diagrams as equations of bundle maps.
+Construct the groupoid of such functors, allowing label reindexing
+and natural isomorphisms commuting with all the structural maps.
+
+*Needs:* §§1.1–1.3; native direct sums, tensor products and flat-bundle isomorphisms.
+
+### 2.2 Extraction, realization and full faithfulness
+
+On the Λ-colored vector-space model define
+[λ]⊗[μ]=⊕ν N(ν;λ,μ)[ν], using the binary fibers and extending
+bilinearly. Extract the associator by gluing comparisons and parallel
+transport between the two three-input boundary decompositions. Prove
+the pentagon, unit triangles, rigidity and the braided hexagons through
+the corresponding configuration paths and structural identities.
+
+Extract the braiding from the μ₂r action on the descent of the direct
+sum of binary bundles to M₂ᵇ(r)/S₂=Bμ₂r. This description includes
+unequal labels and fixes the quotient-generator convention.
+
+Conversely realize Hom(μ,λ₁⊗⋯⊗λₙ) by §1.3 and define structural
+maps by partial composition and the unit. Construct the equivalence
+of geometric-functor and braided-fusion-category groupoids. For
+fullness, a braided equivalence gives comparisons on standard disks;
+conjugate along an identification of an arbitrary configuration with
+a standard one. Two choices differ by a braid, so equivariance proves
+independence and naturality. Every gluing is conjugate to a standard
+one, proving compatibility. Retain all actual inverses and label maps.
+
+*Needs:* §§2.1,1.2–1.3; native simple-family reconstruction and braided coherence;
+Godfard 2406.07459v2 §5's braided-only construction, independently
+of its later Hodge-structure existence theorem.
+
+## Layer 3: deformation and colored semisimplicity
+
+### 3.1 Deform bundles and structural maps simultaneously
+
+Apply the canonical tensor/pullback-compatible deformation to every
+bundle and map of N. Prove N₁=N, N₀ has semisimple flat bundles,
+and every N_h satisfies §2.1. On the point and Bμᵣ low-arity stacks,
+finite-group characteristic-zero representations are already semisimple,
+so the normalized deformation is constant there. Prove this also
+preserves permutation descent to Bμ₂r. Consequently the extracted
+categories have identical binary tensor data, units and braiding,
+while their associators vary continuously through parallel transport.
+Polynomial connection coefficients give continuous holonomy, not
+polynomial holonomy.
+
+*Needs:* §§2.1–2.2; local-system foundation §§2.1–2.2,3.1–3.2,4.1;
+native Maschke and finite-stabilizer realization.
+
+### 3.2 Constancy of the braided equivalence class
+
+Place the associators in the actual finite-dimensional fusion-data
+parameter scheme. Use characteristic-zero formal rigidity and the
+orbit theorem to identify each gauge orbit with a component. On the
+complex-point topology prove these finitely many disjoint components
+are open and closed, so the continuous family over connected ℂ stays
+in one orbit. Retain compatibility with the fixed unit and braiding;
+choose an equivalence between the h=1 and h=0 categories. No continuous
+choice of an equivalence for all h is required for this endpoint theorem.
+
+*Needs:* §3.1; OcneanuRigidity §§7.3,8.1,8.3 and characteristic-zero Layer 9;
+PresentationsOfMonoidalCategories fusion/gauge schemes and complex-point topology.
+
+### 3.3 Every colored pure-braid multiplicity module is semisimple
+
+Use full faithfulness of §2.2 to lift the endpoint braided equivalence
+to an isomorphism N₁≅N₀ of geometric functors. Thus for every n,
+simple output μ and simple tuple (λ₁,…,λₙ), the Pₙ action on
+Hom(μ,λ₁⊗⋯⊗λₙ) is isomorphic to a semisimple representation.
+Prove invariance under label choices and category equivalence. Extend
+to arbitrary colors and arbitrary output objects by finite simple
+decompositions and the resulting equivariant multiplicity formulas.
+
+*Needs:* §§3.1–3.2,2.2; §0.1; native finite-semisimple decomposition and Hom APIs.
+
+## Layer 4: full braid and image algebras
+
+### 4.1 Full braid semisimplicity and the tower input
+
+For every object X and output S, restrict the Bₙ representation on
+Hom(S,Xⁿ) to Pₙ, use §3.3 and finite direct sums, then apply finite-index
+ascent. Sum over simple outputs to get a faithful semisimple module
+for Aₙ=ρₙ(ℂ[Bₙ])⊂End(Xⁿ). Construct the matrix blocks and their
+central idempotents by §0.1, with explicit action/kernel comparisons
+and tensor juxtaposition maps. Include n=0,1 and zero multiplicity
+spaces without asserting every block has nonzero multiplicity there.
+This is the algebraic supplier for accessible towers; maximal-block
+growth, transparent-projector accessibility and localization necessity
+are downstream targets and are not used to prove this theorem.
+
+*Needs:* §§3.3,0.1; native braid-group/image-algebra APIs and fusion endomorphism blocks.
+
+## Scope and ownership
+
+The paired local-system foundation owns harmonic metrics, DD′ formality,
+nilpotent extensions, canonical tensor deformation, projective hypercovers
+and connection descent. This consumer owns their simultaneous application
+to geometric braided functors and the resulting braid semisimplicity.
+Induction/restriction owns generic finite-index transfer; semisimple
+algebras owns radical and Wedderburn theory. No proof of property F,
+unitarizability or localization follows just from semisimplicity.
+
+## References
+
+- P. Godfard, *Semisimplicity of conformal blocks*, arXiv:2507.06318v2,
+  §§2–5, especially `braidedfunctor`, `fullfaithfulnesses`,
+  `deformationtosemisimplification` and `sectionproof` in the original TeX.
+- P. Godfard, *Hodge structures on conformal blocks*, arXiv:2406.07459v2,
+  §§2,5 and the independent rigidity construction in §7.
+- C. Simpson, *Higgs bundles and local systems*, IHÉS 75 (1992), §§1–3;
+  *Local systems on proper algebraic V-manifolds*, arXiv:1010.3363v1,
+  §§5,8–9, published PAMQ 7(4) (2011), 1675–1760.
+- P. Etingof, S. Gelaki, D. Nikshych, V. Ostrik, *Tensor Categories*,
+  AMS 2015, §§7.21,8.18,9.1.
+
+Prepared aided by Muse Spark and Codex. This draft has not been checked
+by Lean and is not a claim that any of its construction targets is proved.

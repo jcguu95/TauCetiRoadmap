@@ -103,8 +103,16 @@ ten sections, 21 local dependency edges without a cycle, and one admitted
 native algebra-kernel signature. It includes the actual M/η/Φₙ construction,
 tensor compatibility, normalized FP traces, regular-method dimension
 controls and unitary realizations. The [receipt](tensor-localization-publication-20261216.json)
-records head 3d9bbfa2, its unmerged #6687 supplier and queued current-head
-checks. No elaboration or proof is claimed.
+records the initial head 3d9bbfa2 and its unmerged suppliers #6687 and #6418.
+That head's sections job found seven unresolved supplier references
+and no cycle or other format finding; the actual #6418 headings and
+README blob were checked, and the PR description corrected. Validate
+passed; the build found one prototype error where dot notation selected
+the group kernel rather than the ring ideal kernel. Head ac909ef4 fixes
+it with an explicit `RingHom.ker` and import, checked against the native
+Mathlib definition. It has been pushed to the original PR and explained
+in comment 7781999439. New-head CI results have not yet been read; no
+proof or successful elaboration is claimed.
 
 Continue the full [localization and unitarity construction queue](BRAID_LOCALIZATION_AND_UNITARITY_SOURCE_PREPARATION.md),
 using GRR 2611.27972v2, Godfard's semisimplicity theorem and the active
@@ -117,10 +125,38 @@ the existing Nori finite-vector-space scope. Its charter is published as
 [UniversalAbelianTensorFactorizations #6766](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6766),
 with nine sections, 21 local edges without a cycle, and a prototype of an
 existing native cokernel instance. The [receipt](abelian-factorization-publication-20261216.json)
-records head 55c9e68c and queued checks. This removes a specification
+records head 55c9e68c: sections and validate passed; build is in progress
+at the latest observation. This removes a specification
 gap; it does not complete the implementation or localization necessity.
 The target includes the simple
 localization criterion and property F's necessary conditions; it does
 not claim the open weak-integral property-F converse. This work complements
 the remaining G09/G11/G14–G17 and general SL_n branches; it does not
 replace or close them.
+
+## Geometric semisimplicity supplier in preparation
+
+The [source and foundation plan](GEOMETRIC_FUSION_SEMISIMPLICITY_SOURCE_PREPARATION.md)
+now separates nine analytic/descent targets from eleven geometric-functor
+and braid-semisimplicity targets. The [consumer charter draft](GEOMETRIC_BRAID_SEMISIMPLICITY_CHARTER_DRAFT.md)
+expands the latter with bundle-valued gluing formulas, low-arity stack
+conventions, choice-independent full-faithfulness, the simultaneous
+deformation, gauge-orbit constancy and the faithful image-algebra proof.
+Neither is published or implemented yet.
+
+The independent Simpson 1010.3363v1 TeX checks now cover projective
+hypercover construction, three-level bundle descent and connection
+descent, the finite-index semisimplicity comparison and the smooth-stack
+harmonic-operator descent. The compact-Kähler harmonic-metric existence
+proof in Simpson 1992 still needs primary-source inspection and a full
+analytic library specification. This is a remaining construction target,
+not a reason to replace the arbitrary braided fusion category scope
+with a unitary or pivotal special case.
+
+The next batch is to finish those foundation contracts, add the generic
+finite-index ascent/core target to the existing induction/restriction
+roadmap in the same PR, and check exact supplier heads and genuine native
+prototypes before publication. Existing normal restriction and radical/
+Wedderburn APIs are reused. The full localization necessity/compactness
+consumer follows this supplier; no circular accessible-tower input is used
+to prove braid semisimplicity.
