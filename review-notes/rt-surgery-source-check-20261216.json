@@ -1,0 +1,82 @@
+{
+  "at": "2026-12-16T10:56:09.240Z",
+  "base": "5ab20c26d888bdef4901cfc723dc3b8cacdb778e",
+  "roadmap": "ReshetikhinTuraevSurgeryInvariants",
+  "sections": [
+    {
+      "id": "0.1",
+      "title": "Weighted ribbon-link evaluation",
+      "line": 34
+    },
+    {
+      "id": "0.2",
+      "title": "Integral framed surgery and Kirby moves",
+      "line": 53
+    },
+    {
+      "id": "1.1",
+      "title": "Sliding and the modular encircling identity",
+      "line": 87
+    },
+    {
+      "id": "1.2",
+      "title": "The surgery invariant and presentation independence",
+      "line": 110
+    },
+    {
+      "id": "2.1",
+      "title": "Weight-zero normalization and links inside manifolds",
+      "line": 140
+    }
+  ],
+  "source_sha256": "8ec2767f7c121d3faf860a86b87ea7b29ab7b010cc37c91e629804389e962a14",
+  "primary_html_read": [
+    {
+      "url": "https://arxiv.org/html/2401.10587v1",
+      "scope": "2.8, 4.1–4.3; Theorem 4.1",
+      "sha256": "777bebdc221383b42f0f2696a0f3f04a6b059102b4cfd14b31ab0b88ebcddc57"
+    },
+    {
+      "url": "https://arxiv.org/html/1006.3501v5",
+      "scope": "10–11 and 13.2–13.3",
+      "sha256": "4a6ecc04e571f66f0d7a7957bed5a78907295798afcb3cfe50a7de06fff6ead2"
+    }
+  ],
+  "prior_scope": {
+    "DiagrammaticCoherence": "7.1 and8.1–8.2 own framed ribbon-link evaluation and closure/mirror comparisons",
+    "GeometricTopology": "5.2 owns generic filling and Lickorish–Wallace; the cross-model Kirby converse is a new obligation",
+    "pr4041": "Webster tangle/link categorification, distinct from3-manifold surgery"
+  },
+  "focused_edges": {
+    "RT@0.1": [
+      "DiagrammaticCoherence@7.1",
+      "DiagrammaticCoherence@8.1",
+      "DiagrammaticCoherence@8.2",
+      "BraidedFusionAndModularData@3.3"
+    ],
+    "RT@0.2": [
+      "GeometricTopology@5.2",
+      "DiagrammaticCoherence@7.1"
+    ],
+    "RT@1.1": [
+      "RT@0.1"
+    ],
+    "RT@1.2": [
+      "RT@0.1",
+      "RT@0.2",
+      "RT@1.1"
+    ],
+    "RT@2.1": [
+      "RT@0.2",
+      "RT@1.1",
+      "RT@1.2"
+    ]
+  },
+  "limits": [
+    "Focused dependency check, not full upstream graph certification",
+    "Kirby1978 and RT1991 primary papers not retrieved; source locators corroborated by the read survey",
+    "EGNO8.27.9 is a survey locator, not a newly transcribed theorem",
+    "Closed-manifold/link invariant only; no full modular functor or anomaly-free TQFT inferred",
+    "No new Lean files or proof-completion claim"
+  ]
+}
