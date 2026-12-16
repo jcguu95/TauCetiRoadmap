@@ -15,3 +15,5 @@ The [source receipt](finite-quadratic-witt-source-check-20261216.json) records t
 The proposed changes also merge already-merged PR #5627 into #6418, preserving both sets of modular-data targets and interfaces. Prior successful CI belongs to its prior head; new-head checks are recorded separately. The original 1230-node map remains a historical citation/navigation snapshot.
 
 Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
+
+Publication: [PR #6418](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418) at 0508984c813716fef760878777cab40b2fbfc075. Its [current-head check receipt](finite-quadratic-witt-publication-20261216.json) records queued checks separately from prior validation.

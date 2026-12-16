@@ -2833,7 +2833,7 @@
     }
   ],
   "published_heads": {
-    "6418": "949015efb101af795939a0b6cbe348ce7cc44df5",
+    "6418": "0508984c813716fef760878777cab40b2fbfc075",
     "6419": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
     "6420": "337296f8efbb324fdead61a9965ed794bd261207"
   },
@@ -4541,5 +4541,12 @@
       "limit": "README-only revision; this is current-head CI, not a fresh Lean compilation or a proof certificate."
     },
     "human_approval": "not_recorded"
+  },
+  "finite_quadratic_witt_followup_20261216": {
+    "head": "0508984c813716fef760878777cab40b2fbfc075",
+    "source_receipt": "finite-quadratic-witt-source-check-20261216.json",
+    "new_sections": 5,
+    "source_review": "DGNO A.7 and DMNO 5.3 read in HTML",
+    "limit": "The previous review and OD/CI receipts remain historical; new head is not assigned those results"
   }
 }

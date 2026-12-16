@@ -1,0 +1,35 @@
+{
+  "at": "2026-12-16T10:52:28.063Z",
+  "timezone": "UTC-6",
+  "pr": 6418,
+  "head": "0508984c813716fef760878777cab40b2fbfc075",
+  "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+  "publication": "Remote ref confirmed; original PR description and response updated",
+  "new_sections": 5,
+  "source_receipt": "finite-quadratic-witt-source-check-20261216.json",
+  "checks": [
+    {
+      "name": "build",
+      "status": "QUEUED",
+      "conclusion": "",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49779141049/job/153357501096"
+    },
+    {
+      "name": "validate",
+      "status": "QUEUED",
+      "conclusion": "",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49779141035/job/153357501302"
+    },
+    {
+      "name": "sections",
+      "status": "QUEUED",
+      "conclusion": "",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49779141035/job/153357501084"
+    }
+  ],
+  "limits": [
+    "Checks queued at observation; do not reuse old-head success",
+    "No new authored Lean declarations or proofs",
+    "Original source-map arrays and historical node/proof counts unchanged"
+  ]
+}

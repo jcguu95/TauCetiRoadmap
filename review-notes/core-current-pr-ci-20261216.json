@@ -203,6 +203,6 @@
     "pr": 6418,
     "last_confirmed_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
     "local_head": "0508984c813716fef760878777cab40b2fbfc075",
-    "publication": "Unconfirmed after timeout; earlier CI must not be assigned to the local candidate"
+    "publication": "Confirmed new PR head; current checks tracked in finite-quadratic-witt-publication-20261216.json"
   }
 }

@@ -149,7 +149,7 @@
   "pr": 6418,
   "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
   "head": "0508984c813716fef760878777cab40b2fbfc075",
-  "publication_status": "unconfirmed_after_push_timeout",
+  "publication_status": "confirmed_in_remote_branch",
   "upstream_overlap": {
     "pr": 5627,
     "status": "merged",
@@ -157,5 +157,7 @@
     "source_base": "5ab20c26d888bdef4901cfc723dc3b8cacdb778e",
     "merge_commit_in_pr": "58906c07",
     "resolution": "Both general-field modular identities and fusion Layer4 additions retained; numbered layer order repaired"
-  }
+  },
+  "remote_head_confirmed": "0508984c813716fef760878777cab40b2fbfc075",
+  "remote_confirmation_method": "git ls-remote origin refs/heads/jcguu95/egno-finite-fusion-roadmaps-20261215"
 }
