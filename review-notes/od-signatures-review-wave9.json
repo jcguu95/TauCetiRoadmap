@@ -1,0 +1,126 @@
+{
+  "started_utc": "2026-12-16T01:07:52Z",
+  "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+  "scope": "Eight changed signature modules; no mathematical proof completion.",
+  "wave": "signatures-review-wave9",
+  "phase": "completed",
+  "phase_events": [
+    {
+      "phase": "official proxy configuration",
+      "utc": "2026-12-16T01:07:52Z",
+      "utc_minus6": "2026-12-15 19:07:52 UTC\u22126"
+    },
+    {
+      "phase": "exact toolchain",
+      "utc": "2026-12-16T01:07:53Z",
+      "utc_minus6": "2026-12-15 19:07:53 UTC\u22126"
+    },
+    {
+      "phase": "pinned Tau Ceti source",
+      "utc": "2026-12-16T01:07:53Z",
+      "utc_minus6": "2026-12-15 19:07:53 UTC\u22126"
+    },
+    {
+      "phase": "Mathlib cache download",
+      "utc": "2026-12-16T01:07:53Z",
+      "utc_minus6": "2026-12-15 19:07:53 UTC\u22126"
+    },
+    {
+      "phase": "native dependency compilation",
+      "utc": "2026-12-16T01:08:00Z",
+      "utc_minus6": "2026-12-15 19:08:00 UTC\u22126"
+    },
+    {
+      "phase": "batch signature validation",
+      "utc": "2026-12-16T01:08:00Z",
+      "utc_minus6": "2026-12-15 19:08:00 UTC\u22126"
+    },
+    {
+      "phase": "completed",
+      "utc": "2026-12-16T01:08:12Z",
+      "utc_minus6": "2026-12-15 19:08:12 UTC\u22126"
+    }
+  ],
+  "proxy_configuration": "Official fwdproxy-config HTTPS client settings; job-local only",
+  "lean_version": "Lean (version 4.37.0-rc1, x86_64-unknown-linux-gnu, commit 0b77e12952ad39077d80d8bd6b66d601f225c321, Release)",
+  "pins": {
+    "TauCeti": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+    "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "plausible": "0d8633efc105d6b15b59a8103614ae0291ee8827",
+    "LeanSearchClient": "146200e1ecbf7397e361475b5c0905adc5fe0670",
+    "importGraph": "cf947504529b8e2ee114e852133d13e4ac923e9b",
+    "proofwidgets": "197b8bdfd8bbfea6dff6ac04170a710b231c3aaa",
+    "aesop": "637fdbb8689a3387a82568b07355231f892144d7",
+    "Qq": "ad0c9f87cfe7b41b93446472004724a1646a22f4",
+    "batteries": "3b21c69529339a002bf23da058d8b9b541d0a785",
+    "Cli": "c830de39b67d5d447d854a4e390fff9bb0a9c897"
+  },
+  "native_dependency_count": 74,
+  "results": [
+    {
+      "target": "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 11,
+      "elapsed_seconds": 2.07,
+      "source_sha256": "96ee47d4046c521ec31a14084933dd815fa23d521a5161086cef6f3352828e46"
+    },
+    {
+      "target": "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 4,
+      "elapsed_seconds": 1.18,
+      "source_sha256": "b15d4dffb7c1c5607778908b4818d666613aade8c3dcab8a51a43056d0604ff7"
+    },
+    {
+      "target": "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 2,
+      "elapsed_seconds": 1.08,
+      "source_sha256": "1849b1768cb48798373336c3ca7176dfa69a271bf45ba0c7f9344c489c23f553"
+    },
+    {
+      "target": "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 2,
+      "elapsed_seconds": 1.13,
+      "source_sha256": "1b3fa2dbf12d5f875b13abb50775583358e7e7a79d2ef0101c304b771188cc7d"
+    },
+    {
+      "target": "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0,
+      "elapsed_seconds": 0.73,
+      "source_sha256": "2856a2ef87e5cb3fca217fbc505fcd2605c2743b7a80900b49cf2d63c83cfba2"
+    },
+    {
+      "target": "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0,
+      "elapsed_seconds": 0.68,
+      "source_sha256": "c417795433d84f76133f8e8a6ed43e8a2faf3f6b2ef58d7c775ee62d71fe8d36"
+    },
+    {
+      "target": "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 0,
+      "elapsed_seconds": 1.06,
+      "source_sha256": "31edd4b047314e70a3e3e68312eeee6e1592abbb1c8552753964579afdfe2d55"
+    },
+    {
+      "target": "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean",
+      "exit_code": 0,
+      "errors": 0,
+      "warnings": 9,
+      "elapsed_seconds": 3.39,
+      "source_sha256": "7b4c56694a745dd67e85ee7c40c3d6b7bb9b9a2c7aa171d57fb4c494943825e2"
+    }
+  ],
+  "finished_utc": "2026-12-16T01:08:12Z"
+}
