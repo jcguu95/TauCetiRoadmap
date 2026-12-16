@@ -51,7 +51,7 @@
   "ci_observation_utc": "2026-12-16T19:13:25Z",
   "ci_observation_utc_minus_6": "2026-12-16T13:13:25-06:00",
   "checks": {
-    "build": {"status": "IN_PROGRESS", "job": 153701333906},
+    "build": {"status": "COMPLETED", "conclusion": "SUCCESS", "job": 153701333906},
     "validate": {"status": "COMPLETED", "conclusion": "SUCCESS", "job": 153701333703},
     "sections": {
       "status": "COMPLETED", "conclusion": "FAILURE", "job": 153701334590,
@@ -59,6 +59,8 @@
       "finding": "All seven unresolved references are to unmerged suppliers #6687 and #6418; new-head log independently read."
     }
   },
+  "latest_build_observation_window_utc": "2026-12-16T19:33:27Z",
+  "latest_build_observation_window_utc_minus_6": "2026-12-16T13:33:27-06:00",
   "primary_source": "Galindo–Rowell–Ruan arXiv:2611.27972v2, Sections 2–3; EGNO AMS 2015",
   "mathlib_yang_baxter_prior_art": {
     "pr": 40950,

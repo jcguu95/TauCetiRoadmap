@@ -8,13 +8,20 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   finite-index averaging and semisimplicity ascent, restriction through the normal core, and the
   finite-dimensional characteristic-zero equivalence. The GL₂(𝔽₂) control separates the two field
   assumptions. Native Clifford and Mathlib core inputs were read; three new signatures remain
-  admitted. Initial exact-head sections passed; build/validate are in progress. This is an
+  admitted. Exact-head sections and validate passed; build is in progress. This is an
   algebraic supplier for the full geometric braid-semisimplicity scope, not that geometric theorem.
 - The [harmonic-metric source check](HARMONIC_METRIC_CONTINUITY_SOURCE_CHECK.md) now specifies eight
-  analytic targets from Wu–Zhang's independently read original TeX. The paired local-system and
-  geometric braid drafts reuse existing flat-frame and transport suppliers, correct the nonnormal
-  restriction hypothesis, and retain DD′/hypercover constructions as explicit work. Neither draft
-  has been published or Lean-validated, and the full tensor-category goal remains active.
+  analytic targets from Wu–Zhang's independently read original TeX. The historical paired drafts
+  now have full published follow-ups: [CanonicalTensorDeformationsOfLocalSystems #6771](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6771)
+  has nine sections, actual D′/D″ and β=2iΛGα contracts, projective/étale descent and same-PR
+  connection-family transport; [GeometricBraidedFunctorsAndSemisimplicity #6773](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6773)
+  has eleven sections, the full geometric functor, endpoint rigidity and pure/full braid theorem,
+  plus same-PR braided pivotalization and Vafa finite-order suppliers. Neither publication is a
+  theorem proof. The full tensor-category goal remains active beyond these scopes.
+  The initial #6773 check exposed the missing Vafa supplier; commit 167492b6 supplies it in the
+  same PR. Exact-head sections now has only ten references to unmerged #6769/#6771 and no
+  cycle or other format finding. Fibonacci, Semion and Ising exact-integer exponent controls
+  return chosen determinant bounds 5, 4 and 16; these are finite checks, not theorem proofs.
 - BraidImageFiniteness, PR #6687: six sections on actual braid images, finite monomial bounds, twisted doubles, braided group-theoretical categories and pure p-group images.
 - FullCentresAndModularInvariants, PR #6689: six sections on universal central maps, existence, module Morita transport, the doubled model, the Kong–Runkel criterion and categorical coefficient matrices.
 - FiniteGroupCentralAlgebras, PR #6691: six sections on untwisted finite-group central algebra classification, local modules and characters, with source-coordinate controls. Publication evidence is recorded separately.

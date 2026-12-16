@@ -112,7 +112,9 @@ formulas and source shorthand corrections. It provides a read existence
 route; Simpson's metric-independent harmonic-bundle operators below
 still require their own Kähler proof and source comparison.
 
-From the metric construct D=D′+D″ with the ∂ and ∂̄ Leibniz symbols.
+Write D=∇_H+ψ_H, θ=ψ_H^(1,0) and θ†=ψ_H^(0,1).
+Construct D′=∂_H+θ† and D″=∂̄_H+θ with the ∂ and ∂̄ Leibniz symbols;
+their wedge terms need not have the same type as those symbols.
 Prove D²=D′²=D″²=0 and D′D″+D″D′=0 on forms. Prove the operators
 are independent of harmonic-metric choices and commute with flat
 bundle maps, tensor products, duals and holomorphic pullbacks between
@@ -130,10 +132,20 @@ Wu–Zhang 2304.10800v1 §2 provides the independently read continuity route.
 
 ### 1.1 DD′ lemma and a tensor dg-category zigzag
 
+Use L=ω∧−, Λ=L*, and the nonnegative convention Δ_A=AA*+A*A.
+Prove [Λ,D′]=i(D″)*, [Λ,D″]=−i(D′)* and
+Δ_D=2Δ_(D′)=2Δ_(D″), including the harmonic-bundle Bochner
+step and the unitary trivial-line sign check. Establish the common
+harmonic kernel and commutation of the smooth Green operators with D
+and D′. These are coefficient identities, not consequences of scalar
+Kähler identities alone.
+
 For semisimple flat E prove: if α is killed by D and D′ and lies
 in the image of either operator, then α=DD′β for a form β two
-degrees lower. Construct the local-system Kähler identities and
-Green-operator argument that proves this, including low degrees.
+degrees lower. With the displayed conventions take β=2iΛGα:
+prove Pα=0 and α=DD*Gα=2iDD′ΛGα. Degrees 0 and 1 give α=0.
+The [operator specification](LOCAL_SYSTEM_DDPRIME_OPERATOR_SPEC.md)
+records the required geometric, domain and signed algebraic steps.
 
 Use forms in Hom(E,F) as the dg-category morphism complexes for
 semisimple flat E,F. Construct the D′-closed subcomplex with

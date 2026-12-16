@@ -1,0 +1,41 @@
+{
+  "goal_status": "active",
+  "roadmap": "CanonicalTensorDeformationsOfLocalSystems",
+  "intention": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6770",
+  "claim_comment": 7782780231,
+  "claim_bot_result": "Confirmed claimed; expires 2027-01-15 19:19 UTC",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6771",
+  "head": "7bfbea6e7fbf50bc952c0d81429554a3a7513d02",
+  "worktree": "/private/tmp/tauceti-local-system-tensor-deformations-20261216",
+  "sections": 9,
+  "manual_local_edge_inventory": 20,
+  "missing_or_backward_local_edges": 0,
+  "all_numbered_sections_have_needs": true,
+  "same_pr_supplier": "SmoothBundlesConnections B5.0: smooth families of connections on a fixed bundle",
+  "unmerged_supplier": {"roadmap": "RepresentationTheory/InductionRestriction", "section": "5.4", "pr": 6769},
+  "source_contracts": [
+    "Godfard 2507.06318v2 section 3: original TeX read",
+    "Simpson 1010.3363v1 sections 5,8,9: descent and finite-index passages read",
+    "Wu-Zhang 2304.10800v1 section 2: continuity and spectral-projection proof read",
+    "Simpson 1992 and Corlette 1988: full independent reading not claimed"
+  ],
+  "concrete_analytic_targets": 8,
+  "ddprime_representative": "beta=2i Lambda G alpha, under the displayed Kähler/Green conventions",
+  "smooth_descent_condition": "The dense étale open in the projective cover still surjects onto the smooth stack; proper surjectivity alone is insufficient",
+  "admitted_native_linear_map_signatures": 1,
+  "local_lean_run": false,
+  "git_diff_check": true,
+  "lean_elaboration_claimed": false,
+  "proof_claimed": false,
+  "label_comments": [7782881175, 7782881754],
+  "requested_labels": ["awaiting-review", "awaiting-dependencies"],
+  "checks": {
+    "build": {"status": "IN_PROGRESS", "job": 153725136114},
+    "validate": {"status": "COMPLETED", "conclusion": "SUCCESS", "job": 153725133922},
+    "sections": {"status": "COMPLETED", "conclusion": "FAILURE", "job": 153725133119,
+      "unresolved": 1, "cycles": 0, "other_format_errors": 0,
+      "finding": "Only the unmerged InductionRestriction 5.4 supplier from #6769; exact-head log read."}
+  },
+  "observed_labels": ["awaiting-review", "awaiting-dependencies"],
+  "disclosure": "aided by Muse Spark and Codex"
+}

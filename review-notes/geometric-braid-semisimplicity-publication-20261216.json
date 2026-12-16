@@ -1,0 +1,63 @@
+{
+  "goal_status": "active",
+  "roadmap": "GeometricBraidedFunctorsAndSemisimplicity",
+  "intention": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6772",
+  "claim_comment": 7783031152,
+  "claim_bot_result": "Confirmed claimed; expires 2027-01-15 19:28 UTC",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6773",
+  "head": "167492b6dd4b20a0559a3fcb54c718fd20b029dd",
+  "worktree": "/private/tmp/tauceti-geometric-braid-semisimplicity-20261216",
+  "main_sections": 11,
+  "manual_local_edge_inventory": 19,
+  "missing_or_backward_local_edges": 0,
+  "all_numbered_sections_have_needs": true,
+  "same_pr_suppliers": [
+    "PivotalSpherical 6.8: braided spherical pivotalization and faithful braided forgetting",
+    "BraidedFusionAndModularData 4.1: Vafa determinant equations, exponent-matrix full-rank target, common finite level"
+  ],
+  "unmerged_suppliers": [
+    {"roadmap": "RepresentationTheory/InductionRestriction", "sections": ["5.4"], "pr": 6769},
+    {"roadmap": "CanonicalTensorDeformationsOfLocalSystems", "sections": ["0.1","2.1","2.2","3.1","3.2","4.1"], "pr": 6771}
+  ],
+  "source": "Godfard 2507.06318v2 and 2406.07459v2 original TeX; EGNO 2015 7.21,8.18,9.1 as construction references",
+  "vafa_original_book_proof_independently_reread": false,
+  "new_admitted_native_signatures": 2,
+  "finite_exact_integer_controls": {
+    "script":"check-vafa-exponent-controls.cjs",
+    "results":[
+      {"fusion_rules":"Fibonacci","equations":19,"rank":2,"chosen_minor_abs_det":5},
+      {"fusion_rules":"Semion","equations":19,"rank":2,"chosen_minor_abs_det":4},
+      {"fusion_rules":"Ising","equations":85,"rank":3,"chosen_minor_abs_det":16}
+    ],
+    "claim":"Known twist phases satisfy every exponent relation and the selected determinant exponent; not a general theorem or Lean proof"
+  },
+  "local_lean_run": false,
+  "git_diff_check": true,
+  "lean_elaboration_claimed": false,
+  "proof_claimed": false,
+  "requested_and_observed_labels": ["awaiting-review","awaiting-dependencies"],
+  "label_comments": [7783172292,7783173725],
+  "previous_head_checks": {
+    "head": "9a423469d81e008a74535930e05355b902861a98",
+    "build": {"status":"IN_PROGRESS","job":153732821130},
+    "validate": {"status":"IN_PROGRESS","job":153732820880},
+    "sections": {"status":"COMPLETED","conclusion":"FAILURE","job":153732821515,
+      "unresolved":11,"cycles":0,"other_format_errors":0,
+      "unmerged_supplier_references":10,
+      "genuine_missing_supplier":"BraidedFusionAndModularData 4.1"}
+  },
+  "supplier_fix": {
+    "head":"167492b6dd4b20a0559a3fcb54c718fd20b029dd",
+    "comment":7783296779,
+    "change":"Supply Vafa 4.1 in same PR, with native integer determinant signature and Fibonacci/pointed controls",
+    "checks":"New-head log read: Vafa missing-supplier error gone, ten unmerged supplier references remain"
+  },
+  "checks": {
+    "build":{"status":"IN_PROGRESS","job":153736145864},
+    "validate":{"status":"COMPLETED","conclusion":"SUCCESS","job":153735945792},
+    "sections":{"status":"COMPLETED","conclusion":"FAILURE","job":153735945228,
+      "changed_readmes":3,"unresolved":10,"cycles":0,"other_format_errors":0,
+      "finding":"All ten references to unmerged #6769 and #6771; actual new-head log independently read"}
+  },
+  "disclosure":"aided by Muse Spark and Codex"
+}
