@@ -3,11 +3,11 @@
   "scope": "Author revision ledger: 144 original/incremental items plus 13 nonblocking corrections and format notes from accepted re-reviews across ten roadmap folders. Source/interface verification is not proof completion, full subject coverage or human mathematical approval.",
   "summary": {
     "findings": 39,
-    "corrections": 74,
+    "corrections": 77,
     "format": 44,
-    "total": 157
+    "total": 160
   },
-  "updated_utc": "2026-12-16T04:56:57.162Z",
+  "updated_utc": "2026-12-16T07:06:59.595Z",
   "review_collection_cutoff_utc": "2026-12-16T03:56:04.392Z",
   "source_head": "751154070d7b09f972bc07a70274feb576c3367e",
   "items": [
@@ -2791,12 +2791,51 @@
       "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
       "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
       "latest_ci_conclusion": "SUCCESS"
+    },
+    {
+      "roadmap": "BraidedFusionAndModularData",
+      "id": "C01",
+      "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7760234870",
+      "reviewed_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "title": "Specify merge coordination with PR #5627",
+      "status": "description_and_original_response_updated",
+      "response": "The description names both conflicting files and specifies rebase-on-first-merge, retaining both sets of targets and reconciling identifiers/cross-references.",
+      "files": [],
+      "verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5"
+    },
+    {
+      "roadmap": "DrinfeldAssociatorsAndQuantization",
+      "id": "C01",
+      "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7760099176",
+      "reviewed_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "title": "Specify the formal opposite-coproduct comparison",
+      "status": "source_revised_ci_passed_re_review_ready",
+      "response": "Sections 1.3/4.3 give coproduct/counit/antipode, all generator images, the natural map into the localized completed tensor product, and the opposite-coproduct/inverse-antipode and module-order adapters.",
+      "source_head": "41b5dd048b9ff1ef4572668db8c5a26716d90ab4",
+      "files": [
+        "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md"
+      ],
+      "verified_pr_head": "337296f8efbb324fdead61a9965ed794bd261207"
+    },
+    {
+      "roadmap": "DrinfeldAssociatorsAndQuantization",
+      "id": "C02",
+      "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7760099176",
+      "reviewed_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "title": "Distinguish the Jimbo 1985 and 1986 citations",
+      "status": "source_revised_ci_passed_re_review_ready",
+      "response": "The 1985 general presentation and the 1986 reference actually cited by EK VI are distinct; the EK attribution for Drinfeld is scoped separately.",
+      "source_head": "41b5dd048b9ff1ef4572668db8c5a26716d90ab4",
+      "files": [
+        "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md"
+      ],
+      "verified_pr_head": "337296f8efbb324fdead61a9965ed794bd261207"
     }
   ],
   "published_heads": {
     "6418": "949015efb101af795939a0b6cbe348ce7cc44df5",
     "6419": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
-    "6420": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d"
+    "6420": "337296f8efbb324fdead61a9965ed794bd261207"
   },
   "published_responses": [
     {
@@ -4445,5 +4484,62 @@
     "inline_comments": 0,
     "formal_reviews": 0,
     "human_approval_inferred": false
+  },
+  "current_head_followup_20261216": {
+    "observed_utc": "2026-12-16T07:06:59.595Z",
+    "items": [
+      {
+        "roadmap": "BraidedFusionAndModularData",
+        "id": "C01",
+        "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7760234870",
+        "reviewed_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+        "title": "Specify merge coordination with PR #5627",
+        "status": "description_and_original_response_updated",
+        "response": "The description names both conflicting files and specifies rebase-on-first-merge, retaining both sets of targets and reconciling identifiers/cross-references.",
+        "files": [],
+        "verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5"
+      },
+      {
+        "roadmap": "DrinfeldAssociatorsAndQuantization",
+        "id": "C01",
+        "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7760099176",
+        "reviewed_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+        "title": "Specify the formal opposite-coproduct comparison",
+        "status": "source_revised_ci_passed_re_review_ready",
+        "response": "Sections 1.3/4.3 give coproduct/counit/antipode, all generator images, the natural map into the localized completed tensor product, and the opposite-coproduct/inverse-antipode and module-order adapters.",
+        "source_head": "41b5dd048b9ff1ef4572668db8c5a26716d90ab4",
+        "files": [
+          "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md"
+        ],
+        "verified_pr_head": "337296f8efbb324fdead61a9965ed794bd261207"
+      },
+      {
+        "roadmap": "DrinfeldAssociatorsAndQuantization",
+        "id": "C02",
+        "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7760099176",
+        "reviewed_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+        "title": "Distinguish the Jimbo 1985 and 1986 citations",
+        "status": "source_revised_ci_passed_re_review_ready",
+        "response": "The 1985 general presentation and the 1986 reference actually cited by EK VI are distinct; the EK attribution for Drinfeld is scoped separately.",
+        "source_head": "41b5dd048b9ff1ef4572668db8c5a26716d90ab4",
+        "files": [
+          "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/README.md"
+        ],
+        "verified_pr_head": "337296f8efbb324fdead61a9965ed794bd261207"
+      }
+    ],
+    "ci": {
+      "pr": 6420,
+      "head": "337296f8efbb324fdead61a9965ed794bd261207",
+      "run": 49739917354,
+      "conclusion": "success",
+      "started_utc": "2026-12-16T07:01:16Z",
+      "finished_utc": "2026-12-16T07:01:45Z",
+      "started_utc_minus_6": "2026-12-16 01:01:16 UTC−6",
+      "finished_utc_minus_6": "2026-12-16 01:01:45 UTC−6",
+      "duration_seconds": 29,
+      "limit": "README-only revision; this is current-head CI, not a fresh Lean compilation or a proof certificate."
+    },
+    "human_approval": "not_recorded"
   }
 }

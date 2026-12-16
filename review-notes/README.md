@@ -2,7 +2,7 @@
 
 Start with the [EGNO → Tau Ceti matrix](EGNO_TAUCETI_MATRIX.md), then open the chapter table matching your place in the book. The [JSON map](egno-tauceti-map-20261216.json) supplies machine-readable node identities, scope limits, source pins and precise roadmap/native links.
 
-The [author revision ledger](tauceti-review-20261215.json) records 157 review items and links to the original PR responses. The OD signature receipts and [accepted-review follow-up receipt](accepted-review-followup-wave6.json) describe their limited validation scope.
+The [author revision ledger](tauceti-review-20261215.json) records 160 review items and links to the original PR responses. The OD signature receipts and [accepted-review follow-up receipt](accepted-review-followup-wave6.json) describe their limited validation scope.
 
 These notes are review artifacts, not upstream specification folders, proof-completion reports or semantic approval. No local Lean/Lake/Python computation is needed to read them.
 
