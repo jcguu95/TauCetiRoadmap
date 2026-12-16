@@ -355,9 +355,12 @@ is the explicit functoriality needed for structural bundle maps.
 1. Independently inspect the compact-Kähler harmonic-metric and DD′
    analytic input in Simpson 1992, and state its elliptic/heat-flow
    estimates over the actual native bundle APIs.
-2. Turn the nine foundation and eleven consumer sections above into
-   definitive numbered roadmaps, with all lowest-rung descent and
-   parameter-dependent ODE constructions specified.
+2. Refine the paired nine-section
+   [foundation draft](LOCAL_SYSTEM_TENSOR_DEFORMATIONS_CHARTER_DRAFT.md)
+   and eleven-section
+   [consumer draft](GEOMETRIC_BRAID_SEMISIMPLICITY_CHARTER_DRAFT.md)
+   into definitive roadmaps, pinning every lowest-rung supplier and
+   expanding the remaining analytic existence and stack realization inputs.
 3. Add the missing finite-index ascent/core subsection to the existing
    induction/restriction roadmap in that same PR; reuse its native
    normal restriction and the existing radical/Wedderburn suppliers.

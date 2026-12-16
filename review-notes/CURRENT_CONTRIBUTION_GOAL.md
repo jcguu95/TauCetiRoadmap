@@ -142,7 +142,12 @@ and braid-semisimplicity targets. The [consumer charter draft](GEOMETRIC_BRAID_S
 expands the latter with bundle-valued gluing formulas, low-arity stack
 conventions, choice-independent full-faithfulness, the simultaneous
 deformation, gauge-orbit constancy and the faithful image-algebra proof.
-Neither is published or implemented yet.
+The paired [nine-section foundation draft](LOCAL_SYSTEM_TENSOR_DEFORMATIONS_CHARTER_DRAFT.md)
+now expands the analytic side with actual Hom-valued differentials,
+nilpotent extension categories, canonical representatives, interpolation,
+three-level descent and parameter-dependent transport. These drafts are
+not published or implemented yet. The full harmonic-metric analytic
+proof and exact stack realization suppliers remain explicit work.
 
 The independent Simpson 1010.3363v1 TeX checks now cover projective
 hypercover construction, three-level bundle descent and connection
