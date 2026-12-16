@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "prime": 2,
+      "space": "Fp[x]/(x^p)",
+      "operators": "D=d/dx and X=multiplication by x",
+      "commutatorDXminusXD": "identity",
+      "integerDimension": 2,
+      "dimensionInField": 0
+    },
+    {
+      "prime": 3,
+      "space": "Fp[x]/(x^p)",
+      "operators": "D=d/dx and X=multiplication by x",
+      "commutatorDXminusXD": "identity",
+      "integerDimension": 3,
+      "dimensionInField": 0
+    },
+    {
+      "prime": 5,
+      "space": "Fp[x]/(x^p)",
+      "operators": "D=d/dx and X=multiplication by x",
+      "commutatorDXminusXD": "identity",
+      "integerDimension": 5,
+      "dimensionInField": 0
+    }
+  ],
+  "interpretation": "The prime-to-dimension hypothesis is necessary; swapping the commutator sign changes the result in odd characteristic.",
+  "limits": "Small exact matrix sanity checks, not general Lean proof verification"
+}

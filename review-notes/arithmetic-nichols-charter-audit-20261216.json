@@ -1,0 +1,32 @@
+{
+  "sections": {
+    "ArithmeticNicholsRigidity": 19,
+    "HochschildHomologyAndHKR": 3,
+    "RepresentationTheory.CharacterTheory": 1
+  },
+  "newTargets": 23,
+  "directEdges": 142,
+  "newTargetCycles": 0,
+  "supplierRoadmaps": 6,
+  "sourceLabels": 53,
+  "missing": [],
+  "unmergedSuppliers": {
+    "NicholsObstructionsAndIntegralReduction": [
+      "613631eeda4922d7a013e2ca6dbe81c0fcccc1e2",
+      "TauCetiRoadmap/NicholsObstructionsAndIntegralReduction/README.md"
+    ],
+    "PrincipalDiagonalHopfLiftings": [
+      "438c7077f4e81ca33ced9ece938713c2d77577a7",
+      "TauCetiRoadmap/PrincipalDiagonalHopfLiftings/README.md"
+    ],
+    "DiagonalNicholsAlgebrasAndPointedGeneration": [
+      "e03c70e543fce0038aa6844e17fbdbae869554a5",
+      "TauCetiRoadmap/DiagonalNicholsAlgebrasAndPointedGeneration/README.md"
+    ],
+    "CoalgebraFiltrationsAndChevalley": [
+      "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+      "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md"
+    ]
+  },
+  "limits": "Targeted direct-dependency and original-TeX label audit, not independent proof verification or global upstream CI"
+}

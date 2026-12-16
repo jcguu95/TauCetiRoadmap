@@ -1,0 +1,50 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that have not been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6841",
+  "intention": 6840,
+  "head": "51f2e93e7400b5cefaf5787912c43e726b8f0f2b",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "branch": "jcguu95/arithmetic-nichols-rigidity-roadmap-20261216",
+  "targets": 23,
+  "sections": {
+    "ArithmeticNicholsRigidity": 19,
+    "HochschildHomologyAndHKR": 3,
+    "RepresentationTheory.CharacterTheory": 1
+  },
+  "directEdges": 142,
+  "sourceLabels": 53,
+  "missingDirectLocators": 0,
+  "newTargetCycles": 0,
+  "source": {
+    "arxiv": "2610.25242v1",
+    "member": "arithmetic_rigidity_submittedv1.tex",
+    "sha256": "af9deb5709568bf192a0823f51c64068e1313eda039dc12198b0bc34d39c5d1e",
+    "read": "Original TeX: primitive trace, relations, arithmetic models, torsion, characteristic transfer, uniform bounds, graded dual generation and finite-type cocycle specialization"
+  },
+  "checks": {
+    "leanLocal": "not run",
+    "pythonLocal": "not run",
+    "staticAudit": "passed",
+    "smallTraceChecks": [
+      2,
+      3,
+      5
+    ],
+    "CI": {
+      "observedUTCMinus6": "2026-12-16 17:27",
+      "build": 153895115317,
+      "validate": 153895115960,
+      "sections": 153895116437,
+      "status": "queued"
+    }
+  },
+  "limits": [
+    "Specification and admitted signatures, not completed mathematical proofs",
+    "Direct prerequisite/source-label audit, not an independent audit of every cited classification",
+    "Finite-type model and odd abelian cocycle scope retained; no arbitrary nonabelian endpoint",
+    "No local Lean/Lake/Python or PDF/image inspection"
+  ],
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}
