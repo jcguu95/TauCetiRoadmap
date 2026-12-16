@@ -1,7 +1,7 @@
 {
   "goal_status": "active",
-  "observed_utc": "2026-12-16T20:39:08Z",
-  "observed_utc_minus_6": "2026-12-16T14:39:08-06:00",
+  "observed_utc": "2026-12-16T20:45:07Z",
+  "observed_utc_minus_6": "2026-12-16T14:45:07-06:00",
   "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6789",
   "head": "04c6b6f8b11c5fa9ebf064b43339599fa0874439",
   "base_main": "54914d7bb4ccc13443641b515640b6bd0e8a6a7b",
@@ -28,10 +28,20 @@
   "exact_head_ci": {
     "build": "pending_new_head_observation",
     "validate": "in_progress",
-    "sections": "in_progress",
+    "sections": "failure_due_to_unmerged_supplier",
     "intentions": "success",
     "validate_job": 153785406604,
-    "sections_job": 153785406140
+    "sections_job": 153785406140,
+    "sections_completed_utc": "2026-12-16T20:44:45Z",
+    "section_findings": {
+      "cycles": 0,
+      "unresolved": 6,
+      "held": 0,
+      "no_needs": 0,
+      "unsectioned": 0,
+      "slug": 0,
+      "classification": "All six are the now-recognized unmerged SUTypeUnitaryReconstruction supplier #6723"
+    }
   },
   "previous_head_ci": {
     "head": "bf4cf97796e158a4fac766ef212b269290f462d4",
@@ -39,7 +49,7 @@
     "sections": "success_with_verified_unread_dependency",
     "sections_findings": "0 cycles and 0 unresolved, but the unknown-name parser did not recognize the acronym-led SUTypeUnitaryReconstruction supplier",
     "source_inspection": "gen_umbrella.py UNKNOWN_CITATION requires an initial capital followed by lowercase/digits; QUALIFIED_CITATION recognizes TauCetiRoadmap-prefixed acronym names",
-    "fix": "Qualified both Needs paragraphs with TauCetiRoadmap.SUTypeUnitaryReconstruction; new exact-head checks pending"
+    "fix": "Qualified both Needs paragraphs with TauCetiRoadmap.SUTypeUnitaryReconstruction; exact-head sections now reads all six unmerged supplier references"
   },
   "unmerged_comparison_supplier": 6723,
   "sources": [

@@ -136,3 +136,6 @@ Commit 04c6b6f8 qualifies both unitary-supplier Needs paragraphs with
 TauCetiRoadmap.SUTypeUnitaryReconstruction. The independent static
 reader also now handles that prefix. Green CI does not establish
 dependency completeness when the relevant references were never read.
+The corrected exact-head sections check now reports precisely the six
+unmerged #6723 references, with no cycle or other format finding. This
+matches the independent source-reference audit and verifies the correction.

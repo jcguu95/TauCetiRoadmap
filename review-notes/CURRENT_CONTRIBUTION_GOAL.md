@@ -15,8 +15,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   six checked supplier roadmaps. The initial CI passed but source
   inspection found its unknown-name parser missed acronym-led unmerged
   SUType references. Both Needs paragraphs now use the explicit package
-  prefix, and new exact-head CI remains in progress. Do not treat the
-  initial green result as proof that those suppliers exist on main.
+  prefix. Exact-head sections now reads all six references to unmerged
+  #6723, with zero cycles or other findings; validate remains in progress.
+  Do not treat the initial green result as proof that suppliers exist on main.
   The [receipt](sl-type-reconstruction-publication-20261216.json)
   records ownership and source limitations. The same source check also
   corrected the existing #6723's unverified all-twist scalar shortcut;
