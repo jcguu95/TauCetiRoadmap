@@ -1,0 +1,209 @@
+{
+  "checked_at": "2026-12-16T07:37:31.874Z",
+  "timezone": "UTC-6",
+  "description": "Exact-head upstream CI snapshot for the roadmap contribution goal",
+  "prs": [
+    {
+      "pr": 6418,
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+      "head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "reviews": 0,
+      "new_comments_since_0700_utc": 0,
+      "checks": [
+        {
+          "name": "build",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715485011/job/153146051136",
+          "started_utc": "2026-12-16T04:09:45Z",
+          "completed_utc": "2026-12-16T04:53:04Z",
+          "started_utc_minus_6": "2026-12-15T22:09:45",
+          "completed_utc_minus_6": "2026-12-15T22:53:04"
+        },
+        {
+          "name": "validate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715484996/job/153146051110",
+          "started_utc": "2026-12-16T04:10:03Z",
+          "completed_utc": "2026-12-16T04:12:02Z",
+          "started_utc_minus_6": "2026-12-15T22:10:03",
+          "completed_utc_minus_6": "2026-12-15T22:12:02"
+        },
+        {
+          "name": "sections",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715484996/job/153146050749",
+          "started_utc": "2026-12-16T04:09:28Z",
+          "completed_utc": "2026-12-16T04:10:13Z",
+          "started_utc_minus_6": "2026-12-15T22:09:28",
+          "completed_utc_minus_6": "2026-12-15T22:10:13"
+        }
+      ]
+    },
+    {
+      "pr": 6419,
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "reviews": 0,
+      "new_comments_since_0700_utc": 0,
+      "checks": [
+        {
+          "name": "build",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715492923/job/153146077778",
+          "started_utc": "2026-12-16T04:11:26Z",
+          "completed_utc": "2026-12-16T04:11:45Z",
+          "started_utc_minus_6": "2026-12-15T22:11:26",
+          "completed_utc_minus_6": "2026-12-15T22:11:45"
+        },
+        {
+          "name": "validate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715492847/job/153146077707",
+          "started_utc": "2026-12-16T04:12:32Z",
+          "completed_utc": "2026-12-16T04:15:11Z",
+          "started_utc_minus_6": "2026-12-15T22:12:32",
+          "completed_utc_minus_6": "2026-12-15T22:15:11"
+        },
+        {
+          "name": "sections",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715492847/job/153146077284",
+          "started_utc": "2026-12-16T04:10:20Z",
+          "completed_utc": "2026-12-16T04:10:55Z",
+          "started_utc_minus_6": "2026-12-15T22:10:20",
+          "completed_utc_minus_6": "2026-12-15T22:10:55"
+        }
+      ]
+    },
+    {
+      "pr": 6420,
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420",
+      "head": "337296f8efbb324fdead61a9965ed794bd261207",
+      "reviews": 0,
+      "new_comments_since_0700_utc": 0,
+      "checks": [
+        {
+          "name": "build",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49739917354/job/153225876012",
+          "started_utc": "2026-12-16T07:01:19Z",
+          "completed_utc": "2026-12-16T07:01:45Z",
+          "started_utc_minus_6": "2026-12-16T01:01:19",
+          "completed_utc_minus_6": "2026-12-16T01:01:45"
+        },
+        {
+          "name": "validate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49739917124/job/153225875080",
+          "started_utc": "2026-12-16T07:01:19Z",
+          "completed_utc": "2026-12-16T07:03:58Z",
+          "started_utc_minus_6": "2026-12-16T01:01:19",
+          "completed_utc_minus_6": "2026-12-16T01:03:58"
+        },
+        {
+          "name": "sections",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49739917124/job/153225875641",
+          "started_utc": "2026-12-16T07:01:19Z",
+          "completed_utc": "2026-12-16T07:01:53Z",
+          "started_utc_minus_6": "2026-12-16T01:01:19",
+          "completed_utc_minus_6": "2026-12-16T01:01:53"
+        }
+      ]
+    },
+    {
+      "pr": 6630,
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+      "head": "dacf48011939d9698179dff8ed7a359000afa232",
+      "reviews": 0,
+      "new_comments_since_0700_utc": 0,
+      "checks": [
+        {
+          "name": "build",
+          "status": "IN_PROGRESS",
+          "conclusion": "",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49744981396/job/153242465338",
+          "started_utc": "2026-12-16T07:34:59Z",
+          "completed_utc": "0001-01-01T00:00:00Z",
+          "started_utc_minus_6": "2026-12-16T01:34:59",
+          "completed_utc_minus_6": null
+        },
+        {
+          "name": "validate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49744981365/job/153242322849",
+          "started_utc": "2026-12-16T07:34:48Z",
+          "completed_utc": "2026-12-16T07:36:32Z",
+          "started_utc_minus_6": "2026-12-16T01:34:48",
+          "completed_utc_minus_6": "2026-12-16T01:36:32"
+        },
+        {
+          "name": "sections",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49744981365/job/153242322494",
+          "started_utc": "2026-12-16T07:34:43Z",
+          "completed_utc": "2026-12-16T07:35:16Z",
+          "started_utc_minus_6": "2026-12-16T01:34:43",
+          "completed_utc_minus_6": "2026-12-16T01:35:16"
+        }
+      ]
+    },
+    {
+      "pr": 6631,
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+      "head": "bfe91c02ed0e87f0055ee473f0849c743718fb09",
+      "reviews": 0,
+      "new_comments_since_0700_utc": 0,
+      "checks": [
+        {
+          "name": "build",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49743185567/job/153236480137",
+          "started_utc": "2026-12-16T07:22:48Z",
+          "completed_utc": "2026-12-16T07:23:12Z",
+          "started_utc_minus_6": "2026-12-16T01:22:48",
+          "completed_utc_minus_6": "2026-12-16T01:23:12"
+        },
+        {
+          "name": "validate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49743185464/job/153236479811",
+          "started_utc": "2026-12-16T07:22:47Z",
+          "completed_utc": "2026-12-16T07:24:45Z",
+          "started_utc_minus_6": "2026-12-16T01:22:47",
+          "completed_utc_minus_6": "2026-12-16T01:24:45"
+        },
+        {
+          "name": "sections",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49743185464/job/153236479311",
+          "started_utc": "2026-12-16T07:22:48Z",
+          "completed_utc": "2026-12-16T07:23:45Z",
+          "started_utc_minus_6": "2026-12-16T01:22:48",
+          "completed_utc_minus_6": "2026-12-16T01:23:45"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "PR6630 build is pending; section/dependency validation has passed at its current head",
+    "PR6631 and the original three PRs have successful current-head checks",
+    "README-only success is not a fresh certification of new Lean code or book statement equivalence",
+    "No local Lean/Lake/Python or toolchain/cache download",
+    "Human approval is not inferred from CI or AI reports"
+  ]
+}
