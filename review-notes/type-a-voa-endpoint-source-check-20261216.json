@@ -1,0 +1,28 @@
+{
+  "goal_status":"active",
+  "scope":"Finite nonunitary type-A VOA realization preparation, distinct from infinite SL_N reconstruction",
+  "source":"https://arxiv.org/abs/2611.41450v2",
+  "authors":["Thomas Creutzig","Terry Gannon","Jinwei Yang"],
+  "source_updated_utc":"2026-12-09T03:31:52Z",
+  "original_tex_file":"Type_A_reconstruction.tex",
+  "tex_sha256":"7d2c5f7faf25ab4a40a6e55df67743f91b6f6a412bdb2c48a18c0c2f973224e0",
+  "read":"Original TeX sections 3.1 and 4.2–4.3, including reconsection at lines 1283–1343",
+  "statement_scope":"Theorem 4.3.2: moderately rational VOA with braided equivalent ordinary modules; general even-N ribbon reconstruction not claimed",
+  "source_construction_problem":"n_(t+1) not defined in the stated range; extending the displayed formula gives the final numerator congruent to -u rather than u",
+  "counterexample_to_displayed_endpoint":{"N":2,"u":5,"v":7,"p":17,"t":14,"last_rank":2,"next_rank":10,"last_numerator":12,"intended_numerator":5,"actual_simple_count":11,"intended_simple_count":4},
+  "repaired_formula":"For u>N and p>u+N, take t=-u^(-1)N mod p and n_i=(-1)^(t+i+1)i*u mod p for 1<=i<=t+1",
+  "finite_arithmetic_controls":[
+    {"N":2,"u":5,"p":17,"t":3,"last_rank":2,"next_rank":3,"last_numerator":5},
+    {"N":3,"u":7,"p":19,"t":5,"last_rank":3,"next_rank":4,"last_numerator":7},
+    {"N":4,"u":9,"p":29,"t":6,"last_rank":4,"next_rank":5,"last_numerator":9}
+  ],
+  "remaining_unit_cases":["u=N gives unit category","intermediate rank one requires explicit unit-category convention"],
+  "construction_queue_targets":8,
+  "existing_roadmap_survey":"Targeted main VertexOperatorAlgebrasAndTensorCategories text; not exhaustive unmerged-PR survey",
+  "new_pr_published":false,
+  "main_theorem_disproved":false,
+  "voa_proof_claimed":false,
+  "local_lean_or_python_run":false,
+  "pdf_or_image_inspection":false,
+  "disclosure":"aided by Muse Spark and Codex"
+}

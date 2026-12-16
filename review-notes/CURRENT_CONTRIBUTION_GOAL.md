@@ -41,6 +41,14 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Work order
 
+The [finite type-A VOA endpoint check](TYPE_A_VOA_RECONSTRUCTION_ENDPOINT_CHECK.md)
+continues the realization scope left outside #6695. Original 2611.41450v2 TeX confirms an
+index/sign mismatch in its displayed induction: (N,u,v,p)=(2,5,7,17) ends at numerator 12
+instead of 5. A corrected finite arithmetic target, three small controls and eight construction
+targets are recorded. This is not a disproof of the realization theorem or a substitute for
+the still-open general infinite/nonunitary SL_N source work. Complete the moderately rational
+VOA, W-algebra, local-extension and unmerged-roadmap ownership survey before publishing that scope.
+
 GradedCentresAndHQFTComparison, [PR #6725](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725), now supplies eleven proposed sections toward G09/G11: arbitrary-G graded carriers, relative centres, explicit pivotal crossing composites, graded Hopf-monad/coends, nonzero-D modularity, graph surgery/state-sum HQFTs, handle coends, weighted torus vectors and their natural monoidal comparison. Source corrections and finite contraction/orbit controls are recorded separately. General anomaly-enriched modular functors remain a separate scope. The earlier source-preparation receipt is historical; this published charter is its follow-up.
 
 1. Address new maintainer/reviewer feedback on published contributions before opening another mathematical scope. Verify the reviewed commit against the current head and answer each surviving point.
