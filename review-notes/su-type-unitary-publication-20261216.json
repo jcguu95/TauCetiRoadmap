@@ -1,0 +1,86 @@
+{
+  "at": "2026-12-16T14:14:05.042Z",
+  "pr": 6723,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723",
+  "head": "7171e594c8233132b93b34e7d14fbcc8cb86c1ee",
+  "branch": "jcguu95/su-type-unitary-reconstruction-20261216",
+  "worktree": "/private/tmp/tauceti-su-type-unitary-20261216",
+  "intention": 6722,
+  "claim": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6722#issuecomment-7773613531",
+  "review_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723#issuecomment-7773628844",
+  "section_count": 9,
+  "admitted_theorem_signatures": 2,
+  "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "source_receipt": "su-type-unitary-source-check-20261216.json",
+  "checks": [
+    {
+      "name": "build",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742627/job/153487937726"
+    },
+    {
+      "name": "validate",
+      "status": "IN_PROGRESS",
+      "conclusion": "",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742850/job/153487937342"
+    },
+    {
+      "name": "enable",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816806505/job/153488170730"
+    },
+    {
+      "name": "resolve",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816743730/job/153487944999"
+    },
+    {
+      "name": "intentions",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742716/job/153487938024"
+    },
+    {
+      "name": "enable",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742810/job/153487938251"
+    },
+    {
+      "name": "grant",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742668/job/153487937047"
+    },
+    {
+      "name": "gate",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816743730/job/153488040096"
+    },
+    {
+      "name": "sections",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742850/job/153487938041"
+    }
+  ],
+  "labels": [
+    {
+      "id": "LA_kwDOSvhRGs8AAAACqceTYg",
+      "name": "awaiting-review",
+      "description": "",
+      "color": "0260C9"
+    }
+  ],
+  "author_Lean_run": false,
+  "scope": "Infinite SU(d)-type C*-tensor-category unitary reconstruction, specified braiding existence, generator recognition and compact realizations.",
+  "remaining_scope": [
+    "General infinite nonunitary Kazhdan-Wenzl classification",
+    "VOA reconstruction suppliers and equivalences"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

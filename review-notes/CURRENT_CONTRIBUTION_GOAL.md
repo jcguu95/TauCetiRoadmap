@@ -19,11 +19,13 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 - UnipotentCharacterSheavesAndModularPackets, PR #6721: seven sections toward G14, including corrected morphism/packet-shift conventions, Heisenberg and general shifted packets, geometric induction and the duality/Gauss-sum theorem. Finite-field character classification and general modular realizability are outside the scope.
 
+- SUTypeUnitaryReconstruction, PR #6723: nine sections toward the infinite SU(d) C*-specialization of G10, including native parameter/letter reversal, standard Markov traces, determinant phase, full Hom reconstruction, ordinary braiding existence, morphism-generated recognition and compact realizations. Source norm/phase and projection-proof corrections have finite controls. Two admitted native Hecke signatures are not completed proofs. General nonunitary infinite reconstruction and VOA comparisons remain separate scope.
+
 ## Work order
 
 1. Address new maintainer/reviewer feedback on published contributions before opening another mathematical scope. Verify the reviewed commit against the current head and answer each surviving point.
 2. Track the published weakly group-theoretical property-F theorem against its explicit supplier PRs. Keep the determinant-gauge D^4 correction and scalar-kernel transfer explicit. Address review or genuine dependency cycles without obscuring unmerged prerequisites. The general weak-integral conjecture and the newer necessary-condition results remain separate scopes.
-3. Continue the infinite SL_n representation-ring categorification question, using the SU(d) C*-source preparation without substituting its unitary specialization for the general tensor-category theorem. The finite Verlinde part is now PR #6695 and awaits its own review and build.
+3. Continue the general nonunitary infinite SL_n representation-ring categorification question without substituting the SU(d) C*-specialization now specified in PR #6723. The finite Verlinde part is PR #6695; each awaits its own review and build. Find an independently readable primary reconstruction source before claiming the full general theorem.
 4. Continue the remaining G09/G11/G14–G17 source gaps, with the finite crossed-module state-sum part of G09 now proposed in #6715. Next compare the aspherical surgery/graded-centre direction with its primary sources and exact existing suppliers. Take only a scope with enough primary-source and supplier evidence to write definite targets. Do not claim general numerical realizability, complete TQFT comparison or physical applications from nearby definitions.
 
 ## Completion evidence for each contribution

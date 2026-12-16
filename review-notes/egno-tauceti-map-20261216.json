@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T13:58:19.548Z",
+    "updated_utc": "2026-12-16T14:14:05.042Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -39049,11 +39049,37 @@
         "status": "partially_proposed_in_open_unmerged_roadmap",
         "resolution": "Finite complex Verlinde-rule classification, with marked and unmarked equivalence distinguished",
         "remaining": [
-          "Infinite SU(N) representation-ring classification",
-          "General nonunitary tensor-category comparison with SU(d)-type C* classification",
+          "General infinite nonunitary Kazhdan-Wenzl classification and comparison with the C*-specialization",
           "VOA reconstruction suppliers and precise equivalences"
         ],
-        "receipt": "type-a-fusion-publication-20261216.json"
+        "receipt": "type-a-fusion-publication-20261216.json",
+        "additional_proposals": [
+          {
+            "pr": 6723,
+            "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723",
+            "head": "7171e594c8233132b93b34e7d14fbcc8cb86c1ee",
+            "roadmap": "SUTypeUnitaryReconstruction",
+            "sections": [
+              "0.1",
+              "0.2",
+              "1.1",
+              "1.2",
+              "2.1",
+              "2.2",
+              "3.1",
+              "3.2",
+              "4.1"
+            ],
+            "status": "partial_proposal_in_open_unmerged_roadmap",
+            "scope": "Infinite SU(d)-type C*-tensor-category unitary reconstruction, specified braiding existence, generator recognition and compact realizations.",
+            "remaining_scope": [
+              "General infinite nonunitary Kazhdan-Wenzl classification",
+              "VOA reconstruction suppliers and equivalences"
+            ],
+            "receipt": "su-type-unitary-source-check-20261216.json",
+            "publication_receipt": "su-type-unitary-publication-20261216.json"
+          }
+        ]
       },
       {
         "id": "G16",
@@ -39143,7 +39169,9 @@
       "full-centre-publication-20261216.json",
       "weakly-group-braid-source-check-20261216.json",
       "weakly-group-braid-publication-20261216.json",
-      "weakly-group-core-classification-20261216.json"
+      "weakly-group-core-classification-20261216.json",
+      "su-type-unitary-source-check-20261216.json",
+      "su-type-unitary-publication-20261216.json"
     ]
   }
 }

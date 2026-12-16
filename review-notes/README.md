@@ -46,3 +46,5 @@ Latest source and review follow-ups:
 - Ribbon-centre TQFT comparison: [source and projector/normalization controls](tv-centre-source-check-20261216.json) and [publication](tv-centre-publication-20261216.json), PR #6718. Seven sections toward G11; general modular anomaly and punctured-surface theory are separate.
 
 - Unipotent character sheaves: [sources and exact finite controls](unipotent-character-sheaves-source-check-20261216.json), [publication](unipotent-character-sheaves-publication-20261216.json), PR #6721. Seven sections toward G14; admitted prototypes are not geometric proofs.
+
+- Infinite SU(d)-type C*-reconstruction: [sources and finite controls](su-type-unitary-source-check-20261216.json), [publication](su-type-unitary-publication-20261216.json), PR #6723. Nine sections, with native Hecke parameter, determinant norm/phase and morphism-generated subcategory distinctions. General nonunitary infinite reconstruction is separate.

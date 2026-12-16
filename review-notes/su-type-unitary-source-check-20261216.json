@@ -1,0 +1,186 @@
+{
+  "at": "2026-12-16T14:11:26.052Z",
+  "roadmap": "SUTypeUnitaryReconstruction",
+  "historical_gap": "G10 infinite SU(d)-type C*-specialization; not the full nonunitary KW classification",
+  "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "section_ids": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "3.1",
+    "3.2",
+    "4.1"
+  ],
+  "Needs_pairs": 9,
+  "inspected_supplier_headings": {
+    "CategoricalOperatorAlgebras": [
+      "CA1a",
+      "CA2a"
+    ],
+    "TypeAHeckeAlgebras": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.4",
+      "3.1",
+      "3.6",
+      "3.7"
+    ],
+    "GenericQuantumGroupTensorCategories": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "QuantumGroups": [
+      "2.1",
+      "2.2",
+      "3.1",
+      "3.2",
+      "3.3",
+      "4.1",
+      "4.2",
+      "6.1",
+      "6.2",
+      "6.3"
+    ],
+    "SchurWeyl": [
+      "8.1",
+      "8.2",
+      "8.3"
+    ]
+  },
+  "local_dependency_graph": {
+    "0.1": [],
+    "0.2": [
+      "0.1"
+    ],
+    "1.1": [
+      "0.1",
+      "0.2"
+    ],
+    "1.2": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "2.1": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2"
+    ],
+    "2.2": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1"
+    ],
+    "3.1": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1",
+      "2.2"
+    ],
+    "3.2": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1",
+      "2.2"
+    ],
+    "4.1": [
+      "0.1",
+      "0.2",
+      "2.1",
+      "2.2"
+    ]
+  },
+  "sources": [
+    {
+      "key": "J",
+      "file": "jordans-SUmud.tex",
+      "sha256": "b9aaf1534a6436d977c06bf4d6934228bbcfdd4310208b21f7095d87627bec4d"
+    },
+    {
+      "key": "NYv1",
+      "file": "neshveyev-yamashita-twists.html",
+      "sha256": "067a27947b3c2118bfa5df802a8130c2a9a3b07b450f3f884b9b6180005c07c0"
+    },
+    {
+      "key": "NYv2",
+      "file": "neshveyev-yamashita-twists-v2.html",
+      "sha256": "398370ef1e14a5fe08538b7292f98877806b5a3eb40a0476db47d3bf91ddd6eb"
+    },
+    {
+      "key": "Jabstract",
+      "file": "jordans-arxiv-abstract.html",
+      "sha256": "1b54ebc1f414f02085fc64e9fd703880970787f2114317943b477bda20945fd6"
+    }
+  ],
+  "finite_controls": {
+    "scaled_g": [
+      [
+        -3,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "scaled_exterior_projection": [
+      [
+        4,
+        -2
+      ],
+      [
+        -2,
+        1
+      ]
+    ],
+    "determinant_squared_norm": 5,
+    "wrong_source_embedding_squared_norm": 1.25,
+    "determinant_transport_tau": 0.125,
+    "adjacent_projections_noncommute": true,
+    "adjacent_product_not_idempotent": true,
+    "common_exterior_range_dimension": 1,
+    "cyclic_cocycle_pentagons": 978,
+    "primitive_d3_inverse_exponent_distinct": true,
+    "intrinsic_dimension": 2.5,
+    "Hilbert_dimension": 2,
+    "ambient_End_dimension": 4,
+    "generated_End_dimension": 1
+  },
+  "source_reading": "Jordans actual selected definitions and proofs in sections 2-7, including embedding proof and full Hom padding. NY actual v1/v2 introduction, central twist constructions, Proposition 4.1/4.3 and v2 Remark 4.4 necessity argument. Not a complete reading of every proof.",
+  "source_corrections": [
+    "Jordans semiring [V+V] -> [U+V].",
+    "Norm of S is square root of [d]_(1/Q)!, not that factorial.",
+    "Embedding must preserve this norm, and its twist phase must be omega inverse.",
+    "Exterior-power inclusion reversed in source.",
+    "Product of adjacent exterior projections is not their intersection projection.",
+    "Generated category is not full in the ambient category."
+  ],
+  "limitations": [
+    "No local Lean or Python run; no author Lean compilation.",
+    "Finite controls do not prove the classification.",
+    "No PDF/image viewed.",
+    "Original KW volume and FH book not independently read.",
+    "General nonunitary infinite classification remains a separate full-goal gap."
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "overlap_search": {
+    "Mathlib_open_Hecke_PRs": "19 hits; inspected actual #43087 patch at 5dc17c8c0225f99499bfcd238146f94190cf8803. Group-intertwiner HeckeModule, not type-A deformation.",
+    "Mathlib_CStar_category_open_PRs": [],
+    "TauCetiRoadmap_Jordans_open_PRs": [],
+    "Zulip_web_search": "CStar category yielded no hits; Hecke tensor yielded PDF-only unrelated results, not opened. Limited search, not exhaustive absence."
+  }
+}
