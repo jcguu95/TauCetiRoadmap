@@ -1,0 +1,105 @@
+{
+  "at": "2026-12-16T14:37:49.677Z",
+  "pr": 6725,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725",
+  "head": "56fc70a8c92c7e4e711a6705234bed41e6ac32fd",
+  "branch": "jcguu95/graded-centres-hqft-comparison-20261216",
+  "worktree": "/private/tmp/tauceti-graded-centres-hqft-20261216",
+  "intention": 6724,
+  "claim": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6724#issuecomment-7774399165",
+  "review_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725#issuecomment-7774417983",
+  "section_count": 11,
+  "admitted_theorem_signatures": 1,
+  "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "source_receipt": "graded-centre-hqft-source-check-20261216.json",
+  "checks": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813074/job/153505943485",
+      "name": "build",
+      "startedAt": "2026-12-16T14:37:06Z",
+      "status": "QUEUED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813130/job/153505943288",
+      "name": "validate",
+      "startedAt": "2026-12-16T14:37:05Z",
+      "status": "QUEUED",
+      "workflowName": "Goals"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821817948/job/153505990070",
+      "name": "intentions",
+      "startedAt": "2026-12-16T14:37:09Z",
+      "status": "QUEUED",
+      "workflowName": "Intentions"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813075/job/153505942942",
+      "name": "enable",
+      "startedAt": "2026-12-16T14:37:05Z",
+      "status": "QUEUED",
+      "workflowName": "auto-merge"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813004/job/153505943391",
+      "name": "grant",
+      "startedAt": "2026-12-16T14:37:06Z",
+      "status": "QUEUED",
+      "workflowName": "grant-triage"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-16T14:37:06Z",
+      "conclusion": "SKIPPED",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813410/job/153505949854",
+      "name": "resolve",
+      "startedAt": "2026-12-16T14:37:06Z",
+      "status": "COMPLETED",
+      "workflowName": "progress-merge"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813130/job/153505942650",
+      "name": "sections",
+      "startedAt": "2026-12-16T14:37:05Z",
+      "status": "QUEUED",
+      "workflowName": "Goals"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-16T14:37:06Z",
+      "conclusion": "SKIPPED",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813410/job/153505950865",
+      "name": "gate",
+      "startedAt": "2026-12-16T14:37:06Z",
+      "status": "COMPLETED",
+      "workflowName": "progress-merge"
+    }
+  ],
+  "review_observation": [],
+  "limits": [
+    "Author finite/source checks, not independent review or general proofs.",
+    "No local Lean/Lake/Python or PDF/image rendering.",
+    "Current-head CI is queued; unmerged suppliers 6675,6681,6718 are explicit.",
+    "General Lagrangian/Maslov-enriched modular functors remain outside this charter."
+  ],
+  "disclosure": "aided by Muse Spark and Codex"
+}

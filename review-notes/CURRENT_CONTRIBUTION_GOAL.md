@@ -23,6 +23,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Work order
 
+GradedCentresAndHQFTComparison, [PR #6725](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725), now supplies eleven proposed sections toward G09/G11: arbitrary-G graded carriers, relative centres, explicit pivotal crossing composites, graded Hopf-monad/coends, nonzero-D modularity, graph surgery/state-sum HQFTs, handle coends, weighted torus vectors and their natural monoidal comparison. Source corrections and finite contraction/orbit controls are recorded separately. General anomaly-enriched modular functors remain a separate scope. The earlier source-preparation receipt is historical; this published charter is its follow-up.
+
 1. Address new maintainer/reviewer feedback on published contributions before opening another mathematical scope. Verify the reviewed commit against the current head and answer each surviving point.
 2. Track the published weakly group-theoretical property-F theorem against its explicit supplier PRs. Keep the determinant-gauge D^4 correction and scalar-kernel transfer explicit. Address review or genuine dependency cycles without obscuring unmerged prerequisites. The general weak-integral conjecture and the newer necessary-condition results remain separate scopes.
 3. Continue the general nonunitary infinite SL_n representation-ring categorification question without substituting the SU(d) C*-specialization now specified in PR #6723. The finite Verlinde part is PR #6695; each awaits its own review and build. Find an independently readable primary reconstruction source before claiming the full general theorem.

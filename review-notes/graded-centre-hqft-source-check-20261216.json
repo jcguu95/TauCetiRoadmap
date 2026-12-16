@@ -1,0 +1,439 @@
+{
+  "at": "2026-12-16T14:34:28.579Z",
+  "roadmap": "GradedCentresAndHQFTComparison",
+  "historical_gaps": [
+    "G09 arbitrary-G graded-centre/surgery comparison",
+    "G11 graph-HQFT comparison; general enriched anomaly remains separate"
+  ],
+  "section_ids": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "3.1",
+    "3.2",
+    "3.3",
+    "4.1",
+    "4.2"
+  ],
+  "Needs_pairs": 11,
+  "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "proposed_supplier_pins": {
+    "TuraevViroStateSum": "708c8cc42d922539c6517a198f0089c15a2340ea",
+    "ReshetikhinTuraevSurgeryInvariants": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+    "TuraevViroCentreComparison": "37baa516283a7c1828709b4fc18f8ca997785b46"
+  },
+  "inspected_supplier_headings": {
+    "TensorGroupActionsAndEquivariantization": [
+      "0.1",
+      "1.1b",
+      "3.1"
+    ],
+    "TensorMoritaAndCentres": [
+      "3.1"
+    ],
+    "PivotalSpherical": [
+      "2.1",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "6.1",
+      "6.2",
+      "11.1",
+      "11.2",
+      "11.3",
+      "11.4",
+      "11.5"
+    ],
+    "BraidedFusionAndModularData": [
+      "1.2",
+      "2.1",
+      "2.3",
+      "3.1"
+    ],
+    "ConcreteFusionCategories": [
+      "0.1",
+      "0.2"
+    ],
+    "DiagrammaticCoherence": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "6.1",
+      "7.1",
+      "8.1",
+      "8.2"
+    ],
+    "GeometricTopology": [
+      "1.1",
+      "1.3",
+      "1.5",
+      "1.7",
+      "5.1",
+      "5.2",
+      "11.2",
+      "11.3"
+    ],
+    "ReshetikhinTuraevSurgeryInvariants": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1"
+    ],
+    "TuraevViroStateSum": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1",
+      "2.2",
+      "2.3"
+    ],
+    "TuraevViroCentreComparison": [
+      "3.1"
+    ]
+  },
+  "local_dependency_graph": {
+    "0.1": [],
+    "0.2": [
+      "0.1"
+    ],
+    "1.1": [
+      "0.1",
+      "0.2"
+    ],
+    "1.2": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "2.1": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2"
+    ],
+    "2.2": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1"
+    ],
+    "3.1": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "3.2": [
+      "1.1",
+      "2.1",
+      "3.1"
+    ],
+    "3.3": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1",
+      "3.1"
+    ],
+    "4.1": [
+      "1.1",
+      "1.2",
+      "2.1",
+      "3.1",
+      "3.2",
+      "3.3"
+    ],
+    "4.2": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1",
+      "3.1",
+      "3.2",
+      "3.3",
+      "4.1"
+    ]
+  },
+  "sources": [
+    {
+      "key": "GC",
+      "arxiv": "1208.5696v1",
+      "url": "https://arxiv.org/html/1208.5696v1",
+      "sha256": "df2cfbbb34a0768c0aa099feba25f5469e5a2cbc97487442c3381b8b71027fc2"
+    },
+    {
+      "key": "I",
+      "arxiv": "1202.6292v2",
+      "url": "https://arxiv.org/html/1202.6292v2",
+      "sha256": "12e4fafcbf564322a08ffb20aee03415832269a516610ea04cbdf20c97bb8fea"
+    },
+    {
+      "key": "II",
+      "arxiv": "1303.1331v1",
+      "url": "https://arxiv.org/html/1303.1331v1",
+      "sha256": "3f690986d51056783f517fd0b85a9b3be665046d907ca93373e66923e1494133"
+    },
+    {
+      "key": "III",
+      "arxiv": "1911.10257v1",
+      "url": "https://arxiv.org/html/1911.10257v1",
+      "sha256": "055109fa03b4df829981e0c462fadcc25682a9bb0db03b38e7b6fa3aa7b0f225"
+    }
+  ],
+  "source_reading": "Actual GC selected 3-5, 8.3-8.5, 10.1-10.4 and Appendix A; I actual 7.1-7.2 and 8.4-8.5 formulas/gluing/projectors; II actual introduction and 13.1/13.3 plus selected track/evaluation statements; III actual 2.3-2.8, 8.2-8.4, 10.2-10.4, 11.1-11.3, 12.1-12.2 and Appendix A. The algebraic pi/Gamma/gamma/delta formulas were derived from the typed pairings and tested; no graphical images were inspected.",
+  "source_corrections": [
+    "GC Lemma 4.6(a) prose reverses the displayed delta direction phi_V -> phi_U.",
+    "GC F_alpha degree statement before Lemma 10.3 conflicts with Z_alpha(C_beta) subset C_(alpha^-1 beta alpha).",
+    "GC 5.6 K-action extraction must use sigma_(k[k]), a neutral argument, rather than sigma_(k[s(alpha)]).",
+    "I gluing uses the actual two input cobordisms M0/M1 rather than the stray M label in the displayed summand."
+  ],
+  "finite_controls": {
+    "Hilbert": [
+      {
+        "dimension": 2,
+        "scaled_projection_square": "Q^2=d Q",
+        "projection_trace": 1,
+        "Gamma": 1,
+        "Gamma_inverse": 1,
+        "gamma": 1,
+        "missing_inverse_normalizer": 2
+      },
+      {
+        "dimension": 3,
+        "scaled_projection_square": "Q^2=d Q",
+        "projection_trace": 1,
+        "Gamma": 1,
+        "Gamma_inverse": 1,
+        "gamma": 1,
+        "missing_inverse_normalizer": 3
+      },
+      {
+        "dimension": 4,
+        "scaled_projection_square": "Q^2=d Q",
+        "projection_trace": 1,
+        "Gamma": 1,
+        "Gamma_inverse": 1,
+        "gamma": 1,
+        "missing_inverse_normalizer": 4
+      }
+    ],
+    "tensor_word_type_checks": {
+      "pi": {
+        "input": [
+          "V*",
+          "A",
+          "V"
+        ],
+        "insert": [
+          "V*",
+          "A",
+          "V",
+          "V*",
+          "V"
+        ],
+        "halfbraid": [
+          "V*",
+          "V",
+          "V*",
+          "A",
+          "V"
+        ],
+        "output": [
+          "V*",
+          "A",
+          "V"
+        ]
+      },
+      "Gamma": {
+        "input": [
+          "A",
+          "X"
+        ],
+        "insert": [
+          "A",
+          "X",
+          "V*",
+          "V"
+        ],
+        "halfbraid": [
+          "X",
+          "V*",
+          "A",
+          "V"
+        ],
+        "output": [
+          "X",
+          "E"
+        ]
+      },
+      "Gamma_inverse": {
+        "input": [
+          "X",
+          "E"
+        ],
+        "split": [
+          "X",
+          "V*",
+          "A",
+          "V"
+        ],
+        "halfbraid_inverse": [
+          "A",
+          "X",
+          "V*",
+          "V"
+        ],
+        "output": [
+          "A",
+          "X"
+        ]
+      },
+      "gamma": {
+        "input": [
+          "E",
+          "Y"
+        ],
+        "split_insert": [
+          "V*",
+          "A",
+          "V",
+          "Y",
+          "V*",
+          "V"
+        ],
+        "halfbraid": [
+          "V*",
+          "V",
+          "Y",
+          "V*",
+          "A",
+          "V"
+        ],
+        "evaluate": [
+          "Y",
+          "V*",
+          "A",
+          "V"
+        ],
+        "output": [
+          "Y",
+          "E"
+        ]
+      },
+      "delta": {
+        "input": [
+          "E_V"
+        ],
+        "insert": [
+          "U*",
+          "U",
+          "E_V"
+        ],
+        "Gamma_inverse": [
+          "U*",
+          "A",
+          "U"
+        ],
+        "output": [
+          "E_U"
+        ]
+      }
+    },
+    "S3_right_action_checks": 216,
+    "S3_to_C2_K_orbits": [
+      {
+        "representative": "012",
+        "neutral": true,
+        "orbit_size": 1,
+        "stabilizer_size": 3,
+        "number_of_characters": 3,
+        "simple_dimension": 1
+      },
+      {
+        "representative": "021",
+        "neutral": false,
+        "orbit_size": 3,
+        "stabilizer_size": 1,
+        "number_of_characters": 1,
+        "simple_dimension": 3
+      },
+      {
+        "representative": "120",
+        "neutral": true,
+        "orbit_size": 1,
+        "stabilizer_size": 3,
+        "number_of_characters": 3,
+        "simple_dimension": 1
+      },
+      {
+        "representative": "201",
+        "neutral": true,
+        "orbit_size": 1,
+        "stabilizer_size": 3,
+        "number_of_characters": 3,
+        "simple_dimension": 1
+      }
+    ],
+    "relative_neutral_dimension": 9,
+    "relative_non_neutral_dimension": 9,
+    "relative_total_dimension": 18,
+    "equivariantized_dimension": 36,
+    "odd_torus_filling_coefficient": 1,
+    "unweighted_wrong_coefficient": 0.3333333333333333,
+    "gluing_ball_exponent_identity": true,
+    "Hilbert_basis_contractions": "All A/X/Y basis indices in dimensions 2, V dimensions 2-4; integer numerator evaluation of Gamma, Gamma inverse, gamma and tensorator words. Delta tested for U dimension 2 and V dimension 3.",
+    "charged_Vec_C2": {
+      "scaled_projection": [
+        [
+          1,
+          -1
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "Gamma_even": 1,
+      "Gamma_odd": -1,
+      "gamma_even": 1,
+      "gamma_odd": -1,
+      "method": "Exact sign-character evaluation of the same tensor-word contractions; p and q carry the sign weights."
+    }
+  },
+  "native_signature_source": {
+    "mathlib_pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "import": "Mathlib.CategoryTheory.Monoidal.Category",
+    "blob": "c3fdcef7e3c92b7b7b9f5f9380e78ae573feba26",
+    "author_Lean_run": false
+  },
+  "overlap_search": {
+    "open_Mathlib_relative_center_and_centre": [],
+    "open_Mathlib_Hopf_monad": [],
+    "open_TauCetiRoadmap_graded_center": [],
+    "open_TauCetiRoadmap_HQFT": [
+      6715,
+      6718,
+      6681
+    ],
+    "Zulip_relative_center_web": [],
+    "limit": "Limited term searches, not exhaustive absence evidence."
+  },
+  "limitations": [
+    "No author Lean compilation or proof run.",
+    "Finite tensor/Hilbert/group controls do not prove general crossing, modularity or HQFT comparison.",
+    "No PDF/image viewed.",
+    "Original TV book, BV monad papers and original Mueger theorem were not independently read.",
+    "Graphical-only maps are expressed here by derived algebraic composites; source agreement requires mathematical review, not merely the finite Hilbert test.",
+    "General Lagrangian/Maslov-enriched modular functors and full extended HQFTs are outside this charter and remain full-goal scopes."
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

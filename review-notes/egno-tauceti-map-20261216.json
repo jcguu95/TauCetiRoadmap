@@ -38968,6 +38968,29 @@
             "remaining_scope": "General modular anomaly theory, punctured surfaces, fully extended theories, HQFT surgery/graded-centre comparison and positive-characteristic/ring extensions",
             "receipt": "tv-centre-source-check-20261216.json",
             "publication_receipt": "tv-centre-publication-20261216.json"
+          },
+          {
+            "pr": 6725,
+            "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725",
+            "head": "56fc70a8c92c7e4e711a6705234bed41e6ac32fd",
+            "roadmap": "GradedCentresAndHQFTComparison",
+            "sections": [
+              "0.1",
+              "0.2",
+              "1.1",
+              "1.2",
+              "2.1",
+              "2.2",
+              "3.1",
+              "3.2",
+              "3.3",
+              "4.1",
+              "4.2"
+            ],
+            "status": "proposed_in_open_unmerged_roadmap",
+            "scope": "Arbitrary-G relative centre, crossing, graded coends/modularity and natural graph-HQFT comparison; not general anomaly-enriched modular functors",
+            "receipt": "graded-centre-hqft-source-check-20261216.json",
+            "publication_receipt": "graded-centre-hqft-publication-20261216.json"
           }
         ]
       },
@@ -39131,7 +39154,32 @@
         "resolution": "Finite crossed-module Hom/object gradings, target-space comparison and state-sum HQFT with transfer controls",
         "remaining_scope": "Surgery HQFT, graded-centre comparison, all HQFT classification, infinite crossed modules and the general twisted cohomological conjecture are not supplied",
         "receipt": "crossed-module-hqft-source-check-20261216.json",
-        "publication_receipt": "crossed-module-hqft-publication-20261216.json"
+        "publication_receipt": "crossed-module-hqft-publication-20261216.json",
+        "additional_proposals": [
+          {
+            "pr": 6725,
+            "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725",
+            "head": "56fc70a8c92c7e4e711a6705234bed41e6ac32fd",
+            "roadmap": "GradedCentresAndHQFTComparison",
+            "sections": [
+              "0.1",
+              "0.2",
+              "1.1",
+              "1.2",
+              "2.1",
+              "2.2",
+              "3.1",
+              "3.2",
+              "3.3",
+              "4.1",
+              "4.2"
+            ],
+            "status": "proposed_in_open_unmerged_roadmap",
+            "scope": "Arbitrary-G relative centre, crossing, graded coends/modularity and natural graph-HQFT comparison; not general anomaly-enriched modular functors",
+            "receipt": "graded-centre-hqft-source-check-20261216.json",
+            "publication_receipt": "graded-centre-hqft-publication-20261216.json"
+          }
+        ]
       },
       {
         "id": "G14",
@@ -39171,7 +39219,9 @@
       "weakly-group-braid-publication-20261216.json",
       "weakly-group-core-classification-20261216.json",
       "su-type-unitary-source-check-20261216.json",
-      "su-type-unitary-publication-20261216.json"
+      "su-type-unitary-publication-20261216.json",
+      "graded-centre-hqft-source-check-20261216.json",
+      "graded-centre-hqft-publication-20261216.json"
     ]
   }
 }

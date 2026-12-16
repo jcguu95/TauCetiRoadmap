@@ -247,6 +247,8 @@ The [finite quadratic-module follow-up](FINITE_QUADRATIC_WITT_FOLLOWUP.md) speci
 
 ## Lookup
 
+G09/G11 graded follow-up: [PR #6725](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725), `GradedCentresAndHQFTComparison`, adds eleven proposed sections on arbitrary-G relative centres and crossings, graded coends and modularity, graph surgery/state-sum HQFTs, handle coends and the weighted torus/natural comparison. [Source controls](graded-centre-hqft-source-check-20261216.json) and [publication receipt](graded-centre-hqft-publication-20261216.json) retain exact heads and limits. This is a roadmap proposal, not proof coverage; general anomaly-enriched modular functors and classification of all HQFTs remain distinct.
+
 For example, retrieve the record for book number 7.8.17 with a lightweight JSON query:
 
 ```sh
