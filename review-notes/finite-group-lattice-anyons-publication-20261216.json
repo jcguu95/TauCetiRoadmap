@@ -1,0 +1,78 @@
+{
+  "at": "2026-12-16T15:07:29.332Z",
+  "pr": 6729,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6729",
+  "head": "d9e233c66d427a75b96d8386ac3b76920b3b8f16",
+  "state": "open",
+  "branch": "jcguu95/finite-group-lattice-anyons-20261216",
+  "worktree": "/private/tmp/tauceti-finite-group-lattice-anyons-20261216",
+  "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "intention": 6728,
+  "claim": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6728#issuecomment-7775301381",
+  "review_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6729#issuecomment-7775342759",
+  "section_count": 10,
+  "admitted_theorem_signatures": 2,
+  "source_receipt": "finite-group-lattice-anyons-source-check-20261216.json",
+  "checks": [
+    {
+      "conclusion": "skipped",
+      "details_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828129119/job/153528537356",
+      "name": "gate",
+      "status": "completed"
+    },
+    {
+      "conclusion": "skipped",
+      "details_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828129119/job/153528535863",
+      "name": "resolve",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "details_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828127771/job/153528530773",
+      "name": "enable",
+      "status": "completed"
+    },
+    {
+      "conclusion": null,
+      "details_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828128174/job/153528528263",
+      "name": "validate",
+      "status": "in_progress"
+    },
+    {
+      "conclusion": null,
+      "details_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828127945/job/153528528112",
+      "name": "build",
+      "status": "in_progress"
+    },
+    {
+      "conclusion": "success",
+      "details_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828128174/job/153528527279",
+      "name": "sections",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "details_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828127757/job/153528527047",
+      "name": "intentions",
+      "status": "completed"
+    },
+    {
+      "conclusion": "success",
+      "details_url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828127843/job/153528525636",
+      "name": "grant",
+      "status": "completed"
+    }
+  ],
+  "author_feedback_queue": {
+    "query": "open author:jcguu95 label:awaiting-author in TauCetiRoadmap",
+    "results": [],
+    "limit": "Label-based queue observation, not absence of all comments."
+  },
+  "limits": [
+    "Author finite/source checks do not prove the general construction or substitute for independent review.",
+    "Sections passed; validate/build were in progress at the exact-head read.",
+    "No local Lean/Lake/Python or PDF/image inspection.",
+    "Physical phase classification, stability, thresholds, general modular functors and computational universality are outside this charter."
+  ],
+  "disclosure": "aided by Muse Spark and Codex"
+}

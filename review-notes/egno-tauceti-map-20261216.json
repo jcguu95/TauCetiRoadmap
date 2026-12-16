@@ -39208,7 +39208,32 @@
         "resolution": "Finite-group lattice anyon carrier, commuting projectors, gauge-orbit ground states, site double, typed ribbons and fusion/braid comparisons identified from actual Kitaev primary passages",
         "receipt": "FINITE_GROUP_ANYON_SOURCE_PREPARATION.md",
         "finite_controls": "kitaev-source-controls-20261216.json",
-        "remaining_scope": "Endpoint locality/R-matrix and exact native/open-PR survey need completion; no universal-computation or physical phase-classification theorem claimed"
+        "remaining_scope": "Endpoint locality/R-matrix and exact native/open-PR survey need completion; no universal-computation or physical phase-classification theorem claimed",
+        "additional_proposals": [
+          {
+            "pr": 6729,
+            "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6729",
+            "head": "d9e233c66d427a75b96d8386ac3b76920b3b8f16",
+            "roadmap": "FiniteGroupLatticeAnyons",
+            "sections": [
+              "0.1",
+              "0.2",
+              "1.1",
+              "1.2",
+              "2.1",
+              "2.2",
+              "3.1",
+              "3.2",
+              "4.1",
+              "4.2"
+            ],
+            "status": "proposed_in_open_unmerged_roadmap",
+            "scope": "Finite-group lattice projector/ground-state, topological-code, ribbon/charge/locality and protected fusion/braid comparisons",
+            "remaining_scope": "Physical phase classification, perturbative/thermal stability, thresholds, general modular functors and computational universality",
+            "receipt": "finite-group-lattice-anyons-source-check-20261216.json",
+            "publication_receipt": "finite-group-lattice-anyons-publication-20261216.json"
+          }
+        ]
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
@@ -39231,7 +39256,9 @@
       "graded-centre-hqft-source-check-20261216.json",
       "graded-centre-hqft-publication-20261216.json",
       "FINITE_GROUP_ANYON_SOURCE_PREPARATION.md",
-      "kitaev-source-controls-20261216.json"
+      "kitaev-source-controls-20261216.json",
+      "finite-group-lattice-anyons-source-check-20261216.json",
+      "finite-group-lattice-anyons-publication-20261216.json"
     ]
   }
 }

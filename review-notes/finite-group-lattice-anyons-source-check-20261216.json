@@ -1,0 +1,211 @@
+{
+  "at": "2026-12-16T15:02:25.457Z",
+  "roadmap": "FiniteGroupLatticeAnyons",
+  "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "section_ids": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "3.1",
+    "3.2",
+    "4.1",
+    "4.2"
+  ],
+  "Needs_pairs": 10,
+  "supplier_headings": {
+    "GeometricTopology": [
+      "1.7",
+      "1.7.1"
+    ],
+    "QuantumFoundations": [
+      "2.1",
+      "6.1"
+    ],
+    "QuantumErrorCorrection": [
+      "1.1",
+      "1.2",
+      "2.1",
+      "2.2",
+      "2.3",
+      "3.1",
+      "3.2",
+      "3.3",
+      "4.1",
+      "4.2"
+    ],
+    "HopfBraidingAndDoubles": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "3.1",
+      "3.2"
+    ]
+  },
+  "local_dependency_graph": {
+    "0.1": [],
+    "0.2": [
+      "0.1"
+    ],
+    "1.1": [
+      "0.1",
+      "0.2"
+    ],
+    "1.2": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "2.1": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "2.2": [
+      "0.1",
+      "0.2",
+      "2.1"
+    ],
+    "3.1": [
+      "0.1",
+      "0.2",
+      "2.1",
+      "2.2"
+    ],
+    "3.2": [
+      "2.1",
+      "2.2",
+      "3.1"
+    ],
+    "4.1": [
+      "2.1",
+      "3.2"
+    ],
+    "4.2": [
+      "1.2",
+      "2.1",
+      "2.2",
+      "3.1",
+      "3.2",
+      "4.1"
+    ]
+  },
+  "source_reading": "Actual K sections 1,4,5.1-5.4,6-7; K2 Appendix E introduction/E.1 opening. No PDF/image inspected.",
+  "finite_controls": {
+    "at": "2026-12-16T14:54:21.091Z",
+    "sources": [
+      {
+        "file": "kitaev-quantum-double-9707021v1.html",
+        "sha256": "ffe2e029eae6424b0cd8fc151a2676b007466403780b4a3d5117929ffd200ec3"
+      },
+      {
+        "file": "kitaev-anyons-0506438v3.html",
+        "sha256": "944d80ecf82754578d36c3c760f1c6e5ba35a684f0552d07e46bcb5dac40fe09"
+      }
+    ],
+    "S3_surface_counts": [
+      {
+        "genus": 1,
+        "flat_tuples": 18,
+        "gauge_orbits": 8
+      },
+      {
+        "genus": 2,
+        "flat_tuples": 486,
+        "gauge_orbits": 116
+      }
+    ],
+    "S3_simple_dimensions": [
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      3,
+      3
+    ],
+    "correct_centralizer_checks": 18,
+    "printed_formula_counterexample": {
+      "u": "102",
+      "v": "210",
+      "g": "120",
+      "printed_f": "210",
+      "correct_f": "102"
+    },
+    "Hurwitz_yang_baxter_checks": 216,
+    "C2_two_by_two_torus": {
+      "edges": 8,
+      "flat_configurations": 32,
+      "gauge_orbits": 4,
+      "orbit_size": 8,
+      "zero_holonomy_flat_terms": 8,
+      "zero_holonomy_without_flatness": 64,
+      "correct_norm_squared": 1,
+      "wrong_norm_squared": 8
+    },
+    "limits": [
+      "Finite author sanity checks, not general proofs or Lean elaboration.",
+      "No physical phase-classification, stability or universality theorem tested.",
+      "S3 tuple counts use a minimal surface presentation, not the separated-site ribbon hypotheses."
+    ]
+  },
+  "additional_controls": {
+    "S3_triangle_holonomy_covariance": 3888,
+    "wrong_noninverse_holonomy_failures": 1998,
+    "scaled_gauge_projection_square": "Q²=6Q on all 216 configurations and three vertices",
+    "S3_triangle_flat_orbit_size": 36,
+    "S3_regular_double_R_inverse_permutation_checks": 1296,
+    "C3_braiding_phase_exponents": {
+      "positive": 1,
+      "inverse_transpose": 0,
+      "positive_monodromy": 1,
+      "reverse_monodromy": 2
+    }
+  },
+  "native_center": {
+    "mathlib_pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "file": "Mathlib/CategoryTheory/Monoidal/Center.lean",
+    "sha256": "8698842a62ff09e10be79798b301046015b980fd90f3d9275394906b3f7f7dab",
+    "halfbraiding": "X⊗U→U⊗X",
+    "braiding": "(X.2.β Y.1).hom"
+  },
+  "source_corrections": [
+    "K after (23): q_w^-1 g q_v is the well-typed centralizer word.",
+    "K S3 group order is 6, not 3.",
+    "K (3) standalone orbit sum must retain flatness from the preceding prose."
+  ],
+  "limitations": [
+    "Finite author controls are not general proofs, independent review or Lean elaboration.",
+    "Regular-double R is tested as a permutation, not every categorical comparison.",
+    "Separated-site ribbon geometry and local commutant theorem require mathematical review and implementation.",
+    "No universal-computation, perturbative stability, threshold or complete physical phase-classification theorem is specified."
+  ],
+  "disclosure": "aided by Muse Spark and Codex",
+  "native_quantum_spin": {
+    "pin": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+    "file": "TauCeti/Analysis/CStarAlgebra/QuantumSpin/LocalAlgebra.lean",
+    "sha256": "1f1ea976f546dbb9afb543b38d9aae34c6fd831f8dce52b6092e902f2f3a489a",
+    "adopted": [
+      "configurationEquiv",
+      "inclusion",
+      "inclusion_inclusion",
+      "commute_inclusion_inclusion"
+    ]
+  },
+  "signature_import": {
+    "mathlib_pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "file": "Mathlib/Algebra/Group/Basic.lean",
+    "blob": "51cad203a36d419177e32a940a5697d182263c10",
+    "Lean_run": false
+  },
+  "overlap_search": {
+    "TauCeti_open_lattice_anyons": [],
+    "Mathlib_open_quantum_code": [],
+    "Zulip_web_toric_code": [],
+    "limits": "Term searches do not establish exhaustive absence; existing native spin APIs are explicitly adopted."
+  }
+}
