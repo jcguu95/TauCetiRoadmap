@@ -73,3 +73,14 @@ and actual G₂ path consumers. The small-level factors and counterexample
 must be constructed explicitly in the subsequent reconstruction scope;
 do not substitute generic-only reconstruction or assume distinct braid
 eigenvalues from non-symmetry alone.
+
+The cubic supplier is now [PR #6759](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6759),
+with thirteen sections and one admitted matrix-projector signature.
+Head 833bfafd also supplies PivotalSpherical §6.4's componentwise ribbon
+product and squared-norm multiplication in the same PR. Static checks
+found 25 local edges, no local cycle, and the generic dimension sum 648;
+latest exact-head sections check passed; validate and build are in progress.
+The [publication receipt](cubic-braid-publication-20261216.json) retains
+source and head evidence. Continue the [full reconstruction plan](G2_RECONSTRUCTION_AFTER_CUBIC_SUPPLIER.md),
+including all small-level products rather than assuming the paper's
+blanket all-n braid surjectivity.
