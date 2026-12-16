@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T07:13:28.271Z",
+  "checked_at": "2026-12-16T07:24:13.524Z",
   "source_base": "5ef5b07df3725cb80006fb4f2568eb34142e85c8",
   "files": [
     {
@@ -9,8 +9,8 @@
     },
     {
       "path": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
-      "sha256": "9f3b645a588560aa29f05ef8125723028dd250b74eb44f70642c6623029e678e",
-      "bytes": 20967
+      "sha256": "8cc94e5b7ad68ad60179cab587f4c1d9d42402069052a8e3485ac3dad79b66df",
+      "bytes": 21488
     },
     {
       "path": "TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
@@ -41,7 +41,7 @@
       "roadmap": "TensorMoritaAndCentres",
       "id": "3.4",
       "title": "Categorical Lagrange theorem",
-      "line": 282
+      "line": 290
     },
     {
       "roadmap": "GrCategoriesAndCrossedModules",

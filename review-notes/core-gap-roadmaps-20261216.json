@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-16T07:16:35.724Z",
+  "updated_utc": "2026-12-16T07:24:14.208Z",
   "upstream_source_base": "5ef5b07df3725cb80006fb4f2568eb34142e85c8",
   "mathlib_pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
-  "aggregate_source_commit": "84d54e43d93cf8866f7339770b19490a8868b121",
+  "aggregate_source_commit": "89448f7ee13c43518ace56bf06ff6eb68ed3e311",
   "contribution_author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "ai_assistance": "aided by Muse Spark and Codex",
   "items": [
@@ -107,7 +107,7 @@
       "id": "G06",
       "book_section": "7.17",
       "pr": 6631,
-      "head": "d11144c7589b30908f32161e98f87c99c0b42521",
+      "head": "bfe91c02ed0e87f0055ee473f0849c743718fb09",
       "roadmap": "TensorMoritaAndCentres",
       "sections": [
         "2.3",
@@ -118,7 +118,7 @@
       "status": "proposed_in_open_unmerged_roadmap",
       "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
       "file": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
-      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/d11144c7589b30908f32161e98f87c99c0b42521/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/bfe91c02ed0e87f0055ee473f0849c743718fb09/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
       "section_anchors": [
         {
           "roadmap": "TensorMoritaAndCentres",
@@ -130,10 +130,10 @@
           "roadmap": "TensorMoritaAndCentres",
           "id": "3.4",
           "title": "Categorical Lagrange theorem",
-          "line": 282
+          "line": 290
         }
       ],
-      "source_sha256": "9f3b645a588560aa29f05ef8125723028dd250b74eb44f70642c6623029e678e",
+      "source_sha256": "8cc94e5b7ad68ad60179cab587f4c1d9d42402069052a8e3485ac3dad79b66df",
       "statement_equivalence": "not_certified",
       "proof_coverage": null
     },
@@ -141,7 +141,7 @@
       "id": "G07",
       "book_section": "8.7",
       "pr": 6631,
-      "head": "d11144c7589b30908f32161e98f87c99c0b42521",
+      "head": "bfe91c02ed0e87f0055ee473f0849c743718fb09",
       "roadmap": "TensorMoritaAndCentres",
       "sections": [
         "1.3"
@@ -151,7 +151,7 @@
       "status": "proposed_in_open_unmerged_roadmap",
       "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
       "file": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
-      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/d11144c7589b30908f32161e98f87c99c0b42521/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/bfe91c02ed0e87f0055ee473f0849c743718fb09/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
       "section_anchors": [
         {
           "roadmap": "TensorMoritaAndCentres",
@@ -160,7 +160,7 @@
           "line": 91
         }
       ],
-      "source_sha256": "9f3b645a588560aa29f05ef8125723028dd250b74eb44f70642c6623029e678e",
+      "source_sha256": "8cc94e5b7ad68ad60179cab587f4c1d9d42402069052a8e3485ac3dad79b66df",
       "statement_equivalence": "not_certified",
       "proof_coverage": null
     }
