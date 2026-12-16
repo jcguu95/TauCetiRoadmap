@@ -1,0 +1,34 @@
+{
+  "group": "C2",
+  "sourceCocycle": "(-1)^(abc)",
+  "beta11": -1,
+  "cocycleQuadruples": 16,
+  "twistedLawChecks": 48,
+  "factors": [
+    {
+      "B11": "i",
+      "twists": [
+        "1",
+        "i"
+      ],
+      "gaussSum": "1+i",
+      "dimension": 2
+    },
+    {
+      "B11": "-i",
+      "twists": [
+        "1",
+        "-i"
+      ],
+      "gaussSum": "1-i",
+      "dimension": 2
+    }
+  ],
+  "properNondegenerateTripleCounts": {
+    "ordinary": 0,
+    "twisted": 2
+  },
+  "ordinaryDoublePrime": true,
+  "twistedDoublePrime": false,
+  "limits": "Tiny exact Z/4 exponent control, not a general classification or Lean proof"
+}

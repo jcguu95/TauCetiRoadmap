@@ -1,0 +1,61 @@
+{
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6847",
+  "intention": 6846,
+  "head": "8acedeaea8178964ee9059a8d79f3174c667ef28",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "branch": "jcguu95/finite-group-double-subcategories-roadmap-20261216",
+  "targets": 24,
+  "mainTargets": 22,
+  "genericTargets": 2,
+  "directEdges": 180,
+  "supplierRoadmaps": 11,
+  "sourceLabels": 39,
+  "oldSectionIdsPreserved": 55,
+  "sources": [
+    {
+      "arxiv": "0810.0032v2",
+      "sha256": "e1ea7f61be2cdeadb526d28a75b301a81589c9a8837a0c1984f4b632c078091c",
+      "read": "Ordinary and twisted classification, lattice/centralizers, nondegeneracy/Gauss sums, prime examples and pointed de-equivariantization proof passages"
+    },
+    {
+      "arxiv": "2403.02643v2",
+      "read": "Ordinary nonabelian prime-order semidirect-product example"
+    }
+  ],
+  "checks": {
+    "diff": "passed",
+    "missingDirectLocators": 0,
+    "newTargetCycles": 0,
+    "smallExact": {
+      "cocycleQuadruples": 16,
+      "twistedLaws": 48,
+      "ordinaryC2ProperNondegenerateTriples": 0,
+      "twistedC2ProperNondegenerateTriples": 2
+    },
+    "localLean": "not run",
+    "localPython": "not run",
+    "remoteCI": "pending"
+  },
+  "corrections": [
+    "Twisted intersection pairing retains beta inverse",
+    "Transpose changes the cocycle parameter before applying the join formula",
+    "Centre-free/directly-indecomposable sufficient prime criterion works for any allowed twist, converse only ordinary without additional compatibility",
+    "Exact-order semidirect action required, not only r^q=1",
+    "Classify embedded subcategories, not abstract tensor-equivalence classes",
+    "Projective scalar line need not extend to a one-dimensional full-group module",
+    "Generic scalar idempotent/induction trace targets supplied explicitly"
+  ],
+  "limits": [
+    "Specification and admitted signatures, not completed category proofs",
+    "No full independent proof audit of externally cited projective Clifford/Frobenius results",
+    "No arbitrary-characteristic/infinite-group or all abstract braided-equivalence classification",
+    "No local Lean/Lake/Python or PDF/image inspection"
+  ],
+  "timelineUTCMinus6": {
+    "sourceStarted": "2026-12-16 17:51",
+    "published": "2026-12-16 17:57"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}
