@@ -4,6 +4,22 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [ModularFunctorsAndAnomalyReconstruction #6794](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6794)
+  publishes the full twenty-five-section general modular-functor/weighted
+  RT TQFT/genus-zero reconstruction charter. Four same-PR generic supplier
+  sections construct actual marked surfaces, boundary radicals and sewing,
+  weighted cobordisms/Wall corrections, Lego–Teichmüller coherence and the
+  finite-dimensional Maslov signature. Head 4c201a8f has five admitted
+  scalar/signature theorems and a categorical fusion-character prototype.
+  The targeted audit checks 153 direct target edges, zero new-target cycles,
+  seven supplier roadmaps and 43 original-TeX labels. Exact-head sections
+  reports only six references to unmerged #6675, with zero cycles or other
+  findings; validate/build remain in progress at initial observation.
+  The [receipt](modular-functor-anomaly-publication-20261216.json) records
+  the four primary-source versions, root/sign/field corrections and limits.
+  This fills the general G11 specification left outside earlier charters;
+  it does not prove a modular functor or exhaust the full contribution goal.
+
 - [UnipotentCharacterSheavesOverFiniteFields #6792](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6792)
   publishes the full eighteen-section arithmetic comparison for disconnected
   perfect unipotent groups and all pure inner forms. The same PR adds five

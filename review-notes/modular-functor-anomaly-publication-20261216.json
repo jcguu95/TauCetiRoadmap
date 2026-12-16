@@ -1,0 +1,117 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that haven't been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "contribution": "ModularFunctorsAndAnomalyReconstruction",
+  "scope": "General all-genus modular functor, weighted ribbon-graph RT TQFT, duality/unitarity and genus-zero determination over complex numbers",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6794",
+  "intention": 6793,
+  "branch": "jcguu95/modular-functors-anomaly-roadmap-20261216",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "head": "4c201a8fbdfe0956ec79f628d4f7187297a9a403",
+  "mainSections": 25,
+  "newGenericSections": 4,
+  "files": 5,
+  "insertedLines": 976,
+  "sources": [
+    {
+      "author": "Andersen–Ueno",
+      "arxiv": "math/0611087v1",
+      "member": "Genus0DSv5.tex",
+      "sha256": "8eec541a6b5653e2ba241d70541bee29fe85702f1fe06b7f59f1ba163a18f9db",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Andersen–Petersen",
+      "arxiv": "1602.04907v2",
+      "member": "WMFfromMTC9.tex",
+      "sha256": "2b6fcb40c26773ec24b00dfce28cd8e0521eead5b8c8465ad95019d0ae3c4551",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Bakalov–Kirillov",
+      "arxiv": "math/9809057v1",
+      "member": "lego.tex",
+      "sha256": "815c7fc43d18dbe32e1f5ea5ae903f7f6b9f4833ae48653f38e2964768d5eed5",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Gilmer–Masbaum",
+      "arxiv": "0912.4706v3",
+      "member": "extended28.tex",
+      "sha256": "5242b5c48af5e58bb15e81bc39d81561034572a718f0940f54976769971593fb",
+      "formatRead": "original TeX only"
+    }
+  ],
+  "nativePins": {
+    "TauCeti": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+    "Mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52"
+  },
+  "sourceCorrections": [
+    "AU determination is over C, not every commutative ring",
+    "boundary capping homology is an isomorphism only after quotienting its radical",
+    "AU d_i twist scalar is distinguished from categorical d_i dimension",
+    "same-ring gauge equivalences keep self-dual square/fourth-root hypotheses",
+    "fundamental symplectic character existence for all MTCs remains a question",
+    "BK boundary torus S^4 is the inverse boundary twist, not identity",
+    "AP unspecified boundary lambda(M) remains an explicit construction target, not an assumed scalar"
+  ],
+  "checks": {
+    "targetedStatic": {
+      "mainSections": 25,
+      "genericSections": 4,
+      "edges": 153,
+      "newTargetCycles": 0,
+      "directSupplierRoadmaps": 7,
+      "sourceLabels": 43,
+      "missingDirectReferences": 0
+    },
+    "diffCheck": "passed",
+    "sections": {
+      "job": 153818444834,
+      "status": "completed",
+      "conclusion": "failure",
+      "cycles": 0,
+      "unresolved": 6,
+      "held": 0,
+      "noNeeds": 0,
+      "unsectioned": 0,
+      "slug": 0,
+      "reason": "All six references are to the genuinely unmerged RT surgery charter #6675"
+    },
+    "validate": {
+      "job": 153818445336,
+      "status": "in_progress_at_initial_observation"
+    },
+    "build": {
+      "job": 153818444605,
+      "status": "in_progress_at_initial_observation"
+    },
+    "leanLocally": "not run",
+    "pythonLocally": "not run"
+  },
+  "dependencies": [
+    {
+      "pr": 6675,
+      "roadmap": "ReshetikhinTuraevSurgeryInvariants",
+      "head": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+      "status": "open; build/validate/sections successful at observation"
+    }
+  ],
+  "limits": [
+    "Proposed specification, not mathematical implementation or proof completion",
+    "Targeted audit is not the global upstream parser or independent expert review",
+    "Walker/Wall/Turaev proof passages cited by the original sources were not independently inspected; explicit proof targets remain",
+    "Public Zulip API required authentication; focused public web results were inconclusive",
+    "No original PDF, figure or image viewed"
+  ],
+  "labels": [
+    "awaiting-review",
+    "awaiting-dependencies"
+  ],
+  "timelineUTCMinus6": {
+    "turnOpening": "2026-12-16 15:19:07",
+    "sectionCheckFinished": "2026-12-16 15:30:08"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

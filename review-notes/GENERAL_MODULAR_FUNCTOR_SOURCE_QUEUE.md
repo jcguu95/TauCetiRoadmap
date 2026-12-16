@@ -39,3 +39,21 @@ Read Introduction; Main and Main'; AxiomsMF; marked-surface, morphism, compositi
 14. Give concrete genus-zero and torus controls, including gluing order and integer-weight signs. Claim a nonoverlapping intention, publish a full reviewed charter and record exact-head CI.
 
 This source preparation is not a completed charter, a proof or an exact EGNO-node coverage claim. Prepared by Jin-Cheng Guu, jcguu95@gmail.com, aided by Muse Spark and Codex.
+
+## Published full follow-up
+
+The source queue now has [PR #6794](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6794), twenty-five main sections plus four generic suppliers, head 4c201a8f. It includes actual category construction and weighted RT TQFT, not only uniqueness or centre specialization.
+
+Additional independently read original TeX:
+
+- Andersen–Petersen, 1602.04907v2, WMFfromMTC9.tex, SHA-256 2b6fcb40c26773ec24b00dfce28cd8e0521eead5b8c8465ad95019d0ae3c4551.
+- Bakalov–Kirillov, math/9809057v1, lego.tex, SHA-256 815c7fc43d18dbe32e1f5ea5ae903f7f6b9f4833ae48653f38e2964768d5eed5.
+- Gilmer–Masbaum, 0912.4706v3, extended28.tex, SHA-256 5242b5c48af5e58bb15e81bc39d81561034572a718f0940f54976769971593fb.
+
+Andersen–Petersen supplies actual handle-state modules, q_i/annulus sewing, coherent-state transition factors, outgoing D^(1−g) handle normalization, full Walker construction and separate duality/unitarity. Its gauge proof adjoins roots: same-ring claims retain square/fourth-root hypotheses. Canonical normalization is conditional on an integral domain, chosen roots and, for strict self-duality, a fundamental symplectic character; generic existence is not asserted.
+
+Bakalov–Kirillov supplies the complete marked 2-complex and simple connectivity, including the one-holed-torus boundary twist and refinement-fibre proof targets. Its lbb macro is included in label checks.
+
+Gilmer–Masbaum supplies the actual Maslov form on (L1+L2)∩L3, B(a,b)=ω(a2,b1), negative Wall gluing correction and weighted mapping cylinders. The SO(3)-specific applications are not imported as all-MTC theorems. Walker/Wall/Turaev original proof passages cited by these papers remain uninspected; the roadmap explicitly constructs the imported obligations.
+
+Source inspection corrected the blow-up/capping homology claim, distinguished AU twist d_i from categorical dimension, restricted determination to ℂ, and retained the source COF index issue as a typed-composite reconstruction target. Targeted audit: 25 main sections, four generic sections, 153 edges, zero new-target cycles, seven suppliers, 43 source labels, zero missing direct headings. Exact-head sections reads six real unmerged #6675 references and no other findings. The [receipt](modular-functor-anomaly-publication-20261216.json) is authoritative for observed CI and scope limits. The full tensor-category contribution goal remains active.
