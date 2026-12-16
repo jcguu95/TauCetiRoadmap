@@ -1,0 +1,94 @@
+{
+  "checked_at": "2026-12-16T07:35:31.490Z",
+  "repository": "TauCetiProject/TauCeti",
+  "pin": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+  "method": "Public GitHub source read at the existing library dependency pin; no new Lean compilation.",
+  "files": [
+    {
+      "path": "TauCeti/Algebra/Group/CrossedModule/Basic.lean",
+      "sha256": "0322cea7924f16c13c598c149ec70a6db7ef55532429f8850a024cabd48bf123",
+      "declarations": [
+        {
+          "locator": "structure CrossedModule",
+          "line": 75
+        },
+        {
+          "locator": "theorem ker_le_center",
+          "line": 108
+        },
+        {
+          "locator": "theorem act_mem_ker",
+          "line": 122
+        },
+        {
+          "locator": "instance normal_range_boundary",
+          "line": 128
+        },
+        {
+          "locator": "structure Hom",
+          "line": 179
+        },
+        {
+          "locator": "def kerMap",
+          "line": 245
+        },
+        {
+          "locator": "def cokerMap",
+          "line": 270
+        }
+      ],
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Algebra/Group/CrossedModule/Basic.lean"
+    },
+    {
+      "path": "TauCeti/Algebra/Group/CrossedModule/QuotientCategory.lean",
+      "sha256": "b91ec16822f5e3da6fb0d63ce7612a48f14592c77297ae8a9457fafa5a3dbad9",
+      "declarations": [
+        {
+          "locator": "abbrev QuotientCategory",
+          "line": 139
+        },
+        {
+          "locator": "def objEquiv",
+          "line": 145
+        },
+        {
+          "locator": "def homEquiv",
+          "line": 220
+        },
+        {
+          "locator": "theorem label_comp",
+          "line": 205
+        },
+        {
+          "locator": "def isomorphismClassesEquiv",
+          "line": 260
+        },
+        {
+          "locator": "def autMulEquiv",
+          "line": 284
+        },
+        {
+          "locator": "def functor",
+          "line": 311
+        }
+      ],
+      "url": "https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Algebra/Group/CrossedModule/QuotientCategory.lean"
+    }
+  ],
+  "implemented": [
+    "Crossed-module data, kernel centrality and kernel/cokernel maps",
+    "ActionCategory quotient groupoid, arrow coordinates and composition",
+    "Component/cokernel and automorphism/kernel equivalences",
+    "Induced underlying functors and naturality"
+  ],
+  "proposed_extension": [
+    "Tensor structure on the same underlying groupoid",
+    "Compatibility with intrinsic component group and invariant action",
+    "Monoidal induced functors and cocycle/classification comparison"
+  ],
+  "limits": [
+    "Source read does not certify declarations by a fresh build",
+    "No repository-wide absence claim from code search",
+    "Full source is not committed in receipts"
+  ]
+}

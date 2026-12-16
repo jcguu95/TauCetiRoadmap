@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "updated_utc": "2026-12-16T07:24:14.208Z",
+  "updated_utc": "2026-12-16T07:35:41.467Z",
   "upstream_source_base": "5ef5b07df3725cb80006fb4f2568eb34142e85c8",
   "mathlib_pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
-  "aggregate_source_commit": "89448f7ee13c43518ace56bf06ff6eb68ed3e311",
+  "aggregate_source_commit": "42390f720f85ac510835af70194dffd396db08bc",
   "contribution_author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "ai_assistance": "aided by Muse Spark and Codex",
   "items": [
@@ -11,7 +11,7 @@
       "id": "G02",
       "book_section": "2.8",
       "pr": 6630,
-      "head": "1f7347dd3b7d5f2de0a11f69a1348bebc601db0c",
+      "head": "dacf48011939d9698179dff8ed7a359000afa232",
       "roadmap": "DiagrammaticCoherence",
       "sections": [
         "0.4"
@@ -21,7 +21,7 @@
       "status": "proposed_in_open_unmerged_roadmap",
       "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
       "file": "TauCetiRoadmap/DiagrammaticCoherence/README.md",
-      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/1f7347dd3b7d5f2de0a11f69a1348bebc601db0c/TauCetiRoadmap/DiagrammaticCoherence/README.md",
+      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/dacf48011939d9698179dff8ed7a359000afa232/TauCetiRoadmap/DiagrammaticCoherence/README.md",
       "section_anchors": [
         {
           "roadmap": "DiagrammaticCoherence",
@@ -38,7 +38,7 @@
       "id": "G03",
       "book_section": "2.11",
       "pr": 6630,
-      "head": "1f7347dd3b7d5f2de0a11f69a1348bebc601db0c",
+      "head": "dacf48011939d9698179dff8ed7a359000afa232",
       "roadmap": "GrCategoriesAndCrossedModules",
       "sections": [
         "0.1",
@@ -50,11 +50,11 @@
         "2.2"
       ],
       "resolution": "Intrinsic invariants and their action, normalized cocycle models, functor/equivalence classification and monoidal crossed-module comparisons.",
-      "prior_scope": "SchemeAndStackFoundations 1.24 owns abstract crossed-module data and its quotient groupoid. Closed/unmerged PR 1521 Layer 12 is prior scope, not an active supplier or imported code.",
+      "prior_scope": "The pinned Tau Ceti library implements CrossedModule, the underlying quotient groupoid and kernel/cokernel comparisons. SchemeAndStackFoundations 1.24 records related scope. Closed/unmerged PR 1521 is prior scope, not an active supplier or imported code.",
       "status": "proposed_in_open_unmerged_roadmap",
       "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
       "file": "TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
-      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/1f7347dd3b7d5f2de0a11f69a1348bebc601db0c/TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
+      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/dacf48011939d9698179dff8ed7a359000afa232/TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
       "section_anchors": [
         {
           "roadmap": "GrCategoriesAndCrossedModules",
@@ -96,12 +96,13 @@
           "roadmap": "GrCategoriesAndCrossedModules",
           "id": "2.2",
           "title": "Group objects in groupoids and the extracted class",
-          "line": 167
+          "line": 173
         }
       ],
-      "source_sha256": "1f2b6b4bd630ca13cdbe0041364d791e7a7c71f47249c17ad99d60f3d328a107",
+      "source_sha256": "fa10c16908a1ae53a055e17dab6cf7ef8d99db934cd839c1b1908233d0d58832",
       "statement_equivalence": "not_certified",
-      "proof_coverage": null
+      "proof_coverage": null,
+      "native_source_receipt": "native-crossed-module-suppliers-20261216.json"
     },
     {
       "id": "G06",
@@ -197,7 +198,11 @@
         "url": "https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/list.2Eappend_assoc.20defeq.3F/near/167736888"
       }
     ],
-    "primary_text_limit": "Baez–Lauda and Brown–Spencer locators corroborated via prior proposal; primary texts were not retrieved. Book block identity/title is inherited from the original ledger, not re-transcribed."
+    "primary_text_limit": "Baez–Lauda and Brown–Spencer locators corroborated via prior proposal; primary texts were not retrieved. Book block identity/title is inherited from the original ledger, not re-transcribed.",
+    "native_tauceti_files_read": [
+      "TauCeti/Algebra/Group/CrossedModule/Basic.lean",
+      "TauCeti/Algebra/Group/CrossedModule/QuotientCategory.lean"
+    ]
   },
   "original_map_counts": {
     "sections": 137,

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T07:24:13.524Z",
+  "checked_at": "2026-12-16T07:33:54.351Z",
   "source_base": "5ef5b07df3725cb80006fb4f2568eb34142e85c8",
   "files": [
     {
@@ -14,8 +14,8 @@
     },
     {
       "path": "TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
-      "sha256": "1f2b6b4bd630ca13cdbe0041364d791e7a7c71f47249c17ad99d60f3d328a107",
-      "bytes": 12249
+      "sha256": "fa10c16908a1ae53a055e17dab6cf7ef8d99db934cd839c1b1908233d0d58832",
+      "bytes": 13762
     }
   ],
   "new_sections": [
@@ -83,7 +83,7 @@
       "roadmap": "GrCategoriesAndCrossedModules",
       "id": "2.2",
       "title": "Group objects in groupoids and the extracted class",
-      "line": 167
+      "line": 173
     }
   ],
   "checks": [
@@ -115,8 +115,7 @@
       "DiagrammaticCoherence@0.4"
     ],
     "GrCategoriesAndCrossedModules@2.1": [
-      "GrCategoriesAndCrossedModules@0.2",
-      "SchemeAndStackFoundations@1.24"
+      "GrCategoriesAndCrossedModules@0.2"
     ],
     "GrCategoriesAndCrossedModules@2.2": [
       "GrCategoriesAndCrossedModules@1.3",

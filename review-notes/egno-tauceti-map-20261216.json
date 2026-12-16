@@ -38835,7 +38835,7 @@
         "id": "G02",
         "pr": 6630,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-        "head": "1f7347dd3b7d5f2de0a11f69a1348bebc601db0c",
+        "head": "dacf48011939d9698179dff8ed7a359000afa232",
         "roadmap": "DiagrammaticCoherence",
         "sections": [
           "0.4"
@@ -38846,7 +38846,7 @@
         "id": "G03",
         "pr": 6630,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-        "head": "1f7347dd3b7d5f2de0a11f69a1348bebc601db0c",
+        "head": "dacf48011939d9698179dff8ed7a359000afa232",
         "roadmap": "GrCategoriesAndCrossedModules",
         "sections": [
           "0.1",

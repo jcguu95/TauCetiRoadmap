@@ -14,3 +14,5 @@ The [JSON receipt](core-gap-roadmaps-20261216.json) records exact heads, source 
 Primary-source and human mathematical review remains distinct from a roadmap citation. No EGNO proof was begun in this round.
 
 Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
+
+The crossed-module supplier is implemented, not a future gap: §2.1 reuses TauCeti.CrossedModule and its QuotientCategory at the existing library pin, including the kernel/cokernel comparisons and induced functors. New targets add tensor and connect the intrinsic invariant action/classification. See the [native supplier receipt](native-crossed-module-suppliers-20261216.json).
