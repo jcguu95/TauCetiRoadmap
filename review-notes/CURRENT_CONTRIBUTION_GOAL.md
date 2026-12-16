@@ -52,3 +52,24 @@ Pursue the [G₂ universal-coefficient basis route](G2_UNIVERSAL_COEFFICIENT_BAS
 [G2PolynomialRecognitionAndDeformations #6755](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6755) now specifies eight sections and supplies SpidersAndWebs §§0.5 and 7.4 in the same PR. Exact head 815df09c has two admitted scalar signatures, with nineteen finite coefficient controls and scoped Git checks. Its seven section errors are solely references to the proposed shared supplier #6738; build and validate remain in progress. The [publication receipt](g2-polynomial-publication-20261216.json) and [reconstruction source/work plan](G2_PUBLICATION_AND_RECONSTRUCTION_FOLLOWUP.md) record graph/base-change targets, transpose/rotation conventions, and the dominant-coordinate correction in the original Martirosyan–Wenzl TeX. Continue the source-backed non-symmetric ribbon G₂/G₂,k reconstruction and its B₄ companion; do not replace it by pivotal deformation or full root-of-unity tilting equivalence.
 
 Latest #6755 observation: validate passed; build remains in progress; the seven dependency references remain the only section findings. Original B₄ companion 2510.09928v1 supplies explicit diagonalizable-cubic classification targets. The checked merged ReflectionInvariantTheory and TypeAHeckeAlgebras roadmaps do not state that G₂₅ classification; title searches for open cyclotomic/B4 PRs returned no matches. This survey is not a proof of absence from every other unmerged roadmap.
+
+## Small-level source correction and next supplier
+
+The [k=−2 witness](G2_SMALL_LEVEL_RECONSTRUCTION_COUNTEREXAMPLE.md) disproves
+the all-n braid-surjectivity assertion in MW 2510.09922v1 under its
+fusion-rule-only definition: Fib⊠Fib has the required four-object ring,
+but its two mixed channels have the same B₂ eigenvalue. Its global
+dimension is 5+5φ, whereas the primitive-tenth-root quantum quotients have
+global dimension 5. The exact coefficient controls are preserved in
+[check-g2-small-level.cjs](check-g2-small-level.cjs); these are finite
+algebra checks, not formal category proofs. Commit a62a0996 corrects
+the published #6755 source overview and adds Rowell §3.2 as evidence.
+
+Keep the full G₂/G₂,k objective. The next reusable supplier is
+CubicBraidAlgebrasAndPathRigidity: native cubic quotients and full twists,
+Marin's bases through four strands, the diagonalizable B₄ classification,
+AB₂ matrix rigidity with all denominator conditions, exceptional blocks,
+and actual G₂ path consumers. The small-level factors and counterexample
+must be constructed explicitly in the subsequent reconstruction scope;
+do not substitute generic-only reconstruction or assume distinct braid
+eigenvalues from non-symmetry alone.
