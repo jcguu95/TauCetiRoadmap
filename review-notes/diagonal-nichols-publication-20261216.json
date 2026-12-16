@@ -1,0 +1,132 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that haven't been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6822",
+  "intention": 6819,
+  "head": "e03c70e543fce0038aa6844e17fbdbae869554a5",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "branch": "jcguu95/diagonal-nichols-generation-roadmap-20261216",
+  "files": 3,
+  "insertedLines": 478,
+  "sections": 16,
+  "targetedAudit": {
+    "targets": 16,
+    "directEdges": 72,
+    "supplierRoadmaps": 3,
+    "primaryLabels": 47,
+    "completePresentationRelations": 29,
+    "missingDirectHeadings": 0,
+    "newTargetCycles": 0
+  },
+  "sources": [
+    {
+      "author": "Iván Angiono",
+      "arxiv": "1104.0268v4",
+      "member": "Presentation_and_generation_in_deg_one.tex",
+      "sha256": "78e4e5786418e11a638be42599d8347e5d3dfa7dae9a6ee3b70ce507d62bf771",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "István Heckenberger",
+      "arxiv": "math/0412458",
+      "member": "rank2roots.tex",
+      "sha256": "47f4d20a738e64b149f9075e332f3064477ccc30bea64f4cebab59b2a204bee1",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "István Heckenberger",
+      "arxiv": "math/0509145v1",
+      "member": "rank3roots2.tex",
+      "sha256": "b6a46bcb4db33c928b66667391f4ab9d0013a58cacbc203109427214b216d669",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "István Heckenberger",
+      "arxiv": "math/0605795v1",
+      "member": "rdars.tex",
+      "sha256": "f51c5cff463dfebd1e266d1f63e76da20ba55ab4c69ecb965c9c31852583beb5",
+      "formatRead": "original TeX only"
+    }
+  ],
+  "dependencies": [
+    {
+      "pr": 6418,
+      "roadmap": "CoalgebraFiltrationsAndChevalley",
+      "head": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+      "status": "unmerged; exact direct headings audited; no supplier files copied or changed"
+    }
+  ],
+  "checks": {
+    "diffCheck": "passed",
+    "leanLocally": "not run",
+    "pythonLocally": "not run",
+    "upstream": "pending at publication"
+  },
+  "sourceFindings": [
+    "Finite root system does not imply finite-dimensional Nichols algebra",
+    "All 29 source relation families must retain exact scalar/root/order/denominator guards",
+    "The source theorem counter includes definitions and remarks; the generation results are 4.13 and 4.15",
+    "General qij are not symmetric; a symmetric self-pairing needs an explicit twist or paired construction",
+    "Pre-Nichols rigidity assumes generation by degree one and finite-dimensionality",
+    "The pointed generation argument applies rigidity to R*, not to R before proving generation",
+    "The primitive-polynomial argument needs characteristic zero",
+    "The odd-dimensional nonabelian case requires separate rack/solvable classification, and does not make G abelian"
+  ],
+  "concreteControls": {
+    "rank3Super": {
+      "q": "primitive fifth root",
+      "diagonal": [
+        "q",
+        "-1",
+        "q^-1"
+      ],
+      "q12": "q^-1",
+      "q21": 1,
+      "q23": "q",
+      "q32": 1,
+      "q13": 1,
+      "q31": 1,
+      "positiveRoots": 6,
+      "oddHeights": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "evenHeights": [
+        5,
+        5
+      ],
+      "dimension": 400,
+      "extraRelation": "[x123,x2]_c=0"
+    },
+    "liftings": {
+      "group": "Z/4",
+      "dimension": 8,
+      "commutation": "gx=-xg",
+      "coproduct": "Delta x=x tensor 1+g tensor x",
+      "power": "x^2=mu(1-g^2)",
+      "parameters": [
+        0,
+        1
+      ]
+    }
+  },
+  "limits": [
+    "Roadmap/admitted signatures, not completed proofs",
+    "Selected classification statements and proof dependencies inspected, not every exhaustive table-case proof",
+    "Full independent PBW/Lusztig proof audit remains outstanding",
+    "The malformed source brackets must be resolved by the homogeneous derivation, not copied blindly",
+    "General nonabelian/positive-characteristic generation and full lifting classification are not targets here",
+    "No PDF/image viewed"
+  ],
+  "labels": [
+    "awaiting-review",
+    "awaiting-dependencies"
+  ],
+  "timelineUTCMinus6": {
+    "publication": "2026-12-16 16:24"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

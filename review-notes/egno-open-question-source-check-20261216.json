@@ -79,5 +79,35 @@
     "No PDF or image viewed",
     "No Lean/Lake/Python run locally",
     "Source-case audit, not all EGNO conjectures settled"
-  ]
+  ],
+  "oddPointedHopfOriginalSource": {
+    "arxiv": "2411.02304v1",
+    "member": "nocheinmal.tex",
+    "sha256": "cb8f0c27e3b9b5e389d91abe02235bbeeec63e1de11213d13693885cf3e0adf5",
+    "authors": [
+      "Nicolás Andruskiewitsch",
+      "István Heckenberger",
+      "Leandro Vendramin"
+    ],
+    "read": [
+      "Abstract/introduction/mainthm:pointed-odd",
+      "mainthm:nichols-solvable",
+      "thm:char_zero-solvable",
+      "Complete proof of thm:solvable-210-order-abelian-or-typeC",
+      "rem:diagonal-odd-order"
+    ],
+    "mathematics": [
+      "Algebraically closed characteristic-zero field and finite odd-dimensional pointed H: diagonal infinitesimal braiding, generation by grouplikes/skew primitives, cocycle deformation of B(V)#kG",
+      "The additional quantum-Serre/linking/root-power presentation requires gcd(dim H,105)=1",
+      "For a finite odd-order group, finite-dimensional Nichols algebra implies abelian support rack; algebraic closure gives a diagonal braided basis",
+      "Odd-group diagonalization proof uses Feit–Thompson, type-C infinite-dimensionality and solvable indecomposable-support classification",
+      "Even solvable-group indecomposable-support classification has explicit exceptional examples; not every solvable-group Nichols algebra is diagonal"
+    ],
+    "limits": [
+      "Full solvable-group classification proof and cited lifting/cocycle-deformation sources not independently audited",
+      "The support rack being abelian does not imply G itself abelian",
+      "General nonabelian pointed-generation conjecture is not settled by these cases",
+      "No PDF or image read"
+    ]
+  }
 }

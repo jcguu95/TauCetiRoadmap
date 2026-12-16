@@ -54,7 +54,20 @@
     "diffCheck": "passed",
     "leanLocally": "not run",
     "pythonLocally": "not run",
-    "upstream": "queued at publication; not claimed successful"
+    "upstream": "queued at publication; not claimed successful",
+    "sections": {
+      "job": 153850546803,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "validate": {
+      "job": 153850547605,
+      "status": "queued_at_observation"
+    },
+    "build": {
+      "job": 153850537900,
+      "status": "in_progress_at_observation"
+    }
   },
   "sourceFindings": [
     "A monoidal bigroupoid/categorical 2-group gives a connected 3-type; an ordinary crossed module gives only a 2-type",

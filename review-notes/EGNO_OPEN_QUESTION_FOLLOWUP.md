@@ -21,3 +21,9 @@ Original Angiono 1104.0268v4, Theorems 4.13/4.15 (source labels thm:generationde
 ## Next broad scope
 
 Continue the G09 higher classifying-object/Brauer–Picard homotopy comparison beyond the published crossed-module and graded HQFT charters. Use original ENO *Fusion categories and homotopy theory* rather than inferring a classifying 3-type from algebraic extension obstructions alone. G17 original Deligne-source comparison and item-level mathematical examples also remain explicit work.
+
+## Original-source odd-dimensional update
+
+Andruskiewitsch–Heckenberger–Vendramin, arXiv:2411.02304v1, proves the diagonal infinitesimal-braiding reduction for finite-dimensional pointed Hopf algebras of odd dimension over algebraically closed characteristic-zero fields. Its main theorem also records generation by grouplikes/skew primitives and cocycle deformation, citing the earlier diagonal generation/lifting results. The quantum-Serre/linking/root-power presentation adds gcd(dim H,105)=1. The original proof of the odd-group Nichols diagonalization was read: the support is an abelian rack, not a proof that G is abelian; the proof uses type-C collapse, the solvable indecomposable-support classification and Feit–Thompson. The full proof of that solvable classification and referenced lifting theorem has not been independently audited.
+
+The concrete next charter is DiagonalNicholsAlgebrasAndPointedGeneration: finite-root PBW/presentation and their complete exceptional relation guards, the finite-dimensional pre-Nichols rigidity and graded-dual abelian generation theorem. Reuse CoalgebraFiltrationsAndChevalley’s actual Nichols/bosonization floor from unmerged #6418; do not duplicate its coradical/Loewy targets. The odd-dimensional nonabelian case needs a separate rack/solvable-group supplier before it can be included without a prerequisite gap. Positive-characteristic and general nonabelian conjectures remain separate.

@@ -4,6 +4,18 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [DiagonalNicholsAlgebrasAndPointedGeneration #6822](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6822)
+  publishes sixteen targets for complete diagonal finite-root presentation,
+  pre-Nichols rigidity and the graded-dual abelian pointed-generation theorem.
+  All 29 source relation families, finite root versus finite dimension,
+  asymmetric braiding, exceptional guards and characteristic restrictions
+  are explicit. The targeted audit checks 72 edges and 47 labels without
+  missing headings or new-target cycles. The dimension-400 super example and
+  explicit dimension-eight liftings are mathematical controls. The existing
+  Nichols/coradical floor is unmerged #6418, not duplicated.
+  [Receipt](diagonal-nichols-publication-20261216.json). Upstream CI remains
+  pending; these are specifications and admitted signatures, not proofs.
+
 - [BrauerPicardHomotopyAndExtensionClassification / HigherGroupoidClassifyingSpaces #6817](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6817)
   publishes sixteen fusion-specific and ten generic targets. The original ENO
   and Cegarra–Heredia TeX ground the actual nerve/3-type, coefficient actions,
@@ -12,7 +24,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   labels without missing headings or new-target cycles. Marked, unmarked
   and free-homotopy quotients are distinguished; native scalar associator
   and monoidal-coherence signatures are admitted. [Receipt](brauer-picard-homotopy-publication-20261216.json).
-  CI remains pending at publication. This adds the G09 homotopy specification,
+  Exact-head sections passed; validate is queued and build in progress.
+  This adds the G09 homotopy specification,
   not a completed proof or a classification of all HQFTs.
 
 - [TopologicalQuantumComputationAndBraidUniversality / QuantumCircuitsAndFaultTolerance #6810](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6810)
