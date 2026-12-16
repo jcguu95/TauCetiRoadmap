@@ -248,3 +248,5 @@ jq '.nodes[] | select(.number == "7.8.17")' review-notes/egno-tauceti-map-202612
 Use `id`, rather than number alone, to distinguish a topical heading from a numbered theorem/corollary sharing its number. Questions and conjectures retain their source logical status. `proof_coverage: null` means not measured by this map; it never means that a roadmap has proved the node.
 
 Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
+
+G11 partial follow-up: [PR #6675](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675), `ReshetikhinTuraevSurgeryInvariants` §§0.1–0.2, 1.1–1.2, 2.1, specifies closed-manifold and colored-link surgery invariants. Full modular functors, gluing and anomaly-corrected TQFT remain outside this proposal. [Source receipt](rt-surgery-source-check-20261216.json).

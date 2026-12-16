@@ -16,4 +16,4 @@ The proposed changes also merge already-merged PR #5627 into #6418, preserving b
 
 Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
-Publication: [PR #6418](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418) at 0508984c813716fef760878777cab40b2fbfc075. Its [current-head check receipt](finite-quadratic-witt-publication-20261216.json) records queued checks separately from prior validation.
+Publication: [PR #6418](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418) at 772865c09b829f500cc4d88a9e9ae63872e41abe. Its [current-head check receipt](finite-quadratic-witt-publication-20261216.json) records queued checks separately from prior validation.

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T10:41:26.538Z",
+  "at": "2026-12-16T11:02:41.910Z",
   "base": "5ab20c26d888bdef4901cfc723dc3b8cacdb778e",
   "native_pin": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
   "section_count": 5,
@@ -89,30 +89,30 @@
     {
       "id": "0.1",
       "title": "Maximal isotropic reduction and comparison",
-      "line": 30
+      "line": 33
     },
     {
       "id": "1.1",
       "title": "Witt equivalence, group operations and universal property",
-      "line": 56
+      "line": 61
     },
     {
       "id": "1.2",
       "title": "Descent of the Gauss-sign invariant",
-      "line": 84
+      "line": 89
     },
     {
       "id": "2.1",
       "title": "Prime-primary Witt groups",
-      "line": 109
+      "line": 114
     },
     {
       "id": "2.2",
       "title": "From additive quadratic forms to metric groups",
-      "line": 146
+      "line": 151
     }
   ],
-  "source_sha256": "de5ebdebfd3724a9f975024875ddf606948565fea22938c4b3e87be40f77cdcb",
+  "source_sha256": "bfe537ea6122a20a0f297c03ea636b1884c979e7c648e1993e06fd81108dcac5",
   "coordinate_checks": {
     "relation_2b_minus_2a": {
       "generators": [
@@ -148,7 +148,7 @@
   },
   "pr": 6418,
   "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
-  "head": "0508984c813716fef760878777cab40b2fbfc075",
+  "head": "772865c09b829f500cc4d88a9e9ae63872e41abe",
   "publication_status": "confirmed_in_remote_branch",
   "upstream_overlap": {
     "pr": 5627,
@@ -158,6 +158,6 @@
     "merge_commit_in_pr": "58906c07",
     "resolution": "Both general-field modular identities and fusion Layer4 additions retained; numbered layer order repaired"
   },
-  "remote_head_confirmed": "0508984c813716fef760878777cab40b2fbfc075",
-  "remote_confirmation_method": "git ls-remote origin refs/heads/jcguu95/egno-finite-fusion-roadmaps-20261215"
+  "remote_head_confirmed": "772865c09b829f500cc4d88a9e9ae63872e41abe",
+  "remote_confirmation_method": "GitHub current PR head after ordinary branch push"
 }

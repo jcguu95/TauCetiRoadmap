@@ -2833,7 +2833,7 @@
     }
   ],
   "published_heads": {
-    "6418": "0508984c813716fef760878777cab40b2fbfc075",
+    "6418": "772865c09b829f500cc4d88a9e9ae63872e41abe",
     "6419": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
     "6420": "337296f8efbb324fdead61a9965ed794bd261207"
   },
@@ -4547,6 +4547,14 @@
     "source_receipt": "finite-quadratic-witt-source-check-20261216.json",
     "new_sections": 5,
     "source_review": "DGNO A.7 and DMNO 5.3 read in HTML",
-    "limit": "The previous review and OD/CI receipts remain historical; new head is not assigned those results"
+    "limit": "The previous review and OD/CI receipts remain historical; new head is not assigned those results",
+    "current_head": "772865c09b829f500cc4d88a9e9ae63872e41abe"
+  },
+  "rt_surgery_followup_20261216": {
+    "head": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+    "pr": 6675,
+    "source_receipt": "rt-surgery-source-check-20261216.json",
+    "publication_receipt": "rt-surgery-publication-20261216.json",
+    "limit": "New five-section roadmap; not full modular-functor coverage or a proof claim"
   }
 }

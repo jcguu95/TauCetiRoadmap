@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T10:49:44.520Z",
+    "updated_utc": "2026-12-16T11:02:41.910Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -38886,7 +38886,7 @@
         "id": "G08",
         "pr": 6418,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
-        "head": "0508984c813716fef760878777cab40b2fbfc075",
+        "head": "772865c09b829f500cc4d88a9e9ae63872e41abe",
         "roadmap": "FiniteQuadraticModuleWittTheory",
         "sections": [
           "0.1",
@@ -38909,11 +38909,31 @@
         "roadmap": "ModularCategoryCongruenceAndGalois",
         "status": "existing_upstream_merged_roadmap",
         "limit": "Merged roadmap is not a proof-completion claim"
+      },
+      {
+        "id": "G11",
+        "pr": 6675,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675",
+        "head": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+        "roadmap": "ReshetikhinTuraevSurgeryInvariants",
+        "sections": [
+          "0.1",
+          "0.2",
+          "1.1",
+          "1.2",
+          "2.1"
+        ],
+        "status": "partial_proposal_in_open_unmerged_roadmap",
+        "resolution": "Closed oriented 3-manifold and embedded colored-link surgery invariants, with two explicit normalizations",
+        "remaining_scope": "Surface state spaces, modular functors, mapping-class actions, gluing and anomaly-corrected TQFT are not supplied",
+        "receipt": "rt-surgery-source-check-20261216.json"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
     "additional_files": [
-      "finite-quadratic-witt-source-check-20261216.json"
+      "finite-quadratic-witt-source-check-20261216.json",
+      "rt-surgery-source-check-20261216.json",
+      "rt-surgery-publication-20261216.json"
     ]
   }
 }

@@ -1,35 +1,35 @@
 {
-  "at": "2026-12-16T10:56:09.240Z",
+  "at": "2026-12-16T11:02:41.910Z",
   "base": "5ab20c26d888bdef4901cfc723dc3b8cacdb778e",
   "roadmap": "ReshetikhinTuraevSurgeryInvariants",
   "sections": [
     {
       "id": "0.1",
       "title": "Weighted ribbon-link evaluation",
-      "line": 34
+      "line": 38
     },
     {
       "id": "0.2",
       "title": "Integral framed surgery and Kirby moves",
-      "line": 53
+      "line": 56
     },
     {
       "id": "1.1",
       "title": "Sliding and the modular encircling identity",
-      "line": 87
+      "line": 88
     },
     {
       "id": "1.2",
       "title": "The surgery invariant and presentation independence",
-      "line": 110
+      "line": 113
     },
     {
       "id": "2.1",
       "title": "Weight-zero normalization and links inside manifolds",
-      "line": 140
+      "line": 144
     }
   ],
-  "source_sha256": "8ec2767f7c121d3faf860a86b87ea7b29ab7b010cc37c91e629804389e962a14",
+  "source_sha256": "f4bc288d777e855b9f42113c942e21bca65631418ed482c7048d5bdd25b56e73",
   "primary_html_read": [
     {
       "url": "https://arxiv.org/html/2401.10587v1",
@@ -78,5 +78,11 @@
     "EGNO8.27.9 is a survey locator, not a newly transcribed theorem",
     "Closed-manifold/link invariant only; no full modular functor or anomaly-free TQFT inferred",
     "No new Lean files or proof-completion claim"
-  ]
+  ],
+  "head": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+  "pr": 6675,
+  "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675",
+  "remote_head_confirmed": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+  "remote_confirmation_method": "GitHub current PR head after ordinary branch push",
+  "publication_status": "confirmed_in_remote_branch"
 }

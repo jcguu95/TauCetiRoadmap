@@ -11,3 +11,5 @@ Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and C
 The [supplementary core roadmap targets](EGNO_CORE_ROADMAPS.md) resolve four selected follow-ups as concrete specifications in PRs #6630/#6631, with exact-head JSON and focused static receipts.
 
 The [finite quadratic-module Witt follow-up](FINITE_QUADRATIC_WITT_FOLLOWUP.md) adds the successor named by IntegralLattices and makes the categorical Witt roadmap its consumer; its source/coordinate receipt distinguishes native implementations from new targets. PR #5627 is now merged, so its congruence/Galois roadmap is reused.
+
+RT surgery follow-up: [PR #6675](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675) supplies five proposed sections for closed 3-manifolds and embedded colored links. See [source checks](rt-surgery-source-check-20261216.json) and [publication/current CI](rt-surgery-publication-20261216.json). It does not complete the modular-functor/TQFT part of G11.
