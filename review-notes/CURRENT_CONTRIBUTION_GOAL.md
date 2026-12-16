@@ -11,7 +11,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   Head 909aba87 has two admitted native matrix signatures. The targeted
   audit checked seventy-one internal edges without a cycle, fifteen supplier
   roadmaps and sixteen original-TeX labels. This is not the upstream parser
-  or proof verification. Initial CI is queued; the intention check passed.
+  or proof verification. Exact-head validate and intention checks passed;
+  build is in progress. Sections reports 27 references to the explicitly
+  unmerged suppliers, with zero cycles or other findings.
   The [publication receipt](accessible-tower-publication-20261216.json)
   records source scope, assumptions and unmerged suppliers. Keep the full
   tensor-category contribution goal active beyond this completed charter.

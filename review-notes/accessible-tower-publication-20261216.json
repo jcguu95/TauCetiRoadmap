@@ -1,7 +1,7 @@
 {
   "goal_status": "active",
-  "observed_utc": "2026-12-16T20:24:18Z",
-  "observed_utc_minus_6": "2026-12-16T14:24:18-06:00",
+  "observed_utc": "2026-12-16T20:26:57Z",
+  "observed_utc_minus_6": "2026-12-16T14:26:57-06:00",
   "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6785",
   "head": "909aba870da8d6fc82642e20c5354c2cc95cf7bc",
   "base_main": "15084650b35ddc2e12d94804032ddfcc1f7ac7a4",
@@ -33,13 +33,24 @@
     "git_whitespace": "passed"
   },
   "exact_head_ci": {
-    "build": "queued",
-    "validate": "queued",
-    "sections": "queued",
+    "build": "in_progress",
+    "validate": "success",
+    "sections": "failure_due_to_unmerged_suppliers",
     "intentions": "success",
     "build_job": 153770562356,
     "validate_job": 153770562190,
-    "sections_job": 153770562687
+    "sections_job": 153770562687,
+    "sections_completed_utc": "2026-12-16T20:26:17Z",
+    "validate_completed_utc": "2026-12-16T20:26:53Z",
+    "section_findings": {
+      "cycles": 0,
+      "unresolved": 27,
+      "held": 0,
+      "no_needs": 0,
+      "unsectioned": 0,
+      "slug": 0,
+      "classification": "All unresolved references are explicit unmerged suppliers #6418, #6700, #6764, #6766, #6769 and #6773"
+    }
   },
   "unmerged_supplier_prs": [6418, 6700, 6764, 6766, 6769, 6773],
   "original_tex": {
