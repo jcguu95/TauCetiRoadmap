@@ -103,7 +103,7 @@
       7778609250
     ],
     "build": "IN_PROGRESS",
-    "validate": "IN_PROGRESS",
+    "validate": "SUCCESS",
     "sections": {
       "state": "FAILURE",
       "cycle": 0,
@@ -112,6 +112,31 @@
       "supplier_pr": 6738,
       "job": 153610526830,
       "log_utc": "2026-12-16T16:51:27.8408967Z"
-    }
+    },
+    "recorded_utc": "2026-12-16T17:00:39Z"
+  },
+  "diagnostic_comment": 7778742231,
+  "next_source_followup": {
+    "reconstruction": "2510.09922v1 original G2Tensor.tex, selected hypotheses and normalization passages",
+    "companion": "2510.09928v1 original HTML/MathML abstract, Theorems 3.4, 4.4, 4.6, 4.7 identified",
+    "coordinate_correction": "mu1=a+b, mu2=b; dominant chamber mu1>=mu2>=0; displayed source RHS omits mu1>=mu2",
+    "finite_alcove_label_controls": {
+      "0": 1,
+      "1": 8,
+      "3": 2,
+      "6": 4,
+      "9": 6,
+      "-2": 4,
+      "-1": 5
+    },
+    "merged_supplier_survey": {
+      "pin": "7971f07ffd51ea29bc588e45d21f539dba92e461",
+      "checked": [
+        "ReflectionInvariantTheory",
+        "TypeAHeckeAlgebras"
+      ],
+      "finding": "Neither checked roadmap states the G25 diagonalizable cubic B4 classification or its exceptional-locus tables; not an exhaustive claim about all other unmerged PRs"
+    },
+    "limit": "Located source-backed targets, not a completed reconstruction roadmap or proof"
   }
 }
