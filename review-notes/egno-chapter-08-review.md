@@ -143,6 +143,8 @@ Factorizability and center decomposition.
 
 ## 8.7 Module categories over braided tensor categories
 
+Supplementary proposed target: [PR #6631](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631), TensorMoritaAndCentres §§1.3. See [the core roadmap receipt](core-gap-roadmaps-20261216.json); this does not change the historical node citation/equivalence status.
+
 Targets: [FiniteTensorAndExactModuleCategories@1.1](https://github.com/TauCetiProject/TauCetiRoadmap/blob/949015efb101af795939a0b6cbe348ce7cc44df5/TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md#L188); [TensorGroupActionsAndEquivariantization@0.3](https://github.com/TauCetiProject/TauCetiRoadmap/blob/f1961a49f2cd5f2a9138203564a3ae48158b8fd4/TauCetiRoadmap/TensorGroupActionsAndEquivariantization/README.md#L99).
 
 Local modules over commutative algebras are narrower than arbitrary module categories over a braided category.

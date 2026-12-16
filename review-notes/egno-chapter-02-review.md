@@ -140,6 +140,8 @@ Replaces the old generic Mathlib-only assignment with the actual action/equivari
 
 ## 2.8 The Mac Lane strictness theorem
 
+Supplementary proposed target: [PR #6630](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630), DiagrammaticCoherence §§0.4. See [the core roadmap receipt](core-gap-roadmaps-20261216.json); this does not change the historical node citation/equivalence status.
+
 Targets: [Mathlib@MonoidalCategory](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/CategoryTheory/Monoidal/Category.lean#L162).
 
 Full strictification construction was not located in this source set.
@@ -199,6 +201,8 @@ Native duality and the rigid representation comparison.
 <a id="section-2-11"></a>
 
 ## 2.11 Invertible objects and Gr-categories
+
+Supplementary proposed target: [PR #6630](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630), GrCategoriesAndCrossedModules §§0.1, 0.2, 1.1, 1.2, 1.3, 2.1, 2.2. See [the core roadmap receipt](core-gap-roadmaps-20261216.json); this does not change the historical node citation/equivalence status.
 
 Targets: [Mathlib@RigidCategory](https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean#L732).
 

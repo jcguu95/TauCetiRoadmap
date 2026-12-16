@@ -362,6 +362,8 @@ Invariants and centre transport/reconstruction of Morita witnesses.
 
 ## 7.17 Duality for tensor functors and Lagrange’s Theorem
 
+Supplementary proposed target: [PR #6631](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631), TensorMoritaAndCentres §§2.3, 3.4. See [the core roadmap receipt](core-gap-roadmaps-20261216.json); this does not change the historical node citation/equivalence status.
+
 Targets: [TensorMoritaAndCentres@2.2](https://github.com/TauCetiProject/TauCetiRoadmap/blob/f1961a49f2cd5f2a9138203564a3ae48158b8fd4/TauCetiRoadmap/TensorMoritaAndCentres/README.md#L110); [FiniteTensorAndExactModuleCategories@0.5](https://github.com/TauCetiProject/TauCetiRoadmap/blob/949015efb101af795939a0b6cbe348ce7cc44df5/TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md#L139).
 
 Tensor-functor duality and categorical Lagrange theorem are not explicitly located as such.

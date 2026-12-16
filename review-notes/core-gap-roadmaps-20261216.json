@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "updated_utc": "2026-12-16T07:16:35.724Z",
+  "upstream_source_base": "5ef5b07df3725cb80006fb4f2568eb34142e85c8",
+  "mathlib_pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+  "aggregate_source_commit": "84d54e43d93cf8866f7339770b19490a8868b121",
+  "contribution_author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "items": [
+    {
+      "id": "G02",
+      "book_section": "2.8",
+      "pr": 6630,
+      "head": "1f7347dd3b7d5f2de0a11f69a1348bebc601db0c",
+      "roadmap": "DiagrammaticCoherence",
+      "sections": [
+        "0.4"
+      ],
+      "resolution": "General list-model strictification with full Hom spaces, equality-transport structural maps and strong monoidal inverse comparisons.",
+      "prior_scope": "Existing DiagrammaticCoherence 2.1 supplies only the free-presentation strict word model; native FreeMonoidalCategory coherence does not give this arbitrary-category construction.",
+      "status": "proposed_in_open_unmerged_roadmap",
+      "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+      "file": "TauCetiRoadmap/DiagrammaticCoherence/README.md",
+      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/1f7347dd3b7d5f2de0a11f69a1348bebc601db0c/TauCetiRoadmap/DiagrammaticCoherence/README.md",
+      "section_anchors": [
+        {
+          "roadmap": "DiagrammaticCoherence",
+          "id": "0.4",
+          "title": "Strictification of an arbitrary monoidal category",
+          "line": 310
+        }
+      ],
+      "source_sha256": "c808b723139566359005a76b5b0e47f07a272ab07bcae7f93cb603b38cd9a18d",
+      "statement_equivalence": "not_certified",
+      "proof_coverage": null
+    },
+    {
+      "id": "G03",
+      "book_section": "2.11",
+      "pr": 6630,
+      "head": "1f7347dd3b7d5f2de0a11f69a1348bebc601db0c",
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "sections": [
+        "0.1",
+        "0.2",
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2"
+      ],
+      "resolution": "Intrinsic invariants and their action, normalized cocycle models, functor/equivalence classification and monoidal crossed-module comparisons.",
+      "prior_scope": "SchemeAndStackFoundations 1.24 owns abstract crossed-module data and its quotient groupoid. Closed/unmerged PR 1521 Layer 12 is prior scope, not an active supplier or imported code.",
+      "status": "proposed_in_open_unmerged_roadmap",
+      "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+      "file": "TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
+      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/1f7347dd3b7d5f2de0a11f69a1348bebc601db0c/TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
+      "section_anchors": [
+        {
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "id": "0.1",
+          "title": "Invertibility and equivalences",
+          "line": 40
+        },
+        {
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "id": "0.2",
+          "title": "Components, unit automorphisms and their action",
+          "line": 59
+        },
+        {
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "id": "1.1",
+          "title": "Normalized cocycles and model categories",
+          "line": 79
+        },
+        {
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "id": "1.2",
+          "title": "Functors, changes of cocycle and natural isomorphisms",
+          "line": 103
+        },
+        {
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "id": "1.3",
+          "title": "Extracting the cocycle and Sính's classification",
+          "line": 121
+        },
+        {
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "id": "2.1",
+          "title": "The monoidal quotient groupoid",
+          "line": 146
+        },
+        {
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "id": "2.2",
+          "title": "Group objects in groupoids and the extracted class",
+          "line": 167
+        }
+      ],
+      "source_sha256": "1f2b6b4bd630ca13cdbe0041364d791e7a7c71f47249c17ad99d60f3d328a107",
+      "statement_equivalence": "not_certified",
+      "proof_coverage": null
+    },
+    {
+      "id": "G06",
+      "book_section": "7.17",
+      "pr": 6631,
+      "head": "d11144c7589b30908f32161e98f87c99c0b42521",
+      "roadmap": "TensorMoritaAndCentres",
+      "sections": [
+        "2.3",
+        "3.4"
+      ],
+      "resolution": "Dual tensor functor on faithful modules exact for both actions; dominance/full-faithfulness exchange; categorical Lagrange after the existing Morita dimension comparison.",
+      "prior_scope": "Existing dual categories/Morita witnesses and finite FP theory are suppliers, not a literal specification of the tensor-functor duality/index target.",
+      "status": "proposed_in_open_unmerged_roadmap",
+      "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+      "file": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/d11144c7589b30908f32161e98f87c99c0b42521/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+      "section_anchors": [
+        {
+          "roadmap": "TensorMoritaAndCentres",
+          "id": "2.3",
+          "title": "Exact pairs and duality of tensor functors",
+          "line": 166
+        },
+        {
+          "roadmap": "TensorMoritaAndCentres",
+          "id": "3.4",
+          "title": "Categorical Lagrange theorem",
+          "line": 282
+        }
+      ],
+      "source_sha256": "9f3b645a588560aa29f05ef8125723028dd250b74eb44f70642c6623029e678e",
+      "statement_equivalence": "not_certified",
+      "proof_coverage": null
+    },
+    {
+      "id": "G07",
+      "book_section": "8.7",
+      "pr": 6631,
+      "head": "d11144c7589b30908f32161e98f87c99c0b42521",
+      "roadmap": "TensorMoritaAndCentres",
+      "sections": [
+        "1.3"
+      ],
+      "resolution": "General braided-action induction with both comparison maps and tensor/unit constraints; tensor-reversal bridge to book notation; invertibility criterion retained by FusionExtensionsAndBrauerPicard 0.3.",
+      "prior_scope": "Actions 0.3 gives local algebra modules; FusionExtensions 0.3 includes induction for invertible braided modules. Neither supplies the complete general construction now specified.",
+      "status": "proposed_in_open_unmerged_roadmap",
+      "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+      "file": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+      "source_url": "https://github.com/jcguu95/TauCetiRoadmap/blob/d11144c7589b30908f32161e98f87c99c0b42521/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+      "section_anchors": [
+        {
+          "roadmap": "TensorMoritaAndCentres",
+          "id": "1.3",
+          "title": "Braided actions and the two induction functors",
+          "line": 91
+        }
+      ],
+      "source_sha256": "9f3b645a588560aa29f05ef8125723028dd250b74eb44f70642c6623029e678e",
+      "statement_equivalence": "not_certified",
+      "proof_coverage": null
+    }
+  ],
+  "new_sections": 11,
+  "validation_file": "core-gap-draft-validation-20261216.json",
+  "source_checks": {
+    "existing_roadmaps_read": [
+      "DiagrammaticCoherence",
+      "SchemeAndStackFoundations",
+      "TensorMoritaAndCentres",
+      "FiniteTensorAndExactModuleCategories",
+      "FusionExtensionsAndBrauerPicard",
+      "CohomologyOfGroups",
+      "TensorGroupActionsAndEquivariantization"
+    ],
+    "mathlib_files_read": [
+      "CategoryTheory/Monoidal/Category.lean",
+      "CategoryTheory/Monoidal/Free/Basic.lean",
+      "CategoryTheory/Monoidal/Free/Coherence.lean"
+    ],
+    "mathlib_pr_search": {
+      "strict_monoidal_phrase": 0,
+      "crossed_module_phrase": 0,
+      "limit": "Exact GitHub issue-search phrases; not a proof of repository-wide absence."
+    },
+    "zulip_read": [
+      {
+        "id": 127139698,
+        "url": "https://leanprover.zulipchat.com/#narrow/stream/116395-maths/topic/strictification/near/127139698"
+      },
+      {
+        "id": 167736888,
+        "url": "https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/list.2Eappend_assoc.20defeq.3F/near/167736888"
+      }
+    ],
+    "primary_text_limit": "Baez–Lauda and Brown–Spencer locators corroborated via prior proposal; primary texts were not retrieved. Book block identity/title is inherited from the original ledger, not re-transcribed."
+  },
+  "original_map_counts": {
+    "sections": 137,
+    "nodes": 1230,
+    "literal_block_citation_nodes": 280,
+    "status": "historical_pinned_pass_unchanged"
+  },
+  "limits": [
+    "Open roadmaps specify future work; none of the 11 sections is an implementation/proof-completion claim.",
+    "Focused dependency graph checked; full upstream check is tracked separately.",
+    "No local Lean/Lake/Python, PDF/image inspection, cache or toolchain download."
+  ]
+}

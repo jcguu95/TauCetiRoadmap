@@ -7,3 +7,5 @@ The [author revision ledger](tauceti-review-20261215.json) records 160 review it
 These notes are review artifacts, not upstream specification folders, proof-completion reports or semantic approval. No local Lean/Lake/Python computation is needed to read them.
 
 Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
+
+The [supplementary core roadmap targets](EGNO_CORE_ROADMAPS.md) resolve four selected follow-ups as concrete specifications in PRs #6630/#6631, with exact-head JSON and focused static receipts.

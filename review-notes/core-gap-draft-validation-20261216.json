@@ -1,0 +1,146 @@
+{
+  "checked_at": "2026-12-16T07:13:28.271Z",
+  "source_base": "5ef5b07df3725cb80006fb4f2568eb34142e85c8",
+  "files": [
+    {
+      "path": "TauCetiRoadmap/DiagrammaticCoherence/README.md",
+      "sha256": "c808b723139566359005a76b5b0e47f07a272ab07bcae7f93cb603b38cd9a18d",
+      "bytes": 91393
+    },
+    {
+      "path": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+      "sha256": "9f3b645a588560aa29f05ef8125723028dd250b74eb44f70642c6623029e678e",
+      "bytes": 20967
+    },
+    {
+      "path": "TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
+      "sha256": "1f2b6b4bd630ca13cdbe0041364d791e7a7c71f47249c17ad99d60f3d328a107",
+      "bytes": 12249
+    }
+  ],
+  "new_sections": [
+    {
+      "roadmap": "DiagrammaticCoherence",
+      "id": "0.4",
+      "title": "Strictification of an arbitrary monoidal category",
+      "line": 310
+    },
+    {
+      "roadmap": "TensorMoritaAndCentres",
+      "id": "1.3",
+      "title": "Braided actions and the two induction functors",
+      "line": 91
+    },
+    {
+      "roadmap": "TensorMoritaAndCentres",
+      "id": "2.3",
+      "title": "Exact pairs and duality of tensor functors",
+      "line": 166
+    },
+    {
+      "roadmap": "TensorMoritaAndCentres",
+      "id": "3.4",
+      "title": "Categorical Lagrange theorem",
+      "line": 282
+    },
+    {
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "id": "0.1",
+      "title": "Invertibility and equivalences",
+      "line": 40
+    },
+    {
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "id": "0.2",
+      "title": "Components, unit automorphisms and their action",
+      "line": 59
+    },
+    {
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "id": "1.1",
+      "title": "Normalized cocycles and model categories",
+      "line": 79
+    },
+    {
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "id": "1.2",
+      "title": "Functors, changes of cocycle and natural isomorphisms",
+      "line": 103
+    },
+    {
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "id": "1.3",
+      "title": "Extracting the cocycle and Sính's classification",
+      "line": 121
+    },
+    {
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "id": "2.1",
+      "title": "The monoidal quotient groupoid",
+      "line": 146
+    },
+    {
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "id": "2.2",
+      "title": "Group objects in groupoids and the extracted class",
+      "line": 167
+    }
+  ],
+  "checks": [
+    "11 new numbered sections with Needs; identifiers unique",
+    "Focused new/changed dependency graph acyclic; complete upstream graph not certified here",
+    "Old broad Morita Needs narrowed to their actual original sections",
+    "C2 cocycle: 16 pentagon tuples; both normalized 2-cochains have zero boundary at (1,1,1)",
+    "New metadata topic math.CT; no local Lean/Lake/Python"
+  ],
+  "limits": [
+    "Focused structural/source self-review; no Lean elaboration or proof certification.",
+    "The original 1230-node equivalence/proof fields are unchanged.",
+    "Baez–Lauda/Brown–Spencer primary texts were not retrieved in this pass; locators are checked against the cited prior roadmap proposal."
+  ],
+  "focused_dependency_edges": {
+    "DiagrammaticCoherence@0.4": [],
+    "GrCategoriesAndCrossedModules@0.1": [],
+    "GrCategoriesAndCrossedModules@0.2": [
+      "GrCategoriesAndCrossedModules@0.1"
+    ],
+    "GrCategoriesAndCrossedModules@1.1": [
+      "GrCategoriesAndCrossedModules@0.2"
+    ],
+    "GrCategoriesAndCrossedModules@1.2": [
+      "GrCategoriesAndCrossedModules@1.1"
+    ],
+    "GrCategoriesAndCrossedModules@1.3": [
+      "GrCategoriesAndCrossedModules@1.2",
+      "DiagrammaticCoherence@0.4"
+    ],
+    "GrCategoriesAndCrossedModules@2.1": [
+      "GrCategoriesAndCrossedModules@0.2",
+      "SchemeAndStackFoundations@1.24"
+    ],
+    "GrCategoriesAndCrossedModules@2.2": [
+      "GrCategoriesAndCrossedModules@1.3",
+      "GrCategoriesAndCrossedModules@2.1"
+    ],
+    "TensorMoritaAndCentres@1.3": [
+      "TensorMoritaAndCentres@1.1"
+    ],
+    "TensorMoritaAndCentres@2.3": [
+      "TensorMoritaAndCentres@1.2",
+      "TensorMoritaAndCentres@2.2"
+    ],
+    "TensorMoritaAndCentres@3.4": [
+      "TensorMoritaAndCentres@2.3",
+      "TensorMoritaAndCentres@3.1"
+    ],
+    "TensorMoritaAndCentres@2.2": [
+      "TensorMoritaAndCentres@1.2"
+    ],
+    "TensorMoritaAndCentres@3.1": [
+      "TensorMoritaAndCentres@2.2"
+    ],
+    "FusionExtensionsAndBrauerPicard@0.3": [
+      "TensorMoritaAndCentres@1.3"
+    ]
+  }
+}

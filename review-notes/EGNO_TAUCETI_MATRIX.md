@@ -6,6 +6,8 @@ Book: Etingof–Gelaki–Nikshych–Ostrik, *Tensor Categories*, AMS 2015, ISBN 
 
 Use the chapter links below while reviewing the book. Each chapter preserves node order and lists number, kind, title, printed page and literal source references. The section header gives the relevant roadmap/native targets and scope limits. The [JSON map](egno-tauceti-map-20261216.json) contains all 1230 node identities, source SHA-256 hashes, pinned commits, exact target headings/lines and the 18 follow-up items. A literal book-number citation is textual navigation evidence; it does not establish statement equivalence. A section-level citation does not imply coverage of every node.
 
+See the [supplementary core roadmap targets](EGNO_CORE_ROADMAPS.md) for the later resolution of G02, G03, G06 and G07 in PRs #6630/#6631. The counts and version table below remain the original pinned snapshot. The subsequent #6420 repair is recorded in [the current-head receipt](current-head-followup-20261216.json).
+
 ## Versions and proposed contributions
 
 | Source | Pinned version |
