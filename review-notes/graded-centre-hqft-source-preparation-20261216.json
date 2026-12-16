@@ -1,0 +1,113 @@
+{
+  "at": "2026-12-16T14:18:01.244Z",
+  "historical_gaps": [
+    "G09 surgery/graded-centre comparison",
+    "G11 modular-functor/anomaly generality"
+  ],
+  "status": "primary_source_preparation_not_published_charter",
+  "sources": [
+    {
+      "key": "graded-centre",
+      "arxiv": "1208.5696v1",
+      "url": "https://arxiv.org/html/1208.5696v1",
+      "sha256": "df2cfbbb34a0768c0aa099feba25f5469e5a2cbc97487442c3381b8b71027fc2"
+    },
+    {
+      "key": "surgery",
+      "arxiv": "1303.1331v1",
+      "url": "https://arxiv.org/html/1303.1331v1",
+      "sha256": "3f690986d51056783f517fd0b85a9b3be665046d907ca93373e66923e1494133"
+    },
+    {
+      "key": "comparison",
+      "arxiv": "1911.10257v1",
+      "url": "https://arxiv.org/html/1911.10257v1",
+      "sha256": "055109fa03b4df829981e0c462fadcc25682a9bb0db03b38e7b6fa3aa7b0f225"
+    }
+  ],
+  "reading": [
+    {
+      "source": "graded-centre",
+      "passages": "Actual definitions/claims in 4.1-4.5, 5.1-5.6, selected 8.4-8.5 coend/Hopf-monad comparison, Theorem 10.4 and adjacent typed formulas.",
+      "limits": "Graphical-only composite formulas were not inspected as images. The construction of crossing requires algebraic composite reconstruction; merely citing the graph would not specify it."
+    },
+    {
+      "source": "surgery",
+      "passages": "Actual introduction, Theorem 13.1 invariant formula/proof opening, 13.3 projective anomaly and surface-state-space formula (63).",
+      "limits": "Not a full reading of colored graph/Reidemeister/Kirby proofs or referenced HQFT book."
+    },
+    {
+      "source": "comparison",
+      "passages": "Actual introduction/Theorems 1.1-1.2; 8.3-8.4/Theorems 8.1-8.2; 10.2-10.4 invariant and state spaces; 11.1-11.3 surgery controls; 12.2 torus-vector comparison; selected Appendix A.",
+      "limits": "Not a full reading of graph-net/plexus moves or comparison proof 12.1."
+    }
+  ],
+  "hypotheses_and_conventions": [
+    "G is arbitrary discrete; every homogeneous component has finitely many simple classes, not necessarily the whole category.",
+    "G-center is relative center Z(C;C_1), not the ordinary center Z(C).",
+    "Graded-centre Theorem 4.1 assumes pure pivotal category, split idempotents, and each grade has an invertible-left-dimension object.",
+    "Modularity theorem 5.1 assumes spherical G-fusion over an algebraically closed field and dim(C_1) nonzero; no invertibility of |G| is assumed.",
+    "TV crossing phi_alpha maps degree beta to alpha^-1 beta alpha and phi_alpha phi_beta compares to phi_beta-alpha. Native EGNO action has opposite indexing; an explicit action/braiding adapter is required.",
+    "General surgery HQFT is projective. Gluing ambiguity is an integer power of Delta_plus/Delta_minus; anomaly-free center comparison is an honest monoidal natural isomorphism.",
+    "Centre rank is D=dim(C_1), since dim Z(C_1)=D^2. Do not take rank from an infinite global sum.",
+    "Comparison (16): w_alpha=D^-1 sum_J dim(J)[J], J in the alpha component. Surgery graph formula has D^(-n-1), not an unweighted sum.",
+    "The dates rendered from source date/today are conversion artifacts; use arXiv version metadata, not the displayed August 2026 date."
+  ],
+  "existing_scopes": [
+    {
+      "roadmap": "TensorGroupActionsAndEquivariantization",
+      "section": "3.1",
+      "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+      "supplies": "Finite-group crossed fusion carrier/action/hexagons and equivariantization; not arbitrary-G graded-center construction."
+    },
+    {
+      "roadmap": "TensorMoritaAndCentres",
+      "section": "3.1",
+      "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+      "supplies": "Finite ordinary centers and canonical algebra; not all relative graded centers."
+    },
+    {
+      "pr": 6715,
+      "head": "8caf0552029cd09c680472f2e34e8888e5e3bf4f",
+      "supplies": "Finite crossed-module state-sum/HQFT and G-fusion specialization. Not surgery or graded-center comparison; arbitrary-G extension needs its own full construction."
+    },
+    {
+      "pr": 6718,
+      "head": "37baa516283a7c1828709b4fc18f8ca997785b46",
+      "supplies": "G=1 centre/TQFT comparison in characteristic zero. Graph crossings, arbitrary-G grading and all characteristic extensions not supplied."
+    }
+  ],
+  "next_definite_targets": [
+    "Relative-center carrier/basic theory on native categories; per-component finite semisimple coend Z_alpha(X)=integral over Y in C_alpha of Y* tensor X tensor Y; explicit maps, adjunction and monad structures.",
+    "Pivotal crossing, source right-crossed braiding, source-to-native action/hexagon adapter, choice independence and finite-sum extension. Reconstruct diagram-only maps algebraically before publishing these contracts.",
+    "Semisimplicity from averaging/splittings, free objects and coend comparisons; G-ribbonness, component finiteness and neutral-center modularity with exact field hypotheses.",
+    "Graded colored ribbon graph category, path/meridian/track data, conjugation and Reidemeister controls, special surgery links and Kirby transfers.",
+    "Projective anomaly and enriched cobordism construction for general G-modular categories; anomaly-free center specialization, actual state spaces and gluing.",
+    "Graph state sums from graded knotted nets/plexuses, local invariance and cylinder-image graph HQFT.",
+    "Torus vector equation, surgery comparison and actual graph-HQFT natural monoidal isomorphism, including surfaces and all colored cobordisms."
+  ],
+  "finite_controls": {
+    "S3_right_conjugation_composition_checks": 216,
+    "Vec_S3_to_C2": {
+      "neutral_Vec_C3_dimension": 3,
+      "graded_center_neutral_dimension": 9,
+      "graded_center_total_dimension": 18,
+      "equivariantized_center_total_dimension": 36
+    },
+    "arbitrary_Z_grading": "Vec_Z has one simple per component and infinitely many total; finite global fusion is the wrong scope.",
+    "characteristic_control": "For kernel C3 in characteristic 3, neutral dimension vanishes and the graded-center modularity premise fails."
+  },
+  "overlap_search": {
+    "open_TauCetiRoadmap_PRs_query": "graded center",
+    "results": [],
+    "limit": "Limited query evidence, not exhaustive absence."
+  },
+  "publication": false,
+  "author_Lean_run": false,
+  "limitations": [
+    "No PDF/image viewed.",
+    "No full primary-book or graphical-composite reading.",
+    "Finite dimension/right-action controls do not prove modularity or HQFT comparison."
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

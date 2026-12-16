@@ -82,5 +82,33 @@
     "General infinite nonunitary Kazhdan-Wenzl classification",
     "VOA reconstruction suppliers and equivalences"
   ],
-  "ai_assistance": "aided by Muse Spark and Codex"
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "latest_observation": {
+    "at": "2026-12-16T14:19:19.379Z",
+    "head": "7171e594c8233132b93b34e7d14fbcc8cb86c1ee",
+    "labels": [
+      "awaiting-review"
+    ],
+    "checks": [
+      {
+        "name": "build",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742627/job/153487937726"
+      },
+      {
+        "name": "validate",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742850/job/153487937342"
+      },
+      {
+        "name": "sections",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49816742850/job/153487938041"
+      }
+    ],
+    "review": "No reviews present at this observation; not approved or merged."
+  }
 }

@@ -48,3 +48,5 @@ Latest source and review follow-ups:
 - Unipotent character sheaves: [sources and exact finite controls](unipotent-character-sheaves-source-check-20261216.json), [publication](unipotent-character-sheaves-publication-20261216.json), PR #6721. Seven sections toward G14; admitted prototypes are not geometric proofs.
 
 - Infinite SU(d)-type C*-reconstruction: [sources and finite controls](su-type-unitary-source-check-20261216.json), [publication](su-type-unitary-publication-20261216.json), PR #6723. Nine sections, with native Hecke parameter, determinant norm/phase and morphism-generated subcategory distinctions. General nonunitary infinite reconstruction is separate.
+
+- [Graded-centre and HQFT primary-source preparation](graded-centre-hqft-source-preparation-20261216.json): actual three-paper passages, arbitrary-G/component-finite conventions, right-action controls, graded torus vectors and general projective anomaly. Seven target families are identified; no new charter or proof is claimed by this preparation.
