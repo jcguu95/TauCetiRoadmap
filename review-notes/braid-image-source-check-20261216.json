@@ -1,0 +1,65 @@
+{
+  "at": "2026-12-16T11:54:55.641Z",
+  "head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b",
+  "base": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "roadmap": "BraidImageFiniteness",
+  "sections": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2"
+  ],
+  "own_dependencies": {
+    "0.1": [],
+    "0.2": [],
+    "1.1": [
+      "0.1"
+    ],
+    "1.2": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "2.1": [
+      "0.1",
+      "1.2"
+    ],
+    "2.2": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2"
+    ]
+  },
+  "README_sha256": "8d2426af2e4a6404cc95fadc997daf8133200ab10a3cf61c17fbce1e0d303710",
+  "intention": {
+    "number": 6686,
+    "claim": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6686#issuecomment-7769720887",
+    "scope": "roadmap drafting only"
+  },
+  "source_receipt": "braid-image-source-preparation-20261216.json",
+  "checks": {
+    "unique_section_ids": true,
+    "every_section_Needs": true,
+    "own_dependencies_acyclic": true,
+    "external_supplier_ids_checked": true,
+    "git_diff_check": "passed",
+    "topic": "math.QA"
+  },
+  "controls": {
+    "trivial_group_V_k2_n3": "S3 faithful; disproves bound m=1 for arbitrary V",
+    "free_rank_two_dimension": "8 at G=1,n=3",
+    "root_normalization": "degree3 representative via normalized2cochain; inverse cocycle retained",
+    "pure_vs_full": "trivial pure image vs fullS3 for Vec",
+    "Willerton_parameter_substitution": "In W product take h_W=g, g_W=h, x_W=(gh)^-1*x*(gh); coefficient is corrected theta_x(g,h). Supplier uses inverse cocycle alpha."
+  },
+  "limits": [
+    "README specification, not Lean proof completion",
+    "No local Lean/Lake/Python",
+    "No PDF/images viewed",
+    "Current Mathlib PR activity query timed out; cited as prior design, not claimed current acceptance",
+    "GN stronger theorem and 2026 necessary directions are distinct outside this specification"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T11:38:36.211Z",
+  "at": "2026-12-16T11:54:55.054Z",
   "pr": 6681,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681",
   "head": "72c9a7cd7670b027bb0b80853cfe8e954129f41b",
@@ -7,11 +7,24 @@
   "labels": [
     "awaiting-review"
   ],
-  "checks": [],
+  "checks": [
+    {
+      "name": "build",
+      "status": "IN_PROGRESS"
+    },
+    {
+      "name": "sections",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "validate",
+      "conclusion": "SUCCESS"
+    }
+  ],
   "limits": [
-    "Latest boundary-normalization revision pushed; current-head CI needs fresh observation",
-    "Do not reuse e300fd4a results for72c9a7cd",
+    "Current head72c9a7cd observed; build remains in progress",
     "No completed proof or mathematical approval claim"
   ],
-  "previous_head": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d"
+  "previous_head": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d",
+  "description_update": "Delivered: outgoing boundary conversion factor and relative normalization"
 }

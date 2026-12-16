@@ -13,6 +13,11 @@
       "sha256": "56fcff90d2516394fec4ff8ebda1260e4ae55fc34d69b6dcca1d3913ce016d59",
       "tex_source": "https://arxiv.org/src/math/0703274",
       "tex_sha256": "d42192cfc0b8075261527e3f2022fe14600e7afe7b64306a56ba32c02bc2a735"
+    },
+    {
+      "url": "https://arxiv.org/src/math/0503266",
+      "scope": "Introduction; §§1.3–1.4,3.1; normalized groupoid transgression",
+      "sha256": "12a13bb41eaf4ee4f00d0ac58f80650a6b9c2910c72dfcadb4fee1054304c5dc"
     }
   ],
   "source_issues": [
@@ -22,7 +27,7 @@
       "observation": "TeX and MathML both have omega(h,h,(gh)^-1*x*(gh))",
       "counterexample": "Over k=C, G=C2, omega(a,b,c)=(-1)^(abc), x=h=1,g=0 gives theta_x(e,h)=-1, violating the unit normalization",
       "candidate_repair": "Second factor omega(g,h,(gh)^-1*x*(gh))",
-      "status": "Confirmed source formula defect; candidate repair needs independent standard-definition comparison"
+      "status": "Confirmed source formula defect; standard normalized transgression independently compared with Willerton and existing QuasiHopfAlgebrasAndTwists §4.2; cocycle inverse convention retained"
     },
     {
       "id": "ERW-S3-coproduct",
@@ -51,14 +56,33 @@
       "https://arxiv.org/html/2611.12836v1",
       "https://arxiv.org/html/2611.06505v1"
     ],
-    "current_leads_status": "Search leads only; not read or accepted",
-    "pure_vs_full": "The p-group assertion is for the pure braid group, not the full braid group"
+    "current_leads_status": "Primary HTML read: LR Theorem1.1 requires left pivotal positivity on Cprime∩Cad; ABCPT Theorem1.1 requires nondegenerate pivotal category. Neither proves the complete general equivalence.",
+    "pure_vs_full": "The p-group assertion is for the pure braid group, not the full braid group",
+    "weakly_group_theoretical": {
+      "url": "https://arxiv.org/html/1911.02633v1",
+      "scope": "Introduction, §§2–3 and Proposition7.1/Theorem7.2",
+      "result": "Stronger proved case; distinct from the group-theoretical roadmap"
+    }
   },
   "limits": [
-    "Source preparation, not a published roadmap",
+    "Source preparation plus new roadmap; publication must be confirmed separately",
     "No local Lean/Lake/Python",
     "No PDF/images viewed",
     "No published erratum claim",
     "Finite scalar counterexamples are not general formal proofs"
-  ]
+  ],
+  "updated_utc": "2026-12-16T11:54:07.314Z",
+  "draft": {
+    "roadmap": "BraidImageFiniteness",
+    "head": "1d82da15",
+    "sections": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1",
+      "2.2"
+    ],
+    "intention": 6686
+  }
 }

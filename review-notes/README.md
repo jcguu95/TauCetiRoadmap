@@ -15,3 +15,9 @@ The [finite quadratic-module Witt follow-up](FINITE_QUADRATIC_WITT_FOLLOWUP.md) 
 RT surgery follow-up: [PR #6675](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675) supplies five proposed sections for closed 3-manifolds and embedded colored links. See [source checks](rt-surgery-source-check-20261216.json) and [publication/current CI](rt-surgery-publication-20261216.json). It does not complete the modular-functor/TQFT part of G11.
 
 [Turaev–Viro PR #6681](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681) specifies seven sections from skeleton state sums through cylinder-projector state spaces and the nonextended TQFT. [Source receipt](turaev-viro-source-check-20261216.json) and [publication](turaev-viro-publication-20261216.json). General RT modular-functor and center comparison are not supplied.
+
+Latest source and review follow-ups:
+
+- [Strictification and induction review responses](strictification-induction-review-followup-20261216.json) distinguish reviewed commits from pushed revisions and record all seven responses.
+- [Braid-image source preparation](braid-image-source-preparation-20261216.json) records corrected coordinate controls and current literature hypotheses.
+- [Braid-image source/dependency checks](braid-image-source-check-20261216.json) record the six-section specification and its finite-rank monomial bound.

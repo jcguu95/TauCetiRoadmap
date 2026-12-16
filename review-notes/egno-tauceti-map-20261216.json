@@ -38828,14 +38828,14 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T11:27:28.050Z",
+    "updated_utc": "2026-12-16T11:54:55.054Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
         "id": "G02",
         "pr": 6630,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-        "head": "dacf48011939d9698179dff8ed7a359000afa232",
+        "head": "4e74d730",
         "roadmap": "DiagrammaticCoherence",
         "sections": [
           "0.4"
@@ -38846,7 +38846,7 @@
         "id": "G03",
         "pr": 6630,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-        "head": "dacf48011939d9698179dff8ed7a359000afa232",
+        "head": "4e74d730",
         "roadmap": "GrCategoriesAndCrossedModules",
         "sections": [
           "0.1",
@@ -38863,7 +38863,7 @@
         "id": "G06",
         "pr": 6631,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-        "head": "bfe91c02ed0e87f0055ee473f0849c743718fb09",
+        "head": "789e66d6",
         "roadmap": "TensorMoritaAndCentres",
         "sections": [
           "2.3",
@@ -38875,7 +38875,7 @@
         "id": "G07",
         "pr": 6631,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-        "head": "bfe91c02ed0e87f0055ee473f0849c743718fb09",
+        "head": "789e66d6",
         "roadmap": "TensorMoritaAndCentres",
         "sections": [
           "1.3"
