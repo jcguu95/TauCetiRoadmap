@@ -36,3 +36,6 @@ Latest source and review follow-ups:
 - [Further Gr-category and multitensor review revisions](categorical-group-multitensor-review-20261216.json): sixteen review points, two author questions, exact pushed heads, current-head checks, and delivered replies. This supplements, rather than replaces, the earlier seven-point receipt.
 
 - Type-A finite reconstruction: [source and scalar checks](type-a-fusion-source-check-20261216.json) and [publication](type-a-fusion-publication-20261216.json), PR #6695. Seven sections; the infinite SU(N) representation-ring case remains outside this partial G10 resolution.
+
+- Weakly group-theoretical braid images: [source and coordinate checks](weakly-group-braid-source-check-20261216.json) and [publication/dependency status](weakly-group-braid-publication-20261216.json), PR #6700. Six sections; current-main CI reports nineteen references to the unmerged supplier PRs #6418/#6687. This is not a passing CI claim.
+- [Independent core classification target](weakly-group-core-classification-20261216.json), added as BraidedFusionWittAndCores §4.3 in #6418. The general pointed-or-Ising core and the special pointed core of a centre are distinguished; integrality is asserted only under its separate hypothesis.

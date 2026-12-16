@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T12:58:23.082Z",
+    "updated_utc": "2026-12-16T13:11:21.209Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -38889,7 +38889,7 @@
         "id": "G08",
         "pr": 6418,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
-        "head": "772865c09b829f500cc4d88a9e9ae63872e41abe",
+        "head": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
         "roadmap": "FiniteQuadraticModuleWittTheory",
         "sections": [
           "0.1",
@@ -39034,6 +39034,36 @@
           "VOA reconstruction suppliers and precise equivalences"
         ],
         "receipt": "type-a-fusion-publication-20261216.json"
+      },
+      {
+        "id": "G16",
+        "pr": 6700,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6700",
+        "head": "c047a2aee09292a01825f29212e5751c3c64a5fc",
+        "roadmap": "WeaklyGroupTheoreticalBraidImages",
+        "sections": [
+          "0.1",
+          "0.2",
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2"
+        ],
+        "status": "partial_proposal_in_open_unmerged_roadmap",
+        "resolution": "Weakly group-theoretical property F via integral determinants, crossed fibre products, pointed cores and square-class reduction",
+        "remaining_scope": "General weak-integrality sufficiency remains conjectural; 2026 necessary-condition theorems have different pivotal hypotheses and are not supplied here",
+        "proposed_suppliers": [
+          {
+            "pr": 6418,
+            "head": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5"
+          },
+          {
+            "pr": 6687,
+            "head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b"
+          }
+        ],
+        "receipt": "weakly-group-braid-source-check-20261216.json",
+        "publication_receipt": "weakly-group-braid-publication-20261216.json"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
@@ -39047,7 +39077,10 @@
       "braid-image-publication-20261216.json",
       "strictification-induction-review-followup-20261216.json",
       "full-centre-source-check-20261216.json",
-      "full-centre-publication-20261216.json"
+      "full-centre-publication-20261216.json",
+      "weakly-group-braid-source-check-20261216.json",
+      "weakly-group-braid-publication-20261216.json",
+      "weakly-group-core-classification-20261216.json"
     ]
   }
 }

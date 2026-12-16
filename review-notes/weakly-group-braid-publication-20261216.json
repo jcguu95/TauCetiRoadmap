@@ -1,0 +1,32 @@
+{
+  "at": "2026-12-16T13:11:21.209Z",
+  "pr": 6700,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6700",
+  "head": "c047a2aee09292a01825f29212e5751c3c64a5fc",
+  "initial_publication_head": "33d7482108b93898d14ff339cfd01aafb659b7a3",
+  "branch": "jcguu95/weakly-group-theoretical-braid-roadmap-20261216",
+  "latest_push_confirmed": true,
+  "intention": 6699,
+  "claim_delivered": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6699#issuecomment-7771614844",
+  "assignee_confirmed": false,
+  "review_and_dependency_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6700#issuecomment-7771679843",
+  "observed_checks": {
+    "build": "IN_PROGRESS",
+    "validate": "QUEUED",
+    "sections": "FAILURE"
+  },
+  "sections_failure": {
+    "job": 153442172531,
+    "unresolved": 19,
+    "cycles": 0,
+    "no_needs": 0,
+    "unsectioned": 0,
+    "slug": 0,
+    "explanation": "All19 unresolved references are to proposed suppliers in unmerged PRs6418 and6687; current-main section check cannot resolve them.",
+    "proposed_supplier_heading_check": "passed at exact supplier heads, not a current-main CI pass"
+  },
+  "sections": 6,
+  "author_Lean_validation": false,
+  "status": "published_unmerged_awaiting_review_and_dependencies",
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

@@ -8,6 +8,8 @@ Use the chapter links below while reviewing the book. Each chapter preserves nod
 
 See the [supplementary core roadmap targets](EGNO_CORE_ROADMAPS.md) for the later resolution of G02, G03, G06 and G07 in PRs #6630/#6631. The counts and version table below remain the original pinned snapshot. The subsequent #6420 repair is recorded in [the current-head receipt](current-head-followup-20261216.json).
 
+Further supplementary contributions: [Type-A finite reconstruction #6695](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695) adds seven sections toward G10; [weakly group-theoretical braid images #6700](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6700) adds six sections toward G16; and [#6418 core classification](weakly-group-core-classification-20261216.json) adds independent §4.3. The G10 infinite representation-ring case and G16 general weak-integrality conjecture remain open. #6700's current-main section check has nineteen unresolved references to its unmerged suppliers, not a passing CI result. Exact heads and scope limits are in the supplementary JSON receipts.
+
 ## Versions and proposed contributions
 
 | Source | Pinned version |

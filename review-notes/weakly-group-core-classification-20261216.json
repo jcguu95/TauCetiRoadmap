@@ -1,0 +1,36 @@
+{
+  "at": "2026-12-16T13:11:21.209Z",
+  "pr": 6418,
+  "head": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+  "parent": "772865c09b829f500cc4d88a9e9ae63872e41abe",
+  "roadmap": "BraidedFusionWittAndCores",
+  "added_section": "4.3",
+  "files_changed": 2,
+  "insertions": 66,
+  "deletions": 2,
+  "reply": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7771594761",
+  "sources": [
+    {
+      "arxiv": "1704.03523v1",
+      "read": "Actual HTML, Theorem1.1 and Theorems4.1-4.2"
+    },
+    {
+      "arxiv": "1911.02633v1",
+      "read": "Actual TeX, Proposition3.10"
+    }
+  ],
+  "targets": [
+    "Pointed or pointed-times-Ising core of a braided weakly group-theoretical category",
+    "Pointed core in the integral case",
+    "Pointed-core crossed presentation of the centre of any weakly group-theoretical fusion category"
+  ],
+  "boundary": "General centre uses canonical positive spherical structure and central charge, not false integrality; integral specialization remains separate.",
+  "observed_current_head_checks": {
+    "build": "IN_PROGRESS",
+    "validate": "SUCCESS",
+    "sections": "SUCCESS"
+  },
+  "author_Lean_validation": false,
+  "previous_head_review_not_attributed": true,
+  "ai_assistance": "aided by Muse Spark and Codex"
+}
