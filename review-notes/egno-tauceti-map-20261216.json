@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T11:54:55.054Z",
+    "updated_utc": "2026-12-16T11:58:07.387Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -38947,6 +38947,25 @@
             "scope": "State-sum TQFT, not general RT modular functor or center comparison"
           }
         ]
+      },
+      {
+        "id": "G16",
+        "pr": 6687,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6687",
+        "head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b",
+        "roadmap": "BraidImageFiniteness",
+        "sections": [
+          "0.1",
+          "0.2",
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2"
+        ],
+        "status": "partial_proposal_in_open_unmerged_roadmap",
+        "resolution": "Actual finite braid images for finite-group twisted-double modules, braided group-theoretical fusion categories, and pure p-group refinement",
+        "remaining_scope": "General propertyF/weak-integrality equivalence and other book questions are not resolved; the stronger GN case and 2026 necessary directions remain distinct",
+        "receipt": "braid-image-source-check-20261216.json"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
@@ -38955,7 +38974,10 @@
       "rt-surgery-source-check-20261216.json",
       "rt-surgery-publication-20261216.json",
       "turaev-viro-source-check-20261216.json",
-      "turaev-viro-publication-20261216.json"
+      "turaev-viro-publication-20261216.json",
+      "braid-image-source-check-20261216.json",
+      "braid-image-publication-20261216.json",
+      "strictification-induction-review-followup-20261216.json"
     ]
   }
 }

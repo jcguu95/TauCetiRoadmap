@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-16T11:58:07.387Z",
+  "pr": 6687,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6687",
+  "head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b",
+  "sections": 6,
+  "intention": 6686,
+  "status": "published_open_roadmap",
+  "branch_push": "confirmed",
+  "label_request": "awaiting-review sent separately; verify actual label",
+  "checks": [],
+  "limits": [
+    "No current-head CI observation yet",
+    "No proof completion or mathematical approval claim",
+    "Partial G16 proposal, not the full general propertyF conjecture"
+  ]
+}
