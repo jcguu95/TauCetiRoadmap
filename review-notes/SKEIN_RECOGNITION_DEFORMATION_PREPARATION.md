@@ -99,3 +99,7 @@ The adjacent-pentagon equality printed at g2.tex line 415 is E₂=E₁², contra
 Sikora–Westbury confluence.tex lines 1620–1628 define the two-colour carrier; lines 1662–1673 give localized rule S₈ and corrected pentagon signs; lines 1676–1684 require orientability and both units. This confirms T09’s supplier limit, not an all-ring one-colour basis theorem.
 
 The new 2610.00566v1 HTML returned 404; its source endpoint returned a PDF, which was not opened. No theorem from it is claimed. The integral basis bridge, braiding/native parameter bridge, unpublished tilting comparison and coherent formal limits remain unresolved.
+
+## Universal-coefficient construction follow-up
+
+The [G₂ basis route](G2_UNIVERSAL_COEFFICIENT_BASIS_ROUTE.md) supplies a precise way to prove the full arbitrary-ring basis statement from universal spanning and generic independence. It uses ℤ[x], an injective generic coefficient map and actual presentation base change, without assuming the desired Hom module flat in advance. The graph/relation and irreducible-subfamily comparisons still need construction; no full confluence proof is claimed. Deligne T01–T08 have their twelve-section charter in [PR #6738](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738); its completion supplier #6419 remains unmerged.

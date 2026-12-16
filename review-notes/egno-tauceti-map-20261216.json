@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T14:21:01.839Z",
+    "updated_utc": "2026-12-16T16:26:20.186Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -39234,6 +39234,19 @@
             "publication_receipt": "finite-group-lattice-anyons-publication-20261216.json"
           }
         ]
+      },
+      {
+        "id": "G17",
+        "pr": 6738,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738",
+        "head": "b5daf0584c9f05722f1b4940ae0eca604e48fb90",
+        "roadmap": "DeligneSkeinRecognitionAndDeformations",
+        "sections": 12,
+        "status": "published_supplementary_extension_unmerged_supplier",
+        "resolution": "Reduced-generator skein, ribbon recognition and deformation specification from Snyder–Spencer original TeX; no original-node proof/equivalence claim.",
+        "remaining_scope": "Direct Deligne 2007 source access remains unresolved. This does not close the original G17 limit.",
+        "receipt": "deligne-skein-source-check-20261216.json",
+        "publication_receipt": "deligne-skein-publication-20261216.json"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
@@ -39258,7 +39271,13 @@
       "FINITE_GROUP_ANYON_SOURCE_PREPARATION.md",
       "kitaev-source-controls-20261216.json",
       "finite-group-lattice-anyons-source-check-20261216.json",
-      "finite-group-lattice-anyons-publication-20261216.json"
+      "finite-group-lattice-anyons-publication-20261216.json",
+      "SKEIN_RECOGNITION_DEFORMATION_PREPARATION.md",
+      "skein-recognition-deformation-preparation-20261216.json",
+      "skein-original-source-followup-20261216.json",
+      "deligne-skein-source-check-20261216.json",
+      "deligne-skein-publication-20261216.json",
+      "G2_UNIVERSAL_COEFFICIENT_BASIS_ROUTE.md"
     ]
   }
 }

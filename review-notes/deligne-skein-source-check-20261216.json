@@ -1,0 +1,438 @@
+{
+  "recorded_utc": "2026-12-16T15:56:52.012Z",
+  "roadmap": "DeligneSkeinRecognitionAndDeformations",
+  "base": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+  "source": {
+    "arxiv": "2609.19329v1",
+    "access": "Original TeX text, bibliography and drawing macros read; no PDF/images",
+    "locators": [
+      "def:rescaling",
+      "lem:rescaling",
+      "lem:projectiveNakayama",
+      "lem:bigoncheck",
+      "prop:StVersions",
+      "lem:reducedpartitionbasis",
+      "thm:StMain",
+      "cor:StMain"
+    ]
+  },
+  "sections": [
+    {
+      "id": "0.1",
+      "title": "Trivalent categories and marked evaluation"
+    },
+    {
+      "id": "0.2",
+      "title": "Integral rescaling autoequivalences"
+    },
+    {
+      "id": "0.3",
+      "title": "Nilpotent lifting and base change"
+    },
+    {
+      "id": "1.1",
+      "title": "Frobenius cobordism presentation"
+    },
+    {
+      "id": "1.2",
+      "title": "Partition bases and rescaling"
+    },
+    {
+      "id": "2.1",
+      "title": "Complementary idempotent and corners"
+    },
+    {
+      "id": "2.2",
+      "title": "Reduced presentation and its functor"
+    },
+    {
+      "id": "2.3",
+      "title": "Singleton-free bases and equivalence"
+    },
+    {
+      "id": "3.1",
+      "title": "Recognition from four-box data"
+    },
+    {
+      "id": "3.2",
+      "title": "Marked infinitesimal ribbon classification"
+    },
+    {
+      "id": "4.1",
+      "title": "Deligne completion and the zero parameter"
+    },
+    {
+      "id": "4.2",
+      "title": "Finite-order and formal ribbon families"
+    }
+  ],
+  "local_dependencies": {
+    "0.1": [],
+    "0.2": [
+      "0.1"
+    ],
+    "0.3": [
+      "0.1"
+    ],
+    "1.1": [
+      "0.1",
+      "0.2"
+    ],
+    "1.2": [
+      "1.1"
+    ],
+    "2.1": [
+      "0.1",
+      "1.1",
+      "1.2"
+    ],
+    "2.2": [
+      "0.1",
+      "0.2",
+      "2.1"
+    ],
+    "2.3": [
+      "1.2",
+      "2.1",
+      "2.2"
+    ],
+    "3.1": [
+      "0.1",
+      "0.2",
+      "2.2",
+      "2.3"
+    ],
+    "3.2": [
+      "0.3",
+      "2.3",
+      "3.1"
+    ],
+    "4.1": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "3.2"
+    ],
+    "4.2": [
+      "0.3",
+      "2.3",
+      "3.1",
+      "3.2",
+      "4.1"
+    ]
+  },
+  "local_acyclic": true,
+  "suppliers": {
+    "SpidersAndWebs": {
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "path": "TauCetiRoadmap/SpidersAndWebs/README.md",
+      "sha256": "f3f3f5fd8da73c1598f1c72176e4e41292a7995ec2786ad35c252a6fdcbceaef"
+    },
+    "TemperleyLieb": {
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "path": "TauCetiRoadmap/TemperleyLieb/README.md",
+      "sha256": "6c074a9a1deb94edf6b8543b85906fe1e4f13005a0297d7125bc117ef123d403"
+    },
+    "DeligneInterpolationCategories": {
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "path": "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
+      "sha256": "cc6d88915d2be45e49ea7a34290e3bbceb737f463c9e644689c8676afd37675c"
+    }
+  },
+  "external_references": [
+    {
+      "consumer": "0.1",
+      "supplier": "SpidersAndWebs",
+      "id": "0.1",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 0.1 Monoidal linearization (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "0.1",
+      "supplier": "SpidersAndWebs",
+      "id": "0.2",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 0.2 Generated tensor ideals (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "0.1",
+      "supplier": "SpidersAndWebs",
+      "id": "0.3",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 0.3 Linear pivotal presentations",
+      "on_base": true
+    },
+    {
+      "consumer": "0.3",
+      "supplier": "TemperleyLieb",
+      "id": "7.1",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 7.1 The envelope (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "0.3",
+      "supplier": "TemperleyLieb",
+      "id": "8.1",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 8.1 Monoidal extension along `Mat_` and `Karoubi` (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "1.1",
+      "supplier": "SpidersAndWebs",
+      "id": "0.1",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 0.1 Monoidal linearization (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "1.1",
+      "supplier": "SpidersAndWebs",
+      "id": "0.2",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 0.2 Generated tensor ideals (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "1.1",
+      "supplier": "SpidersAndWebs",
+      "id": "0.3",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 0.3 Linear pivotal presentations",
+      "on_base": true
+    },
+    {
+      "consumer": "1.2",
+      "supplier": "DeligneInterpolationCategories",
+      "id": "0.1",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "heading": "### 0.1 Partition category",
+      "on_base": false
+    },
+    {
+      "consumer": "1.2",
+      "supplier": "DeligneInterpolationCategories",
+      "id": "2.1",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "heading": "### 2.1 Symmetric-group interpolation",
+      "on_base": false
+    },
+    {
+      "consumer": "2.1",
+      "supplier": "TemperleyLieb",
+      "id": "7.1",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 7.1 The envelope (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "2.1",
+      "supplier": "TemperleyLieb",
+      "id": "8.1",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 8.1 Monoidal extension along `Mat_` and `Karoubi` (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "4.1",
+      "supplier": "DeligneInterpolationCategories",
+      "id": "1.1",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "heading": "### 1.1 Native additive and Karoubi completions",
+      "on_base": false
+    },
+    {
+      "consumer": "4.1",
+      "supplier": "DeligneInterpolationCategories",
+      "id": "2.1",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "heading": "### 2.1 Symmetric-group interpolation",
+      "on_base": false
+    },
+    {
+      "consumer": "4.1",
+      "supplier": "TemperleyLieb",
+      "id": "7.1",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 7.1 The envelope (reusable infrastructure)",
+      "on_base": true
+    },
+    {
+      "consumer": "4.1",
+      "supplier": "TemperleyLieb",
+      "id": "8.1",
+      "head": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+      "heading": "### 8.1 Monoidal extension along `Mat_` and `Karoubi` (reusable infrastructure)",
+      "on_base": true
+    }
+  ],
+  "unresolved_on_base": [
+    {
+      "consumer": "1.2",
+      "supplier": "DeligneInterpolationCategories",
+      "id": "0.1",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "heading": "### 0.1 Partition category",
+      "on_base": false
+    },
+    {
+      "consumer": "1.2",
+      "supplier": "DeligneInterpolationCategories",
+      "id": "2.1",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "heading": "### 2.1 Symmetric-group interpolation",
+      "on_base": false
+    },
+    {
+      "consumer": "4.1",
+      "supplier": "DeligneInterpolationCategories",
+      "id": "1.1",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "heading": "### 1.1 Native additive and Karoubi completions",
+      "on_base": false
+    },
+    {
+      "consumer": "4.1",
+      "supplier": "DeligneInterpolationCategories",
+      "id": "2.1",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "heading": "### 2.1 Symmetric-group interpolation",
+      "on_base": false
+    }
+  ],
+  "native_sources": [
+    {
+      "file": "mathlib-linear-basic-9a422c5b.lean",
+      "sha256": "c7e46ba0ae32dc8808c346cfed0ca7b6cb06b633fa45cca8cde9a8b7aee684cb",
+      "bytes": 7776
+    },
+    {
+      "file": "mathlib-monoidal-category-9a422c5b.lean",
+      "sha256": "e6cc7ad61f8b4dddbe9e69ef6dc518f456179f39e2e1d7abb1be6851e0d4619e",
+      "bytes": 41929
+    },
+    {
+      "file": "tauceti-pivotal-basic-f98bd9c3.lean",
+      "sha256": "ea9f7b791a6879743b48a47616cbc0de6b76b6fd8f2d0d42a394f51e93805804",
+      "bytes": 13096
+    }
+  ],
+  "prototype": {
+    "admitted_theorems": 4,
+    "imports": [
+      "Mathlib.CategoryTheory.Monoidal.Category",
+      "Mathlib.CategoryTheory.Linear.Basic"
+    ],
+    "lean_run": false
+  },
+  "controls": {
+    "rotation": {
+      "matrix": [
+        [
+          0,
+          1,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "involutive": true,
+      "negative_projector": [
+        [
+          0.5,
+          -0.5,
+          0.5,
+          0
+        ],
+        [
+          -0.5,
+          0.5,
+          -0.5,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "negative_trace": 1,
+      "wrong_positive_trace": 3,
+      "negative_basis": [
+        1,
+        -1,
+        0,
+        0
+      ]
+    },
+    "projection": {
+      "P": [
+        [
+          0.5,
+          -0.5
+        ],
+        [
+          -0.5,
+          0.5
+        ]
+      ],
+      "idempotent": true,
+      "projected_unit": [
+        0,
+        0
+      ],
+      "boundary_restriction_composite": 2,
+      "composite_restrictions": 0
+    },
+    "singleton_free_counts": [
+      1,
+      0,
+      1,
+      1,
+      4,
+      11,
+      41
+    ],
+    "normalization": {
+      "y1": "-1+3h",
+      "minus_inverse": "1+3h",
+      "missing_sign_reduction": -1
+    }
+  },
+  "files": {
+    "README": "96d99675baa8805f0ba2fabceba49c0f812da10187574ce5b58938738fd04fb7",
+    "Suggested": "eeef5f4f7dad26e91bcad1d2fd278562bdf5e5203e2d78a657f41f344926573f"
+  },
+  "limits": "Static references and finite rational controls do not prove recognition, confluence, deformation, Lean elaboration, source theorem truth or EGNO node equivalence.",
+  "disclosure": "aided by Muse Spark and Codex"
+}

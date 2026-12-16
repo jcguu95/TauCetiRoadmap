@@ -1,0 +1,30 @@
+{
+  "pr": 6738,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738",
+  "head": "b5daf0584c9f05722f1b4940ae0eca604e48fb90",
+  "head_verified_by": "Git PR ref",
+  "intention": 6736,
+  "sections": 12,
+  "admitted_signatures": 4,
+  "section_check": {
+    "cycle": 0,
+    "unresolved": 4,
+    "other_errors": 0,
+    "supplier_pr": 6419,
+    "job": 153571089841
+  },
+  "build_snapshot": "in_progress",
+  "validate_snapshot": "queued",
+  "source_receipt": "deligne-skein-source-check-20261216.json",
+  "limits": "Initial exact-head snapshot, not passing CI or proofs; direct Deligne 2007 source access remains unresolved.",
+  "disclosure": "aided by Muse Spark and Codex",
+  "recorded_utc": "2026-12-16T16:27:04.477Z",
+  "baseline": "b987d2344e85fca1b5f226cd8c2f3bd4281b8d02",
+  "supplier_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+  "section_log_utc": "2026-12-16T16:02:21.3327341Z",
+  "claim": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6736#issuecomment-7777033940",
+  "review_and_dependency_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738#issuecomment-7777157895",
+  "diagnostic_comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738#issuecomment-7777894108",
+  "build_job": 153571090834,
+  "validate_job": 153571090534
+}
