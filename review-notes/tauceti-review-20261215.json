@@ -7,7 +7,7 @@
     "format": 44,
     "total": 157
   },
-  "updated_utc": "2026-12-16T04:40:28.846Z",
+  "updated_utc": "2026-12-16T04:56:57.162Z",
   "review_collection_cutoff_utc": "2026-12-16T03:56:04.392Z",
   "source_head": "751154070d7b09f972bc07a70274feb576c3367e",
   "items": [
@@ -25,7 +25,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -41,7 +43,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -57,7 +61,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -73,7 +79,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -89,7 +97,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -105,7 +115,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -121,7 +133,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -137,7 +151,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -153,7 +169,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -169,7 +187,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -185,7 +205,9 @@
         "TauCetiRoadmap/BasedRingsAndFusionGradings/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -201,7 +223,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -217,7 +241,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -233,7 +259,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -249,7 +277,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -265,7 +295,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -281,7 +313,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -297,7 +331,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -313,7 +349,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -329,7 +367,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -345,7 +385,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -361,7 +403,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -377,7 +421,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -393,7 +439,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -409,7 +457,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -425,7 +475,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -441,7 +493,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -457,7 +511,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -473,7 +529,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -489,7 +547,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -505,7 +565,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -521,7 +583,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -537,7 +601,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -553,7 +619,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -569,7 +637,9 @@
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -585,7 +655,9 @@
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -601,7 +673,9 @@
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -617,7 +691,9 @@
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -633,7 +709,9 @@
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -649,7 +727,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -665,7 +745,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -681,7 +763,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -697,7 +781,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -713,7 +799,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -729,7 +817,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -745,7 +835,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -761,7 +853,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -777,7 +871,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -793,7 +889,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -809,7 +907,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -825,7 +925,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -841,7 +943,9 @@
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -857,7 +961,9 @@
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -873,7 +979,9 @@
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -889,7 +997,9 @@
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -905,7 +1015,9 @@
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -921,7 +1033,9 @@
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -937,7 +1051,9 @@
         "TauCetiRoadmap/FusionArithmeticAndLifting/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -953,7 +1069,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -969,7 +1087,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -985,7 +1105,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1001,7 +1123,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1017,7 +1141,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1033,7 +1159,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1049,7 +1177,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1065,7 +1195,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1081,7 +1213,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1097,7 +1231,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1113,7 +1249,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1129,7 +1267,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1145,7 +1285,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1161,7 +1303,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1177,7 +1321,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1193,7 +1339,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1209,7 +1357,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1225,7 +1375,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1241,7 +1393,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1257,7 +1411,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1273,7 +1429,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1289,7 +1447,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1305,7 +1465,9 @@
         "TauCetiRoadmap/DeligneInterpolationCategories/Suggested.lean"
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4"
+      "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1321,7 +1483,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1337,7 +1501,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1353,7 +1519,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1369,7 +1537,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1385,7 +1555,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1401,7 +1573,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1417,7 +1591,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1433,7 +1609,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1449,7 +1627,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -1465,7 +1645,9 @@
         "TauCetiRoadmap/DrinfeldAssociatorsAndQuantization/Suggested.lean"
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -1480,7 +1662,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -1495,7 +1679,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -1510,7 +1696,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -1525,7 +1713,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -1540,7 +1730,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -1556,7 +1748,9 @@
         "TauCetiRoadmap/BraidedFusionAndModularData/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1571,7 +1765,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1586,7 +1782,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1601,7 +1799,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1616,7 +1816,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1631,7 +1833,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/README.md"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1647,7 +1851,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionWittAndCores",
@@ -1663,7 +1869,9 @@
         "TauCetiRoadmap/BraidedFusionWittAndCores/Suggested.lean"
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -1679,7 +1887,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -1695,7 +1905,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -1711,7 +1923,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -1727,7 +1941,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -1743,7 +1959,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -1759,7 +1977,9 @@
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
         "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -1774,7 +1994,9 @@
       "files": [
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -1789,7 +2011,9 @@
       "files": [
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -1804,7 +2028,9 @@
       "files": [
         "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -1820,7 +2046,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -1836,7 +2064,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -1852,7 +2082,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -1868,7 +2100,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -1884,7 +2118,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
@@ -1900,7 +2136,9 @@
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/README.md",
         "TauCetiRoadmap/DistinguishedObjectsAndQuasiHopfIntegrals/Suggested.lean"
       ],
-      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c"
+      "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -1914,7 +2152,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -1929,7 +2169,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -1943,7 +2185,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "ModularDataClassificationCertificates",
@@ -1957,7 +2201,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "ModularDataClassificationCertificates",
@@ -1971,7 +2217,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1985,7 +2233,9 @@
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
       "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -1999,7 +2249,9 @@
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
       "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -2013,7 +2265,9 @@
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
       "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -2027,7 +2281,9 @@
       ],
       "verified_pr_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
       "response_updated_at_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -2042,7 +2298,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -2057,7 +2315,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -2072,7 +2332,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -2087,7 +2349,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -2102,7 +2366,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -2117,7 +2383,9 @@
       ],
       "verified_pr_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "response_updated_at_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2132,7 +2400,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2147,7 +2417,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2162,7 +2434,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2177,7 +2451,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2192,7 +2468,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2207,7 +2485,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2222,7 +2502,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2237,7 +2519,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2252,7 +2536,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2267,7 +2553,9 @@
       ],
       "verified_pr_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "response_updated_at_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da"
+      "source_head": "7500b5cb8c7ad88ea909bd428d719a65653a46da",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -2275,7 +2563,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7756922584",
       "reviewed_head": "0e3dde0487c193ace7aab9c5e33b6d4eff63f242",
       "title": "`TauCeti.leftDim_ne_zero_of_surjective` is not recorded in PivotalSpherical §6.1",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "The supplier paragraph distinguishes the nonvanishing stated in PivotalSpherical §6.1 from its pinned native realization TauCeti.leftDim_ne_zero_of_surjective in TauCeti/CategoryTheory/Monoidal/Pivotal/Nondegenerate.lean.",
       "source_head": "53e68698abd3e44f02d5dd386d6ac501f7357ef3",
       "files": [
@@ -2283,7 +2571,9 @@
       ],
       "verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
       "response_updated_at_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BraidedFusionAndModularData",
@@ -2291,7 +2581,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7756922584",
       "reviewed_head": "0e3dde0487c193ace7aab9c5e33b6d4eff63f242",
       "title": "`ModularGroup.R` is `TauCeti.ModularGroup.R`",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Section 3.2 now distinguishes Mathlib ModularGroup.S from TauCeti.ModularGroup.R.",
       "source_head": "53e68698abd3e44f02d5dd386d6ac501f7357ef3",
       "files": [
@@ -2299,7 +2589,9 @@
       ],
       "verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
       "response_updated_at_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "CoalgebraFiltrationsAndChevalley",
@@ -2307,7 +2599,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7756976930",
       "reviewed_head": "b7ef552bfd4618a53494f1d61d5173471b7ee2a4",
       "title": "\"prototype\" is used for what 1.2 calls a target signature",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "The conventions, §2.3 and Suggested.lean docstring consistently say target signature(s). No Lean declaration changed.",
       "source_head": "53e68698abd3e44f02d5dd386d6ac501f7357ef3",
       "files": [
@@ -2316,7 +2608,9 @@
       ],
       "verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
       "response_updated_at_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "FusionArithmeticAndLifting",
@@ -2324,7 +2618,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7757716891",
       "reviewed_head": "840b9984384277c594d3a3d8ecf6fd75ee7d28fd",
       "title": "One line of `Suggested.lean` is over 100 characters",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Wrapped the prime-dimensional Hopf-equivalence theorem after its name. Its declaration and proof term are unchanged.",
       "source_head": "53e68698abd3e44f02d5dd386d6ac501f7357ef3",
       "files": [
@@ -2332,7 +2626,9 @@
       ],
       "verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
       "response_updated_at_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -2340,7 +2636,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7758074004",
       "reviewed_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "title": "In 0.2, \"so §§2.1–2.2 apply\" does not say for which C",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Section 0.2 restricts the application of §§2.1–2.2 to fusion C and §2.2 to multifusion C; general nonsemisimple Gr(C) remains a transitive unital ℤ₊-ring, without these based-ring bounds.",
       "source_head": "53e68698abd3e44f02d5dd386d6ac501f7357ef3",
       "files": [
@@ -2348,7 +2644,9 @@
       ],
       "verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
       "response_updated_at_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "BasedRingsAndFusionGradings",
@@ -2356,7 +2654,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7758074004",
       "reviewed_head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
       "title": "The *Needs:* line of 0.2 does not list the section that defines exact and indecomposable module categories",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Added FiniteTensorAndExactModuleCategories §2.1 to §0.2 Needs and the supplier paragraph, for exactness and indecomposable module components.",
       "source_head": "53e68698abd3e44f02d5dd386d6ac501f7357ef3",
       "files": [
@@ -2364,7 +2662,9 @@
       ],
       "verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
       "response_updated_at_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DeligneInterpolationCategories",
@@ -2372,7 +2672,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419#issuecomment-7757888795",
       "reviewed_head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
       "title": "The growth target of §4.2 concludes `length(X^n) ≤ N^n`; moderate growth in TannakianCategories §4.4 also asks that every `X^n` has finite length. The same count gives it (a strict chain of subobjects of `X^n` has at most `N^n` steps, each nonzero subquotient contributing at least one dimension after `ω(−)⊗K`); one clause saying so would close the definition.",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Section 4.2 first bounds every strict subobject chain by N^n, deduces finite length of X^n, then counts simple constituents to prove length(X^n)≤N^n.",
       "source_head": "da6b74901b31dcfdaa7943d42b4f82d8927f581d",
       "files": [
@@ -2380,7 +2680,9 @@
       ],
       "verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
       "response_updated_at_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2388,7 +2690,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7758624319",
       "reviewed_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "title": "The corrected comparison morphism is in §3.2 of Brochier's paper as published, not §2.2",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Section 3.2 and References cite Brochier arXiv v3/SIGMA §3.2, Propositions 3.10 and 3.4, while preserving the explanation that EK I cites v2 §2.2. Section 1.3 distinguishes the EK VI Borel presentation from the full Drinfeld Quantum groups Example 6.2/Jimbo presentation.",
       "source_head": "751154070d7b09f972bc07a70274feb576c3367e",
       "files": [
@@ -2396,7 +2698,9 @@
       ],
       "verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
       "response_updated_at_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2404,7 +2708,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7758624319",
       "reviewed_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "title": "In 1.3 the relation ideal is not an ideal of the free algebra before completion",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Section 1.3 completes the free algebra first and then takes the closed-relation separated complete quotient. Section 0.1 defines the inverse-limit tensor product for arbitrary modules before proving topologically free comparisons.",
       "source_head": "751154070d7b09f972bc07a70274feb576c3367e",
       "files": [
@@ -2412,7 +2716,9 @@
       ],
       "verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
       "response_updated_at_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2420,7 +2726,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7758624319",
       "reviewed_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "title": "The tensor-exactness statement of 0.1 holds for every additive functor",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Section 0.1 now proves continuous splitting for short exact sequences with topologically free quotient, by lifting its reduced basis and using completeness, then deduces tensor exactness.",
       "source_head": "751154070d7b09f972bc07a70274feb576c3367e",
       "files": [
@@ -2428,7 +2734,9 @@
       ],
       "verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
       "response_updated_at_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2436,7 +2744,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7758624319",
       "reviewed_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "title": "The comparison of `U_h(𝔤)[h⁻¹]` with the generic model has a map but no conclusion",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Section 4.3 states an injective generic-to-formal Hopf k((h))-algebra homomorphism, non-surjectivity for positive Cartan rank, the rank-zero scalar exception, and preservation of highest-weight labels on restricted type-one modules.",
       "source_head": "751154070d7b09f972bc07a70274feb576c3367e",
       "files": [
@@ -2444,7 +2752,9 @@
       ],
       "verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
       "response_updated_at_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2452,7 +2762,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7758624319",
       "reviewed_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "title": "Two headings describe what the change moved or removed",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Renamed §1.1 to Equations, rescaling and gauge transformations and Layer 2 to associator braided tensor categories.",
       "source_head": "751154070d7b09f972bc07a70274feb576c3367e",
       "files": [
@@ -2460,7 +2770,9 @@
       ],
       "verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
       "response_updated_at_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     },
     {
       "roadmap": "DrinfeldAssociatorsAndQuantization",
@@ -2468,7 +2780,7 @@
       "review_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7758624319",
       "reviewed_head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
       "title": "Section 4.3 uses 0.1 without listing it",
-      "status": "source_revised_re_review_ready",
+      "status": "source_revised_current_ci_passed_re_review_ready",
       "response": "Added §0.1 directly to §4.3 Needs for completed tensor products.",
       "source_head": "751154070d7b09f972bc07a70274feb576c3367e",
       "files": [
@@ -2476,7 +2788,9 @@
       ],
       "verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
       "response_updated_at_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
-      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately."
+      "validation": "Markdown/source correction; Lean declarations and proof terms unchanged from passing OD wave9. New complete CI is recorded separately.",
+      "latest_ci_verified_pr_head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "latest_ci_conclusion": "SUCCESS"
     }
   ],
   "published_heads": {
@@ -2487,73 +2801,73 @@
   "published_responses": [
     {
       "pr": 6418,
-      "roadmap": "BasedRingsAndFusionGradings",
+      "name": "BasedRingsAndFusionGradings",
       "id": 7752218523,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752218523",
-      "updated_at": "2026-12-16T04:09:08Z"
+      "updated_at": "2026-12-16T04:54:51Z"
     },
     {
       "pr": 6418,
-      "roadmap": "CoalgebraFiltrationsAndChevalley",
+      "name": "CoalgebraFiltrationsAndChevalley",
       "id": 7752219145,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752219145",
-      "updated_at": "2026-12-16T04:09:09Z"
+      "updated_at": "2026-12-16T04:54:52Z"
     },
     {
       "pr": 6418,
-      "roadmap": "DistinguishedObjectsAndQuasiHopfIntegrals",
+      "name": "DistinguishedObjectsAndQuasiHopfIntegrals",
       "id": 7752219726,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752219726",
-      "updated_at": "2026-12-16T04:09:10Z"
+      "updated_at": "2026-12-16T04:54:53Z"
     },
     {
       "pr": 6418,
-      "roadmap": "FiniteTensorAndExactModuleCategories",
+      "name": "FiniteTensorAndExactModuleCategories",
       "id": 7752220223,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752220223",
-      "updated_at": "2026-12-16T04:09:11Z"
+      "updated_at": "2026-12-16T04:54:55Z"
     },
     {
       "pr": 6418,
-      "roadmap": "BraidedFusionAndModularData",
+      "name": "BraidedFusionAndModularData",
       "id": 7752220745,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752220745",
-      "updated_at": "2026-12-16T04:09:12Z"
+      "updated_at": "2026-12-16T04:54:56Z"
     },
     {
       "pr": 6418,
-      "roadmap": "FusionArithmeticAndLifting",
+      "name": "FusionArithmeticAndLifting",
       "id": 7752221266,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752221266",
-      "updated_at": "2026-12-16T04:09:13Z"
+      "updated_at": "2026-12-16T04:54:58Z"
     },
     {
       "pr": 6418,
-      "roadmap": "BraidedFusionWittAndCores",
+      "name": "BraidedFusionWittAndCores",
       "id": 7752221834,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7752221834",
-      "updated_at": "2026-12-16T04:09:14Z"
+      "updated_at": "2026-12-16T04:54:59Z"
     },
     {
       "pr": 6418,
-      "roadmap": "ModularDataClassificationCertificates",
+      "name": "ModularDataClassificationCertificates",
       "id": 7755070505,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7755070505",
-      "updated_at": "2026-12-16T04:09:16Z"
+      "updated_at": "2026-12-16T04:55:01Z"
     },
     {
       "pr": 6419,
-      "roadmap": "DeligneInterpolationCategories",
+      "name": "DeligneInterpolationCategories",
       "id": 7752222452,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419#issuecomment-7752222452",
-      "updated_at": "2026-12-16T04:09:18Z"
+      "updated_at": "2026-12-16T04:55:02Z"
     },
     {
       "pr": 6420,
-      "roadmap": "DrinfeldAssociatorsAndQuantization",
+      "name": "DrinfeldAssociatorsAndQuantization",
       "id": 7752223277,
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420#issuecomment-7752223277",
-      "updated_at": "2026-12-16T04:09:19Z"
+      "updated_at": "2026-12-16T04:55:04Z"
     }
   ],
   "pr_branches": [
@@ -2599,50 +2913,67 @@
     }
   ],
   "handback": {
-    "at": "2026-12-16T01:10:32.490Z",
+    "at": "2026-12-16T04:55:13.008Z",
     "heads": {
-      "6418": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-      "6419": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-      "6420": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      "6418": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "6419": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "6420": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d"
     },
     "comment_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7755072239",
     "responses": 10,
-    "total_items": 144,
-    "ci": {
-      "6418": {
-        "pr": 6418,
-        "head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49689840805",
-        "observed_utc": "2026-12-16T01:09:36.515Z"
-      },
-      "6419": {
-        "pr": 6419,
-        "head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49688303237",
-        "observed_utc": "2026-12-16T01:09:36.515Z"
-      },
-      "6420": {
-        "pr": 6420,
-        "head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
-        "status": "in_progress",
-        "conclusion": null,
-        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49689509002",
-        "observed_utc": "2026-12-16T01:09:36.515Z"
-      }
-    },
-    "all_prs_nondraft": true,
-    "all_direct_review_labels_set": true,
-    "accepted_review_followup_updated_utc": "2026-12-16T04:09:25.801Z",
+    "total_items": 157,
     "summary": {
       "findings": 39,
       "corrections": 74,
       "format": 44,
       "total": 157
-    }
+    },
+    "ci": {
+      "6418": {
+        "pr": 6418,
+        "head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715485011",
+        "started_at_utc": "2026-12-16T04:09:45Z",
+        "completed_at_utc": "2026-12-16T04:53:04Z",
+        "started_at_utc_minus_06": "2026-12-15T22:09:45.000-06:00",
+        "completed_at_utc_minus_06": "2026-12-15T22:53:04.000-06:00",
+        "duration_seconds": 2599,
+        "observed_utc": "2026-12-16T04:54:04.976Z"
+      },
+      "6419": {
+        "pr": 6419,
+        "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715492923",
+        "started_at_utc": "2026-12-16T04:11:26Z",
+        "completed_at_utc": "2026-12-16T04:11:45Z",
+        "started_at_utc_minus_06": "2026-12-15T22:11:26.000-06:00",
+        "completed_at_utc_minus_06": "2026-12-15T22:11:45.000-06:00",
+        "duration_seconds": 19,
+        "observed_utc": "2026-12-16T04:54:04.976Z"
+      },
+      "6420": {
+        "pr": 6420,
+        "head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+        "status": "COMPLETED",
+        "conclusion": "SUCCESS",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715497196",
+        "started_at_utc": "2026-12-16T04:10:20Z",
+        "completed_at_utc": "2026-12-16T04:10:39Z",
+        "started_at_utc_minus_06": "2026-12-15T22:10:20.000-06:00",
+        "completed_at_utc_minus_06": "2026-12-15T22:10:39.000-06:00",
+        "duration_seconds": 19,
+        "observed_utc": "2026-12-16T04:54:04.976Z"
+      }
+    },
+    "all_prs_nondraft": true,
+    "review_status": "awaiting_review_no_human_approval_inferred",
+    "matrix": "EGNO_TAUCETI_MATRIX.md",
+    "node_map": "egno-tauceti-map-20261216.json",
+    "followups": 18
   },
   "lean_validation": {
     "state": "succeeded",
@@ -3057,7 +3388,7 @@
       ]
     },
     "current_source_heads": {
-      "observed_utc": "2026-12-16T04:40:07.604Z",
+      "observed_utc": "2026-12-16T04:54:04.976Z",
       "states": [
         {
           "pr": 6418,
@@ -3077,16 +3408,6 @@
             "statusCheckRollup": [
               {
                 "__typename": "CheckRun",
-                "completedAt": "0001-01-01T00:00:00Z",
-                "conclusion": "",
-                "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715485011/job/153146051136",
-                "name": "build",
-                "startedAt": "2026-12-16T04:09:45Z",
-                "status": "IN_PROGRESS",
-                "workflowName": "CI"
-              },
-              {
-                "__typename": "CheckRun",
                 "completedAt": "2026-12-16T04:09:25Z",
                 "conclusion": "SKIPPED",
                 "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715904000/job/153147436364",
@@ -3104,6 +3425,16 @@
                 "startedAt": "2026-12-16T04:06:26Z",
                 "status": "COMPLETED",
                 "workflowName": "progress-merge"
+              },
+              {
+                "__typename": "CheckRun",
+                "completedAt": "2026-12-16T04:53:04Z",
+                "conclusion": "SUCCESS",
+                "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715485011/job/153146051136",
+                "name": "build",
+                "startedAt": "2026-12-16T04:09:45Z",
+                "status": "COMPLETED",
+                "workflowName": "CI"
               },
               {
                 "__typename": "CheckRun",
@@ -3182,6 +3513,16 @@
                 "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715907446/job/153147448375",
                 "name": "enable",
                 "startedAt": "2026-12-16T04:09:27Z",
+                "status": "COMPLETED",
+                "workflowName": "auto-merge"
+              },
+              {
+                "__typename": "CheckRun",
+                "completedAt": "2026-12-16T04:40:29Z",
+                "conclusion": "SKIPPED",
+                "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49720126043/job/153161419772",
+                "name": "enable",
+                "startedAt": "2026-12-16T04:40:29Z",
                 "status": "COMPLETED",
                 "workflowName": "auto-merge"
               },
@@ -3287,6 +3628,16 @@
               },
               {
                 "__typename": "CheckRun",
+                "completedAt": "2026-12-16T04:40:31Z",
+                "conclusion": "SKIPPED",
+                "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49720130393/job/153161433366",
+                "name": "enable",
+                "startedAt": "2026-12-16T04:40:31Z",
+                "status": "COMPLETED",
+                "workflowName": "auto-merge"
+              },
+              {
+                "__typename": "CheckRun",
                 "completedAt": "2026-12-16T04:06:30Z",
                 "conclusion": "SKIPPED",
                 "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715494283/job/153146086310",
@@ -3361,11 +3712,12 @@
         }
       ]
     },
-    "limit": "Previous heads passed full CI. The current source heads need their own completed results; the new Lean edits are comment/format-only.",
+    "limit": "The complete CI, sections and metadata checks succeeded at all recorded current PR heads. CI/source-interface validation does not certify book-statement equivalence or proof completion.",
     "current_publication": {
       "receipt": "current-pr-ci-20261216.json",
-      "at": "2026-12-16T04:40:28.846Z",
+      "at": "2026-12-16T04:55:13.008Z",
       "selected_prs": [
+        6418,
         6419,
         6420
       ]
@@ -3897,7 +4249,7 @@
     "Seven new roadmap folders contain 81 numbered target sections; eight Lean files were checked, including the existing braided module. This is not complete EGNO coverage.",
     "Witt and Deligne explicitly record missing interfaces; admitted prototype theorem goals remain unproved.",
     "No mathematical Mathlib module was compiled and no Lean or research Python ran locally.",
-    "Native Weyl theorem checked at pinned TauCeti. ClassicalGroups Layer 3A and Deligne locators use cited supplier/reviewer evidence; no PDF was read.",
+    "Native Weyl theorem and ClassicalGroups Layer 3A/§5.1 were read at their pins; Brochier’s publisher TeX independently confirms §3.2 and Propositions 3.4/3.10. Deligne 2007 primary-source access remains a stated limit. No PDF was read.",
     "Unlocated GT/GRT torsor classification was removed from scope; the sourced EK completed semigroup/family route is retained."
   ],
   "accepted_review_followup": {
@@ -4038,5 +4390,60 @@
     "review_item": "C01",
     "result": "The new SIGMA/arXiv-v3 locators are independently confirmed. The old v2 numbering remains attributed to the EK I correction note, not to the published version.",
     "observed_utc": "2026-12-16T04:27:07.987Z"
+  },
+  "handback_history": [
+    {
+      "at": "2026-12-16T01:10:32.490Z",
+      "heads": {
+        "6418": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+        "6419": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+        "6420": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc"
+      },
+      "comment_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7755072239",
+      "responses": 10,
+      "total_items": 144,
+      "ci": {
+        "6418": {
+          "pr": 6418,
+          "head": "e7c49fc491a3cca68a62fa922d5bfd77757fb02c",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49689840805",
+          "observed_utc": "2026-12-16T01:09:36.515Z"
+        },
+        "6419": {
+          "pr": 6419,
+          "head": "9ac708e80254f20a6b10d1f29268655ce66047a4",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49688303237",
+          "observed_utc": "2026-12-16T01:09:36.515Z"
+        },
+        "6420": {
+          "pr": 6420,
+          "head": "f52e6d0e8b9be09164d49c462f5bfaaaab3b98fc",
+          "status": "in_progress",
+          "conclusion": null,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49689509002",
+          "observed_utc": "2026-12-16T01:09:36.515Z"
+        }
+      },
+      "all_prs_nondraft": true,
+      "all_direct_review_labels_set": true,
+      "accepted_review_followup_updated_utc": "2026-12-16T04:09:25.801Z",
+      "summary": {
+        "findings": 39,
+        "corrections": 74,
+        "format": 44,
+        "total": 157
+      }
+    }
+  ],
+  "final_review_lookup": {
+    "observed_utc": "2026-12-16T04:54:56.081Z",
+    "new_comments": 0,
+    "inline_comments": 0,
+    "formal_reviews": 0,
+    "human_approval_inferred": false
   }
 }

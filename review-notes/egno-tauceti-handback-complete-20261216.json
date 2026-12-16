@@ -1,0 +1,73 @@
+{
+  "completed_utc": "2026-12-16T04:56:57.162Z",
+  "goal": "EGNO to Tau Ceti human source/roadmap review map and current-head CI handback",
+  "conditions": {
+    "three_current_heads_full_ci_passed": true,
+    "original_prs_and_ten_responses_updated": true,
+    "thirteen_accepted_review_followups_addressed": true,
+    "nine_chapters_indexed": true,
+    "section_groups": 137,
+    "unique_book_ledger_nodes": 1230,
+    "pinned_anchors": 283,
+    "explicit_block_number_cited_nodes": 280,
+    "concrete_followups": 18,
+    "source_hashes_and_human_rows_checked": true,
+    "source_citations_not_equated_with_formalization": true,
+    "no_local_lean_lake_python_run": true
+  },
+  "ci": {
+    "6418": {
+      "pr": 6418,
+      "head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715485011",
+      "started_at_utc": "2026-12-16T04:09:45Z",
+      "completed_at_utc": "2026-12-16T04:53:04Z",
+      "started_at_utc_minus_06": "2026-12-15T22:09:45.000-06:00",
+      "completed_at_utc_minus_06": "2026-12-15T22:53:04.000-06:00",
+      "duration_seconds": 2599,
+      "observed_utc": "2026-12-16T04:54:04.976Z"
+    },
+    "6419": {
+      "pr": 6419,
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715492923",
+      "started_at_utc": "2026-12-16T04:11:26Z",
+      "completed_at_utc": "2026-12-16T04:11:45Z",
+      "started_at_utc_minus_06": "2026-12-15T22:11:26.000-06:00",
+      "completed_at_utc_minus_06": "2026-12-15T22:11:45.000-06:00",
+      "duration_seconds": 19,
+      "observed_utc": "2026-12-16T04:54:04.976Z"
+    },
+    "6420": {
+      "pr": 6420,
+      "head": "9f3eea257ff20be9c7ed88657ed4aa36a9a0840d",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49715497196",
+      "started_at_utc": "2026-12-16T04:10:20Z",
+      "completed_at_utc": "2026-12-16T04:10:39Z",
+      "started_at_utc_minus_06": "2026-12-15T22:10:20.000-06:00",
+      "completed_at_utc_minus_06": "2026-12-15T22:10:39.000-06:00",
+      "duration_seconds": 19,
+      "observed_utc": "2026-12-16T04:54:04.976Z"
+    }
+  },
+  "handback_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7755072239",
+  "review_lookup": {
+    "observed_utc": "2026-12-16T04:54:56.081Z",
+    "new_comments": 0,
+    "inline_comments": 0,
+    "formal_reviews": 0,
+    "human_approval_inferred": false
+  },
+  "remaining_outside_this_goal": [
+    "Human mathematical/ownership/licence review",
+    "Per-node literal statement-equivalence checks",
+    "EGNO proof writing",
+    "Implementation or publication of the proposed follow-up charters"
+  ]
+}
