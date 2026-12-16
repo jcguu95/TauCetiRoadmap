@@ -24,3 +24,9 @@ Freedman–Larsen–Wang, arXiv:quant-ph/0001108v2, original 02-01-00.tex (singl
 ## Current limits
 
 The original compact Lie classification reference and fault-tolerance proof have not yet been independently audited. The source Section 4 lists Lie candidates and an actual two-eigenvalue multiplicity exclusion; those are proof-construction targets, not automatic consequences of dimension. This queue is source preparation, not a theorem proof or published charter.
+
+## Published follow-up
+
+[PR #6810](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6810), head d1860fdf, publishes sixteen CS5 sections, fourteen generic circuit/compiler/threshold sections and two compact Lie suppliers. The [receipt](topological-computation-publication-20261216.json) records four source hashes, 143 audited edges, 32 source labels and the explicit F17 polynomial code. The original queue above is historical source preparation; this full charter is its published follow-up. No proof completion or expert approval is claimed.
+
+The threshold-formula observation is not a confirmed source error: a conservative sufficient constant need not equal the boundary root. The true commutator-sign correction, local-noise/environment distinction and unproved finite-precision bit analysis are retained explicitly. The full tensor-category contribution goal remains active beyond this physical computation scope.

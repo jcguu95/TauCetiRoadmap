@@ -1,0 +1,117 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that haven't been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6810",
+  "intention": 6799,
+  "branch": "jcguu95/topological-computation-roadmap-20261216",
+  "head": "d1860fdf049f3837c3b7454a6d624c82ea2d8d3d",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "files": 7,
+  "insertedLines": 716,
+  "mainSections": 16,
+  "genericCircuitSections": 14,
+  "newLieSections": 2,
+  "sources": [
+    {
+      "author": "FLW",
+      "arxiv": "quant-ph/0001108v2",
+      "member": "02-01-00.tex",
+      "sha256": "c62352d63b0b69050f1d38cce9b5ed7c30655281e375ce29b08a6e87b708f949",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "FLW",
+      "arxiv": "math/0103200v1",
+      "member": "flwsub_Final3.26.tex",
+      "sha256": "8c6a59ed05b6b008977d3a12bf882895e5fad6584cdfee16562e3dd92e906624",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Aharonov–Ben-Or",
+      "arxiv": "quant-ph/9906129",
+      "member": "fault_tolerant_benor_SIAM_mikisver.tex",
+      "sha256": "b54cc8d06d0b02b0be35d02e59a1986b9c58bc28f8c5ea54ab8efb91f3d1eeae",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Dawson–Nielsen",
+      "arxiv": "quant-ph/0505030v2",
+      "member": "submit-qic-v2.tex",
+      "sha256": "17796c2c2766b58df317db2e2befbfe673a507d065f56bbaab8e4d0becf4ed64",
+      "formatRead": "original TeX only"
+    }
+  ],
+  "targetedAudit": {
+    "targets": 32,
+    "edges": 143,
+    "newTargetCycles": 0,
+    "supplierRoadmaps": 9,
+    "primaryLabels": 32,
+    "missingDirectHeadings": 0
+  },
+  "checks": {
+    "diffCheck": "passed",
+    "sections": {
+      "job": 153837156921,
+      "status": "queued_at_initial_observation"
+    },
+    "validate": {
+      "job": 153837157531,
+      "status": "queued_at_initial_observation"
+    },
+    "build": {
+      "job": 153837162342,
+      "status": "queued_at_initial_observation"
+    },
+    "leanLocally": "not run",
+    "pythonLocally": "not run"
+  },
+  "sourceFindings": [
+    "CS5 is SU(2) level 3 at the fifth root, not level 5",
+    "The actual six-strand sectors have dimensions 5 and 8, not generic 9",
+    "One braid must approximate both sectors; joint Goursat density is essential",
+    "Sector phases change the fusion environment; the fixed encoded subspace is not exactly invariant",
+    "Successful decoding need not factor into a pure logical state and fixed ancilla",
+    "The balanced commutator sign for exp(iH) requires [F,G]=-iH",
+    "A source conservative threshold is not erroneous merely because it differs from the boundary root; the charter derives an independent sufficient bound",
+    "CSS source gadgets spread up to four faults; the explicit degree-4 length-13 F17 polynomial route corrects two with spread one",
+    "Expanded-word runtime and finite precision are distinct from source arithmetic/DAG costs"
+  ],
+  "concreteCode": {
+    "field": "F17",
+    "degree": 4,
+    "length": 13,
+    "intermediateDegree": 8,
+    "correctionCapacity": 2,
+    "spread": 1,
+    "k": 2,
+    "qubitAdapter": 5
+  },
+  "dependencies": [
+    {
+      "pr": 6794,
+      "roadmap": "ModularFunctorsAndAnomalyReconstruction",
+      "head": "4c201a8fbdfe0956ec79f628d4f7187297a9a403",
+      "status": "unmerged; direct source/supplier headings checked"
+    }
+  ],
+  "limits": [
+    "Roadmaps and admitted signatures, not completed proofs",
+    "Finite-precision analysis is an explicit target beyond what the read compiler paper proves",
+    "The operational local-channel/no-memory hypothesis is not inferred from an arbitrary fusion environment",
+    "Original Jones/compact-classification references beyond FLW not independently inspected",
+    "Full independent gadget-proof audit remains outstanding",
+    "Public Zulip and focused open-PR searches are not exhaustive absence proofs",
+    "No PDF or image viewed"
+  ],
+  "labels": [
+    "awaiting-review",
+    "awaiting-dependencies"
+  ],
+  "timelineUTCMinus6": {
+    "intentionClaim": "2026-12-16 15:50",
+    "publication": "2026-12-16 15:56"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

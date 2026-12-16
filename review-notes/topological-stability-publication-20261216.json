@@ -56,11 +56,20 @@
     },
     "currentSections": {
       "job": 153829731144,
-      "status": "queued_at_observation"
+      "status": "completed",
+      "conclusion": "failure",
+      "cycles": 0,
+      "unresolved": 6,
+      "held": 0,
+      "noNeeds": 0,
+      "unsectioned": 0,
+      "slug": 0,
+      "reason": "Only genuinely unmerged #6729 supplier references remain"
     },
     "currentValidate": {
       "job": 153829730542,
-      "status": "queued_at_observation"
+      "status": "completed",
+      "conclusion": "success"
     },
     "initialBuild": {
       "job": 153827545275,
@@ -68,7 +77,11 @@
     },
     "diffCheck": "passed",
     "leanLocally": "not run",
-    "pythonLocally": "not run"
+    "pythonLocally": "not run",
+    "currentBuild": {
+      "job": 153829877227,
+      "status": "in_progress_at_observation"
+    }
   },
   "dependencies": [
     {

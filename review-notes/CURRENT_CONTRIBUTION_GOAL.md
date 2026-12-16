@@ -4,6 +4,19 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [TopologicalQuantumComputationAndBraidUniversality / QuantumCircuitsAndFaultTolerance #6810](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6810)
+  publishes 16 CS5 and 14 generic circuit/compiler/threshold sections, with
+  two compact Lie suppliers. Head d1860fdf has four admitted native controls.
+  The targeted audit checks 143 edges, nine supplier roadmaps and 32 original
+  TeX labels, with no missing direct heading or new-target cycle. Joint
+  5/8 sector density, actual fusion ancilla phases, leakage/instruments and
+  the operational local-noise contract are explicit. The concrete degree-4
+  length-13 F17 polynomial code supplies the computation-code target.
+  The [receipt](topological-computation-publication-20261216.json) records
+  source hashes and limits. Initial CI is queued; #6794 is an explicitly
+  unmerged supplier. This is G15 computation specification, not proofs or
+  an unconditional laboratory noise theorem.
+
 - [TopologicalQuantumOrderAndSpectralStability #6798](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6798)
   publishes sixteen sections on the full local-perturbation theorem and exact
   quasi-local band transport, with three generic OperatorAlgebraDynamics
@@ -12,7 +25,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   of native partial traces. The source spectral-flow i/sign error is corrected
   by a 2×2 control. Initial validate passed; initial sections reports only six
   genuine unmerged #6729 references and one D9 Needs warning, corrected in
-  head 1ceda9d6. Current-head checks remain pending. The
+  head 1ceda9d6. Exact-head validate passed; sections has only the six
+  unmerged-supplier references, with zero cycles or format findings. Build
+  remains in progress. The
   [receipt](topological-stability-publication-20261216.json) records the
   source hash and assumptions. This is the G15 stability follow-up, not
   universal computation, physical-phase classification or a completed proof.
