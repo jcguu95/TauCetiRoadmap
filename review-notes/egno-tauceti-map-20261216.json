@@ -39201,6 +39201,14 @@
         "remaining_scope": "Finite-field character classification, reductive character sheaves and realization of arbitrary modular categories are outside this charter",
         "receipt": "unipotent-character-sheaves-source-check-20261216.json",
         "publication_receipt": "unipotent-character-sheaves-publication-20261216.json"
+      },
+      {
+        "id": "G15",
+        "status": "primary_source_preparation_not_published_charter",
+        "resolution": "Finite-group lattice anyon carrier, commuting projectors, gauge-orbit ground states, site double, typed ribbons and fusion/braid comparisons identified from actual Kitaev primary passages",
+        "receipt": "FINITE_GROUP_ANYON_SOURCE_PREPARATION.md",
+        "finite_controls": "kitaev-source-controls-20261216.json",
+        "remaining_scope": "Endpoint locality/R-matrix and exact native/open-PR survey need completion; no universal-computation or physical phase-classification theorem claimed"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
@@ -39221,7 +39229,9 @@
       "su-type-unitary-source-check-20261216.json",
       "su-type-unitary-publication-20261216.json",
       "graded-centre-hqft-source-check-20261216.json",
-      "graded-centre-hqft-publication-20261216.json"
+      "graded-centre-hqft-publication-20261216.json",
+      "FINITE_GROUP_ANYON_SOURCE_PREPARATION.md",
+      "kitaev-source-controls-20261216.json"
     ]
   }
 }

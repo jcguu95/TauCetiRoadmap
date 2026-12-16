@@ -32,6 +32,8 @@ GradedCentresAndHQFTComparison, [PR #6725](https://github.com/TauCetiProject/Tau
 
 ## Completion evidence for each contribution
 
+Next source work: [finite-group lattice anyons](FINITE_GROUP_ANYON_SOURCE_PREPARATION.md), toward G15, now has actual primary passages and finite negative controls. Complete the endpoint/locality and native R-matrix comparison, inspect exact current code/open-PR interfaces, then write the finite lattice/ground-space/ribbon charter. QuantumErrorCorrection explicitly excludes topological codes, so its existing CSS API is a supplier rather than a duplicate scope. General physical-phase and computational-universality claims are not inferred from Kitaev's introductory announcements.
+
 Record source versions or read snapshots, mathematical hypotheses and conventions, actual supplier headings, scope boundaries, scoped Git checks, publication head and current-head CI/review observations. A roadmap merge is not a Lean proof or node-equivalence result. No local Lean/Lake/Python and no PDF/image rendering.
 
 Prepared aided by Muse Spark and Codex.
