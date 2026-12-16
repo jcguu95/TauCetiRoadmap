@@ -4,6 +4,17 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [AccessibleTensorTowersAndCompactReconstruction #6785](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6785)
+  publishes the full twenty-five-section localization-necessity and compact
+  reconstruction charter. The same PR adds four supplier sections: SchurWeyl
+  8.4, OcneanuRigidity 9.2 and CategoricalOperatorAlgebras CA2c–CA2d.
+  Head 909aba87 has two admitted native matrix signatures. The targeted
+  audit checked seventy-one internal edges without a cycle, fifteen supplier
+  roadmaps and sixteen original-TeX labels. This is not the upstream parser
+  or proof verification. Initial CI is queued; the intention check passed.
+  The [publication receipt](accessible-tower-publication-20261216.json)
+  records source scope, assumptions and unmerged suppliers. Keep the full
+  tensor-category contribution goal active beyond this completed charter.
 - [FiniteTypeAVOARealization #6778](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778)
   publishes the full fifteen-section finite nonunitary VOA construction,
   with same-PR quantum BRST/principal-W and finite-extension suppliers.
@@ -16,7 +27,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   thirteen unmerged-supplier references and seventy-six legacy Needs warnings.
   Current exact-head sections has thirteen references to unmerged #6689/#6695,
   no cycle or other format error, and seventy-six legacy Needs warnings. Build
-  and validate remain pending. The [receipt](finite-type-a-voa-publication-20261216.json)
+  remains pending; validate passed. The [receipt](finite-type-a-voa-publication-20261216.json)
   records source hashes, assumptions and scope. This does not replace
   general infinite SL_N reconstruction or exhaust the tensor-category goal.
 - InductionRestriction §5.4, [PR #6769](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6769):

@@ -79,3 +79,16 @@ braid image algebras in the necessity argument.
 Source-backed construction queue, not a theorem proof or published charter.
 Prepared aided by Muse Spark and Codex. No local Lean/Lake/Python or
 heavy computation; no agents delegated in this continuation.
+
+## Published follow-up
+
+The full queue now has a twenty-five-section follow-up:
+[AccessibleTensorTowersAndCompactReconstruction #6785](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6785).
+It includes the four missing supplier sections in the same PR and two
+admitted native matrix signatures. The source check additionally read the
+odd-derivation/coefficient argument and the full compact crossed-product
+descent. The targeted static graph has 71 internal edges and no cycle;
+all 16 cited original labels exist. These are static/source checks, not
+completed mathematical proofs or successful Lean compilation. The queue
+above is preserved as preparation history. The full tensor-category
+roadmap contribution goal remains active beyond this charter.

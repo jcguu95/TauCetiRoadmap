@@ -1,0 +1,72 @@
+{
+  "goal_status": "active",
+  "observed_utc": "2026-12-16T20:24:18Z",
+  "observed_utc_minus_6": "2026-12-16T14:24:18-06:00",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6785",
+  "head": "909aba870da8d6fc82642e20c5354c2cc95cf7bc",
+  "base_main": "15084650b35ddc2e12d94804032ddfcc1f7ac7a4",
+  "intention": 6782,
+  "claim_confirmed": true,
+  "claim_expires_utc": "2027-01-15T20:14:00Z",
+  "author_email": "jcguu95@gmail.com",
+  "disclosure": "aided by Muse Spark and Codex",
+  "scope": "Full accessible-tower localization necessity, finite-core and compact reconstruction; not theorem proofs or the weak-integral property-F converse",
+  "main_sections": 25,
+  "same_pr_supplier_sections": [
+    "SchurWeyl 8.4: commutant polynomial",
+    "OcneanuRigidity 9.2: finite tensor-functor classes and central-coefficient vanishing",
+    "CategoricalOperatorAlgebras CA2c: symmetric compact reconstruction and crossed product",
+    "CategoricalOperatorAlgebras CA2d: unitary modules, Morita transport and coherent equivariantization"
+  ],
+  "files_changed": 6,
+  "lines_added": 716,
+  "admitted_native_signatures": 2,
+  "static_check": {
+    "main_sections": 25,
+    "needs_paragraphs": 25,
+    "internal_edges": 71,
+    "internal_cycles": 0,
+    "supplier_roadmaps": 15,
+    "missing_checked_supplier_references": 0,
+    "original_tex_labels": 16,
+    "scope": "Targeted static reference audit, not upstream parser or mathematical proof verification",
+    "git_whitespace": "passed"
+  },
+  "exact_head_ci": {
+    "build": "queued",
+    "validate": "queued",
+    "sections": "queued",
+    "intentions": "success",
+    "build_job": 153770562356,
+    "validate_job": 153770562190,
+    "sections_job": 153770562687
+  },
+  "unmerged_supplier_prs": [6418, 6700, 6764, 6766, 6769, 6773],
+  "original_tex": {
+    "id": "2611.27972v2",
+    "file": "Combined_both_directions.tex",
+    "sha256": "f272fc29624a305e7b083f023e19f7b444e9c00f532d8f64c275cda563854b30",
+    "read": "accessible extension; growth; meridian projector; positive and rectangular corners; Serre realization; rational rank; rigidity; balanced object; coefficient Hopf/super-Hopf action; odd derivations; finite core; trace equality; inverse-braid adjoints; compact crossed-product descent; applications"
+  },
+  "native_mathlib": {
+    "pin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "read": ["Mathlib/LinearAlgebra/Matrix/Kronecker.lean", "Mathlib/LinearAlgebra/Matrix/Trace.lean"]
+  },
+  "semantic_controls": [
+    "linear braid kernels rather than group kernels",
+    "reducible generator with A1 different from End(Y)",
+    "ordinary nonzero-idempotent trace denominator",
+    "entire transparent isotypic projector",
+    "infinite graded category distinguished from finite core",
+    "one constituent per balanced summand or fermion orbit",
+    "odd central-coefficient derivations and even coinvariants",
+    "actual recovery of every Hom through crossed product",
+    "original braiding and coherent unitary action",
+    "compactness inside invertible endomorphisms",
+    "unitary criterion may construct a new local R"
+  ],
+  "limits": "Analytic supplier theorems remain review targets; complete original DR/Muger/CGGH/GHR/Reutter proofs were not independently checked. Matrix prototypes are admitted and uncompiled. Several suppliers are unmerged roadmap specifications.",
+  "local_lean_lake_python": false,
+  "pdf_image_inspection": false,
+  "delegation": "No agents delegated in this continuation"
+}
