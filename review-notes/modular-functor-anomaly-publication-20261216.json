@@ -123,7 +123,7 @@
     "reason": "Field notation did not resolve QuadraticForm.sigPos/sigNeg through the QuadraticMap alias",
     "newHead": "ea2f59a10c726f354b158b5abc8287d55a9a5bfd",
     "fix": "Explicit QuadraticForm.sigPos Q and QuadraticForm.sigNeg Q; mathematical signature unchanged",
-    "validation": "New-head CI pending; pinned original Signature.lean API inspected",
+    "validation": "Pinned Signature.lean inspected; new-head validate passed; build still running",
     "newHeadChecks": {
       "validate": {
         "job": 153849816180,
@@ -132,7 +132,9 @@
       "sections": {
         "job": 153849815499,
         "conclusion": "failure",
-        "reason": "Actual unmerged supplier references; new-head log not yet independently inspected"
+        "unresolved": 6,
+        "otherErrors": 0,
+        "reason": "New-head log independently inspected: all six unresolved references to genuinely unmerged RT supplier #6675"
       },
       "build": {
         "job": 153849859169,

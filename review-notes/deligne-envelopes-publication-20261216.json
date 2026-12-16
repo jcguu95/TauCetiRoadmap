@@ -1,0 +1,92 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that haven't been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6828",
+  "intention": 6827,
+  "branch": "jcguu95/deligne-abelian-envelopes-roadmap-20261216",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "head": "8a1a9900c454a858bad6df2859856d9a2d1c4fe3",
+  "scope": "Integer symmetric-group abelian envelopes and tensor ideal classification; bounded native tensor homotopy infrastructure; quantum SL2 derived/projective supplier",
+  "mainSections": 15,
+  "genericSections": 5,
+  "supplierSections": 2,
+  "checks": {
+    "targetedStatic": {
+      "sections": {
+        "DeligneAbelianEnvelopesAndTensorIdeals": 15,
+        "BoundedTensorHomotopyCategories": 5,
+        "QuantumGroupsAtRootsOfUnity": 2
+      },
+      "newTargets": 22,
+      "edges": 101,
+      "newTargetCycles": 0,
+      "directSupplierRoadmaps": 4,
+      "primarySourceLabels": 40,
+      "missing": [],
+      "unmergedSupplier": {
+        "DeligneInterpolationCategories": [
+          "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+          "TauCetiRoadmap/DeligneInterpolationCategories/README.md"
+        ]
+      },
+      "limits": "Targeted static/source-label audit; not global upstream CI, Lean proofs or independent expert review"
+    },
+    "diffCheck": "passed",
+    "upstream": "queued_at_publication",
+    "leanLocally": "not run",
+    "pythonLocally": "not run"
+  },
+  "sources": [
+    {
+      "author": "Comes–Ostrik",
+      "arxiv": "1304.3491v1",
+      "member": "DeligneAb.tex",
+      "sha256": "f41d7dc949a7faf2fb4d81db55f93757b7be1faa2a7457776a5c1470a42e2664",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Comes–Ostrik",
+      "arxiv": "0910.5695v2",
+      "member": "blocks.tex",
+      "sha256": "e503c1352f5937e927badc6b798ecd495b8db0c9b6e6429577a729b6ef2e7f79",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Ostrik",
+      "arxiv": "math/0509530v2",
+      "member": "graphs.tex",
+      "sha256": "690c9fb244acbca845f435eec246e36cb41b80c00653461cb1a40fe5a9e34782",
+      "formatRead": "original TeX only"
+    }
+  ],
+  "dependencies": [
+    {
+      "pr": 6419,
+      "roadmap": "DeligneInterpolationCategories",
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "state": "open/unmerged"
+    }
+  ],
+  "findings": [
+    "Karoubian category, ordinary negligible quotient and nonsemisimple abelian envelope are distinct",
+    "Exact extension requires F(Delta) != 0; F(Delta)=0 factors through ordinary Rep(Sd)",
+    "Delta nonzero of categorical dimension zero; relative-module tensor unit Delta has dimension one",
+    "Native TStructure has shifted aisles; the source single A[n] lies in degree -n",
+    "CO11 restriction-functor Conjecture 6.8 is not used as a theorem",
+    "Original tensor-nonzero remark also gives a direct diagram/retract proof, avoiding reliance on a preexisting envelope",
+    "Positive TL loop and native negative quantum loop compared using Q=-q",
+    "The source shared theorem counter yields Theorem 3.15, Corollary 3.16, Proposition 4.1, Theorem 4.2 and Proposition 5.1"
+  ],
+  "limits": [
+    "Proposed roadmaps/admitted signatures, not completed mathematical proofs",
+    "Independent proof audits of all referenced Martin/Andersen/BBM/Deligne results not completed; explicit targets included",
+    "Targeted dependency audit is not global upstream CI or independent expert review",
+    "No PDF or image viewed"
+  ],
+  "timelineUTCMinus6": {
+    "sourceAndDraftStart": "2026-12-16 16:28",
+    "publication": "2026-12-16 16:39"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

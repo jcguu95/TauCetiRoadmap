@@ -62,7 +62,8 @@
     },
     "validate": {
       "job": 153850547605,
-      "status": "queued_at_observation"
+      "status": "completed",
+      "conclusion": "success"
     },
     "build": {
       "job": 153850537900,

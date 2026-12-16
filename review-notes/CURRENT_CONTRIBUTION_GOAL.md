@@ -333,3 +333,7 @@ The preparation history above has published follow-ups #6769, #6771 and
 mathematical proofs remain implementation targets. Continue the full
 localization necessity/compact reconstruction scope after the finite VOA
 charter, retaining the property-F conjecture's actual logical status.
+
+## Deligne abelian envelopes: published #6828
+
+Published 15 envelope/ideal targets, 5 generic bounded tensor homotopy targets and 2 quantum SL2 supplier sections. Original TeX and native Mathlib sources inspected. Static audit: 22 targets, 101 direct edges, 40 source labels, no missing headings or new-target cycles. Genuine unmerged dependency #6419, not #6418; #6738 skein scope preserved. New-head CI queued, not claimed passed. Remaining G16 odd nonabelian rack gap is next.

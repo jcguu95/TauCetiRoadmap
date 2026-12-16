@@ -60,7 +60,23 @@
     "diffCheck": "passed",
     "leanLocally": "not run",
     "pythonLocally": "not run",
-    "upstream": "pending at publication"
+    "upstream": "pending at publication",
+    "sections": {
+      "job": 153856439320,
+      "status": "completed",
+      "conclusion": "failure",
+      "unresolved": 8,
+      "otherErrors": 0,
+      "reason": "All eight references to genuinely unmerged CoalgebraFiltrationsAndChevalley #6418; log inspected"
+    },
+    "build": {
+      "job": 153856439450,
+      "status": "in_progress_at_observation"
+    },
+    "validate": {
+      "job": 153856438569,
+      "status": "in_progress_at_observation"
+    }
   },
   "sourceFindings": [
     "Finite root system does not imply finite-dimensional Nichols algebra",
