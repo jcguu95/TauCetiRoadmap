@@ -38828,14 +38828,14 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T13:11:21.209Z",
+    "updated_utc": "2026-12-16T13:33:07.268Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
         "id": "G02",
         "pr": 6630,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-        "head": "7130bdb4312ace80808aadea3bd6c889114a678d",
+        "head": "2b5b6de53f957552f21ba95a0b2c1df375b2428d",
         "roadmap": "DiagrammaticCoherence",
         "sections": [
           "0.4"
@@ -38846,7 +38846,7 @@
         "id": "G03",
         "pr": 6630,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-        "head": "7130bdb4312ace80808aadea3bd6c889114a678d",
+        "head": "2b5b6de53f957552f21ba95a0b2c1df375b2428d",
         "roadmap": "GrCategoriesAndCrossedModules",
         "sections": [
           "0.1",
@@ -38934,7 +38934,7 @@
           {
             "pr": 6681,
             "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681",
-            "head": "72c9a7cd7670b027bb0b80853cfe8e954129f41b",
+            "head": "708c8cc42d922539c6517a198f0089c15a2340ea",
             "roadmap": "TuraevViroStateSum",
             "sections": [
               "0.1",
@@ -39015,7 +39015,7 @@
         "id": "G10",
         "pr": 6695,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695",
-        "head": "c7c4eabc25f07f4883349cb235f38b9062dcade9",
+        "head": "4e36205229df9909d34bb6e27825595cc553c4ab",
         "roadmap": "TypeAFusionReconstruction",
         "sections": [
           "0.1",
@@ -39064,6 +39064,28 @@
         ],
         "receipt": "weakly-group-braid-source-check-20261216.json",
         "publication_receipt": "weakly-group-braid-publication-20261216.json"
+      },
+      {
+        "id": "G09",
+        "pr": 6715,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6715",
+        "head": "8caf0552029cd09c680472f2e34e8888e5e3bf4f",
+        "roadmap": "CrossedModuleHomotopyStateSums",
+        "sections": [
+          "0.1",
+          "0.2",
+          "0.3",
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2",
+          "3.1"
+        ],
+        "status": "partial_proposal_in_open_unmerged_roadmap",
+        "resolution": "Finite crossed-module Hom/object gradings, target-space comparison and state-sum HQFT with transfer controls",
+        "remaining_scope": "Surgery HQFT, graded-centre comparison, all HQFT classification, infinite crossed modules and the general twisted cohomological conjecture are not supplied",
+        "receipt": "crossed-module-hqft-source-check-20261216.json",
+        "publication_receipt": "crossed-module-hqft-publication-20261216.json"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",

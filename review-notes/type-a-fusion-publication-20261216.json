@@ -23,5 +23,12 @@
     "old_jobs_replayed": false
   },
   "status": "published_unmerged_awaiting_review",
-  "ai_assistance": "aided by Muse Spark and Codex"
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "latest_build_repair": {
+    "at": "2026-12-16T13:33:22.115Z",
+    "head": "4e36205229df9909d34bb6e27825595cc553c4ab",
+    "push_confirmed": true,
+    "current_head_CI": "not_yet_observed",
+    "receipt": "prototype-build-repairs-20261216.json"
+  }
 }

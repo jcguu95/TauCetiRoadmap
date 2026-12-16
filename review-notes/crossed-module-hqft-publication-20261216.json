@@ -1,0 +1,52 @@
+{
+  "at": "2026-12-16T13:33:07.268Z",
+  "pr": 6715,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6715",
+  "initial_publication_head": "39ca86173e67af247f01c61a484d9495ada2d559",
+  "head": "8caf0552029cd09c680472f2e34e8888e5e3bf4f",
+  "branch": "jcguu95/crossed-module-hqft-roadmap-20261216",
+  "latest_push_confirmed": true,
+  "intention": 6713,
+  "claim_delivered": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6713#issuecomment-7772265397",
+  "assignee_confirmed": false,
+  "review_and_dependency_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6715#issuecomment-7772313312",
+  "proposed_suppliers": [
+    {
+      "pr": 6630,
+      "head": "2b5b6de53f957552f21ba95a0b2c1df375b2428d",
+      "roadmap": "GrCategoriesAndCrossedModules",
+      "sections": [
+        "2.1"
+      ]
+    },
+    {
+      "pr": 6681,
+      "head": "708c8cc42d922539c6517a198f0089c15a2340ea",
+      "roadmap": "TuraevViroStateSum",
+      "sections": [
+        "0.1",
+        "0.2",
+        "1.1",
+        "1.2",
+        "2.1",
+        "2.2",
+        "2.3"
+      ]
+    }
+  ],
+  "sections": 8,
+  "author_Lean_validation": false,
+  "current_head_CI": {
+    "observed_at": "2026-12-16T13:33:22.115Z",
+    "build": "IN_PROGRESS",
+    "validate": "QUEUED",
+    "sections": "QUEUED"
+  },
+  "status": "published_unmerged_awaiting_review_and_dependencies",
+  "limits": [
+    "State-sum direction only; not surgery/graded-centre comparison or all HQFT classification",
+    "Finite crossed modules and stated split/trace/dimension hypotheses retained",
+    "Picture-only formulas not independently transcribed; no PDF or image viewed"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

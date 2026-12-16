@@ -10,6 +10,8 @@ See the [supplementary core roadmap targets](EGNO_CORE_ROADMAPS.md) for the late
 
 Further supplementary contributions: [Type-A finite reconstruction #6695](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695) adds seven sections toward G10; [weakly group-theoretical braid images #6700](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6700) adds six sections toward G16; and [#6418 core classification](weakly-group-core-classification-20261216.json) adds independent §4.3. The G10 infinite representation-ring case and G16 general weak-integrality conjecture remain open. #6700's current-main section check has nineteen unresolved references to its unmerged suppliers, not a passing CI result. Exact heads and scope limits are in the supplementary JSON receipts.
 
+[Crossed-module state-sum HQFT #6715](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6715) adds eight sections toward G09, including the spherical G-fusion specialization. Surgery/graded-centre comparison remains a separate gap. Its [source receipt](crossed-module-hqft-source-check-20261216.json) records selected HTML mathematical text and scope limits; the [publication receipt](crossed-module-hqft-publication-20261216.json) names proposed suppliers #6630/#6681. [Prototype build repairs](prototype-build-repairs-20261216.json) record observed errors and new heads for #6681/#6695 without claiming new-head CI success.
+
 ## Versions and proposed contributions
 
 | Source | Pinned version |

@@ -1,0 +1,38 @@
+{
+  "at": "2026-12-16T13:33:07.268Z",
+  "repairs": [
+    {
+      "pr": 6681,
+      "failed_head": "72c9a7cd7670b027bb0b80853cfe8e954129f41b",
+      "job": 153383608678,
+      "observed_error": "Suggested.lean:42:38 Unknown identifier Function.Idempotent",
+      "change": "State forall x, p(p(x)) = p(x) directly",
+      "head": "708c8cc42d922539c6517a198f0089c15a2340ea",
+      "push_confirmed": true,
+      "reply": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681#issuecomment-7772425152"
+    },
+    {
+      "pr": 6695,
+      "failed_head": "c7c4eabc25f07f4883349cb235f38b9062dcade9",
+      "job": 153436060156,
+      "observed_error": "Bad import Mathlib.Data.Nat.Parity; source path does not exist at pin",
+      "change": "Use Mathlib.Algebra.Ring.Parity; actual source read at Mathlib9a422c5b",
+      "head": "4e36205229df9909d34bb6e27825595cc553c4ab",
+      "push_confirmed": true,
+      "reply": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695#issuecomment-7772428749"
+    }
+  ],
+  "text_cleanup": {
+    "pr": 6630,
+    "previous_head": "7130bdb4312ace80808aadea3bd6c889114a678d",
+    "head": "2b5b6de53f957552f21ba95a0b2c1df375b2428d",
+    "change": "Removed stray literal undefined at end of References; no mathematical changes",
+    "push_confirmed": true,
+    "reply": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630#issuecomment-7772297894"
+  },
+  "limits": [
+    "These are fixes of observed errors, not new-head elaboration success claims",
+    "No author Lean run locally"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

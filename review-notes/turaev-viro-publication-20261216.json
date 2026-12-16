@@ -74,5 +74,12 @@
   "actual_labels": [
     "awaiting-review",
     "awaiting-dependencies"
-  ]
+  ],
+  "latest_build_repair": {
+    "at": "2026-12-16T13:33:22.115Z",
+    "head": "708c8cc42d922539c6517a198f0089c15a2340ea",
+    "push_confirmed": true,
+    "current_head_CI": "not_yet_observed",
+    "receipt": "prototype-build-repairs-20261216.json"
+  }
 }

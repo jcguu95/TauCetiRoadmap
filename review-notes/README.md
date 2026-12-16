@@ -39,3 +39,6 @@ Latest source and review follow-ups:
 
 - Weakly group-theoretical braid images: [source and coordinate checks](weakly-group-braid-source-check-20261216.json) and [publication/dependency status](weakly-group-braid-publication-20261216.json), PR #6700. Six sections; current-main CI reports nineteen references to the unmerged supplier PRs #6418/#6687. This is not a passing CI claim.
 - [Independent core classification target](weakly-group-core-classification-20261216.json), added as BraidedFusionWittAndCores §4.3 in #6418. The general pointed-or-Ising core and the special pointed core of a centre are distinguished; integrality is asserted only under its separate hypothesis.
+
+- Crossed-module state-sum HQFT: [source and degree controls](crossed-module-hqft-source-check-20261216.json) and [publication](crossed-module-hqft-publication-20261216.json), PR #6715. Eight sections toward G09; surgery and graded-centre comparison remain separate.
+- [Observed prototype build repairs](prototype-build-repairs-20261216.json): corrected #6681 cylinder equation, #6695 parity import and #6630 stray reference text, with exact heads and reply links.

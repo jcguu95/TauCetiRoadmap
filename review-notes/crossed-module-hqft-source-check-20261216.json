@@ -1,0 +1,149 @@
+{
+  "at": "2026-12-16T13:32:29.612Z",
+  "roadmap": "CrossedModuleHomotopyStateSums",
+  "sections": [
+    "0.1",
+    "0.2",
+    "0.3",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "3.1"
+  ],
+  "section_Needs_pairs": 8,
+  "supplier_headings": {
+    "TuraevViroStateSum": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1",
+      "2.2",
+      "2.3"
+    ],
+    "GrCategoriesAndCrossedModules": [
+      "2.1"
+    ],
+    "PivotalSpherical": [
+      "2.1",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4"
+    ],
+    "DiagrammaticCoherence": [
+      "4.1",
+      "5.1"
+    ],
+    "AlgebraicTopology": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.5",
+      "4.7",
+      "8.1",
+      "8.2",
+      "8.8",
+      "8.10",
+      "8.11"
+    ],
+    "ClassifyingSpaces": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.2"
+    ],
+    "GeometricTopology": [
+      "1.1",
+      "1.3",
+      "11.2",
+      "11.3"
+    ],
+    "CohomologyOfGroups": [
+      "6.1"
+    ]
+  },
+  "proposed_supplier_pins": {
+    "TuraevViroStateSum": "708c8cc42d922539c6517a198f0089c15a2340ea",
+    "GrCategoriesAndCrossedModules": "2b5b6de53f957552f21ba95a0b2c1df375b2428d"
+  },
+  "local_section_graph": {
+    "0.1": [],
+    "0.2": [
+      "0.1"
+    ],
+    "0.3": [
+      "0.2"
+    ],
+    "1.1": [
+      "0.1",
+      "0.2",
+      "0.3"
+    ],
+    "1.2": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "1.1"
+    ],
+    "2.1": [
+      "0.3",
+      "1.1",
+      "1.2"
+    ],
+    "2.2": [
+      "2.1"
+    ],
+    "3.1": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "1.2",
+      "2.1",
+      "2.2"
+    ]
+  },
+  "controls": {
+    "S3_tensor_support_cases": 1296,
+    "wrong_target_object_action_mismatches": 648,
+    "S3_cyclic_rotation_cases": 648,
+    "S3_opposite_label_cases": 648,
+    "wrong_pointwise_inverse_label_mismatches": 324,
+    "boundary_gluing": "A1 has source intermediate d and output d1; 4x3 times3x2 gives4x2, unlike the source d0 output typo",
+    "phantom_map_values": {
+      "field": "Q",
+      "source": "RP3",
+      "target": "K(C2,2)",
+      "constant": "1/3",
+      "other": "0",
+      "scalar_control": "|H1(RP3,C2)|/|C2| times |H1(RP3,C3)|/|C3| = (2/2)*(1/3)"
+    }
+  },
+  "sources": [
+    {
+      "arxiv": "2207.06534v3",
+      "read": "Selected definitions, statements and proof excerpts in actual HTML mathematical text: sections2.4-2.5,3.2-3.6,4.1-4.15,5.1-5.8,6.3-6.9,7.1,7.6,7.9-7.12,8-9. Not a claim that every proof or diagram in these sections was inspected.",
+      "html_sha256": "cfed02512fde128887eb1e9b7ca149f5af1b63769a697e49c4fef1a03e7398fc"
+    },
+    {
+      "arxiv": "2401.10587",
+      "read": "Actual HTML section7.3; survey leads only"
+    }
+  ],
+  "calibrations": [
+    "C1, not full C, carries the scalar-unit and spherical trace hypotheses",
+    "Full label-to-map classification is injective in general and bijective for disk regions",
+    "BH contains all1-cells of Bchi; it is not identical to the1-skeleton",
+    "Lemma9.4 output color d0 corrected to d1 for typed composition",
+    "General twisted cohomological formula remains a conjecture, not a target theorem here"
+  ],
+  "limits": [
+    "Author Lean not run",
+    "No PDF or image viewed; picture-only pivotal formulas remain typed-composition construction targets, not independently verified transcriptions",
+    "Controls are not categorical/topological proofs",
+    "Finite crossed modules only; state-sum direction, not surgery/graded-centre comparison",
+    "Original2012 TV article and Brown-Higgins classifying-space source not independently inspected"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}
