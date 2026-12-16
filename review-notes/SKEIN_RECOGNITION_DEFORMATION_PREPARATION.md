@@ -87,3 +87,15 @@ Before publication: check new reviewer feedback and open PRs; obtain direct orig
 The accompanying lightweight receipt checks the actual supplier headings, source labels, polynomial identity, rescaling parity/additivity, singleton-free basis counts, and elementary negative controls. It does not run Lean or verify recognition, diagram confluence, or deformation proofs.
 
 Prepared aided by Muse Spark and Codex.
+
+## Original-source follow-up
+
+The [exact-snapshot receipt](skein-original-source-followup-20261216.json) supersedes the earlier original-access gaps: Kuperberg g2.tex and Sikora–Westbury confluence.tex were obtained and their recognition/normalization and G₂ confluence passages read directly. Only those text files were extracted. These are source-endpoint snapshots, not independently checked final journal editions.
+
+Kuperberg uses A(circle), B(bigon), C(triangle), D₁,D₂(square), E₁,E₂(pentagon). Keep these distinct from the recognition theorem’s a,b(square). His equation B·C=2E₁B+2E₂+A·E₂+E₁C gives A=2B−2+C−B·C after E₁=1,E₂=−1 (g2.tex lines 393–404).
+
+The adjacent-pentagon equality printed at g2.tex line 415 is E₂=E₁², contradicting E₁=1,E₂=−1 in the coefficient table and line 432. Resolve this against a final source/erratum or derive the explicit boundary-graph overlap. This is an inconsistency in this TeX snapshot, not an independently verified correction. Do not silently repair or formalize it.
+
+Sikora–Westbury confluence.tex lines 1620–1628 define the two-colour carrier; lines 1662–1673 give localized rule S₈ and corrected pentagon signs; lines 1676–1684 require orientability and both units. This confirms T09’s supplier limit, not an all-ring one-colour basis theorem.
+
+The new 2610.00566v1 HTML returned 404; its source endpoint returned a PDF, which was not opened. No theorem from it is claimed. The integral basis bridge, braiding/native parameter bridge, unpublished tilting comparison and coherent formal limits remain unresolved.
