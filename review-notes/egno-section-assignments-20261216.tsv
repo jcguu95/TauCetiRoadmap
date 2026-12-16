@@ -1,0 +1,137 @@
+1.2 | M@Preadditive M@Linear M@HasFiniteBiproducts | Mathlib structures are foundation anchors; no literal A1–A3 comparison is asserted.
+1.3 | M@Abelian Artin@1.3 | Mathlib's normal-mono/epi formulation still needs a book-facing convention comparison.
+1.4 | M@Exact | Exactness is anchored in the native short-complex/image-kernel API.
+1.5 | M@JordanHolder Coal@0.1 Finite@0.1 Artin@2.3 | General Jordan–Hölder theorem and book exercises are not individually matched.
+1.6 | M@Projective M@Injective Artin@1.5 | Native lifting properties and the projective-cover roadmap are distinct inputs.
+1.7 | M@Ext M@GroupCohomology Artin@3.1 | Derived-category Ext and group cohomology have native carriers; comparison with the book's conventions remains a review task.
+1.8 | Finite@0.1,0.2,0.3 Nonsym@1.0,1.3 | Finite/local finiteness and coalgebra reconstruction are separate targets.
+1.9 | Nonsym@1.4,6.1 Coal@0.1 | General comodule reconstruction versus finite-dimensional filtration scope.
+1.10 | Nonsym@1.1,1.3 | Coend construction and its natural coalgebra structure.
+1.11 | Finite@0.4 | Abelian Deligne product, not an equality of the source and native definitions.
+1.12 | Nonsym@1.3,6.5 Hopfological@3.3 | Finite-dual comparisons have their own finiteness assumptions.
+1.13 | Coal@0.1,0.2,0.3,1.1,1.2 | Coradical definitions, wedges, first-layer injectivity and pointed comparison.
+1.14 | - | Bibliographical context; ledger indices are not asserted printed proposition labels.
+2.1 | M@MonoidalCategory Presentations@2.3 | Native monoidal data and source-facing skeletal presentations are distinct.
+2.2 | M@Unitors Presentations@1.3 | Unit coherence has a pinned native lemma; other book blocks remain topic assignments.
+2.3 | Pivotal@8.1 Presentations@3.4 Concrete@0.1 | Examples are not exhausted by these representative construction targets.
+2.4 | M@FunctorMonoidal M@NatTransMonoidal | Native strong/lax functor and monoidal natural-transformation conventions.
+2.5 | Concrete@0.2 M@FunctorMonoidal | Pointed examples and native functor vocabulary.
+2.6 | Concrete@0.1,0.2 Pivotal@8.1 | Graded vector spaces, associator changes and their tensor functors.
+2.7 | Actions@0.1,1.1 | Replaces the old generic Mathlib-only assignment with the actual action/equivariantization roadmap.
+2.8 | M@MonoidalCategory | Full strictification construction was not located in this source set.
+2.9 | M@FreeCoherence M@Unitors M@Coherence | The native coherence theorem proves the free monoidal category thin; its identification with the book's formulation remains unchecked.
+2.10 | M@RigidCategory Quasi@1.2 | Native duality and the rigid representation comparison.
+2.11 | M@RigidCategory | Crossed-module/Gr-category classification is not explicitly located.
+2.12 | M@Bicategory Presentations@2.3 | Bicategorical foundation; strict versus weak 2-category convention needs a comparison.
+2.13 | - | Bibliographical context.
+3.1 | Based@0.1 | General positive/based-ring data; multifusion units are retained.
+3.2 | Based@1.1 Pivotal@5.1 | Primitive-matrix and common-character inputs are separate.
+3.3 | Based@1.1,1.2 | Positive characters, arithmetic, regular elements and functoriality hypotheses.
+3.4 | Based@0.1,2.1,2.2 | Irreducible positive modules over based rings, with the correct fusion/multifusion scope.
+3.5 | Based@3.1,3.3 Fusion@0.1 | Faithful grading and square-class comparisons.
+3.6 | Based@3.2 Fusion@0.1 | Universal grading, adjoint series and categorical comparison.
+3.7 | Based@4.1 | Positive trace and semisimplicity on abstract complexified based rings.
+3.8 | Based@0.2 Finite@0.5 | Weak based-ring definition is not matched by the broader transitive positive-ring comparison.
+3.9 | - | Bibliographical context.
+4.1 | Finite@0.2,0.6 | Tensor/multitensor assumptions and diagonal unit blocks.
+4.2 | Finite@0.2 Quasi@1.2 Dist@0.1 | Tensor exactness, rigid module models and projective multiplicities.
+4.3 | Finite@0.6 | Semisimplicity of the unit and its diagonal multitensor blocks.
+4.4 | Finite@0.6 | No self-extension of a simple diagonal unit; retain category hypotheses.
+4.5 | Finite@0.5 Based@0.2 | Nonsemisimple ordinary Grothendieck rings are not based rings by default.
+4.6 | Finite@0.4 Pivotal@6.4 | Abelian/tensor products and global-dimension comparisons.
+4.7 | Pivotal@2.1,6.1,6.2 Quasi@1.2 | Quantum traces, pivotal/spherical structures and squared norms use different hypotheses.
+4.8 | Finite@0.6 Presentations@5.3 | Semisimple multitensor blocks and skeletal construction.
+4.9 | Based@0.2 Finite@0.5 | Semisimple trace law is separated from the finite nonsemisimple case.
+4.10 | Presentations@2.3,3.2 Fusion@2.5 | Categorifications and finite construction/classification bounds.
+4.11 | Nonsym@6.2 Braided@0.1 | Full tensor subcategories versus braided centralizer infrastructure.
+4.12 | Coal@2.1,2.2,2.3 | Radical, Loewy and group/Lie Chevalley comparisons.
+4.13 | Nonsym@1.0,2.0 Tannakian@2.1 | Groupoid reconstruction and representations, not every groupoid example.
+4.14 | Based@3.2 Fusion@0.1 | Existing coherent categorical gradings are preserved in the ring comparison.
+4.15 | Actions@1.1,1.2,1.3 | Tensor equivariantization, simples and the crossed-product Morita comparison.
+5.1 | Nonsym@2.2 Fibre@1.1 | Ordinary versus quasi-fibre functor structures.
+5.2 | Nonsym@1.2,2.1,6.4 Hopf@0.1 | Bialgebra reconstruction, representation tensor and finite duality.
+5.3 | Nonsym@2.3,2.4,5.3,6.4 Hopf@0.1 Hopfological@1.2 | Antipode reconstruction and finite-dimensional bijectivity have different ranges.
+5.4 | Nonsym@2.0,2.1,2.2,2.3,2.4,6.5 Generic@2.1,2.2 | Infinite reconstruction and locally finite coefficient algebras.
+5.5 | Coal@3.1 Hopfological@7.2 Generic@0.1 | Representative Hopf examples only; the book's entire example list needs a separate match.
+5.6 | Quantum@8.1,8.2,8.3,8.4,8.5 | Algebraic Uq(sl2) is in QuantumGroups Layer 8, not its compact analytic part.
+5.7 | Generic@0.1,0.2 | General root-data generic/divided-power presentation and weights.
+5.8 | Generic@2.1,2.2 | Type-one coefficients and comodule equivalence, with generic parameters.
+5.9 | Coal@3.3 | No primitives in characteristic-zero finite-dimensional Hopf algebras.
+5.10 | Coal@4.1,4.2 | Cartier–Gabriel–Kostant and connected-characteristic-zero comparisons.
+5.11 | Coal@2.2,3.1,3.3 | Conjectures 5.11.7 and 5.11.10 are source context, never unconditional proof targets.
+5.12 | Quasi@0.1,0.2,2.1 Fibre@1.1,1.2,2.1,2.2,2.3 | Quasi-bialgebra data, modules and reconstructed associator.
+5.13 | Quasi@1.1,1.2,2.1,4.1 Fibre@2.1,2.2 | Antipode data and rigid tensor comparisons.
+5.14 | Quasi@2.2 Nonsym@4.2,4.3 | Ordinary Hopf twists and monoidal comparison.
+5.16 | Drinfeld@0.1,3.1,3.2,4.1,4.2,4.3 | This is a topical subsubsection, not a numbered theorem.
+6.1 | Finite@0.2,0.5 Dist@0.1 Fibre@0.1,1.2 | Projective multiplicities and tensor Frobenius–Perron inputs.
+6.2 | Finite@0.5 Pivotal@11.6 | Regular dimension and fusion-centre comparisons; not all categorical-freeness blocks are explicit.
+6.3 | Finite@0.5 Braided@1.2,4.2 | Dominance/injectivity and dimension comparisons; braiding adds hypotheses.
+6.4 | Dist@0.1,1.1,2.1 | Distinguished object and finite/quasi-Hopf realization.
+6.5 | Dist@1.2,2.2,2.3 Pivotal@6.6 | Left integral, categorical integrals and unimodularity.
+6.6 | Dist@4.1 | Cartan degeneracy retains nonsemisimplicity.
+6.7 | - | Bibliographical context.
+7.1 | Finite@1.1 Based@0.2 | Coherent module-category structure and its positive-ring action.
+7.2 | Finite@1.1 Morita@0.2 | Module functors and bimodule realization.
+7.3 | Finite@0.6,1.1 Presentations@2.3 | Multitensor blocks and module structures; source blockwise hypotheses remain.
+7.4 | Concrete@1.1,3.3,4.2 Ocneanu@6.8 | Representative exact/pointed examples, not every example individually.
+7.5 | Finite@2.1 | Exactness and projectivity.
+7.6 | Finite@2.1 | Indecomposable components and first properties of exactness.
+7.7 | Based@0.2 | Irreducibility comparison; based-ring bounds use fusion/multifusion C only.
+7.8 | Finite@1.2 Morita@0.1,0.2,2.2 | Algebra-object modules and relative tensor products.
+7.9 | Finite@3.1 Pivotal@6.5 | Internal Homs and canonical algebra.
+7.10 | Finite@3.2 Pivotal@6.5 | Internal-Hom algebra realization.
+7.11 | Morita@0.1,0.2 | Relative tensor and module-functor/bimodule equivalence.
+7.12 | Morita@1.1,1.2,2.2 Concrete@4.2 Actions@1.3 | Dual tensor categories and categorical Morita witnesses.
+7.13 | Morita@3.1 M@Center | Native center/half-braiding and finite canonical algebra.
+7.14 | Hopf@3.1,3.2,0.2 | Finite quantum double, pairing and center realization.
+7.15 | Hopf@3.2 | Yetter–Drinfeld braided equivalence, including the general bialgebra convention.
+7.16 | Morita@2.1,3.1,3.3 | Invariants and centre transport/reconstruction of Morita witnesses.
+7.17 | Morita@2.2 Finite@0.5 | Tensor-functor duality and categorical Lagrange theorem are not explicitly located as such.
+7.18 | Dist@3.1,3.2,4.2 Pivotal@6.6 | Hopf-bimodule theorem and unimodularity.
+7.19 | Dist@3.2 Pivotal@6.7 | Fourth-dual Radford isomorphism.
+7.20 | Dist@3.3 | Canonical Frobenius algebra of a unimodular category.
+7.21 | Pivotal@6.2,6.7,6.8,6.9 | Global dimension, pivotalization and nonvanishing, with diagonal blocks.
+7.22 | Ocneanu@3.1,3.2,3.3,3.4,4.1,4.3 | Davydov–Yetter complex, comparison, vanishing and positive-characteristic sharpness.
+7.23 | Fibre@3.1,3.2,4.1,4.2 | Weak Hopf structure and the exact reconstruction applicability criterion.
+8.1 | M@BraidedCategory | Native braiding is a foundation, not a literal book-definition alias certificate.
+8.2 | Hopf@1.1 Quasi@3.1,3.2 Pivotal@8.1 | Braided examples and twisting.
+8.3 | Hopf@1.1,1.2,1.3 Nonsym@3.2 Quasi@2.3 | Quasitriangular reconstruction, finite dual and cocycles.
+8.4 | Concrete@2.1,2.2 | Abelian cocycles, quadratic forms and pointed braiding.
+8.5 | M@Center Morita@3.2 Quasi@4.2 | Braided center and Morita transport.
+8.6 | Braided@0.2,2.3 Hopf@3.2 | Factorizability and center decomposition.
+8.7 | Finite@1.1 Actions@0.3 | Local modules over commutative algebras are narrower than arbitrary module categories over a braided category.
+8.8 | Witt@0.1 Actions@0.3 Morita@3.1 | Connected étale algebras, local modules and central functors have different assumptions.
+8.9 | Hopf@2.1 Pivotal@10.1 | Drinfeld element/pivotal action and categorical ribbon dictionary.
+8.10 | Hopf@2.2 Pivotal@10.1 | Native ribbon and spherical-to-ribbon comparisons.
+8.11 | Hopf@2.1,2.2 Generic@1.2 | Ribbon Hopf element and representation trace comparisons.
+8.12 | Morita@3.1,3.2,3.3 | Characterization via braided centers.
+8.13 | Braided@1.1 Concrete@2.2 | S-matrix and pointed ribbon data.
+8.14 | Braided@1.1,2.1,2.2 | Modularity, inverse S and Verlinde formula.
+8.15 | Braided@3.1 | Gauss sums and central charge.
+8.16 | Braided@3.2 Morita@3.2 | Projective SL2 representation and center transport.
+8.17 | Braided@0.3,4.1,4.2 Modular@3.3.5 | Numerical modular data are separate from categorical realization/formal-codegree comparison.
+8.18 | Braided@4.1 Roots@9.2 | Anderson–Moore–Vafa and Verlinde examples are separate targets; topic headings are not theorem labels.
+8.19 | Braided@4.3 | Nonspherical generalized S-matrix, with pivotalization rather than assumed sphericity.
+8.20 | Braided@0.1,0.2,1.2,2.3,4.3 Morita@3.1 | Centralizers and nondegeneracy.
+8.21 | Braided@1.2,4.2 | Centralizer dimension formulas retain their nondegeneracy hypotheses.
+8.22 | Braided@0.3,4.2 | Projective centralization is distinct from ordinary centralization.
+8.23 | Actions@2.1,2.2,3.2 | De-equivariantization and recovered action.
+8.24 | Actions@3.1,3.2 | Braided G-crossed structure and equivariantization.
+8.25 | Coal@3.1,3.2 Hopfological@7.3 | Nichols algebras, bosonization and pointed reconstruction; no unrestricted finite-dimensional classification claim.
+8.27 | Witt@2.1,3.1,4.1,4.2 Extensions@1.1 Drinfeld@4.4 VOA@Layer-6 | Fourteen topical subsubsections have separate assignments and exclusions below.
+9.1 | Ocneanu@5.5,5.6,6.6,7.3,8.1,8.4,8.5,8.6 | Formal rigidity and finiteness/field-of-definition consequences.
+9.2 | Pivotal@11.1,11.2,11.3,11.4,11.5 | Induction, averaging, semisimplicity and centre dimension.
+9.3 | Based@4.2 Pivotal@11.1,11.4,11.6 | Cyclotomic characters require categorical centre-induction comparison, not abstract based rings alone.
+9.4 | Pivotal@6.3 | Pseudo-unitarity without assuming a pivotal structure.
+9.5 | Pivotal@6.3 | Canonical positive spherical structure is a conclusion.
+9.6 | Fusion@0.1,0.3 Braided@4.2 | Weak integrality, square classes and categorical divisibility.
+9.7 | Concrete@1.1,1.3,4.1 Fusion@0.2 | Group-theoretical models and Morita characterization.
+9.8 | Fusion@0.2,0.3 | Closure and strong Frobenius property; Question 9.8.6 remains source context.
+9.9 | Tannakian@3.1,4.4 | General super-Tannakian classification supplies the characteristic-zero foundation; finite symmetric examples are not all individually matched.
+9.10 | Tannakian@4.4 | Existence criteria retain characteristic and growth assumptions.
+9.11 | Tannakian@4.4 | Infinite tensor category theorem and growth criterion, with scalar extension.
+9.12 | Deligne@0.1,1.1,1.2,2.1,2.2,3.1,3.2,4.1,4.2 | Interpolation, specialization, dimensions and growth; primary-source access limits remain recorded.
+9.13 | Fusion@1.1 | Tannakian Lagrangian recognition of group-theoretical categories.
+9.14 | Fusion@1.2,2.1,2.4 | Prime-power reduction; Conjecture 9.14.8 is not an unconditional target.
+9.15 | Fusion@2.2,2.3 Braided@4.2 | Coprime-dimension alternative includes zero S-entry before categorical Burnside.
+9.16 | Fusion@3.1,3.2,3.3,4.1 | Lifting, uniqueness, functor descent and Hopf trace criteria.

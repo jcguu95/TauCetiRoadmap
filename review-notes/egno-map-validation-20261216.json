@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-16T04:21:49.635Z",
+  "book_nodes": 1230,
+  "section_groups": 137,
+  "roadmap_source_hashes_checked": 32,
+  "mathlib_source_hashes_checked": 18,
+  "pinned_anchors_checked": 283,
+  "human_rows_checked": 1230,
+  "review_items_checked": 157,
+  "literal_block_number_cited_nodes": 280,
+  "unmatched_literal_numbers": 0,
+  "topic_question_bibliography_roles_preserved": true,
+  "statement_equivalence_claimed": false,
+  "proof_coverage_measured": false,
+  "local_lean_lake_python_run": false
+}
