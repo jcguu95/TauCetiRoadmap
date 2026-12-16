@@ -57,6 +57,29 @@ controls are saved in check-g2-small-level.cjs.
 
 ## Source and supplier tasks before publication
 
+Located and read the relevant original text of Martirosyan–Wenzl,
+*Braid Rigidity for Path Algebras*, arXiv:2001.11440v1, the earlier
+paper cited as [24] by the G₂ reconstruction source. Its §4.1 assumes
+generic eigenvalues, irreducible B₃ endpoint modules and compatible
+ribbon full-twist scalars. The application theorem in §4.11 explicitly
+assumes B₃ generates End(V³). Preserve these hypotheses: the original
+theorem does not by itself cover all truncated root-of-unity rings.
+
+Its tensor reconstruction requires compatible algebra isomorphisms
+under tensor embeddings and the unit embeddings into powers two and
+three. Construct those embeddings, their normalized retractions and
+the braiding/naturality equations with the native unitors. Independent
+isomorphisms of End(Vⁿ), even for every n, are insufficient without
+those compatibility maps. A formal Karoubi/power-category construction
+should carry this information explicitly.
+
+The checked merged BraidedFusionAndModularData §§0.1–0.2 supplies full
+fusion centralizers and braided functors from centralizing images;
+§1.2 supplies factorizability and the equal-FP-dimension criterion.
+The small-level consumer still needs the exact nondegenerate-subcategory
+product decomposition, including a proof that its relevant hypotheses
+hold. Do not treat the centre equivalence as that decomposition theorem.
+
 - Read the generic/full-Hom proof in MW original G2Tensor.tex and the
   original path/transposition source it invokes. Inspect intermediate
   hypotheses, not just theorem statements.
