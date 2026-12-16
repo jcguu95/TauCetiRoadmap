@@ -1,0 +1,111 @@
+{
+  "at": "2026-12-16T12:56:02.473Z",
+  "sections": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "3.1"
+  ],
+  "section_Needs_pairs": 7,
+  "supplier_headings_checked": {
+    "QuantumGroupsAtRootsOfUnity": [
+      "0.3",
+      "0.4",
+      "2.2",
+      "2.3",
+      "3.4",
+      "4.3",
+      "9.2",
+      "9.3",
+      "9.4",
+      "9.5"
+    ],
+    "PivotalSpherical": [
+      "6.1",
+      "6.2",
+      "6.3",
+      "8.1"
+    ],
+    "ConcreteFusionCategories": [
+      "0.1",
+      "0.2",
+      "2.1",
+      "2.2"
+    ],
+    "QuantumGroupModularData": [
+      "1.1",
+      "1.2",
+      "2.1",
+      "2.2",
+      "4.1"
+    ],
+    "BraidedFusionAndModularData": [
+      "0.2",
+      "1.1"
+    ],
+    "CohomologyOfGroups": [
+      "6.1"
+    ],
+    "TemperleyLieb": [
+      "7.1"
+    ],
+    "FiniteTensorAndExactModuleCategories": [
+      "0.4"
+    ]
+  },
+  "scalar_controls": {
+    "cyclic_pentagon_instances": 2274,
+    "sign_hexagon_instances": 576,
+    "CRT_degree_instances": 1350,
+    "unit_normalization": true,
+    "SU2_level2_twist_sign": true
+  },
+  "source_sha256": {
+    "type-a-braided-2202.html": "ae2acaef363340efb149fd10c929d239db7173efb6f8a0a3330bd9354724dc71",
+    "type-a-reconstruction-2611.html": "e4860591c83069a72ca8c3939d9d254f7536a2534c7187095fc26273d53cda29"
+  },
+  "limits": [
+    "No author Lean run",
+    "Scalar checks are not categorical proofs",
+    "Original KW text not inspected",
+    "Infinite representation-ring case outside charter"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "roadmap": "TypeAFusionReconstruction",
+  "head": "c7c4eabc25f07f4883349cb235f38b9062dcade9",
+  "sources": [
+    {
+      "arxiv": "2202.00121v2",
+      "authors": [
+        "Zhaobidan Feng",
+        "Shuang Ming",
+        "Eric C. Rowell"
+      ],
+      "read": "Actual HTML mathematical statements: sections3.5-3.6,4,5.1-5.4"
+    },
+    {
+      "arxiv": "2611.41450v1",
+      "authors": [
+        "Thomas Creutzig",
+        "Terry Gannon",
+        "Jinwei Yang"
+      ],
+      "read": "Actual HTML: introduction and sections2.1-2.5, including proofs of2.4.2-2.4.3 and later VOA scope boundaries"
+    }
+  ],
+  "calibrations": [
+    "FMR5.1 printed s^(i+j) crossing fails unit normalization; s^(ij) satisfies both sign-cocycle hexagons",
+    "CGY universal level statements are separated into levels0,1 and k>=2 in this charter",
+    "q^2 primitive of orderu does not require q primitive of order2u",
+    "Primitive-phase modularity table not applied silently to nonprimitive s",
+    "Fixed-label ribbon counts not passed unchanged to unmarked categories"
+  ],
+  "search_limits": [
+    "Focused Mathlib open-PR search for Verlinde returned no hits",
+    "Public web/Zulip search did not identify a matching formalization; not proof of absence",
+    "Open TauCeti PR-title scan checked up to1000 records; closest matching suppliers were read, not every open body"
+  ]
+}

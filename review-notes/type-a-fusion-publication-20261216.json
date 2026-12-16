@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-16T12:58:23.092Z",
+  "pr": 6695,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695",
+  "head": "c7c4eabc25f07f4883349cb235f38b9062dcade9",
+  "intention": 6694,
+  "claim_confirmed_assignee": "jcguu95",
+  "claim_url": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6694#issuecomment-7771354284",
+  "review_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695#issuecomment-7771409455",
+  "sections": 7,
+  "scoped_staged_git_diff_check": "passed",
+  "observed_checks": {
+    "build": "IN_PROGRESS",
+    "validate": "IN_PROGRESS",
+    "sections": "IN_PROGRESS",
+    "intentions": "SUCCESS"
+  },
+  "author_Lean_validation": false,
+  "OD": {
+    "session": "tauceti-roadmaps-20261215-restore-2c37914c5473c862",
+    "host": "6031.od",
+    "verified": "RESTORING source located; expected toolchain directory and source .lake/packages directory absent",
+    "old_jobs_replayed": false
+  },
+  "status": "published_unmerged_awaiting_review",
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

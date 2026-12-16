@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T12:49:36.306Z",
+    "updated_utc": "2026-12-16T12:58:23.082Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -39010,6 +39010,30 @@
             "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6691"
           }
         ]
+      },
+      {
+        "id": "G10",
+        "pr": 6695,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695",
+        "head": "c7c4eabc25f07f4883349cb235f38b9062dcade9",
+        "roadmap": "TypeAFusionReconstruction",
+        "sections": [
+          "0.1",
+          "0.2",
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2",
+          "3.1"
+        ],
+        "status": "partially_proposed_in_open_unmerged_roadmap",
+        "resolution": "Finite complex Verlinde-rule classification, with marked and unmarked equivalence distinguished",
+        "remaining": [
+          "Infinite SU(N) representation-ring classification",
+          "General nonunitary tensor-category comparison with SU(d)-type C* classification",
+          "VOA reconstruction suppliers and precise equivalences"
+        ],
+        "receipt": "type-a-fusion-publication-20261216.json"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",

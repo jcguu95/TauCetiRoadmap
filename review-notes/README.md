@@ -34,3 +34,5 @@ Latest source and review follow-ups:
 - [Type-A reconstruction source preparation](type-a-reconstruction-source-preparation-20261216.json): SU(d) C*-classification and the remaining general/truncated scope checks.
 
 - [Further Gr-category and multitensor review revisions](categorical-group-multitensor-review-20261216.json): sixteen review points, two author questions, exact pushed heads, current-head checks, and delivered replies. This supplements, rather than replaces, the earlier seven-point receipt.
+
+- Type-A finite reconstruction: [source and scalar checks](type-a-fusion-source-check-20261216.json) and [publication](type-a-fusion-publication-20261216.json), PR #6695. Seven sections; the infinite SU(N) representation-ring case remains outside this partial G10 resolution.

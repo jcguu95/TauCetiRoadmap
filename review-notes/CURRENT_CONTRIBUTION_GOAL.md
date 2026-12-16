@@ -7,13 +7,14 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 - BraidImageFiniteness, PR #6687: six sections on actual braid images, finite monomial bounds, twisted doubles, braided group-theoretical categories and pure p-group images.
 - FullCentresAndModularInvariants, PR #6689: six sections on universal central maps, existence, module Morita transport, the doubled model, the Kong–Runkel criterion and categorical coefficient matrices.
 - FiniteGroupCentralAlgebras, PR #6691: six sections on untwisted finite-group central algebra classification, local modules and characters, with source-coordinate controls. Publication evidence is recorded separately.
+- TypeAFusionReconstruction, PR #6695: seven sections on finite Verlinde-rule reconstruction, cyclic twists, braidings, ribbon recognition, Galois/marking relations and the coprime pointed factor. The infinite SU(N) representation-ring case and VOA reconstruction remain separate gaps.
 - Existing PR #6630 and #6631: the earlier seven review points and a further sixteen findings/corrections/notes have revisions and point-by-point replies. Current heads are 7130bdb4 and 2727390f; their build checks and re-review remain pending. The Gr-category prototype has two explicit theorem signatures. General multitensor exchange remains a separate extension target, not a claim about EGNO's proved hypotheses.
 
 ## Work order
 
 1. Address new maintainer/reviewer feedback on published contributions before opening another mathematical scope. Verify the reviewed commit against the current head and answer each surviving point.
 2. Extend source preparation for the weakly group-theoretical property-F theorem. Keep the determinant-gauge D^4 correction and scalar-kernel transfer explicit. Resolve ownership with the existing crossed-category and Witt/core specifications before publication.
-3. Match the SL_n / Verlinde categorification question against Kazhdan–Wenzl, existing quantum-group and Temperley–Lieb scopes; specify missing equivalences rather than mere fusion-rule identities.
+3. Continue the infinite SL_n representation-ring categorification question, using the SU(d) C*-source preparation without substituting its unitary specialization for the general tensor-category theorem. The finite Verlinde part is now PR #6695 and awaits its own review and build.
 4. Continue the remaining G09/G11/G14–G17 source gaps, taking only a scope with enough primary-source and supplier evidence to write definite targets. Do not claim general numerical realizability, complete TQFT comparison or physical applications from nearby definitions.
 
 ## Completion evidence for each contribution
