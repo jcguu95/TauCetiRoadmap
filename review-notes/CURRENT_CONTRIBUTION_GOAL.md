@@ -13,8 +13,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   the operational local-noise contract are explicit. The concrete degree-4
   length-13 F17 polynomial code supplies the computation-code target.
   The [receipt](topological-computation-publication-20261216.json) records
-  source hashes and limits. Initial CI is queued; #6794 is an explicitly
-  unmerged supplier. This is G15 computation specification, not proofs or
+  source hashes and limits. Exact-head sections reports only four references to the explicitly
+  unmerged #6794, with zero cycles or format findings; validate/build are
+  still in progress. This is G15 computation specification, not proofs or
   an unconditional laboratory noise theorem.
 
 - [TopologicalQuantumOrderAndSpectralStability #6798](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6798)

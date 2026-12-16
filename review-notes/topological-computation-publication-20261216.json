@@ -53,11 +53,19 @@
     "diffCheck": "passed",
     "sections": {
       "job": 153837156921,
-      "status": "queued_at_initial_observation"
+      "status": "completed",
+      "conclusion": "failure",
+      "cycles": 0,
+      "unresolved": 4,
+      "held": 0,
+      "noNeeds": 0,
+      "unsectioned": 0,
+      "slug": 0,
+      "reason": "All four actual references are to unmerged #6794"
     },
     "validate": {
       "job": 153837157531,
-      "status": "queued_at_initial_observation"
+      "status": "in_progress_at_observation"
     },
     "build": {
       "job": 153837162342,
