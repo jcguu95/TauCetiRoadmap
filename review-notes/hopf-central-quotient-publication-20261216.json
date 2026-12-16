@@ -1,0 +1,67 @@
+{
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6845",
+  "intention": 6844,
+  "head": "e4a43d43539af47e78c3423a8738f29f0fd952cf",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "branch": "jcguu95/hopf-central-quotients-roadmap-20261216",
+  "targets": 21,
+  "mainTargets": 14,
+  "genericTargets": 7,
+  "directEdges": 107,
+  "supplierRoadmaps": 6,
+  "sourceLabels": 32,
+  "oldSectionIdsPreserved": 25,
+  "sources": [
+    {
+      "arxiv": "2403.02643v2",
+      "sha256": "07b2b347f4a769b97e8f6045e27edb5b379293c0b86ed4c7b0da471756587bfc",
+      "read": "Definitions and full general quotient/ribbon section; selected pointed passages"
+    },
+    {
+      "arxiv": "1602.06534v2",
+      "sha256": "db10d9665e113d0c46892df85766411d2c1c74eb236eab40aba1ee9ac95e4b71",
+      "read": "Relative centres, finite dimension and categorical centralizer/factorization proof passages"
+    },
+    {
+      "arxiv": "2010.11872v2",
+      "sha256": "ad2c03cad2661672c4f6e0f3c5405f137ca7cbb1388b742f258fc1d4e5daa0b5",
+      "read": "Centralizers, nondegenerate ribbon factorization and finite prime decomposition"
+    }
+  ],
+  "checks": {
+    "diff": "passed",
+    "missingDirectLocators": 0,
+    "newTargetCycles": 0,
+    "smallExactCases": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      9
+    ],
+    "mixedModulusCounterexample": "C2 x C3, determinant 2 is not a unit mod 6 although the character map is bijective",
+    "localLean": "not run",
+    "localPython": "not run",
+    "CI": {
+      "build": 153908644364,
+      "validate": 153908643695,
+      "sections": 153908643300,
+      "status": "queued",
+      "observedUTCMinus6": "2026-12-16 17:49"
+    }
+  },
+  "limits": [
+    "Roadmap specification and two admitted low-level signatures, not completed general proofs",
+    "No full independent audit of external Schneider proof or all concrete quotient applications",
+    "No local Lean/Lake/Python or PDF/image inspection"
+  ],
+  "timelineUTCMinus6": {
+    "continuedSourceAudit": "2026-12-16 17:45",
+    "published": "2026-12-16 17:48"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

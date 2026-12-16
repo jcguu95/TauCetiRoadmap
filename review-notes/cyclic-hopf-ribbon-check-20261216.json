@@ -1,0 +1,103 @@
+{
+  "cyclicDoubleSource": {
+    "R": "zeta^(-ab)",
+    "ribbon": "zeta^(a^2)",
+    "twist": "zeta^(-a^2)",
+    "inverseBraidingRibbon": "zeta^(-a^2)",
+    "cases": [
+      {
+        "n": 1,
+        "rMatrixLegIdentities": 2,
+        "ribbonPairs": 1,
+        "inverseBraidingPairs": 1,
+        "radical": [
+          0
+        ],
+        "factorizable": true
+      },
+      {
+        "n": 2,
+        "rMatrixLegIdentities": 16,
+        "ribbonPairs": 4,
+        "inverseBraidingPairs": 4,
+        "radical": [
+          0,
+          1
+        ],
+        "factorizable": false
+      },
+      {
+        "n": 3,
+        "rMatrixLegIdentities": 54,
+        "ribbonPairs": 9,
+        "inverseBraidingPairs": 9,
+        "radical": [
+          0
+        ],
+        "factorizable": true
+      },
+      {
+        "n": 4,
+        "rMatrixLegIdentities": 128,
+        "ribbonPairs": 16,
+        "inverseBraidingPairs": 16,
+        "radical": [
+          0,
+          2
+        ],
+        "factorizable": false
+      },
+      {
+        "n": 5,
+        "rMatrixLegIdentities": 250,
+        "ribbonPairs": 25,
+        "inverseBraidingPairs": 25,
+        "radical": [
+          0
+        ],
+        "factorizable": true
+      },
+      {
+        "n": 6,
+        "rMatrixLegIdentities": 432,
+        "ribbonPairs": 36,
+        "inverseBraidingPairs": 36,
+        "radical": [
+          0,
+          3
+        ],
+        "factorizable": false
+      },
+      {
+        "n": 9,
+        "rMatrixLegIdentities": 1458,
+        "ribbonPairs": 81,
+        "inverseBraidingPairs": 81,
+        "radical": [
+          0
+        ],
+        "factorizable": true
+      }
+    ]
+  },
+  "mixedModulus": {
+    "moduli": [
+      2,
+      3
+    ],
+    "exponentMatrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "imageSize": 6,
+    "determinant": 2,
+    "determinantUnitModulo6": false
+  },
+  "limits": "Tiny exact exponent and finite-kernel sanity checks, not general Hopf/category proofs"
+}

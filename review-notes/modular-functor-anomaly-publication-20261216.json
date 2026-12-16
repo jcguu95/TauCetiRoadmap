@@ -164,5 +164,13 @@
       "status": "queued/pending at observation",
       "localLean": "not run"
     }
-  ]
+  ],
+  "latestVerifiedBuild": {
+    "job": 153879337014,
+    "head": "108139c0124f6e1ef59ef65f9bfd19fc022220c5",
+    "status": "completed",
+    "conclusion": "success",
+    "completedUTCMinus6": "2026-12-16 17:44:29",
+    "limits": "Successful admitted signature elaboration, not completed mathematical proofs or expert review"
+  }
 }

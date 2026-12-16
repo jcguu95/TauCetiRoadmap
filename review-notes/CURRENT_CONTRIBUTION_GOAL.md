@@ -365,3 +365,9 @@ Published 19 targets, 104 direct edges and 32 source labels with no missing dire
 ## CI update and original-PR repair
 
 #6835 Lean build and validation passed; its nine section diagnostics concern only unmerged #6822/#6418 suppliers. #6833's build revealed the reserved lambda token used as a parameter binder; original PR repaired at 6be06dd1, pushed and explained, new CI pending. #6838's nine unresolved and #6841's 35 unresolved section locators are exclusively their declared unmerged supplier roadmaps, not unresolved local headings. No local Lean/Lake/Python used.
+
+## Central Hopf quotients: published #6845
+
+Published 14 central quotient/matrix/ribbon targets and seven finite nonsemisimple centralizer targets in the existing braided roadmap. Direct audit: 107 edges, six suppliers, 32 original labels, zero missing direct headings or new-target cycles; 25 old section IDs preserved. Tiny cyclic and mixed-modulus controls passed; CI queued. Source/native R inverses, source pivot parameter and actual quotient grouplike hypotheses are explicit. Receipt: hopf-central-quotient-publication-20261216.json. Continue source qualification of concrete prime categories; the goal remains active.
+
+#6794 and #6798 repaired-head Lean builds passed at 17:44:29 and 17:42:16 UTC−6 respectively. These verify admitted interfaces, not the general roadmap theorems.

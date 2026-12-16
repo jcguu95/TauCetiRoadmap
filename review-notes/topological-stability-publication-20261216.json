@@ -125,5 +125,13 @@
       "status": "new head queued",
       "localLean": "not run"
     }
-  ]
+  ],
+  "latestVerifiedBuild": {
+    "job": 153882157210,
+    "head": "9684c7a93099b54e32f6c79e9ea0ffc175473a9f",
+    "status": "completed",
+    "conclusion": "success",
+    "completedUTCMinus6": "2026-12-16 17:42:16",
+    "limits": "Successful admitted signature elaboration, not completed mathematical proofs or expert review"
+  }
 }

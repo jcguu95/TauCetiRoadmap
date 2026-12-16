@@ -1,0 +1,54 @@
+{
+  "sections": {
+    "HopfCentralQuotients": 14,
+    "BraidedFusionAndModularData": 7
+  },
+  "newTargets": 21,
+  "directEdges": 107,
+  "supplierRoadmaps": 6,
+  "newTargetCycles": 0,
+  "sourceLabels": {
+    "Z": [
+      "def2.1.1",
+      "lem3.0.0.x",
+      "lem3.4",
+      "coro3.1",
+      "thm2.r",
+      "lem3.r2",
+      "thm3.4",
+      "lem3.r1"
+    ],
+    "S": [
+      "thm:factor-tricen",
+      "def:ten-ful-subcat",
+      "lem:topologizing",
+      "lem:coend-adj",
+      "lem:coend-exist",
+      "lem:Hopf-monad-ZS",
+      "lem:FPdim-center-wrt-S",
+      "lem:FPdim-coend",
+      "lem:FPdim-cap",
+      "eq:FPdim-cap-pf-1",
+      "eq:factor-functor",
+      "eq:factor-functor-def-c",
+      "eq:C-embeds-ZC",
+      "eq:FPdim-Im-G",
+      "thm:dim-muger-cent",
+      "eq:FPdim-centralizer-1",
+      "eq:FPdim-centralizer-2"
+    ],
+    "LW": [
+      "def:prime",
+      "eq:centralizer",
+      "lem:cent-finite",
+      "lem:ribbon-subcat",
+      "thm:centmodular",
+      "thm:decomp",
+      "cor:primedecomp"
+    ]
+  },
+  "sourceLabelCount": 32,
+  "oldSectionIdsPreserved": 25,
+  "missing": [],
+  "limits": "Targeted direct-heading/source-label audit; no full independent proof verification or global CI"
+}
