@@ -1,0 +1,94 @@
+{
+  "at": "2026-12-16T12:12:17.358Z",
+  "gap": "G13",
+  "topic": "Full centres and categorical modular invariants",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/0908.1250",
+      "version": "v2 31Jan2010",
+      "author": "Alexei Davydov",
+      "scope": "Definition§4,Proposition4.1,Theorem5.4,Theorem6.2,Corollary6.3,§§7–8",
+      "sha256": "a95fe948b53733f5a05e2398955994990ab358a53ed2dfe1b438d6c527ebc397"
+    },
+    {
+      "url": "https://arxiv.org/src/0708.1897",
+      "kind": "actual TeX snapshot read",
+      "sha256": "686708fccb0ad04f4c7056a6ed6b4daedb71af982f6ed0ef377e108f8a1c4a49",
+      "scope": "Theorem1.1,Remark1.2,§§2.1–2.3, reconstruction outline §§3–4; diagram files not viewed"
+    },
+    {
+      "url": "https://arxiv.org/src/0908.1044",
+      "kind": "actual TeX snapshot read",
+      "sha256": "782677772b1fde7e88dd8df4d0762c34018ffe92793856a31556b2574f56b686",
+      "scope": "§§2.1–2.5; modularity, left/full centres, algebra realization and modular invariants"
+    }
+  ],
+  "prior_art": {
+    "main": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+    "read": [
+      "TensorMoritaAndCentres",
+      "BraidedFusionAndModularData",
+      "TensorGroupActionsAndEquivariantization",
+      "ConcreteFusionCategories",
+      "QuantumGroupModularData",
+      "ModularDataClassificationCertificates",
+      "VertexOperatorAlgebrasAndTensorCategories"
+    ],
+    "finding": "Read scopes supply centres, local modules, centralizers, modular matrices and numerical admissibility, not the general full-centre terminal universal property",
+    "limits": "Focused search, not repository-wide absence proof; phrase issue search has many irrelevant matches",
+    "mathlib": [
+      {
+        "pr": 42067,
+        "head": "950c34ab99503f8a2388ef96ccde1cd4966459bd",
+        "activity": "reviews Dec13–14 observed",
+        "api": "FrobeniusAlgebra.equivDual; chosen functional dual composed with multiplication"
+      },
+      {
+        "pr": 45067,
+        "head": "26019737e61465134b5416f55e5e6e1efea111cf",
+        "activity": "substantive Oct30 review and current Dec1 update observed",
+        "api": "IsSymmAlg/IsSeparatingLeftAlg parameterized by functional"
+      }
+    ],
+    "exact_issue_searches": {
+      "repo": "TauCetiProject/TauCetiRoadmap",
+      "queries": [
+        "full centre",
+        "full center",
+        "Morita classes",
+        "modular invariants"
+      ],
+      "finding": "No overlapping full-centre claim in returned exact-phrase results; Morita classes returned ArtinAlgebras intention2124, different scope",
+      "limit": "Focused query evidence, not repository-wide absence proof"
+    }
+  },
+  "draft_route": [
+    "Central maps (Z,zeta) into a MonObj A, with half-braiding centrality equation",
+    "Left-centre construction via equalizers/internal Hom, preserving algebra structures",
+    "Forgetful right adjoint R and epi counit; full centre equals left centre of R(A)",
+    "Central module-category action and module natural transformations; Z(C_A)≅Z(A)",
+    "Morita transport of full centres, including algebra comparison",
+    "Nondegenerate braided C: same-object C⊠CrevBraided centre comparison and simple-label multiplicities"
+  ],
+  "hypothesis_checks": [
+    "Davydov Theorem5.4 assumes the adjunction counit epi; prove it in the fusion specialization rather than omit it",
+    "Generic terminal universal property is conditional on existence; construction in finite/fusion cases remains a target",
+    "A numerical matrix commuting with S,T is not automatically a categorical algebra or full centre",
+    "Full centre Z(A) is an algebra object in Z(C), not the category Z(C_A) (the latter symbol denotes module-category centre in this paper)",
+    "KR assumes simple regular bimodule and canonical regular-trace nondegeneracy, not haploid/object-simple algebra",
+    "KR tensor algebra uses inverse c_(B,D) crossing rather than c_(D,B); fix explicit inverse crossing and adjunction comparison",
+    "Second dual index makes the unit coefficient matrix identity; raw undualized matrix is charge conjugation",
+    "DG uses different conventions for separability and displayed canonical-object indices; use D/KR canonical dual model, not unverified copied formulas",
+    "KR Theorem1.1 gives reflection/injectivity, not by itself surjectivity onto all Lagrangian algebras"
+  ],
+  "unread_leads": [],
+  "status": "six-section roadmap published in open PR #6689",
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "limits": [
+    "No local Lean/Lake/Python",
+    "No PDF/images viewed",
+    "No full modular-invariant classification claimed"
+  ],
+  "pr": 6689,
+  "head": "35749890cbbe387c7fe7467b470917b491bda5f5"
+}

@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-16T12:12:17.358Z",
+  "pr": 6689,
+  "head": "35749890cbbe387c7fe7467b470917b491bda5f5",
+  "base": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "sections": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2"
+  ],
+  "readme_sha256": "a0730733d64f36cde8dcf734eeb392fcca39c4edd719400d657d6bb5a42f1f67",
+  "checks": {
+    "scoped_staged_diff_check": "passed",
+    "exact_supplier_headings": "passed at pinned main",
+    "own_dependencies": "each edge points to earlier section",
+    "section_needs_count": 6,
+    "lean": "not run; README/metadata only"
+  },
+  "source_checks": [
+    "central-map equation and epic counit",
+    "algebra simplicity vs object simplicity/haploidity",
+    "trace-nondegeneracy vs categorical braiding nondegeneracy",
+    "inverse-crossing algebra product",
+    "dual-index unit matrix identity vs charge conjugation",
+    "matrix conditions do not imply categorical realization"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

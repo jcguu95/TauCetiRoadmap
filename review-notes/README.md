@@ -23,3 +23,7 @@ Latest source and review follow-ups:
 - [Braid-image source/dependency checks](braid-image-source-check-20261216.json) record the six-section specification and its finite-rank monomial bound.
 
 - [Weakly group-theoretical braid-image extension preparation](weakly-group-theoretical-braid-source-preparation-20261216.json) records the stronger theorem, its missing targets and a determinant-gauge exponent check.
+
+- [Full-centre and modular-invariant source preparation](full-centre-modular-invariant-source-preparation-20261216.json) pins the terminal universal property, Morita invariance and the epi-counit hypothesis.
+
+- [Full-centre source checks](full-centre-source-check-20261216.json) and [publication](full-centre-publication-20261216.json): PR #6689, six sections with explicit algebra and dual-index conventions.

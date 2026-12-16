@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T11:58:07.387Z",
+    "updated_utc": "2026-12-16T12:12:17.358Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -38966,6 +38966,25 @@
         "resolution": "Actual finite braid images for finite-group twisted-double modules, braided group-theoretical fusion categories, and pure p-group refinement",
         "remaining_scope": "General propertyF/weak-integrality equivalence and other book questions are not resolved; the stronger GN case and 2026 necessary directions remain distinct",
         "receipt": "braid-image-source-check-20261216.json"
+      },
+      {
+        "id": "G13",
+        "pr": 6689,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6689",
+        "head": "35749890cbbe387c7fe7467b470917b491bda5f5",
+        "roadmap": "FullCentresAndModularInvariants",
+        "sections": [
+          "0.1",
+          "0.2",
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2"
+        ],
+        "status": "partial_proposal_in_open_unmerged_roadmap",
+        "resolution": "Algebra-valued full centres, Morita transport, KR simple trace-nondegenerate criterion and categorical S/T coefficient matrices",
+        "remaining_scope": "All numerical modular-invariant classifications, categorical realizability converse, Lagrangian-algebra surjectivity and group-theoretical complete character classifications are not supplied",
+        "receipt": "full-centre-source-check-20261216.json"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
@@ -38977,7 +38996,9 @@
       "turaev-viro-publication-20261216.json",
       "braid-image-source-check-20261216.json",
       "braid-image-publication-20261216.json",
-      "strictification-induction-review-followup-20261216.json"
+      "strictification-induction-review-followup-20261216.json",
+      "full-centre-source-check-20261216.json",
+      "full-centre-publication-20261216.json"
     ]
   }
 }

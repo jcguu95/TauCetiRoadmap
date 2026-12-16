@@ -48,5 +48,54 @@
     "No proof completion or mathematical approval claim",
     "Partial G16 proposal, not the full general propertyF conjecture"
   ],
-  "labels": []
+  "labels": [],
+  "last_observed_utc": "2026-12-16T12:12:17.358Z",
+  "current_head_checks": [
+    {
+      "name": "intentions",
+      "status": "QUEUED",
+      "conclusion": ""
+    },
+    {
+      "name": "build",
+      "status": "IN_PROGRESS",
+      "conclusion": ""
+    },
+    {
+      "name": "resolve",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED"
+    },
+    {
+      "name": "validate",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "enable",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "grant",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "gate",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED"
+    },
+    {
+      "name": "sections",
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS"
+    },
+    {
+      "name": "check",
+      "status": "COMPLETED",
+      "conclusion": "SKIPPED"
+    }
+  ],
+  "actual_labels": []
 }
