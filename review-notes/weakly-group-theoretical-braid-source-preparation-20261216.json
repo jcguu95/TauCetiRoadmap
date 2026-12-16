@@ -1,0 +1,51 @@
+{
+  "at": "2026-12-16T11:56:44.929Z",
+  "topic": "Weakly group-theoretical property-F extension",
+  "source": {
+    "url": "https://arxiv.org/html/1911.02633v1",
+    "sha256": "2ba5b1d4229d6f7a59b1b3cef4a4263e3d1d196d63b99307e321e081fc9d8d4b",
+    "read_scope": "Introduction, §§2–4; §6 and Proposition7.1/Theorem7.2"
+  },
+  "headline": {
+    "Theorem7_2": "Every weakly group-theoretical braided fusion category over an algebraically closed characteristic-zero field has propertyF",
+    "definition": "Morita equivalent to a nilpotent fusion category; nilpotent means obtained from Vec by finite extensions",
+    "not_identified_with": "All weakly integral categories"
+  },
+  "supplier_route": [
+    "Open proposal #6418: BasedRingsAndFusionGradings square-class grading and regular dimensions",
+    "Open proposal #6418: BraidedFusionWittAndCores maximal Tannakian cores and pointed/Ising theorem",
+    "TensorGroupActionsAndEquivariantization de-equivariantization and crossed structures",
+    "FiniteTensorAndExactModuleCategories Deligne products",
+    "BraidImageFiniteness group-theoretical base case"
+  ],
+  "new_required_targets": [
+    "Integral categorical determinant on multiplicity spaces with FPdim exponents",
+    "Normalized crossed regular-object determinant gauge",
+    "Fiber product of same-group graded categories and braided crossed product",
+    "Finite-index kernel of braid action on G^(2n)",
+    "Finite scalar kernel of paired tensor representations",
+    "Pointed-core center model for weakly group-theoretical categories",
+    "Integral fiber-square reduction and all-object propertyF"
+  ],
+  "source_calibration": [
+    {
+      "location": "Remark4.5/4.6",
+      "observation": "Remark4.5 states alpha_C(cocycle-twist omega)=alpha_C*omega^(D^4), while Remark4.6 asks t^D=r to obtain alpha_Cprime=alpha_C*delta(r)",
+      "deduction": "Scaling by delta(t) changes alpha_C by delta(t)^(D^4); a direct cochain repair uses t^(D^4)=r rather than t^D=r",
+      "status": "Mismatch in the read HTML v1; actual TeX/latest publication comparison and a concrete gauge check required before asserting a published source defect"
+    },
+    {
+      "location": "Theorem7.2 nonintegral reduction",
+      "observation": "Finite abelianization from finitely many finite-order pure generators is used to control scalar kernel",
+      "implementation_route": "Use any nonzero finite-dimensional Hom(W,tensor) and its ordinary determinant to deduce lambda^(N*dimHom)=1; avoid exponentiation by noninteger FP dimensions",
+      "status": "Proposed repair route to prove, not a claimed formal proof"
+    }
+  ],
+  "limits": [
+    "Source preparation, no new published extension yet",
+    "Exact supplier sections and cycles still to check",
+    "Do not turn weakly integral iff weakly group-theoretical into a theorem",
+    "No local Lean/Lake/Python; no PDF/images",
+    "The based-ring and braided-Witt suppliers are our open #6418 proposal, not merged main"
+  ]
+}

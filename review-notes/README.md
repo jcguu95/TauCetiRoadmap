@@ -21,3 +21,5 @@ Latest source and review follow-ups:
 - [Strictification and induction review responses](strictification-induction-review-followup-20261216.json) distinguish reviewed commits from pushed revisions and record all seven responses.
 - [Braid-image source preparation](braid-image-source-preparation-20261216.json) records corrected coordinate controls and current literature hypotheses.
 - [Braid-image source/dependency checks](braid-image-source-check-20261216.json) record the six-section specification and its finite-rank monomial bound.
+
+- [Weakly group-theoretical braid-image extension preparation](weakly-group-theoretical-braid-source-preparation-20261216.json) records the stronger theorem, its missing targets and a determinant-gauge exponent check.
