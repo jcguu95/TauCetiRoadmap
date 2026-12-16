@@ -2,7 +2,7 @@
   "at": "2026-12-16T14:14:05.042Z",
   "pr": 6723,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723",
-  "head": "7171e594c8233132b93b34e7d14fbcc8cb86c1ee",
+  "head": "449b7f5cc9a65642148b9f4f8aefc39e724e5b24",
   "branch": "jcguu95/su-type-unitary-reconstruction-20261216",
   "worktree": "/private/tmp/tauceti-su-type-unitary-20261216",
   "intention": 6722,
@@ -110,5 +110,26 @@
       }
     ],
     "review": "No reviews present at this observation; not approved or merged."
+  },
+  "initial_publication_head": "7171e594c8233132b93b34e7d14fbcc8cb86c1ee",
+  "wording_revision": {
+    "at": "2026-12-16T14:21:01.839Z",
+    "head": "449b7f5cc9a65642148b9f4f8aefc39e724e5b24",
+    "change": "Finite-dimensional Hilbert-space tensor model, avoiding finite-category terminology.",
+    "checks": [
+      {
+        "name": "validate",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49818343677/job/153493598037"
+      },
+      {
+        "name": "sections",
+        "status": "IN_PROGRESS",
+        "conclusion": "",
+        "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49818343677/job/153493598397"
+      }
+    ],
+    "limit": "Previous successful sections/validate observations belong to the first head, not automatically to this revision."
   }
 }

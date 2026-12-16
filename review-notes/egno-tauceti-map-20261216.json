@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T14:14:05.042Z",
+    "updated_utc": "2026-12-16T14:21:01.839Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -39057,7 +39057,7 @@
           {
             "pr": 6723,
             "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723",
-            "head": "7171e594c8233132b93b34e7d14fbcc8cb86c1ee",
+            "head": "449b7f5cc9a65642148b9f4f8aefc39e724e5b24",
             "roadmap": "SUTypeUnitaryReconstruction",
             "sections": [
               "0.1",
