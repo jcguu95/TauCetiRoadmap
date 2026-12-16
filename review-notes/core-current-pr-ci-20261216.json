@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T07:37:31.874Z",
+  "checked_at": "2026-12-16T10:35:18.720Z",
   "timezone": "UTC-6",
   "description": "Exact-head upstream CI snapshot for the roadmap contribution goal",
   "prs": [
@@ -129,13 +129,11 @@
       "checks": [
         {
           "name": "build",
-          "status": "IN_PROGRESS",
-          "conclusion": "",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS",
           "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49744981396/job/153242465338",
           "started_utc": "2026-12-16T07:34:59Z",
-          "completed_utc": "0001-01-01T00:00:00Z",
-          "started_utc_minus_6": "2026-12-16T01:34:59",
-          "completed_utc_minus_6": null
+          "completed_utc": "2026-12-16T08:04:41Z"
         },
         {
           "name": "validate",
@@ -143,9 +141,7 @@
           "conclusion": "SUCCESS",
           "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49744981365/job/153242322849",
           "started_utc": "2026-12-16T07:34:48Z",
-          "completed_utc": "2026-12-16T07:36:32Z",
-          "started_utc_minus_6": "2026-12-16T01:34:48",
-          "completed_utc_minus_6": "2026-12-16T01:36:32"
+          "completed_utc": "2026-12-16T07:36:32Z"
         },
         {
           "name": "sections",
@@ -153,9 +149,7 @@
           "conclusion": "SUCCESS",
           "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49744981365/job/153242322494",
           "started_utc": "2026-12-16T07:34:43Z",
-          "completed_utc": "2026-12-16T07:35:16Z",
-          "started_utc_minus_6": "2026-12-16T01:34:43",
-          "completed_utc_minus_6": "2026-12-16T01:35:16"
+          "completed_utc": "2026-12-16T07:35:16Z"
         }
       ]
     },
@@ -200,10 +194,15 @@
     }
   ],
   "limits": [
-    "PR6630 build is pending; section/dependency validation has passed at its current head",
     "PR6631 and the original three PRs have successful current-head checks",
     "README-only success is not a fresh certification of new Lean code or book statement equivalence",
     "No local Lean/Lake/Python or toolchain/cache download",
     "Human approval is not inferred from CI or AI reports"
-  ]
+  ],
+  "supersession": {
+    "pr": 6418,
+    "last_confirmed_head": "949015efb101af795939a0b6cbe348ce7cc44df5",
+    "local_head": "0508984c813716fef760878777cab40b2fbfc075",
+    "publication": "Unconfirmed after timeout; earlier CI must not be assigned to the local candidate"
+  }
 }

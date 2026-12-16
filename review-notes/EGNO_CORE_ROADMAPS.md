@@ -17,4 +17,4 @@ Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 The crossed-module supplier is implemented, not a future gap: §2.1 reuses TauCeti.CrossedModule and its QuotientCategory at the existing library pin, including the kernel/cokernel comparisons and induced functors. New targets add tensor and connect the intrinsic invariant action/classification. See the [native supplier receipt](native-crossed-module-suppliers-20261216.json).
 
-Current-head [CI receipt](core-current-pr-ci-20261216.json): #6631 passes its build and section/dependency checks; #6630 passes section/dependency checks with its build still running. None of these results certifies book statement equivalence or proof completion.
+Current-head [CI receipt](core-current-pr-ci-20261216.json): #6631 passes its build and section/dependency checks; #6630 also passes its complete build and section/dependency checks. None of these results certifies book statement equivalence or proof completion.

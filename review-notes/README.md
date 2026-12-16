@@ -9,3 +9,5 @@ These notes are review artifacts, not upstream specification folders, proof-comp
 Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 The [supplementary core roadmap targets](EGNO_CORE_ROADMAPS.md) resolve four selected follow-ups as concrete specifications in PRs #6630/#6631, with exact-head JSON and focused static receipts.
+
+The [finite quadratic-module Witt follow-up](FINITE_QUADRATIC_WITT_FOLLOWUP.md) adds the successor named by IntegralLattices and makes the categorical Witt roadmap its consumer; its source/coordinate receipt distinguishes native implementations from new targets. PR #5627 is now merged, so its congruence/Galois roadmap is reused.

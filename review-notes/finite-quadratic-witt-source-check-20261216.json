@@ -1,0 +1,161 @@
+{
+  "at": "2026-12-16T10:41:26.538Z",
+  "base": "5ab20c26d888bdef4901cfc723dc3b8cacdb778e",
+  "native_pin": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+  "section_count": 5,
+  "primary_sources": [
+    {
+      "url": "https://arxiv.org/html/0906.0620",
+      "locators": [
+        "A.7.1",
+        "A.7.2",
+        "A.31",
+        "A.32",
+        "A.35",
+        "A.36",
+        "A.38"
+      ],
+      "html_sha256": "0daefbaa25f614443d4932c7df09fb852618a086c394b63f2c2ab9604640ef6a",
+      "read_scope": "A.7.1, A.7.2, A.31, A.32, A.35, A.36, A.38"
+    },
+    {
+      "url": "https://arxiv.org/html/1009.2117",
+      "locators": [
+        "5.3",
+        "5.17"
+      ],
+      "html_sha256": "949664214b82896a078aaa03a50fe20da69f335e15645317ffb3af24ed80c42e",
+      "read_scope": "5.3, 5.17"
+    }
+  ],
+  "native_sources": [
+    {
+      "local_source_label": "QuadraticBasic",
+      "sha256": "bd5788ec4a3470a7d07df6ca6441cf196bf7c158b4f417f580a5e4e82998aecd",
+      "path": "TauCeti/LinearAlgebra/FiniteBilinearModule/Quadratic/Basic.lean"
+    },
+    {
+      "local_source_label": "QuadraticQuotient",
+      "sha256": "ab41a7e900086d7abed119aad6f783a3deac9e3184d7a81bc5ad7a1f19ab0f4a",
+      "path": "TauCeti/LinearAlgebra/FiniteBilinearModule/Quadratic/Quotient.lean"
+    },
+    {
+      "local_source_label": "Metabolic",
+      "sha256": "aa003716158ee9daba7943699f716875305da2ebfde91a9af7c1f663cfe774b3",
+      "path": "TauCeti/LinearAlgebra/FiniteBilinearModule/Metabolic.lean"
+    },
+    {
+      "local_source_label": "GaussSum",
+      "sha256": "086cfd20f2330a903747bbeb55a5748b000bc1e4e3afc80bdc16fc21806a76cc",
+      "path": "TauCeti/LinearAlgebra/FiniteBilinearModule/GaussSum.lean"
+    }
+  ],
+  "checks": [
+    "5 distinct numbered sections with Needs",
+    "Native reduction and Gauss results explicitly reused",
+    "Arithmetic supplier does not depend on categorical Witt",
+    "Sign-zero counterexample retains square-order obstruction",
+    "No new Lean files or dependency pins"
+  ],
+  "limits": [
+    "New roadmap targets, not proof-completion claims",
+    "Primary HTML texts read; EGNO survey label inherited from ledger",
+    "Focused dependency check; full upstream checks remain CI"
+  ],
+  "focused_edges": {
+    "FQ@0.1": [],
+    "FQ@1.1": [
+      "FQ@0.1"
+    ],
+    "FQ@1.2": [
+      "FQ@1.1"
+    ],
+    "FQ@2.1": [
+      "FQ@0.1",
+      "FQ@1.1",
+      "FQ@1.2"
+    ],
+    "FQ@2.2": [
+      "FQ@1.1",
+      "FQ@1.2"
+    ],
+    "Witt@3.2": [
+      "FQ@1.1",
+      "FQ@2.1",
+      "FQ@2.2"
+    ]
+  },
+  "headings": [
+    {
+      "id": "0.1",
+      "title": "Maximal isotropic reduction and comparison",
+      "line": 30
+    },
+    {
+      "id": "1.1",
+      "title": "Witt equivalence, group operations and universal property",
+      "line": 56
+    },
+    {
+      "id": "1.2",
+      "title": "Descent of the Gauss-sign invariant",
+      "line": 84
+    },
+    {
+      "id": "2.1",
+      "title": "Prime-primary Witt groups",
+      "line": 109
+    },
+    {
+      "id": "2.2",
+      "title": "From additive quadratic forms to metric groups",
+      "line": 146
+    }
+  ],
+  "source_sha256": "de5ebdebfd3724a9f975024875ddf606948565fea22938c4b3e87be40f77cdcb",
+  "coordinate_checks": {
+    "relation_2b_minus_2a": {
+      "generators": [
+        [
+          1,
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          1
+        ]
+      ],
+      "isotropic_elements_checked": 8,
+      "subgroup_order": 8,
+      "ambient_order": 64
+    },
+    "relation_8a": {
+      "binary_generators": [
+        "11110000",
+        "11001100",
+        "10101010",
+        "11111111"
+      ],
+      "doubly_even_elements_checked": 16,
+      "subgroup_order": 16,
+      "ambient_order": 256
+    },
+    "limit": "Finite coordinate sanity checks; not Lean proofs"
+  },
+  "pr": 6418,
+  "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+  "head": "0508984c813716fef760878777cab40b2fbfc075",
+  "publication_status": "unconfirmed_after_push_timeout",
+  "upstream_overlap": {
+    "pr": 5627,
+    "status": "merged",
+    "merge_commit": "0bcf18cf7115dbae308180c48adba07c7f54bccb",
+    "source_base": "5ab20c26d888bdef4901cfc723dc3b8cacdb778e",
+    "merge_commit_in_pr": "58906c07",
+    "resolution": "Both general-field modular identities and fusion Layer4 additions retained; numbered layer order repaired"
+  }
+}

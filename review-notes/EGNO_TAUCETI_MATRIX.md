@@ -233,6 +233,10 @@ The remaining nodes include 200 remarks, 140 examples, 228 exercises, 29 bibliog
 | G17 | 9.12 | primary_source_access_limit | **Deligne primary-source review limit.** The accepted reviewer did not read Deligne 2007; preserve that limit and verify the cited universal-property passage before claiming an exact book/source translation. | [DeligneInterpolationCategories@2.1](https://github.com/TauCetiProject/TauCetiRoadmap/blob/30018ba5cdc56415590f4f8aa4c865e1a3851d5b/TauCetiRoadmap/DeligneInterpolationCategories/README.md#L61); [DeligneInterpolationCategories@2.2](https://github.com/TauCetiProject/TauCetiRoadmap/blob/30018ba5cdc56415590f4f8aa4c865e1a3851d5b/TauCetiRoadmap/DeligneInterpolationCategories/README.md#L71) |
 | G18 | 1.2–9.16 | node_level_statement_review_pending | **All literal statement comparisons and proof coverage remain separate.** Review each node against the book and eventual implementation before labeling it equivalent or exactly the same. No proof-completion count was measured by this map. | — |
 
+## Later Witt-supplier and congruence updates
+
+The [finite quadratic-module follow-up](FINITE_QUADRATIC_WITT_FOLLOWUP.md) specifies G08 through one arithmetic Witt supplier and its categorical consumer in #6418. G12 now has a merged roadmap: #5627 merged at 0bcf18cf7115dbae308180c48adba07c7f54bccb on 2026-12-16. These later statuses do not alter the historical citation counts or certify implementation/proof coverage.
+
 ## Lookup
 
 For example, retrieve the record for book number 7.8.17 with a lightweight JSON query:

@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T07:24:14.208Z",
+    "updated_utc": "2026-12-16T10:49:44.520Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -38881,8 +38881,39 @@
           "1.3"
         ],
         "status": "proposed_in_open_unmerged_roadmap"
+      },
+      {
+        "id": "G08",
+        "pr": 6418,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+        "head": "0508984c813716fef760878777cab40b2fbfc075",
+        "roadmap": "FiniteQuadraticModuleWittTheory",
+        "sections": [
+          "0.1",
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2"
+        ],
+        "status": "local_committed_publication_unconfirmed",
+        "resolution": "One arithmetic Witt supplier and categorical consumer; successor boundary named by IntegralLattices",
+        "receipt": "finite-quadratic-witt-source-check-20261216.json"
+      },
+      {
+        "id": "G12",
+        "pr": 5627,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/5627",
+        "head": "33d2707e0edd85574d38d669f0aeb0fc57d0916e",
+        "merge_commit": "0bcf18cf7115dbae308180c48adba07c7f54bccb",
+        "merged_at_utc": "2026-12-16T08:32:55Z",
+        "roadmap": "ModularCategoryCongruenceAndGalois",
+        "status": "existing_upstream_merged_roadmap",
+        "limit": "Merged roadmap is not a proof-completion claim"
       }
     ],
-    "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings."
+    "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
+    "additional_files": [
+      "finite-quadratic-witt-source-check-20261216.json"
+    ]
   }
 }
