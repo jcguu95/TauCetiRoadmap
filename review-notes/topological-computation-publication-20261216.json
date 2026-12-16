@@ -65,11 +65,12 @@
     },
     "validate": {
       "job": 153837157531,
-      "status": "in_progress_at_observation"
+      "status": "completed",
+      "conclusion": "success"
     },
     "build": {
       "job": 153837162342,
-      "status": "queued_at_initial_observation"
+      "status": "in_progress_at_observation"
     },
     "leanLocally": "not run",
     "pythonLocally": "not run"

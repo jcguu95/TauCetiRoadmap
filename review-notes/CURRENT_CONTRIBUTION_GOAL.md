@@ -4,6 +4,17 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [BrauerPicardHomotopyAndExtensionClassification / HigherGroupoidClassifyingSpaces #6817](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6817)
+  publishes sixteen fusion-specific and ten generic targets. The original ENO
+  and Cegarra–Heredia TeX ground the actual nerve/3-type, coefficient actions,
+  based classification, finite Postnikov, Whitehead and skeletal/algebraic
+  comparisons. The targeted audit checks 178 edges, nine suppliers and 45
+  labels without missing headings or new-target cycles. Marked, unmarked
+  and free-homotopy quotients are distinguished; native scalar associator
+  and monoidal-coherence signatures are admitted. [Receipt](brauer-picard-homotopy-publication-20261216.json).
+  CI remains pending at publication. This adds the G09 homotopy specification,
+  not a completed proof or a classification of all HQFTs.
+
 - [TopologicalQuantumComputationAndBraidUniversality / QuantumCircuitsAndFaultTolerance #6810](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6810)
   publishes 16 CS5 and 14 generic circuit/compiler/threshold sections, with
   two compact Lie suppliers. Head d1860fdf has four admitted native controls.
@@ -14,8 +25,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   length-13 F17 polynomial code supplies the computation-code target.
   The [receipt](topological-computation-publication-20261216.json) records
   source hashes and limits. Exact-head sections reports only four references to the explicitly
-  unmerged #6794, with zero cycles or format findings; validate/build are
-  still in progress. This is G15 computation specification, not proofs or
+  unmerged #6794, with zero cycles or format findings; validate passed and
+  build remains in progress. This is G15 computation specification, not proofs or
   an unconditional laboratory noise theorem.
 
 - [TopologicalQuantumOrderAndSpectralStability #6798](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6798)
@@ -43,7 +54,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   The targeted audit checks 153 direct target edges, zero new-target cycles,
   seven supplier roadmaps and 43 original-TeX labels. Exact-head sections
   reports only six references to unmerged #6675, with zero cycles or other
-  findings; validate passed and build remains in progress at observation.
+  findings; validate passed. The build found two field-notation errors
+  for quadratic signature indices, corrected in ea2f59a1 by explicit
+  QuadraticForm.sigPos/sigNeg calls; new-head build remains pending.
   The [receipt](modular-functor-anomaly-publication-20261216.json) records
   the four primary-source versions, root/sign/field corrections and limits.
   This fills the general G11 specification left outside earlier charters;

@@ -1,0 +1,81 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that haven't been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6817",
+  "intention": 6813,
+  "branch": "jcguu95/brauer-picard-homotopy-roadmap-20261216",
+  "head": "42308638019655e1aec7fd4e9783e42f4b82a4ca",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "files": 6,
+  "insertedLines": 819,
+  "sections": {
+    "BrauerPicardHomotopyAndExtensionClassification": 16,
+    "HigherGroupoidClassifyingSpaces": 10
+  },
+  "targetedAudit": {
+    "targets": 26,
+    "edges": 178,
+    "supplierRoadmaps": 9,
+    "primaryLabels": 45,
+    "missingDirectHeadings": 0,
+    "newTargetCycles": 0
+  },
+  "sources": [
+    {
+      "author": "ENO",
+      "arxiv": "0909.3140v2",
+      "member": "fcht7.tex",
+      "sha256": "5b32aa7a660b50c7c47824da0a394e98aa28bf140b8e0ce772a7800de21e5cc4",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Cegarra–Heredia",
+      "arxiv": "1203.3664v2",
+      "member": "Gner.tex",
+      "sha256": "3cfbfdcfbb5ce00fc086f85d8db211094701efcc6aa74b607dd73be438432111",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Cegarra–Heredia",
+      "arxiv": "1203.3664v2",
+      "member": "Rep.tex",
+      "sha256": "58f512a52343f03d9d48b11363d47a5164bbc3001aa6f8110e5eb8bf049165e4",
+      "formatRead": "original TeX only"
+    },
+    {
+      "author": "Cegarra–Heredia",
+      "arxiv": "1203.3664v2",
+      "member": "Class.tex",
+      "sha256": "49ee5bf969d38c8ca7502291ba41a9f50577618a79ea62ab2eacd7225a36c1a3",
+      "formatRead": "original TeX only"
+    }
+  ],
+  "checks": {
+    "diffCheck": "passed",
+    "leanLocally": "not run",
+    "pythonLocally": "not run",
+    "upstream": "queued at publication; not claimed successful"
+  },
+  "sourceFindings": [
+    "A monoidal bigroupoid/categorical 2-group gives a connected 3-type; an ordinary crossed module gives only a 2-type",
+    "Marked extension equivalence corresponds to based homotopy; forgetting neutral tensor markings and taking free homotopy are separate quotients",
+    "The coefficient action on Inv(Z(C)) is nontrivial in general; the k-linear scalar action is trivial",
+    "The second Postnikov class is on P2, not generally on BBrPic alone",
+    "The scalar pentagon and tensorator coboundary are stated literally",
+    "ENO Proposition 7.2(iv) uses a stray Pic label; Corollary 7.9(i) uses a stray Eq(B) label",
+    "The shared theorem counter includes definitions and remarks; quadratic O4 change is Proposition 8.15, not 8.13"
+  ],
+  "limits": [
+    "Roadmaps/admitted signatures, not completed proofs",
+    "Complete independent proof audit of every tricategory coherence diagram not performed",
+    "Targeted source-label/dependency audit is not global upstream CI or expert review",
+    "Original lower-level ENO references beyond the specified TeX not independently read",
+    "No PDF or image viewed"
+  ],
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex",
+  "timelineUTCMinus6": {
+    "sourceAndDraftStart": "2026-12-16 16:04",
+    "publication": "2026-12-16 16:15"
+  }
+}

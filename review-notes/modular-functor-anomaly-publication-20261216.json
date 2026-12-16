@@ -114,5 +114,15 @@
     "sectionCheckFinished": "2026-12-16 15:30:08"
   },
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
-  "assistance": "aided by Muse Spark and Codex"
+  "assistance": "aided by Muse Spark and Codex",
+  "buildRepair": {
+    "previousHead": "4c201a8fbdfe0956ec79f628d4f7187297a9a403",
+    "previousBuildJob": 153818444605,
+    "previousConclusion": "failure",
+    "errors": 2,
+    "reason": "Field notation did not resolve QuadraticForm.sigPos/sigNeg through the QuadraticMap alias",
+    "newHead": "ea2f59a10c726f354b158b5abc8287d55a9a5bfd",
+    "fix": "Explicit QuadraticForm.sigPos Q and QuadraticForm.sigNeg Q; mathematical signature unchanged",
+    "validation": "New-head CI pending; pinned original Signature.lean API inspected"
+  }
 }
