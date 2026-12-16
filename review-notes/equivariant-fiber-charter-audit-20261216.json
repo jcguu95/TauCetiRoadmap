@@ -1,0 +1,50 @@
+{
+  "newTargets": 19,
+  "directEdges": 104,
+  "supplierRoadmaps": 8,
+  "newTargetCycles": 0,
+  "sourceLabels": {
+    "GGM": [
+      "prop:fiber_rank_one",
+      "cor:rank_one_MH",
+      "cor:cohomologically_trivial",
+      "eq:twisted_composite_constraint",
+      "eq:equivariant_module_pentagon",
+      "eq:equivariant_module_compatibility",
+      "eq:equivariant_module_normalization",
+      "eq:semidirect_product_module_action",
+      "prop:mod_cat_equivariantization",
+      "def:conjugate_equivariant_module_categories",
+      "thm:conjugacy_equivariantization",
+      "def:obstruction_cocycle",
+      "prop:obstruction_cocycle_properties",
+      "eq:obstruction_factor_set",
+      "eq:transported_stabilizer_isomorphism",
+      "prop:structure_MH",
+      "thm:main_classification",
+      "thm:gauging_clifford_fiber_functors",
+      "cor:prime_cyclic_gauging"
+    ],
+    "GM": [
+      "mod-equi1",
+      "mod-equi2",
+      "equivariant-mod-cat",
+      "mod-cat-equi",
+      "equivariant-equivalences"
+    ],
+    "MM": [
+      "Res",
+      "ind-rest",
+      "action-equiv0",
+      "action-equiv",
+      "X-set",
+      "acti-equivalence",
+      "equiv-pairs",
+      "classi-pairs"
+    ]
+  },
+  "sourceLabelCount": 32,
+  "missing": [],
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "limits": "Direct locator and source-label audit, not independent full proof review or global CI"
+}

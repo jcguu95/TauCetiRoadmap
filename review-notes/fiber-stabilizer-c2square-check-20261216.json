@@ -1,0 +1,22 @@
+{
+  "twistedC2square": {
+    "basisProducts": 16,
+    "cocycleTriples": 64,
+    "basisDeterminant": 4,
+    "noncommutative": true,
+    "matrixSize": 2,
+    "untwisted": "commutative k^4"
+  },
+  "cosetComponentCheck": {
+    "group": "C3",
+    "subgroup": "trivial",
+    "actualComponents": 3,
+    "abstractEquivalenceClassesOfNeutralComponents": 1,
+    "actualGeneratorPermutation": [
+      1,
+      2,
+      0
+    ]
+  },
+  "limits": "Tiny exact sanity checks, not a general Lean proof"
+}

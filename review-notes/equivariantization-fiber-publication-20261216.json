@@ -1,0 +1,70 @@
+{
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6843",
+  "intention": 6842,
+  "head": "86c18bdc95d9d54c33020223c1fd1882d191b3d2",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "branch": "jcguu95/equivariantization-fiber-functors-roadmap-20261216",
+  "targets": 19,
+  "directEdges": 104,
+  "supplierRoadmaps": 8,
+  "sourceLabels": 32,
+  "missingDirectLocators": 0,
+  "newTargetCycles": 0,
+  "sources": [
+    {
+      "arxiv": "2607.10525v1",
+      "sha256": "22b2f56088e82ba7770f1001971223946943ac062e2e487214185887ab7aa79e",
+      "read": "General equivariant-module classification and general Clifford/prime cyclic passages"
+    },
+    {
+      "arxiv": "1102.4882v3",
+      "sha256": "90b5d4258a6917081edcc42c4e4c17f69efe3952cfae97047e23bd705f8f4f37",
+      "read": "Equivariant module construction and Proposition 3.4"
+    },
+    {
+      "arxiv": "1711.06118v5",
+      "sha256": "5f9476c7356907523f42bf15af8e1a7df7e6de40415befd7c9737f36eb58bd5b",
+      "read": "Graded exact induction, type-1 pairs and their equivalence criterion"
+    }
+  ],
+  "checks": {
+    "diff": "passed",
+    "leanLocal": "not run",
+    "pythonLocal": "not run",
+    "smallCocycle": {
+      "basisProducts": 16,
+      "cocycleTriples": 64,
+      "matrixBasisDeterminant": 4
+    },
+    "componentOccurrences": {
+      "actualC3CosetComponents": 3,
+      "collapsedEquivalenceClasses": 1
+    },
+    "CI": {
+      "observedUTCMinus6": "2026-12-16 17:37",
+      "build": 153901915355,
+      "validate": 153901913539,
+      "sections": 153901913961,
+      "status": "queued"
+    }
+  },
+  "corrections": [
+    "Rank one means actual abelian equivalence with finite vector spaces, not merely one simple class",
+    "Finite fusion-module Clifford specialization requires exactness",
+    "Actual neutral summand occurrences retained rather than collapsing equivalent copies",
+    "Left inverse-multiplier action yields a right multiplier action through inverse basis operators",
+    "Individual module equivalences do not supply a coherent equivariant lift"
+  ],
+  "limits": [
+    "Roadmap specification and admitted low-level signatures, not general completed proofs",
+    "No full independent audit of all cited external results or explicit Nikshych/small-radical applications",
+    "No PDF/image inspection or local Lean/Lake/Python"
+  ],
+  "timelineUTCMinus6": {
+    "sourceWorkStarted": "2026-12-16 17:26",
+    "publication": "2026-12-16 17:36"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

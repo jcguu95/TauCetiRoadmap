@@ -357,3 +357,11 @@ Published 17 targets with 90 direct edges, six suppliers and 14 original-TeX lab
 ## Arithmetic Nichols rigidity: published #6841
 
 Published 19 main targets, three Hochschild suppliers and one nonmodular character supplier. The direct audit checks 142 edges, 53 original TeX labels, no missing locators and no new-target cycles. Primitive trace, projective arithmetic models, torsion obstructions, integer irreducible-degree transfer, subgroup-relative simplicity, graded-dual generation and finite-type specialization retain their hypotheses. The cocycle endpoint is for odd abelian groups. Tiny exact derivative/multiplication checks over F2, F3 and F5 illustrate why prime-to-dimension is necessary; they are not proofs of the general target. New-head CI queued. Receipt: arithmetic-nichols-publication-20261216.json. Continue by checking equivariantization fiber-functor classification against existing roadmaps; the goal remains active.
+
+## Equivariantization fiber functors: published #6843
+
+Published 19 targets, 104 direct edges and 32 source labels with no missing direct locator or new-target cycle. The general finite nonsemisimple classification, actual subgroup-equivariant coherence/conjugacy, scalar rank-one criterion, finite Hopf realization and complete general Clifford/prime-cyclic branches are included. Explicit Nikshych and small-radical applications are excluded. Actual neutral component occurrences and the right/left scalar multiplier conversion are checked, with tiny C2-square and C3 examples. Receipt: equivariantization-fiber-publication-20261216.json. CI queued; goal active. Next source audit: modular Hopf quotient construction (2403.02643v2), against existing factorizability/ribbon suppliers.
+
+## CI update and original-PR repair
+
+#6835 Lean build and validation passed; its nine section diagnostics concern only unmerged #6822/#6418 suppliers. #6833's build revealed the reserved lambda token used as a parameter binder; original PR repaired at 6be06dd1, pushed and explained, new CI pending. #6838's nine unresolved and #6841's 35 unresolved section locators are exclusively their declared unmerged supplier roadmaps, not unresolved local headings. No local Lean/Lake/Python used.

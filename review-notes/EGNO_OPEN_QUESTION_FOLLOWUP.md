@@ -35,3 +35,7 @@ The concrete next charter is DiagonalNicholsAlgebrasAndPointedGeneration: finite
 ## Coherent folding follow-up
 
 #6838 now specifies the reusable finite bi-Galois/Hopf/graded-representation folding scope. It retains character-group indexing, actual coherent cotensor maps and a nonsemisimple finite Hopf coefficient category. Central-extension Nichols foldings and compatible filtered liftings are included. This does not remove the ambient-group principal-realization mismatch noted above. The next independent source queue remains the unrestricted bridge and the recent positive-characteristic exceptional-set/HH3 reduction, without inferring a theorem from an abstract.
+
+## Arithmetic and finite fiber-functor follow-ups
+
+#6841 now specifies the positive-characteristic prime-to-dimension, integral torsion, uniform specialization, graded-dual generation and odd abelian cocycle scopes, with generic Hochschild and nonmodular character suppliers. #6843 specifies the finite nonsemisimple equivariantization fiber-functor classification and complete general Clifford/prime cyclic comparison. Neither turns an arbitrary pointed or prime-FPdim finite tensor category into a category with a fiber functor. The next source audit concerns explicit factorizable/ribbon Hopf quotient constructions, while the unrestricted ambient-group generation bridge and general prime-FPdim question retain their recorded status.
