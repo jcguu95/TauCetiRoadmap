@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T13:41:27.755Z",
+    "updated_utc": "2026-12-16T13:58:19.548Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -39106,6 +39106,27 @@
         "remaining_scope": "Surgery HQFT, graded-centre comparison, all HQFT classification, infinite crossed modules and the general twisted cohomological conjecture are not supplied",
         "receipt": "crossed-module-hqft-source-check-20261216.json",
         "publication_receipt": "crossed-module-hqft-publication-20261216.json"
+      },
+      {
+        "id": "G14",
+        "pr": 6721,
+        "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6721",
+        "head": "31eb8d8814feb855f606bab670ddcfeaf6e1afed",
+        "roadmap": "UnipotentCharacterSheavesAndModularPackets",
+        "sections": [
+          "0.1",
+          "0.2",
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2",
+          "3.1"
+        ],
+        "status": "proposal_in_open_unmerged_roadmap",
+        "resolution": "Constructible equivariant convolution, closed Hecke units, admissibility/Serre dual, geometric induction, Heisenberg/general shifted modular packets and signed p-power Gauss sum",
+        "remaining_scope": "Finite-field character classification, reductive character sheaves and realization of arbitrary modular categories are outside this charter",
+        "receipt": "unipotent-character-sheaves-source-check-20261216.json",
+        "publication_receipt": "unipotent-character-sheaves-publication-20261216.json"
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",

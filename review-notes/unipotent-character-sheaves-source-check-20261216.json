@@ -1,0 +1,195 @@
+{
+  "at": "2026-12-16T13:55:20.427Z",
+  "roadmap": "UnipotentCharacterSheavesAndModularPackets",
+  "historical_gap": "G14 / EGNO 8.27.12",
+  "section_ids": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "3.1"
+  ],
+  "section_Needs_pairs": 7,
+  "baseline": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "proposed_supplier_pins": {
+    "BraidedFusionAndModularData": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5"
+  },
+  "inspected_supplier_headings": {
+    "EnhancedDerivedSheaves": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "0.4",
+      "E1.3",
+      "E1.4"
+    ],
+    "EtaleCohomologyFoundations": [
+      "F.0.2",
+      "F.0.3",
+      "F.0.4",
+      "F.2.4",
+      "F.2.7",
+      "F.4.5",
+      "F.5",
+      "F.6"
+    ],
+    "EtaleDualityAndPerverseSheaves": [
+      "2.1",
+      "2.7",
+      "2.8",
+      "2.10"
+    ],
+    "GroupSchemesOverABase": [
+      "4.1",
+      "4.5",
+      "4.6"
+    ],
+    "SchemeAndStackFoundations": [
+      "0.24",
+      "1.21"
+    ],
+    "SheafTheoreticSmithTheory": [
+      "7.3"
+    ],
+    "TensorGroupActionsAndEquivariantization": [
+      "1.1",
+      "3.1",
+      "3.2"
+    ],
+    "ConcreteFusionCategories": [
+      "2.1",
+      "2.2"
+    ],
+    "BraidedFusionAndModularData": [
+      "0.1",
+      "0.2",
+      "1.2",
+      "3.1",
+      "3.3"
+    ],
+    "FiniteTensorAndExactModuleCategories": [
+      "1.1",
+      "1.2"
+    ]
+  },
+  "local_dependency_graph": {
+    "0.1": [],
+    "0.2": [
+      "0.1"
+    ],
+    "1.1": [
+      "0.1",
+      "0.2"
+    ],
+    "1.2": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "2.1": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "2.2": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1"
+    ],
+    "3.1": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "2.1",
+      "2.2"
+    ]
+  },
+  "sources": [
+    {
+      "key": "BD",
+      "arxiv": "0810.0794v3",
+      "url": "https://arxiv.org/html/0810.0794v3",
+      "html_sha256": "8191b082f1ecb7aaccff2d3786a38be7ebe16f47ff3ccb6145e47eac97ccb16c",
+      "read": "Selected actual definitions/main statements in 1.3-1.16, idempotent theory in 2.4-2.7, Serre duality in 3.1-3.2, selected proofs in 7.9-7.13, canonical braiding/twist in Appendix A and Proposition C.1/proof."
+    },
+    {
+      "key": "De",
+      "arxiv": "0907.3344v2",
+      "url": "https://arxiv.org/html/0907.3344v2",
+      "html_sha256": "d70d67eba0df5827f1685579fb241d96a202a552cae1fc777d2e02b3527beffb",
+      "read": "Actual 1.1-1.2: Heisenberg setup, Theorems 1.1-1.5, Lemma 1.4 and their proof-route explanations; selected quasi-equivariant morphism definition. Not a full reading of the proofs in 3-7."
+    },
+    {
+      "key": "Da",
+      "arxiv": "0809.5082v2",
+      "url": "https://arxiv.org/html/0809.5082v2",
+      "html_sha256": "5e9f1e628e697c745f16ffd26c06bf319864f1e1571b242d12a4f8b71628c1dc",
+      "read": "Actual introductory shift/conjecture, 2.3 metric-group theorem, 2.4 application/Theorem 2/Proposition 5 and its Gauss-sum proof. Not a full reading of the reductions in 4-6."
+    }
+  ],
+  "overlap_search": {
+    "mathlib_open_prs_query": "idempotent monoidal",
+    "results": [
+      {
+        "pr": 6292,
+        "head": "3f8e35865670d6d094783717cb2140268aacceea",
+        "assessment": "Body match refers to character sheaves of tori in GroupSchemesOverABase, not unipotent character-sheaf modular packets. Queried changed-roadmap metadata and matching body paragraphs."
+      }
+    ],
+    "mathlib_code_query": "Idempotent Monoidal",
+    "tauceti_open_prs_query": "character sheaves",
+    "zulip_search": "Search returned general monoidal/category-tool discussions, not a matched unipotent character-sheaf API. This is limited search evidence, not exhaustive absence."
+  },
+  "source_corrections": [
+    "BD Definition 1.3 equivariant morphism square: psi compose alpha*nu = pr2*nu compose phi.",
+    "Da introductory negative packet shift is inconsistent with e[-n_e] perverse; follow BD Theorem 1.15 and De Theorem 1.2 positive shift.",
+    "Use BD Theorem 1.24 exponent m>=0, not the older introductory strictly-positive formulation."
+  ],
+  "exact_finite_controls": {
+    "C3_twist_counts": [
+      5,
+      2,
+      2
+    ],
+    "C3_gauss_in_Z_zeta": [
+      3,
+      0
+    ],
+    "F9_norm_counts": [
+      1,
+      4,
+      4
+    ],
+    "F9_gauss_in_Z_zeta": [
+      -3,
+      0
+    ],
+    "F4_norm_counts": [
+      1,
+      3
+    ],
+    "F4_gauss": -2,
+    "additive_group_shift": {
+      "idempotent_shift": 2,
+      "perverse_shift": 1,
+      "convolution_fibre_shift": -2,
+      "corrected_square_shift": 2,
+      "unshifted_perverse_square_shift": 0
+    },
+    "nonidentification": "C3 packet functional d=0 and Gauss exponent m=1"
+  },
+  "limitations": [
+    "Author Lean not run; compiler CI is separate.",
+    "No PDF or image viewed.",
+    "Finite calculations do not prove the geometric packet/metric equivalences.",
+    "Native API survey is not exhaustive absence evidence.",
+    "Original Serre/Begueri/Breen papers not independently read.",
+    "Geometric fake-Heisenberg example is an explicit construction target, not verified by the finite norm-form calculation."
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

@@ -13,9 +13,11 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 - Existing PR #6630 and #6631: the earlier seven review points and a further sixteen findings/corrections/notes have revisions and point-by-point replies. Current heads are 2b5b6de5 and 2727390f; #6631 has successful current-head build/validate/sections checks, while re-review remains pending. #6630 also removes stray reference text and has successful current-head build/validate/sections checks. The Gr-category prototype has two explicit theorem signatures. General multitensor exchange remains a separate extension target, not a claim about EGNO's proved hypotheses.
 
 - CrossedModuleHomotopyStateSums, PR #6715: eight sections toward G09, from Hom/object gradings and classifying-space comparison through labeled state sums and the cylinder-image HQFT. The G-fusion specialization is included; surgery and graded-centre comparisons are not. Its proposed suppliers are #6630/#6681.
-- Build repairs: #6681 now states cylinder idempotence directly, and #6695 uses the pinned parity import. Both observed errors have fixes pushed; the new heads 708c8cc4 and 4e362052 still need fresh CI.
+- Build repairs: #6681 now states cylinder idempotence directly, and #6695 uses the pinned parity import. Both observed errors have fixes pushed; at the latest exact-head observation both new heads 708c8cc4 and 4e362052 have successful validate/sections checks and in-progress builds.
 
 - TuraevViroCentreComparison, PR #6718: seven sections toward G11, with actual graph bordisms, the centre coend, weighted genus-projector intertwining, torus filling coefficients and a natural monoidal TQFT isomorphism. General modular anomaly theory and punctured surfaces remain outside this centre-specific scope.
+
+- UnipotentCharacterSheavesAndModularPackets, PR #6721: seven sections toward G14, including corrected morphism/packet-shift conventions, Heisenberg and general shifted packets, geometric induction and the duality/Gauss-sum theorem. Finite-field character classification and general modular realizability are outside the scope.
 
 ## Work order
 

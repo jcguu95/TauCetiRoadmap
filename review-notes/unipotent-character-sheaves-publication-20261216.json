@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-16T13:58:19.548Z",
+  "at_utc_minus_6": "2026-12-16T07:58:19.553-06:00",
+  "pr": 6721,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6721",
+  "head": "31eb8d8814feb855f606bab670ddcfeaf6e1afed",
+  "branch": "jcguu95/unipotent-character-sheaves-roadmap-20261216",
+  "push_confirmed": true,
+  "intention": 6720,
+  "claim_delivered": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6720#issuecomment-7773096583",
+  "assignee_confirmed": false,
+  "review_and_dependency_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6721#issuecomment-7773131733",
+  "sections": 7,
+  "source_receipt": "unipotent-character-sheaves-source-check-20261216.json",
+  "status": "published_unmerged_awaiting_review_and_dependencies",
+  "proposed_supplier_prs": [
+    6418
+  ],
+  "author_Lean_validation": false,
+  "current_head_CI": {
+    "observed_at": "2026-12-16T13:58:19.548Z",
+    "build": "IN_PROGRESS",
+    "validate": "QUEUED",
+    "sections": "QUEUED"
+  },
+  "scope": "Geometric unipotent character-sheaf modular packets, not general modular-category realizability or finite-field character classification",
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

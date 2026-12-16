@@ -14,6 +14,8 @@ Further supplementary contributions: [Type-A finite reconstruction #6695](https:
 
 [Turaev–Viro ribbon-centre comparison #6718](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6718) adds seven sections toward G11, from finite coends and actual graph bordisms through the weighted genus-projector comparison and natural monoidal TQFT isomorphism. [Source controls](tv-centre-source-check-20261216.json) and [publication](tv-centre-publication-20261216.json) preserve the characteristic-zero and centre-specific limits. This is a proposed roadmap, not completed TQFT proofs.
 
+[Unipotent character sheaves and modular packets #6721](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6721) adds seven sections toward G14 / EGNO 8.27.12. The [source checks](unipotent-character-sheaves-source-check-20261216.json) record the actual BD/Deshpande/Datta versions, corrected source conventions and exact C3/F9/F4 controls; the [publication receipt](unipotent-character-sheaves-publication-20261216.json) distinguishes the proposed charter from completed geometric proofs.
+
 ## Versions and proposed contributions
 
 | Source | Pinned version |
