@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-16T13:41:27.755Z",
+  "at_utc_minus_6": "2026-12-16T07:41:27.756-06:00",
+  "pr": 6718,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6718",
+  "head": "37baa516283a7c1828709b4fc18f8ca997785b46",
+  "branch": "jcguu95/turaev-viro-centre-comparison-20261216",
+  "latest_push_confirmed": true,
+  "intention": 6717,
+  "claim_delivered": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6717#issuecomment-7772645861",
+  "assignee_confirmed": false,
+  "review_and_dependency_label_command": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6718#issuecomment-7772667397",
+  "sections": 7,
+  "source_receipt": "tv-centre-source-check-20261216.json",
+  "author_Lean_validation": false,
+  "current_head_CI": "not_yet_observed",
+  "status": "published_unmerged_awaiting_review_and_dependencies",
+  "proposed_supplier_prs": [
+    6681,
+    6675,
+    6418
+  ],
+  "limits": [
+    "Characteristic-zero centre comparison, not all modular RT/punctured-surface/positive-characteristic theories",
+    "Picture-only formulas remain typed-composition targets; no PDF/image viewed",
+    "No author Lean run"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}

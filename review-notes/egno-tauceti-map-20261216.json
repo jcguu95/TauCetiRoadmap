@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T13:33:07.268Z",
+    "updated_utc": "2026-12-16T13:41:27.755Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -38948,6 +38948,26 @@
             "status": "proposed_in_open_unmerged_roadmap",
             "receipt": "turaev-viro-source-check-20261216.json",
             "scope": "State-sum TQFT, not general RT modular functor or center comparison"
+          },
+          {
+            "pr": 6718,
+            "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6718",
+            "head": "37baa516283a7c1828709b4fc18f8ca997785b46",
+            "roadmap": "TuraevViroCentreComparison",
+            "sections": [
+              "0.1",
+              "0.2",
+              "1.1",
+              "1.2",
+              "2.1",
+              "2.2",
+              "3.1"
+            ],
+            "status": "partial_proposal_in_open_unmerged_roadmap",
+            "scope": "Characteristic-zero finite ribbon-centre coend, decorated state sums, weighted genus-projector intertwiner and natural monoidal TQFT comparison",
+            "remaining_scope": "General modular anomaly theory, punctured surfaces, fully extended theories, HQFT surgery/graded-centre comparison and positive-characteristic/ring extensions",
+            "receipt": "tv-centre-source-check-20261216.json",
+            "publication_receipt": "tv-centre-publication-20261216.json"
           }
         ]
       },

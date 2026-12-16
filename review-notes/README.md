@@ -42,3 +42,5 @@ Latest source and review follow-ups:
 
 - Crossed-module state-sum HQFT: [source and degree controls](crossed-module-hqft-source-check-20261216.json) and [publication](crossed-module-hqft-publication-20261216.json), PR #6715. Eight sections toward G09; surgery and graded-centre comparison remain separate.
 - [Observed prototype build repairs](prototype-build-repairs-20261216.json): corrected #6681 cylinder equation, #6695 parity import and #6630 stray reference text, with exact heads and reply links.
+
+- Ribbon-centre TQFT comparison: [source and projector/normalization controls](tv-centre-source-check-20261216.json) and [publication](tv-centre-publication-20261216.json), PR #6718. Seven sections toward G11; general modular anomaly and punctured-surface theory are separate.

@@ -28,5 +28,11 @@
   "sections": 6,
   "author_Lean_validation": false,
   "status": "published_unmerged_awaiting_review_and_dependencies",
-  "ai_assistance": "aided by Muse Spark and Codex"
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "current_head_CI": {
+    "observed_at": "2026-12-16T13:41:27.755Z",
+    "build": "SUCCESS",
+    "validate": "SUCCESS",
+    "sections": "FAILURE"
+  }
 }

@@ -37,10 +37,10 @@
   "sections": 8,
   "author_Lean_validation": false,
   "current_head_CI": {
-    "observed_at": "2026-12-16T13:33:22.115Z",
+    "observed_at": "2026-12-16T13:41:27.755Z",
     "build": "IN_PROGRESS",
-    "validate": "QUEUED",
-    "sections": "QUEUED"
+    "validate": "SUCCESS",
+    "sections": "FAILURE"
   },
   "status": "published_unmerged_awaiting_review_and_dependencies",
   "limits": [
@@ -48,5 +48,16 @@
     "Finite crossed modules and stated split/trace/dimension hypotheses retained",
     "Picture-only formulas not independently transcribed; no PDF or image viewed"
   ],
-  "ai_assistance": "aided by Muse Spark and Codex"
+  "ai_assistance": "aided by Muse Spark and Codex",
+  "sections_failure": {
+    "job": 153459508382,
+    "unresolved": 10,
+    "cycles": 0,
+    "held": 0,
+    "no_needs": 0,
+    "unsectioned": 0,
+    "slug": 0,
+    "explanation": "All10 references belong to unmerged supplier PRs6630/6681; exact proposed headings passed",
+    "limit": "Not a current-main CI pass"
+  }
 }

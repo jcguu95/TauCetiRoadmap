@@ -12,6 +12,8 @@ Further supplementary contributions: [Type-A finite reconstruction #6695](https:
 
 [Crossed-module state-sum HQFT #6715](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6715) adds eight sections toward G09, including the spherical G-fusion specialization. Surgery/graded-centre comparison remains a separate gap. Its [source receipt](crossed-module-hqft-source-check-20261216.json) records selected HTML mathematical text and scope limits; the [publication receipt](crossed-module-hqft-publication-20261216.json) names proposed suppliers #6630/#6681. [Prototype build repairs](prototype-build-repairs-20261216.json) record observed errors and new heads for #6681/#6695 without claiming new-head CI success.
 
+[Turaev–Viro ribbon-centre comparison #6718](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6718) adds seven sections toward G11, from finite coends and actual graph bordisms through the weighted genus-projector comparison and natural monoidal TQFT isomorphism. [Source controls](tv-centre-source-check-20261216.json) and [publication](tv-centre-publication-20261216.json) preserve the characteristic-zero and centre-specific limits. This is a proposed roadmap, not completed TQFT proofs.
+
 ## Versions and proposed contributions
 
 | Source | Pinned version |

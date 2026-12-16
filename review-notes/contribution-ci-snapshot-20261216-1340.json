@@ -1,0 +1,57 @@
+{
+  "at": "2026-12-16T13:41:27.755Z",
+  "at_utc_minus_6": "2026-12-16T07:41:27.756-06:00",
+  "description": "Exact-head checks observed after the prototype repairs and centre-comparison publication",
+  "prs": [
+    {
+      "pr": 6630,
+      "head": "2b5b6de53f957552f21ba95a0b2c1df375b2428d",
+      "build": "SUCCESS",
+      "validate": "SUCCESS",
+      "sections": "SUCCESS"
+    },
+    {
+      "pr": 6631,
+      "head": "2727390f38b643a25edf4e0fc4d0bff9c7a2aa13",
+      "build": "SUCCESS",
+      "validate": "SUCCESS",
+      "sections": "SUCCESS"
+    },
+    {
+      "pr": 6681,
+      "head": "708c8cc42d922539c6517a198f0089c15a2340ea",
+      "build": "IN_PROGRESS",
+      "validate": "SUCCESS",
+      "sections": "SUCCESS"
+    },
+    {
+      "pr": 6695,
+      "head": "4e36205229df9909d34bb6e27825595cc553c4ab",
+      "build": "IN_PROGRESS",
+      "validate": "SUCCESS",
+      "sections": "IN_PROGRESS"
+    },
+    {
+      "pr": 6700,
+      "head": "c047a2aee09292a01825f29212e5751c3c64a5fc",
+      "build": "SUCCESS",
+      "validate": "SUCCESS",
+      "sections": "FAILURE",
+      "unresolved_proposed_supplier_refs": 19
+    },
+    {
+      "pr": 6715,
+      "head": "8caf0552029cd09c680472f2e34e8888e5e3bf4f",
+      "build": "IN_PROGRESS",
+      "validate": "SUCCESS",
+      "sections": "FAILURE",
+      "unresolved_proposed_supplier_refs": 10
+    }
+  ],
+  "new_non_author_comments_since_1330_utc": 0,
+  "limits": [
+    "CI elaboration is not proof completion or book-equivalence verification",
+    "Earlier heads not used as evidence for these heads"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}
