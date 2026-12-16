@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-16T11:27:07.416Z",
+  "pr": 6681,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681",
+  "head": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d",
+  "sections": 7,
+  "labels": [
+    "awaiting-review"
+  ],
+  "checks": [
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49785490638/job/153379318649",
+      "name": "build",
+      "startedAt": "2026-12-16T11:25:29Z",
+      "status": "QUEUED",
+      "workflowName": "CI"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49785490492/job/153379317600",
+      "name": "validate",
+      "startedAt": "2026-12-16T11:25:29Z",
+      "status": "QUEUED",
+      "workflowName": "Goals"
+    },
+    {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49785490492/job/153379317273",
+      "name": "sections",
+      "startedAt": "2026-12-16T11:25:29Z",
+      "status": "QUEUED",
+      "workflowName": "Goals"
+    }
+  ],
+  "limits": [
+    "Current-head checks queued at observation",
+    "No completed proof or mathematical approval claim"
+  ]
+}

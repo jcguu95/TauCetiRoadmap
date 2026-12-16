@@ -1,0 +1,117 @@
+{
+  "at": "2026-12-16T11:19:58.077Z",
+  "base": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+  "roadmap": "TuraevViroStateSum",
+  "headings": [
+    {
+      "id": "0.1",
+      "title": "Cyclic spaces, pairings and spherical graph tensors",
+      "line": 43
+    },
+    {
+      "id": "0.2",
+      "title": "Realized skeletons and relative move completeness",
+      "line": 76
+    },
+    {
+      "id": "1.1",
+      "title": "Basis-independent skeleton state sums",
+      "line": 129
+    },
+    {
+      "id": "1.2",
+      "title": "Local identities, move invariance and closed-manifold descent",
+      "line": 164
+    },
+    {
+      "id": "2.1",
+      "title": "Boundary tensors and geometric bordism gluing",
+      "line": 199
+    },
+    {
+      "id": "2.2",
+      "title": "Cylinder projectors and skeleton-independent state spaces",
+      "line": 234
+    },
+    {
+      "id": "2.3",
+      "title": "Symmetric monoidal TQFT and sphere calibration",
+      "line": 267
+    }
+  ],
+  "source_sha256": "1ec631b2d92354967f220934a46c6fc70fde5ab9aced9c2696a1e8b87e964202",
+  "suggested_sha256": "e3e15592ef0303855e6af9761ea7ebbb7239d3d1e80c8c08855a5dceefcfa114",
+  "primary_html_read": [
+    {
+      "url": "https://arxiv.org/html/1006.3501v5",
+      "scope": "Target definitions and theorem statements in2.1–2.4,3.1–3.3,5.2–5.3,6.1–6.3,7.1–7.5,8.1–8.3,9.1–9.5",
+      "sha256": "4a6ecc04e571f66f0d7a7957bed5a78907295798afcb3cfe50a7de06fff6ead2"
+    }
+  ],
+  "checks": [
+    "7 distinct headings and Needs",
+    "Exact external supplier section ids checked at base",
+    "Closed and boundary normalizations retained",
+    "Actual linear-map composition law in CylinderSystem",
+    "Focused own dependency graph acyclic"
+  ],
+  "claim": {
+    "issue": 6676,
+    "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6676#issuecomment-7768639774"
+  },
+  "limits": [
+    "No local Lean/Lake/Python executed",
+    "Uncompiled Suggested forms with admissions",
+    "Not full upstream dependency-graph certification",
+    "No PDF/images viewed",
+    "Barrett–Westbury original paper not independently read",
+    "No general RT modular functor or center comparison claimed"
+  ],
+  "focused_edges": {
+    "0.1": [],
+    "0.2": [],
+    "1.1": [
+      "0.1",
+      "0.2"
+    ],
+    "1.2": [
+      "0.1",
+      "0.2",
+      "1.1"
+    ],
+    "2.1": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2"
+    ],
+    "2.2": [
+      "0.1",
+      "0.2",
+      "2.1"
+    ],
+    "2.3": [
+      "2.1",
+      "2.2"
+    ]
+  },
+  "suppliers": [
+    {
+      "name": "DiagrammaticCoherence",
+      "sha256": "e0468ea4fd98857178dce7ebb64d7435b213b8ef47d2a248e44919f09c51a030"
+    },
+    {
+      "name": "PivotalSpherical",
+      "sha256": "6736fbc2a1551939f37a31e519593a79eae51c2e64a3190ae7bdd5e2ead223fc"
+    },
+    {
+      "name": "GeometricTopology",
+      "sha256": "c48d555eae5ada7d1bda20c158668611a90b0d3ecd358b8f5dc1dda4833f9c81"
+    }
+  ],
+  "pr": 6681,
+  "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681",
+  "head": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d",
+  "remote_head_confirmed": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d",
+  "publication_status": "confirmed_open_upstream_PR"
+}

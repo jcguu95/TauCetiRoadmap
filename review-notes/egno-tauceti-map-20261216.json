@@ -38828,7 +38828,7 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T11:02:41.910Z",
+    "updated_utc": "2026-12-16T11:27:28.050Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
@@ -38926,14 +38926,36 @@
         "status": "partial_proposal_in_open_unmerged_roadmap",
         "resolution": "Closed oriented 3-manifold and embedded colored-link surgery invariants, with two explicit normalizations",
         "remaining_scope": "Surface state spaces, modular functors, mapping-class actions, gluing and anomaly-corrected TQFT are not supplied",
-        "receipt": "rt-surgery-source-check-20261216.json"
+        "receipt": "rt-surgery-source-check-20261216.json",
+        "additional_proposals": [
+          {
+            "pr": 6681,
+            "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681",
+            "head": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d",
+            "roadmap": "TuraevViroStateSum",
+            "sections": [
+              "0.1",
+              "0.2",
+              "1.1",
+              "1.2",
+              "2.1",
+              "2.2",
+              "2.3"
+            ],
+            "status": "proposed_in_open_unmerged_roadmap",
+            "receipt": "turaev-viro-source-check-20261216.json",
+            "scope": "State-sum TQFT, not general RT modular functor or center comparison"
+          }
+        ]
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",
     "additional_files": [
       "finite-quadratic-witt-source-check-20261216.json",
       "rt-surgery-source-check-20261216.json",
-      "rt-surgery-publication-20261216.json"
+      "rt-surgery-publication-20261216.json",
+      "turaev-viro-source-check-20261216.json",
+      "turaev-viro-publication-20261216.json"
     ]
   }
 }

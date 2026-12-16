@@ -1,0 +1,64 @@
+{
+  "at": "2026-12-16T11:30:11.420Z",
+  "topic": "Braid image finiteness source preparation",
+  "sources": [
+    {
+      "url": "https://arxiv.org/html/0903.4157",
+      "scope": "Definition2.1,Conjecture2.3,Lemma2.4,Proposition2.6,Theorem1.1",
+      "sha256": "3506cd7da5154961c1d4e194e46482b8ef11fbeaa8a53b909e18d5ae4acb901e"
+    },
+    {
+      "url": "https://arxiv.org/html/math/0703274",
+      "scope": "Sections2–4;Theorem4.2,Corollary4.4,Theorem4.5",
+      "sha256": "56fcff90d2516394fec4ff8ebda1260e4ae55fc34d69b6dcca1d3913ce016d59",
+      "tex_source": "https://arxiv.org/src/math/0703274",
+      "tex_sha256": "d42192cfc0b8075261527e3f2022fe14600e7afe7b64306a56ba32c02bc2a735"
+    }
+  ],
+  "source_issues": [
+    {
+      "id": "ERW-S3-theta",
+      "location": "Section3 theta formula",
+      "observation": "TeX and MathML both have omega(h,h,(gh)^-1*x*(gh))",
+      "counterexample": "Over k=C, G=C2, omega(a,b,c)=(-1)^(abc), x=h=1,g=0 gives theta_x(e,h)=-1, violating the unit normalization",
+      "candidate_repair": "Second factor omega(g,h,(gh)^-1*x*(gh))",
+      "status": "Confirmed source formula defect; candidate repair needs independent standard-definition comparison"
+    },
+    {
+      "id": "ERW-S3-coproduct",
+      "location": "Section3 coproduct",
+      "observation": "TeX and MathML use delta_x in the second tensor factor of the sum yz=x",
+      "counterexample": "Over k=C, For untwisted C2 and x!=e, applying id tensor counit gives zero rather than delta_x",
+      "candidate_repair": "Second factor delta_z",
+      "status": "Confirmed source formula defect"
+    },
+    {
+      "id": "ERW-T4.2-bound",
+      "location": "Theorem4.2 more specifically clause",
+      "observation": "m=|G|^(2n) is stated for arbitrary V",
+      "counterexample": "G=1,V=k^2,n=3 has faithful S3 permutation image on tensor factors; m=1 gives a cyclic monomial group",
+      "candidate_repair": "Use the stated bound for the regular module; for free rank a construct M=a^n*|G|^(2n), and descend to quotient modules",
+      "status": "Finite-image conclusion preserved; universal dimension-independent bound fails"
+    }
+  ],
+  "small_checks": {
+    "normalized_C2_cocycle_quartets": 16,
+    "wrong_theta_value": -1
+  },
+  "logical_status": {
+    "historical_conjecture": "NR2009 Conjecture2.3, not an unconditional theorem",
+    "current_literature_leads": [
+      "https://arxiv.org/html/2611.12836v1",
+      "https://arxiv.org/html/2611.06505v1"
+    ],
+    "current_leads_status": "Search leads only; not read or accepted",
+    "pure_vs_full": "The p-group assertion is for the pure braid group, not the full braid group"
+  },
+  "limits": [
+    "Source preparation, not a published roadmap",
+    "No local Lean/Lake/Python",
+    "No PDF/images viewed",
+    "No published erratum claim",
+    "Finite scalar counterexamples are not general formal proofs"
+  ]
+}

@@ -250,3 +250,5 @@ Use `id`, rather than number alone, to distinguish a topical heading from a numb
 Contribution author: Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 G11 partial follow-up: [PR #6675](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675), `ReshetikhinTuraevSurgeryInvariants` §§0.1–0.2, 1.1–1.2, 2.1, specifies closed-manifold and colored-link surgery invariants. Full modular functors, gluing and anomaly-corrected TQFT remain outside this proposal. [Source receipt](rt-surgery-source-check-20261216.json).
+
+G11 additional proposal: [PR #6681](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681), `TuraevViroStateSum` §§0.1–0.2, 1.1–1.2, 2.1–2.3, specifies the nonextended state-sum TQFT including boundary gluing and cylinder projectors. [Source receipt](turaev-viro-source-check-20261216.json). The general RT modular-functor and Drinfeld-center comparison remain distinct requirements.
