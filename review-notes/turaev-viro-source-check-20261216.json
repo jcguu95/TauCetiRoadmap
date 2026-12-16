@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T11:19:58.077Z",
+  "at": "2026-12-16T11:38:35.873Z",
   "base": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
   "roadmap": "TuraevViroStateSum",
   "headings": [
@@ -31,15 +31,15 @@
     {
       "id": "2.2",
       "title": "Cylinder projectors and skeleton-independent state spaces",
-      "line": 234
+      "line": 251
     },
     {
       "id": "2.3",
       "title": "Symmetric monoidal TQFT and sphere calibration",
-      "line": 267
+      "line": 284
     }
   ],
-  "source_sha256": "1ec631b2d92354967f220934a46c6fc70fde5ab9aced9c2696a1e8b87e964202",
+  "source_sha256": "18252cd9835d572b02bd74a371253133f37435c172086aba00d5536a11e5ddda",
   "suggested_sha256": "e3e15592ef0303855e6af9761ea7ebbb7239d3d1e80c8c08855a5dceefcfa114",
   "primary_html_read": [
     {
@@ -53,7 +53,8 @@
     "Exact external supplier section ids checked at base",
     "Closed and boundary normalizations retained",
     "Actual linear-map composition law in CylinderSystem",
-    "Focused own dependency graph acyclic"
+    "Focused own dependency graph acyclic",
+    "Explicit relative and outgoing-boundary normalization, calibrated by sphere projector blocks"
   ],
   "claim": {
     "issue": 6676,
@@ -111,7 +112,41 @@
   ],
   "pr": 6681,
   "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681",
-  "head": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d",
-  "remote_head_confirmed": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d",
-  "publication_status": "confirmed_open_upstream_PR"
+  "head": "72c9a7cd7670b027bb0b80853cfe8e954129f41b",
+  "remote_head_confirmed": "72c9a7cd7670b027bb0b80853cfe8e954129f41b",
+  "publication_status": "confirmed_open_upstream_PR",
+  "relative_normalization_checks": {
+    "source": "Turaev–Virelizier9.2–9.5",
+    "relative_component_count": "all pi0(M minus P), including boundary-collar components",
+    "outgoing_factor": "D_C^c(G1)/product_edge_dimensions",
+    "sphere_blocks": "p_i^j(a_i)=d_i^2/D_C*a_j",
+    "example": {
+      "category": "Vec_C2 with dimensions1,1 over C",
+      "normalized": [
+        [
+          0.5,
+          0.5
+        ],
+        [
+          0.5,
+          0.5
+        ]
+      ],
+      "unnormalized": [
+        [
+          0.125,
+          0.125
+        ],
+        [
+          0.125,
+          0.125
+        ]
+      ],
+      "normalized_idempotent": true,
+      "unnormalized_idempotent": false
+    },
+    "limit": "Finite matrix sanity check and source comparison, not a geometric Lean proof"
+  },
+  "previous_head": "e300fd4ad6cb0c0e0e4e5c89dcdf361d50fc663d",
+  "remote_confirmation_method": "Successful ordinary push e300fd4a..72c9a7cd"
 }

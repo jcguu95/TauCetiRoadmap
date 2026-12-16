@@ -21,3 +21,5 @@ DiagrammaticCoherence owns diagram evaluation; PivotalSpherical owns dual bases,
 A name-only upstream tree search at 5ab20c26 and qualified PR search for Turaev Viro found no dedicated state-sum roadmap. This is not a full content or intentions audit. Before substantial publication, inspect current roadmaps, claims and open PRs, register the intended scope, and specify exact supplier sections.
 
 Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
+
+Published follow-up: [PR #6681](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681) now specifies seven sections. The latest revision includes the outgoing-boundary normalization and explicit sphere projector blocks. See [current source receipt](turaev-viro-source-check-20261216.json).
