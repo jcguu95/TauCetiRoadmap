@@ -1,6 +1,6 @@
 # Tensor-category roadmap contribution goal
 
-Specify the tensor-category mathematics from EGNO and its references that Tau Ceti does not yet cover, using existing native APIs and exact supplier sections, and publish reviewable roadmap contributions. Keep the EGNO ledger as source evidence; it is not a statement of completed formalization.
+Specify the tensor-category mathematics from EGNO and its references that Tau Ceti does not yet cover, using existing native APIs and exact supplier sections, and publish reviewable roadmap contributions. Keep the EGNO ledger as source evidence; it is not a statement of completed formalization. The full goal remains active: publishing a particular charter does not exhaust the remaining tensor-category scopes.
 
 ## Current concrete outputs
 
@@ -84,3 +84,24 @@ The [publication receipt](cubic-braid-publication-20261216.json) retains
 source and head evidence. Continue the [full reconstruction plan](G2_RECONSTRUCTION_AFTER_CUBIC_SUPPLIER.md),
 including all small-level products rather than assuming the paper's
 blanket all-n braid surjectivity.
+
+## Full reconstruction and localization follow-up
+
+[G2TensorCategoryReconstruction #6762](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6762)
+now specifies eighteen sections for generic and finite non-symmetric
+G₂/G₂,k reconstruction, including all small levels, the rank-two products,
+rank-three extensions and ordinary/ribbon marking distinctions. It adds
+the nondegenerate-subcategory factorization theorem to
+BraidedFusionAndModularData §3.4 in the same PR. The
+[publication/correction receipt](G2_FULL_RECONSTRUCTION_PUBLICATION.md)
+records the actual heads, source corrections and CI limits. The full
+root-of-unity tilting bridge remains a distinct construction scope.
+
+Continue the [localization and unitarity construction queue](BRAID_LOCALIZATION_AND_UNITARITY_SOURCE_PREPARATION.md),
+using GRR 2611.27972v2, Godfard's semisimplicity theorem and the active
+Mathlib Yang–Baxter interface. Build its missing envelope and analytic
+suppliers explicitly before publication. The target includes the simple
+localization criterion and property F's necessary conditions; it does
+not claim the open weak-integral property-F converse. This work complements
+the remaining G09/G11/G14–G17 and general SL_n branches; it does not
+replace or close them.
