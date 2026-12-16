@@ -30,3 +30,5 @@ Latest source and review follow-ups:
 
 - [Current contribution goal](CURRENT_CONTRIBUTION_GOAL.md): published scopes and the next mathematical work order.
 - Finite-group central algebras: [source preparation](finite-group-central-source-preparation-20261216.json), [source checks](finite-group-central-source-check-20261216.json), and [publication state](finite-group-central-publication-20261216.json).
+
+- [Type-A reconstruction source preparation](type-a-reconstruction-source-preparation-20261216.json): SU(d) C*-classification and the remaining general/truncated scope checks.

@@ -38984,7 +38984,29 @@
         "status": "partial_proposal_in_open_unmerged_roadmap",
         "resolution": "Algebra-valued full centres, Morita transport, KR simple trace-nondegenerate criterion and categorical S/T coefficient matrices",
         "remaining_scope": "All numerical modular-invariant classifications, categorical realizability converse, Lagrangian-algebra surjectivity and group-theoretical complete character classifications are not supplied",
-        "receipt": "full-centre-source-check-20261216.json"
+        "receipt": "full-centre-source-check-20261216.json",
+        "additional_proposals": [
+          {
+            "pr": 6691,
+            "intention": 6690,
+            "branch": "jcguu95/finite-group-central-algebras-20261216",
+            "head": "cc4684538f038c84e6f11c8c122de401e357fe11",
+            "roadmap": "FiniteGroupCentralAlgebras",
+            "sections": [
+              "0.1",
+              "0.2",
+              "1.1",
+              "1.2",
+              "2.1",
+              "2.2"
+            ],
+            "status": "proposed_in_open_unmerged_roadmap",
+            "scope": "Untwisted finite-group connected separable commutative central algebra classification, local modules, characters and S3/product examples",
+            "receipt": "finite-group-central-source-check-20261216.json",
+            "publication_receipt": "finite-group-central-publication-20261216.json",
+            "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6691"
+          }
+        ]
       }
     ],
     "limit": "Original source/node citation counts and equivalence/proof fields retain their historical pinned meanings.",

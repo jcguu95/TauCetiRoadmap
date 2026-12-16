@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-16T12:24:31.584Z",
+  "gap": "G10",
+  "source": {
+    "url": "https://arxiv.org/abs/1404.4204",
+    "title": "A classification of SU(d)-type C*-tensor categories",
+    "author": "Bas Jordans",
+    "read": "actual TeX: abstract,introduction,SU(d)-type definition,classification and embedding statements",
+    "sha256": "b9aaf1534a6436d977c06bf4d6934228bbcfdd4310208b21f7095d87627bec4d"
+  },
+  "findings": [
+    "C*-tensor categories with fusion ring isomorphic to Rep(SU(d)), not truncated Verlinde fusion rules",
+    "Parameters mu in (0,1] and omega a dth root of unity; reconstruction is a unitary monoidal equivalence to the specified conjugate-omega twist of Rep(SU_mu(d))",
+    "Hecke algebra parameter q=mu^2; keep q distinct from mu",
+    "The classification theorem states sufficient braiding condition omega=plus or minus1; its following remark cites Neshveyev-Yamashita Remark4.4 for necessity, a passage not yet inspected",
+    "Embedding theorem carries projection/isometry relations and kernel/surjectivity conditions; fusion-rule coincidence alone is not the embedding statement",
+    "Jordans explicitly flags a missing deformation-dependent scalar in Kazhdan-Wenzl Proposition5.2 determinant/twist invariant; do not copy the unnormalized tau=(-1)^d*omega claim"
+  ],
+  "existing_scope": {
+    "TemperleyLieb": "main §8.3 supplies central-character/parity twists and the SL2 example; general type-A reconstruction is not supplied",
+    "GenericQuantumGroupTensorCategories": "focused main read found no Kazhdan/Wenzl/type-A classification phrase; not absence proof",
+    "QuantumGroupsAtRootsOfUnity": "targeted git-show fetch timed out; no new absence conclusion"
+  },
+  "next_source_work": [
+    "Read Kazhdan–Wenzl original theorem before specifying the general semisimple complex tensor-category classification",
+    "Match root-of-unity/truncated classification separately, with its determinant and associator parameters",
+    "Identify Hecke/general type-A reconstruction ownership and C*-structure suppliers before publication"
+  ],
+  "status": "primary-source preparation only; no G10 roadmap published",
+  "limits": [
+    "No original Kazhdan–Wenzl passage yet inspected",
+    "No proof that all fusion-rule categories fall in the C* specialization",
+    "No local Lean/Lake/Python or PDF/image rendering",
+    "Original KW Proposition5.2 and NY Remark4.4 have not yet been read; record this as Jordans source statement"
+  ],
+  "ai_assistance": "aided by Muse Spark and Codex"
+}
