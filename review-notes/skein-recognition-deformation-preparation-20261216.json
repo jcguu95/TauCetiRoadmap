@@ -1,0 +1,272 @@
+{
+  "recorded_utc": "2026-12-16T15:23:41.276Z",
+  "kind": "source_preparation_and_finite_controls",
+  "source": {
+    "title": "Skein theory and deformations",
+    "authors": [
+      "Noah Snyder",
+      "Benjamin Spencer"
+    ],
+    "arxiv": "2609.19329v1",
+    "access": "original TeX source archive; text files only",
+    "files": [
+      {
+        "file": "Deformation_main.tex",
+        "sha256": "12ea5c7f28c01f55c58a1952a474f1e796c44adc34331df85442136cc9e32b5e",
+        "bytes": 44849
+      },
+      {
+        "file": "deformations.bib",
+        "sha256": "dd877a2eb936ab1f812e4c39eb54b0d4c588696d34852b0904a7c080bf2fec5f",
+        "bytes": 33371
+      },
+      {
+        "file": "drawings.tex",
+        "sha256": "6c73dd5b5fe877f114dc1d32433f08b7fe57055a9986cf8f12e4d81210d56276",
+        "bytes": 47403
+      },
+      {
+        "file": "macros.tex",
+        "sha256": "1ecbc3aa712d1c97d530652da56553da20a13483ed55709af237ef7dabecdcac",
+        "bytes": 6722
+      },
+      {
+        "file": "packages.tex",
+        "sha256": "b27a017278ffb94c7852370b50477fe2cbccec81ee3bd9dbe8d14501c0541bcf",
+        "bytes": 1100
+      }
+    ],
+    "locators": [
+      {
+        "label": "lem:projectiveNakayama",
+        "line": 86
+      },
+      {
+        "label": "def:rescaling",
+        "line": 135
+      },
+      {
+        "label": "lem:rescaling",
+        "line": 141
+      },
+      {
+        "label": "thm:G2recognition",
+        "line": 210
+      },
+      {
+        "label": "lem:bigoncheck",
+        "line": 421
+      },
+      {
+        "label": "prop:StVersions",
+        "line": 438
+      },
+      {
+        "label": "lem:reducedpartitionbasis",
+        "line": 472
+      },
+      {
+        "label": "thm:StMain",
+        "line": 543
+      },
+      {
+        "label": "eq:IequalsH",
+        "line": 571
+      },
+      {
+        "label": "eq:crossing",
+        "line": 574
+      },
+      {
+        "label": "cor:StMain",
+        "line": 603
+      }
+    ]
+  },
+  "suppliers": [
+    {
+      "head": "1d377aae8fb285661f6d6d6e51c14f77ce437937",
+      "path": "TauCetiRoadmap/SpidersAndWebs/README.md",
+      "ids": [
+        "0.1",
+        "0.2",
+        "0.3",
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "merged_at_pin": true,
+      "sha256": "f3f3f5fd8da73c1598f1c72176e4e41292a7995ec2786ad35c252a6fdcbceaef",
+      "headings": [
+        {
+          "id": "0.1",
+          "heading": "### 0.1 Monoidal linearization (reusable infrastructure)"
+        },
+        {
+          "id": "0.2",
+          "heading": "### 0.2 Generated tensor ideals (reusable infrastructure)"
+        },
+        {
+          "id": "0.3",
+          "heading": "### 0.3 Linear pivotal presentations"
+        },
+        {
+          "id": "7.1",
+          "heading": "### 7.1 The combinatorial spiders"
+        },
+        {
+          "id": "7.2",
+          "heading": "### 7.2 Confluence and freeness"
+        },
+        {
+          "id": "7.3",
+          "heading": "### 7.3 Kuperberg's theorem"
+        }
+      ]
+    },
+    {
+      "head": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+      "path": "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
+      "ids": [
+        "0.1",
+        "1.1",
+        "2.1"
+      ],
+      "merged_at_pin": false,
+      "sha256": "cc6d88915d2be45e49ea7a34290e3bbceb737f463c9e644689c8676afd37675c",
+      "headings": [
+        {
+          "id": "0.1",
+          "heading": "### 0.1 Partition category"
+        },
+        {
+          "id": "1.1",
+          "heading": "### 1.1 Native additive and Karoubi completions"
+        },
+        {
+          "id": "2.1",
+          "heading": "### 2.1 Symmetric-group interpolation"
+        }
+      ]
+    }
+  ],
+  "targets": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10",
+    "T11",
+    "T12"
+  ],
+  "controls": {
+    "g2_circle_laurent_identity": {
+      "pass": true,
+      "coefficients": {
+        "0": 1,
+        "1": 1,
+        "4": 1,
+        "5": 1,
+        "-1": 1,
+        "-4": 1,
+        "-5": 1
+      }
+    },
+    "trivalent_rescaling": {
+      "pass": true,
+      "scalar_samples": 172,
+      "vertical": 4228,
+      "horizontal": 29584
+    },
+    "singleton_free_partition_counts": {
+      "pass": true,
+      "counts": [
+        {
+          "n": 0,
+          "all": 1,
+          "no_singletons": 1
+        },
+        {
+          "n": 1,
+          "all": 1,
+          "no_singletons": 0
+        },
+        {
+          "n": 2,
+          "all": 2,
+          "no_singletons": 1
+        },
+        {
+          "n": 3,
+          "all": 5,
+          "no_singletons": 1
+        },
+        {
+          "n": 4,
+          "all": 15,
+          "no_singletons": 4
+        },
+        {
+          "n": 5,
+          "all": 52,
+          "no_singletons": 11
+        },
+        {
+          "n": 6,
+          "all": 203,
+          "no_singletons": 41
+        }
+      ]
+    },
+    "boundary_restriction_not_functor": {
+      "pass": true,
+      "restricted_composite": 2,
+      "composite_restrictions": 0
+    },
+    "marked_deligne_normalization": {
+      "pass": true,
+      "y1": [
+        -1,
+        3
+      ],
+      "minus_inverse": [
+        1,
+        3
+      ],
+      "missing_sign_reduction": -1
+    },
+    "quantum_parameter_tangent": {
+      "q_plus_one_derivative": 0,
+      "q_minus_one_derivative": 0
+    },
+    "localized_supplier_obstruction": {
+      "ring": "Z",
+      "q": 1,
+      "x": 2,
+      "first_denominator": 1,
+      "second_denominator": 3,
+      "second_is_unit": false
+    }
+  },
+  "unresolved": [
+    "original single-colour G2 confluence and polynomial basis bridge",
+    "direct original Kuperberg recognition equations",
+    "quantum parameter and braiding adapter",
+    "available root-of-unity tilting comparison proof",
+    "coherent formal inverse-limit construction",
+    "direct Deligne 2007 source access",
+    "new 2610.00566v1 original not read"
+  ],
+  "publication": {
+    "new_charter": false,
+    "new_pr": false,
+    "network_refresh": "Automatic approval review timed out before execution, including one retry; no live review/CI claim."
+  },
+  "limits": "Finite controls and source locators do not prove recognition, confluence, deformation, Lean elaboration, or EGNO node equivalence. No PDF/images, Lean/Lake/Python or heavy compute.",
+  "disclosure": "aided by Muse Spark and Codex"
+}

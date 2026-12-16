@@ -29,6 +29,7 @@ Latest source and review follow-ups:
 - [Full-centre source checks](full-centre-source-check-20261216.json) and [publication](full-centre-publication-20261216.json): PR #6689, six sections with explicit algebra and dual-index conventions.
 
 - [Current contribution goal](CURRENT_CONTRIBUTION_GOAL.md): published scopes and the next mathematical work order.
+- [Skein recognition and deformation preparation](SKEIN_RECOGNITION_DEFORMATION_PREPARATION.md): twelve source-grounded targets for reduced Deligne Sₜ and polynomial G₂, with exact supplier pins and explicit unresolved confluence/quantum/tilting bridges. The [finite-control receipt](skein-recognition-deformation-preparation-20261216.json) records original TeX hashes, source labels and normalization counterexamples. This is preparation, not a new published charter or a proof.
 - Finite-group central algebras: [source preparation](finite-group-central-source-preparation-20261216.json), [source checks](finite-group-central-source-check-20261216.json), and [publication state](finite-group-central-publication-20261216.json).
 
 - [Type-A reconstruction source preparation](type-a-reconstruction-source-preparation-20261216.json): SU(d) C*-classification and the remaining general/truncated scope checks.
