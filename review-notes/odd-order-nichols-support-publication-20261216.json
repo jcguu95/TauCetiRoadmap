@@ -1,0 +1,110 @@
+{
+  "goal": "contribute to tauceti roadmap (topic: tensor categories, those that haven't been written, best from EGNO or papers given by EGNO)",
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6835",
+  "intention": 6834,
+  "head": "613631eeda4922d7a013e2ca6dbe81c0fcccc1e2",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "branch": "jcguu95/odd-order-nichols-support-roadmap-20261216",
+  "files": 6,
+  "insertedLines": 348,
+  "checks": {
+    "targetedStatic": {
+      "sections": {
+        "OddOrderNicholsSupport": 12,
+        "NicholsObstructionsAndIntegralReduction": 14
+      },
+      "newTargets": 26,
+      "directEdges": 90,
+      "newTargetCycles": 0,
+      "supplierRoadmaps": 6,
+      "sourceLabels": 71,
+      "missing": [],
+      "unmergedSuppliers": {
+        "DiagonalNicholsAlgebrasAndPointedGeneration": [
+          "e03c70e543fce0038aa6844e17fbdbae869554a5",
+          "TauCetiRoadmap/DiagonalNicholsAlgebrasAndPointedGeneration/README.md"
+        ],
+        "CoalgebraFiltrationsAndChevalley": [
+          "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+          "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md"
+        ]
+      },
+      "limits": "Targeted direct-dependency and original-TeX label audit, not independent proof verification or global upstream CI"
+    },
+    "diffCheck": "passed",
+    "leanLocally": "not run",
+    "pythonLocally": "not run",
+    "upstream": "pending at publication"
+  },
+  "sources": [
+    {
+      "arxiv": "2411.02304v1",
+      "member": "nocheinmal.tex",
+      "sha256": "cb8f0c27e3b9b5e389d91abe02235bbeeec63e1de11213d13693885cf3e0adf5",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "1311.2881v2",
+      "member": "nonabrank2.tex",
+      "sha256": "00e55b74197f0ef6bd69d55e021c89486ad5b73d637bd496393c3bae7da2ecf5",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "1412.0857v2",
+      "member": "finalREV_black.tex",
+      "sha256": "b1c25db404c0bc6fafbec6f0083857ba17ceabc8cff0a6643d4d5ecb5ff9b644",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "1407.6817v3",
+      "member": "sigma15-011.tex",
+      "sha256": "053dba4497eaa840e1b9a2efc29bc097dac8f2393849d0ed22f0eb8a803d8b72",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "1505.07358v2",
+      "member": "rank_3_posive.tex",
+      "sha256": "9c70ced9fe55857a82a13eb7140469348a5d74dc8641b1b3daed84658d02195e",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "1911.03555v1",
+      "member": "rank_4_positive_2.tex",
+      "sha256": "21185e8029319dc8eb91f61edee33ac395a2259b1144a075ad1349cffee8910f",
+      "formatRead": "original TeX only"
+    },
+    {
+      "arxiv": "2306.02989v3",
+      "member": "alexander.tex",
+      "sha256": "64997e7f24ee098d018863100c796751e98fcda23c21ccbc1d6a035544b23be6",
+      "formatRead": "original TeX only"
+    }
+  ],
+  "nativeMathlib": {
+    "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "file": "Mathlib/Algebra/Quandle.lean",
+    "sha256": "5b4b16ac21ae40859991262be7d4ecb117330b4f755cef881dc0f11cd38af603"
+  },
+  "findings": [
+    "Mathlib Rack.IsAbelian is mediality; paper abelian support means trivial conjugation/pairwise commuting support",
+    "Odd solvable conjugacy support obstruction can use prime-characteristic reduction directly without full Hurwitz cocycle classification",
+    "Normal-p quotient support nonzeroness needs nilpotence/Nakayama and retains support fibers",
+    "Central Schur operators over nonsplitting fields belong to an endomorphism division ring; avoid automatic k-scalar claim",
+    "Integral specialization yields finite pre-Nichols quotient, not Nichols base-change equality",
+    "Coradical bosonization dimension formula supplies odd group order for the pointed Hopf endpoint",
+    "Diagonal support does not imply principal realization over ambient G"
+  ],
+  "limits": [
+    "Proposed specification and admitted signatures, not completed proofs",
+    "Targeted source passages and classification endpoints read; not independent full proof/table audit",
+    "General nonprincipal odd ambient-group generation/cocycle lifting bridge not supplied here",
+    "No PDF/image inspection and no local Lean/Lake/Python"
+  ],
+  "timelineUTCMinus6": {
+    "sourceAuditAndDraftStart": "2026-12-16 16:49",
+    "publication": "2026-12-16 16:57"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

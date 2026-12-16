@@ -37,10 +37,21 @@
     "leanLocally": "not run",
     "pythonLocally": "not run",
     "upstream": {
-      "build": 153872301931,
-      "validate": 153872301559,
-      "sections": 153872301246,
-      "status": "queued at observation"
+      "validate": {
+        "job": 153872301559,
+        "conclusion": "success"
+      },
+      "sections": {
+        "job": 153872301246,
+        "conclusion": "failure",
+        "unresolved": 36,
+        "otherErrors": 0,
+        "reason": "All references are to genuine unmerged #6822/#6418 suppliers; diagnostics inspected"
+      },
+      "build": {
+        "job": 153872301931,
+        "status": "pending/in_progress at last observation"
+      }
     }
   },
   "sources": [
