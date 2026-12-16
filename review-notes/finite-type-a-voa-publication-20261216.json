@@ -1,0 +1,120 @@
+{
+  "goal_status": "active",
+  "observed_utc": "2026-12-16T20:07:07Z",
+  "observed_utc_minus_6": "2026-12-16T14:07:07-06:00",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778",
+  "head": "bc6a4c261a3ed852a113264d1dd8bb7bcb3b36e5",
+  "intention": 6775,
+  "claim_confirmed": true,
+  "claim_expires_utc": "2027-01-15T19:50:00Z",
+  "author_email": "jcguu95@gmail.com",
+  "disclosure": "aided by Muse Spark and Codex",
+  "scope": "Full finite potentially nonunitary type-A braided VOA realization; not general infinite SL_N or general even-N ribbon reconstruction",
+  "main_sections": 15,
+  "same_pr_suppliers": [
+    "AffineLieAlgebras A6.5-A6.6",
+    "VertexOperatorAlgebrasAndTensorCategories 10.4-10.6"
+  ],
+  "source_lines_added": 889,
+  "new_admitted_native_signatures": 2,
+  "local_checks": {
+    "unique_sections": 15,
+    "needs_paragraphs": 15,
+    "manually_audited_local_edges": 29,
+    "local_cycles": 0,
+    "finite_arithmetic_controls": 3,
+    "git_whitespace": "passed"
+  },
+  "exact_head_ci": {
+    "build": "in_progress",
+    "validate": "in_progress",
+    "sections": "failure_due_to_unmerged_suppliers",
+    "reviews": [],
+    "sections_job": 153757772674,
+    "sections_completed_utc": "2026-12-16T20:07:43Z"
+  },
+  "unmerged_supplier_prs": [
+    6418,
+    6689,
+    6695
+  ],
+  "original_tex_sources": [
+    {
+      "id": "2611.41450v2",
+      "sha256": "7d2c5f7faf25ab4a40a6e55df67743f91b6f6a412bdb2c48a18c0c2f973224e0",
+      "read": "sections 3.1 and 4.2-4.3"
+    },
+    {
+      "id": "1211.7124v3",
+      "sha256": "149fe6a3725f6330af4f715dce2ffe22067f6ff0ca6d933ac9e2ccfa98f1cd65",
+      "read": "Main Theorem and minimal-series hypotheses"
+    },
+    {
+      "id": "1906.00119v2",
+      "sha256": "29709ad64184fdde0c7dab5229579a28b8c5d696cd8aed927bd51adff211b258",
+      "read": "HKL, finite-sum extension and gluing hypotheses"
+    },
+    {
+      "id": "1705.05017v2",
+      "sha256": "61b5b8d912db7285e46f06966c04a572e290ec9d1f2dd3140584a56a66c46a3d",
+      "read": "extension/local-module interface"
+    },
+    {
+      "id": "1308.0557v1",
+      "sha256": "3178d9023af6008daff481abc9bf29d3fcc9db3bdd85e3c6bd8a4b7495643d18",
+      "read": "shifted Virasoro proposition and lattice regularity proof in sections Pseudo VOAs/Shifted lattice VOAs"
+    }
+  ],
+  "semantic_controls": [
+    "signed endpoint and explicit n_(t+1)",
+    "pair-label Hom, not gcd of weights",
+    "moderate predicate not CFT-type alias",
+    "actual field/local-module and regularity bridge",
+    "ribbon matching before diagonal extension",
+    "rank-one/unit cases",
+    "positive v and quantum nth-root normalization"
+  ],
+  "scope_limits": "Static graph/finite arithmetic do not validate all external dependencies or prove VOA theorems. Previous head exposed 76 existing VOA missing-Needs warnings. Ostrik-Sun and Arakawa-van Ekeren full original proofs not independently checked.",
+  "local_lean_or_lake_or_python": false,
+  "pdf_or_image_inspection": false,
+  "initial_head": "5ef84940747c53dfcfceaafe194a8dbdfba1ed2e",
+  "source_lines_removed": 115,
+  "definition_headers_normalized": 113,
+  "statement_preservation": "Removing the added headings exactly reproduced the original statement text at head 5ef84940.",
+  "sections_history": [
+    {
+      "head": "5ef84940747c53dfcfceaafe194a8dbdfba1ed2e",
+      "errors": 100,
+      "cycles": 0,
+      "unresolved": 100
+    },
+    {
+      "head": "27eccc653ea3945b79c8678c50e3405ca5355d90",
+      "errors": 18,
+      "cycles": 1,
+      "unresolved": 17,
+      "no_needs_warnings": 76,
+      "actual_unmerged_refs": 13
+    },
+    {
+      "head": "bc6a4c261a3ed852a113264d1dd8bb7bcb3b36e5",
+      "errors": 13,
+      "cycles": 0,
+      "unresolved": 13,
+      "no_needs_warnings": 76,
+      "actual_unmerged_refs": 13
+    }
+  ],
+  "exact_head_sections": {
+    "cycles": 0,
+    "unresolved": 13,
+    "unresolved_suppliers": [
+      6689,
+      6695
+    ],
+    "held": 0,
+    "no_needs_warnings": 76,
+    "unsectioned": 0,
+    "slug": 0
+  }
+}

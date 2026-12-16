@@ -4,11 +4,26 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [FiniteTypeAVOARealization #6778](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778)
+  publishes the full fifteen-section finite nonunitary VOA construction,
+  with same-PR quantum BRST/principal-W and finite-extension suppliers.
+  Current head bc6a4c26 has two admitted native ZMod signatures, twenty-nine local
+  edges without a cycle, and three exact arithmetic controls. Original TeX
+  checks corrected the induction endpoint and weight-label Hom formula.
+  Original-source lattice regularity now also has a Laber–Mason TeX check.
+  Two section-check rounds exposed legacy anchors, one Needs cycle and native
+  lattice references; these were fixed in batch. The previous head retained
+  thirteen unmerged-supplier references and seventy-six legacy Needs warnings.
+  Current exact-head sections has thirteen references to unmerged #6689/#6695,
+  no cycle or other format error, and seventy-six legacy Needs warnings. Build
+  and validate remain pending. The [receipt](finite-type-a-voa-publication-20261216.json)
+  records source hashes, assumptions and scope. This does not replace
+  general infinite SL_N reconstruction or exhaust the tensor-category goal.
 - InductionRestriction §5.4, [PR #6769](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6769):
   finite-index averaging and semisimplicity ascent, restriction through the normal core, and the
   finite-dimensional characteristic-zero equivalence. The GL₂(𝔽₂) control separates the two field
   assumptions. Native Clifford and Mathlib core inputs were read; three new signatures remain
-  admitted. Exact-head sections and validate passed; build is in progress. This is an
+  admitted. Exact-head sections, validate and build passed. This is an
   algebraic supplier for the full geometric braid-semisimplicity scope, not that geometric theorem.
 - The [harmonic-metric source check](HARMONIC_METRIC_CONTINUITY_SOURCE_CHECK.md) now specifies eight
   analytic targets from Wu–Zhang's independently read original TeX. The historical paired drafts
@@ -191,3 +206,9 @@ prototypes before publication. Existing normal restriction and radical/
 Wedderburn APIs are reused. The full localization necessity/compactness
 consumer follows this supplier; no circular accessible-tower input is used
 to prove braid semisimplicity.
+
+The preparation history above has published follow-ups #6769, #6771 and
+#6773. Their full charters supersede the draft publication status; their
+mathematical proofs remain implementation targets. Continue the full
+localization necessity/compact reconstruction scope after the finite VOA
+charter, retaining the property-F conjecture's actual logical status.

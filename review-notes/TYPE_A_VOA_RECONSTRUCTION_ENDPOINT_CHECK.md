@@ -102,5 +102,58 @@ all roadmaps or unmerged PRs. Complete that ownership survey before
 publishing a new charter. No existing EGNO ledger coverage or proof
 count is changed by this source-preparation note.
 
+## Published charter and additional primary-source checks
+
+[FiniteTypeAVOARealization #6778](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778),
+initial head 5ef84940747c53dfcfceaafe194a8dbdfba1ed2e, expands the queue into
+15 sections, plus AffineLieAlgebras §§A6.5–A6.6 and canonical VOA
+§§10.4–10.6 in the same PR. The existing VOA supports lower-bounded
+integer grading; no carrier is rebuilt. The moderate predicate follows
+module/C₂ definitions, avoiding an implicit foundation cycle.
+
+Original TeX `gluetwowalgebra` lines 1254–1263 writes
+gcd(λ,ν)=gcd(λ′,ν′) on weight labels. The charter requires canonical
+pair-label equality and the induction/rotation-orbit proof. It explicitly
+exchanges u,v in the right-W normalization rather than copying a formula
+without checking its labels.
+
+Read Arakawa 1211.7124v3 Main Theorem (coprime u,v≥N), CKM
+1906.00119v2's HKL/finite-sum extensions, and 1705.05017v2's
+extension/local-module interface in original TeX. The algebra-to-VOA
+bridge requires injective unit, trivial twist and verified vertex tensor
+structure. Regularity, C₂ cofiniteness, self-contragredience and exhaustive
+ordinary-module comparison are separate targets. The regular extension
+theorem retains nonzero categorical dimension and invariant pairing.
+
+Diagonal cancellation has actual ribbon matching on cancelled factors;
+the type-A induction must prove it before extension. Pointed conformal
+flow does not grant a generic change of a nonpointed ribbon structure.
+Laber–Mason, Ostrik–Sun and Arakawa–van Ekeren are cited target sources;
+their complete original proofs were not independently read in this batch.
+
+Current head bc6a4c261a3ed852a113264d1dd8bb7bcb3b36e5 adds 113
+explicit canonical definition headings with a reversible statement-text
+check, native lattice citations, and separates a consumer-status sentence
+from Needs to remove the observed analytic cycle. The previous sections
+job had 13 unmerged references, four native references and that cycle,
+plus 76 existing VOA missing-Needs warnings; current CI is pending.
+
+Laber–Mason 1308.0557v1 was subsequently read in original TeX:
+the shifted Virasoro proposition and lattice regularity proof. Its
+proposition uses ω_h=ω+L(−1)h and gives L_h(n)=L(n)−(n+1)h(n).
+A later lattice paragraph writes a minus but continues with the same
+minus h(0) weight formula; the charter follows the proposition's
+consistent plus convention. Its regularity proof uses identical weak
+actions and then the explicit shifted lattice weights. The charter now
+requires that direct comparison, not a conformal-VOA isomorphism that
+would incorrectly have to preserve the changed conformal vector.
+Ostrik–Sun and Arakawa–van Ekeren remain cited sources without a full
+independent original-proof read in this batch.
+
+Static controls: 15 unique sections/Needs paragraphs, 29 manually audited
+local edges, no local cycle, three exact arithmetic controls. Two native
+ZMod signatures are admitted; exact-head CI was in progress at publication.
+This is a specification, not a VOA proof or completed formalization.
+
 Prepared aided by Muse Spark and Codex. No Lean/Python execution or
 PDF/image inspection. The repaired arithmetic is not a completed VOA proof.

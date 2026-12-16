@@ -32,16 +32,30 @@
   "git_diff_check": true,
   "lean_elaboration_claimed": false,
   "proof_claimed": false,
-  "observed_at_utc": "2026-12-16T19:13:25Z",
-  "observed_at_utc_minus_6": "2026-12-16T13:13:25-06:00",
+  "observed_at_utc": "2026-12-16T19:56:00Z",
+  "observed_at_utc_minus_6": "2026-12-16T13:56:00-06:00",
   "observation_timestamp_precision": "Clock marks the beginning of the observation window; statuses read in the following tool batch.",
   "checks": {
-    "build": {"status": "IN_PROGRESS", "job": 153718242389},
-    "validate": {"status": "COMPLETED", "conclusion": "SUCCESS", "job": 153718240757},
-    "sections": {"status": "COMPLETED", "conclusion": "SUCCESS", "job": 153718241422}
+    "build": {
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "job": 153718242389
+    },
+    "validate": {
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "job": 153718240757
+    },
+    "sections": {
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "job": 153718241422
+    }
   },
   "reviews_observed": [],
-  "observed_labels": ["awaiting-review"],
+  "observed_labels": [
+    "awaiting-review"
+  ],
   "label_comment": 7782603472,
   "source": "Simpson 1010.3363v1 section 8, Lemma 8.2; Godfard 2507.06318v2 as downstream motivation",
   "disclosure": "aided by Muse Spark and Codex"

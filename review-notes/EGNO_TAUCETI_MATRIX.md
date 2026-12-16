@@ -1,5 +1,13 @@
 # EGNO → Tau Ceti review matrix
 
+[FiniteTypeAVOARealization #6778](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778)
+adds the full finite potentially nonunitary VOA realization scope toward
+G10, with principal-W/BRST and canonical extension suppliers in the same
+PR. The [receipt](finite-type-a-voa-publication-20261216.json) records original
+TeX corrections, exact heads and pending CI. General infinite SL_N remains
+outside this finite scope. This supplement changes no historical node,
+proof or statement-equivalence count below.
+
 This map indexes **137 existing section groups and 1230 historical ledger nodes** across all nine chapters. It records source citations, proposed roadmap targets and pinned native foundations. **None of these counts is a count of completed formalizations, proofs, or checked statement equivalences.**
 
 Book: Etingof–Gelaki–Nikshych–Ostrik, *Tensor Categories*, AMS 2015, ISBN 978-1-4704-2024-6. Pages, block kinds and titles are inherited from the existing ledger; this pass did not re-transcribe the book. The 137 groups are sections represented in that ledger, not an independent table-of-contents/completeness certificate. Bibliographical indices and topical headings are distinguished from printed theorem labels.
