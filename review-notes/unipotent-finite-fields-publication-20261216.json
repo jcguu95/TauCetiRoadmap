@@ -12,17 +12,64 @@
   "scope": "Full arithmetic unipotent character-sheaf comparison, including disconnected groups and every pure inner form",
   "main_sections": 18,
   "same_pr_supplier_sections": 5,
-  "suppliers_added": ["RepresentationTheory.CharacterTheory 3.9, 3.10, 4.7", "EtaleDualityAndPerverseSheaves 5.11, 5.12"],
+  "suppliers_added": [
+    "RepresentationTheory.CharacterTheory 3.9, 3.10, 4.7",
+    "EtaleDualityAndPerverseSheaves 5.11, 5.12"
+  ],
   "files_changed": 5,
   "lines_added": 738,
   "admitted_native_theorem_signatures": 3,
-  "static_audit": {"internal_edges": 59, "internal_cycles": 0, "supplier_roadmaps": 8, "original_source_labels": 59, "missing_checked_references": 0, "git_diff_check": "passed", "scope": "Targeted main-charter direct references and original labels, not global dependency acyclicity or proof verification"},
-  "exact_head_ci": {"build": "in_progress", "build_job": 153794650799, "sections": "in_progress", "sections_job": 153794651134, "validate": "in_progress", "validate_job": 153794651589, "intentions": "success"},
+  "static_audit": {
+    "internal_edges": 59,
+    "internal_cycles": 0,
+    "supplier_roadmaps": 8,
+    "original_source_labels": 59,
+    "missing_checked_references": 0,
+    "git_diff_check": "passed",
+    "scope": "Targeted main-charter direct references and original labels, not global dependency acyclicity or proof verification"
+  },
+  "exact_head_ci": {
+    "build": "in_progress",
+    "build_job": 153794650799,
+    "sections": "failure_due_only_to_unmerged_geometric_supplier",
+    "sections_job": 153794651134,
+    "validate": "success",
+    "validate_job": 153794651589,
+    "intentions": "success",
+    "section_findings": {
+      "cycles": 0,
+      "unresolved": 18,
+      "held": 0,
+      "no_needs": 0,
+      "unsectioned": 0,
+      "slug": 0,
+      "classification": "All eighteen references name unmerged geometric supplier PR #6721"
+    }
+  },
   "unmerged_geometric_supplier_pr": 6721,
-  "source": {"id": "1006.2476v3", "format": "original TeX", "sha256": "d190fde2a95fd944bef68a525f57560cc62075118483c1382ac67737f244bf3a", "scope": "Main arithmetic statements, transport and induction, Weil formalism, idempotent descent, orthogonality, homogeneous/Heisenberg construction, integral p-group normalization and source counterexamples"},
+  "source": {
+    "id": "1006.2476v3",
+    "format": "original TeX",
+    "sha256": "d190fde2a95fd944bef68a525f57560cc62075118483c1382ac67737f244bf3a",
+    "scope": "Main arithmetic statements, transport and induction, Weil formalism, idempotent descent, orthogonality, homogeneous/Heisenberg construction, integral p-group normalization and source counterexamples"
+  },
   "source_limits": "Fujiwara's original proof of Gabber compatibility not independently read; exact target sourced from Boyarchenko's explicit reproduction. Geometric supplier theorem proofs not independently formalized by this charter.",
-  "mathematical_controls": ["all torsor classes", "inverse-automorphism mass", "q^dim G rescaling", "alternating shift trace", "geometric versus arithmetic Hom", "Weil versus continuous etale descent", "simultaneous finite-extension bounds", "normalized irreducible lattice hypotheses", "arithmetic Jordan blocks retained", "phase ambiguity and packetwise span equality"],
-  "labels_requested_by_comments": [7785535694, 7785536205],
+  "mathematical_controls": [
+    "all torsor classes",
+    "inverse-automorphism mass",
+    "q^dim G rescaling",
+    "alternating shift trace",
+    "geometric versus arithmetic Hom",
+    "Weil versus continuous etale descent",
+    "simultaneous finite-extension bounds",
+    "normalized irreducible lattice hypotheses",
+    "arithmetic Jordan blocks retained",
+    "phase ambiguity and packetwise span equality"
+  ],
+  "labels_requested_by_comments": [
+    7785535694,
+    7785536205
+  ],
   "author_email": "jcguu95@gmail.com",
   "disclosure": "aided by Muse Spark and Codex",
   "local_lean_lake_python": false,

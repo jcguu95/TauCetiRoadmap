@@ -16,8 +16,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   Original-source checks corrected a too-general localized Hermitian
   lattice finiteness claim and replaced an unsupported orbit-descent
   shortcut with finite-cover idempotent descent and the identity-stalk
-  trace argument. Intention #6791 is claimed. Fast CI and build are pending;
-  #6721 remains its explicit unmerged geometric supplier. The
+  trace argument. Intention #6791 is claimed. Validate passed; sections
+  reports eighteen references solely to unmerged #6721, with zero cycles
+  or other findings. Build remains in progress. The
   [source queue](UNIPOTENT_FINITE_FIELDS_SOURCE_QUEUE.md) and
   [receipt](unipotent-finite-fields-publication-20261216.json) record the
   limits, including the not-independently-read original Gabber proof.
