@@ -38828,14 +38828,14 @@
     "local_lean_lake_python_run": false
   },
   "supplementary_followup_resolution": {
-    "updated_utc": "2026-12-16T12:12:17.358Z",
+    "updated_utc": "2026-12-16T12:49:36.306Z",
     "file": "core-gap-roadmaps-20261216.json",
     "items": [
       {
         "id": "G02",
         "pr": 6630,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-        "head": "4e74d730",
+        "head": "7130bdb4312ace80808aadea3bd6c889114a678d",
         "roadmap": "DiagrammaticCoherence",
         "sections": [
           "0.4"
@@ -38846,7 +38846,7 @@
         "id": "G03",
         "pr": 6630,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-        "head": "4e74d730",
+        "head": "7130bdb4312ace80808aadea3bd6c889114a678d",
         "roadmap": "GrCategoriesAndCrossedModules",
         "sections": [
           "0.1",
@@ -38863,19 +38863,22 @@
         "id": "G06",
         "pr": 6631,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-        "head": "789e66d6",
+        "head": "2727390f38b643a25edf4e0fc4d0bff9c7a2aa13",
         "roadmap": "TensorMoritaAndCentres",
         "sections": [
           "2.3",
+          "2.4",
           "3.4"
         ],
-        "status": "proposed_in_open_unmerged_roadmap"
+        "status": "proposed_in_open_unmerged_roadmap",
+        "resolution": "General exact-pair duality; restricted EGNO exchange; separate general multitensor extension target; Lagrange index",
+        "receipt": "categorical-group-multitensor-review-20261216.json"
       },
       {
         "id": "G07",
         "pr": 6631,
         "pr_url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-        "head": "789e66d6",
+        "head": "2727390f38b643a25edf4e0fc4d0bff9c7a2aa13",
         "roadmap": "TensorMoritaAndCentres",
         "sections": [
           "1.3"

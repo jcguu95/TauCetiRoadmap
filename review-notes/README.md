@@ -32,3 +32,5 @@ Latest source and review follow-ups:
 - Finite-group central algebras: [source preparation](finite-group-central-source-preparation-20261216.json), [source checks](finite-group-central-source-check-20261216.json), and [publication state](finite-group-central-publication-20261216.json).
 
 - [Type-A reconstruction source preparation](type-a-reconstruction-source-preparation-20261216.json): SU(d) C*-classification and the remaining general/truncated scope checks.
+
+- [Further Gr-category and multitensor review revisions](categorical-group-multitensor-review-20261216.json): sixteen review points, two author questions, exact pushed heads, current-head checks, and delivered replies. This supplements, rather than replaces, the earlier seven-point receipt.

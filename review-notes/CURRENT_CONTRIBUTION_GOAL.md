@@ -7,7 +7,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 - BraidImageFiniteness, PR #6687: six sections on actual braid images, finite monomial bounds, twisted doubles, braided group-theoretical categories and pure p-group images.
 - FullCentresAndModularInvariants, PR #6689: six sections on universal central maps, existence, module Morita transport, the doubled model, the Kong–Runkel criterion and categorical coefficient matrices.
 - FiniteGroupCentralAlgebras, PR #6691: six sections on untwisted finite-group central algebra classification, local modules and characters, with source-coordinate controls. Publication evidence is recorded separately.
-- Existing PR #6630 and #6631: all seven newly observed review points addressed and replied to at their new heads.
+- Existing PR #6630 and #6631: the earlier seven review points and a further sixteen findings/corrections/notes have revisions and point-by-point replies. Current heads are 7130bdb4 and 2727390f; their build checks and re-review remain pending. The Gr-category prototype has two explicit theorem signatures. General multitensor exchange remains a separate extension target, not a claim about EGNO's proved hypotheses.
 
 ## Work order
 
