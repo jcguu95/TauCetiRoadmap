@@ -7,7 +7,7 @@
   "intention": 6793,
   "branch": "jcguu95/modular-functors-anomaly-roadmap-20261216",
   "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
-  "head": "4c201a8fbdfe0956ec79f628d4f7187297a9a403",
+  "head": "108139c0124f6e1ef59ef65f9bfd19fc022220c5",
   "mainSections": 25,
   "newGenericSections": 4,
   "files": 5,
@@ -88,7 +88,8 @@
       "status": "in_progress_at_initial_observation"
     },
     "leanLocally": "not run",
-    "pythonLocally": "not run"
+    "pythonLocally": "not run",
+    "upstream": "New head CI pending; old head failed on two root namespace errors"
   },
   "dependencies": [
     {
@@ -141,5 +142,27 @@
         "status": "in_progress_at_observation"
       }
     }
-  }
+  },
+  "repairs": [
+    {
+      "oldHead": "ea2f59a10c726f354b158b5abc8287d55a9a5bfd",
+      "oldBuild": 153849859169,
+      "errors": [
+        "Unknown constant QuadraticForm.sigPos",
+        "Unknown constant QuadraticForm.sigNeg"
+      ],
+      "newHead": "108139c0124f6e1ef59ef65f9bfd19fc022220c5",
+      "fix": "Use root-level _root_.sigPos/_root_.sigNeg; source overview namespace is misleading at this pin",
+      "source": "Mathlib/LinearAlgebra/QuadraticForm/Signature.lean",
+      "sourceRevision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+      "sourceSHA256": "ad2f0745d7d6749bf3bc169f7ba62f75fa40a23afa12063d3466639e5ad191af",
+      "newJobs": {
+        "build": 153879337014,
+        "validate": 153879336945,
+        "sections": 153879336285
+      },
+      "status": "queued/pending at observation",
+      "localLean": "not run"
+    }
+  ]
 }

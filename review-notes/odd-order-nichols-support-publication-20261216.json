@@ -35,7 +35,12 @@
     "diffCheck": "passed",
     "leanLocally": "not run",
     "pythonLocally": "not run",
-    "upstream": "pending at publication"
+    "upstream": {
+      "build": 153877948183,
+      "validate": 153877949773,
+      "sections": 153877949033,
+      "status": "queued at observation"
+    }
   },
   "sources": [
     {
