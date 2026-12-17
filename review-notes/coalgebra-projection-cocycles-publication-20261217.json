@@ -292,5 +292,15 @@
     "sections": "success",
     "build": "in progress",
     "limit": "No theorem proofs or completed Lean-build result claimed"
+  },
+  "latestCiRepair": {
+    "head": "48162f5ebf703078cd27c8c3ead463713570763d",
+    "previousRun": 49948176122,
+    "previousErrorCount": 4,
+    "root": "Independent Algebra parameters and implicit structure parameters prevented compatible coalgebra instances; later SplittingDatum errors cascaded",
+    "changes": "Explicit field/ring/Hopf/bialgebra binders and inherited algebra instances; no mathematical condition weakened",
+    "comment": 7792205499,
+    "ci": "New head pending; no Lean success claimed",
+    "localLean": false
   }
 }

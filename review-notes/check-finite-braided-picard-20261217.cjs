@@ -1,0 +1,31 @@
+const fs = require('fs');
+const cp = require('child_process');
+const crypto = require('crypto');
+const root = process.argv[2] || '/private/tmp/tauceti-finite-braided-picard-20261217';
+const sourcePath = process.argv[3] || '/private/tmp/picard-crossed-module-original.tex';
+const file = 'TauCetiRoadmap/FusionExtensionsAndBrauerPicard/README.md';
+const md = fs.readFileSync(root + '/' + file, 'utf8');
+const old = cp.execFileSync('git', ['show', '0d4dfa08a2e76bd41d49e933277ef19a6a183f66:' + file], {cwd:root,encoding:'utf8'});
+const ids = s => [...s.matchAll(/^### (\d+\.\d+) /gm)].map(m=>m[1]);
+const oldIds=ids(old), currentIds=ids(md);
+const targets=['0.4','0.5','1.3','1.4','1.5','1.6'];
+if (new Set(currentIds).size !== currentIds.length) throw Error('Duplicate section id');
+for(const id of oldIds) if(!currentIds.includes(id)) throw Error('Removed section '+id);
+const added=currentIds.filter(id=>!oldIds.includes(id));
+if(JSON.stringify([...added].sort()) !== JSON.stringify([...targets].sort())) throw Error('Unexpected added sections');
+const internal={'0.4':[], '0.5':['0.4'], '1.3':['0.4'], '1.4':['1.3'], '1.5':['0.5','1.4'], '1.6':['0.4','0.5','1.4','1.5']};
+const seen=new Set(), active=new Set();
+function visit(id){if(active.has(id))throw Error('Dependency cycle');if(seen.has(id))return;active.add(id);for(const dep of internal[id])visit(dep);active.delete(id);seen.add(id);}
+for(const id of targets)visit(id);
+const source=fs.readFileSync(sourcePath,'utf8');
+const labels=['right associativity','middle associativity','2functor B','az','AB','phi is bim','tensoriality of phi+','tensoriality of phi','AB=BA','crmodthm','BrPic=Autbr theorem','big thing','Psi','trivializable def','aM computation','bM computation','M*X','X*M',"Drinfeld's Theorem",'two inductions','eqphi','Aut crossed module','P iso A','imp','ker','coc','ke'];
+for(const l of labels)if(!source.includes('\\label{'+l+'}')&&!source.includes('\\lb{'+l+'}'))throw Error('Missing source label '+l);
+for(const id of targets){const start=md.indexOf('### '+id+' '), rest=md.slice(start), end=rest.slice(4).search(/^##(?:#)? /m);const section=end<0?rest:rest.slice(0,end+4);if(!section.includes('*Needs:*'))throw Error('Missing Needs '+id);}
+const lean=fs.readFileSync(root+'/TauCetiRoadmap/FusionExtensionsAndBrauerPicard/Suggested.lean','utf8');
+const definitions=[...lean.matchAll(/^def (\S+)/gm)].map(m=>m[1]);
+const theorems=[...lean.matchAll(/^theorem (\S+)/gm)].map(m=>m[1]);
+if(definitions.length!==1||theorems.length!==4)throw Error('Unexpected prototype count');
+if(!lean.includes('NatTrans.IsMonoidal e.hom')||!lean.includes('[e.IsMonoidal]'))throw Error('Missing tensor compatibility');
+const receipt={check:'source labels, section preservation, new-section internal DAG and native prototype text',newSections:targets,newInternalEdges:Object.values(internal).reduce((a,b)=>a+b.length,0),sourceLabelsChecked:labels.length,sourceSha256:crypto.createHash('sha256').update(source).digest('hex'),definitions,theorems,admittedTheorems:4,completedProofs:0,leanCompiled:false,scope:'Static checks only; supplier availability and global dependencies require upstream sections CI.'};
+fs.writeFileSync('/private/tmp/finite-braided-picard-static-20261217.json',JSON.stringify(receipt,null,2)+'\n');
+console.log(JSON.stringify(receipt,null,2));

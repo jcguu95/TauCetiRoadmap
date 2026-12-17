@@ -4,6 +4,47 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Finite braided Picard and centre comparison #6860](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6860)
+  adds six sections to the existing FusionExtensionsAndBrauerPicard owner,
+  without semisimplicity: finite invertibility/Azumaya, tensor boundary,
+  prescribed finite centre inverse, tensor-trivializable Picard image,
+  crossed-module/factorizable comparison and transparent kernel/cokernel
+  maps. One real definition and four native admitted signatures use
+  Mathlib's monoidal natural transformations and equivalences. All old ids,
+  nine new internal edges and 27 original TeX labels pass static checks.
+  Finite factorization is supplied by the actual sections in unmerged
+  #6845, not a fusion S-matrix criterion. The α-induction supplier is
+  #6631, verified at its actual live head; it is not main or #6418.
+  Initial sections reported zero cycles, six unresolved references solely
+  to these two unmerged suppliers and no other findings; validate passed.
+  Head b6fbffa8 is published and ready for review; its CI is pending,
+  with no Lean build or proof success claimed.
+  [Receipt](finite-braided-picard-publication-20261217.json).
+
+  The earlier #6854 CI found four errors stemming from incompatible
+  independent algebra instances and the failed SplittingDatum declaration.
+  Head 48162f5eb explicitly binds its Hopf/bialgebra parameters and uses
+  inherited algebra structures, retaining all mathematical conditions.
+  The original PR is updated with an explanation; new-head CI is pending.
+  The #6723 native complex-scalar repair now has a successful exact-head
+  build at aa69ae5b6, in addition to validate and sections.
+
+## Next concrete work queue
+
+1. Prioritize new reviewer requests and actual CI diagnostics on published
+   PRs, fixing original branches and reporting their exact tested heads.
+2. Check #6860's global section graph and native signatures against CI;
+   distinguish its explicit unmerged #6845/#6631 suppliers from new defects.
+3. Audit DN's pointed braided Picard computation against existing
+   ConcreteFusionCategories and fusion/Picard sections. Extract only the
+   absent subgroup/bilinear-form and crossed-module comparisons, with
+   exact original-source hypotheses and ownership.
+4. Continue the EGNO tensor-category gap matrix. Published roadmaps,
+   elaborated admitted statements and completed proofs remain separate
+   quantities; none of the present batches exhausts the full goal.
+
+## Earlier concrete outputs
+
 - [Original #6630 Brown–Spencer and coherence repair](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630)
   fixes the crossed-module tensor's unit and coherence labels, adds the
   native Brown–Spencer and underlying-groupoid signatures, and reuses the
@@ -28,7 +69,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   items have an itemized reply. The targeted audit checks 16 based-ring
   targets and 35 direct internal edges without a missing target or cycle.
   Exact ℤ[x]/(x²−2) and rank-two action controls pass. At c41bff44e,
-  sections passed; build and validate remain in progress. These are admitted
+  sections and validate passed; build remains in progress. These are admitted
   signatures, not proofs, and do not close the literal EGNO weak-based-ring
   source comparison. [Receipt](positive-ring-and-quadratic-review-publication-20261217.json).
 

@@ -1,6 +1,12 @@
 [
   {
-    "headRefOid": "1073d499347c05c2462d5ff8966d728f408cff62",
+    "headRefOid": "b6fbffa8ed79179560134604073677cac54460f4",
+    "number": 6860,
+    "title": "roadmap: finite braided Picard crossed module and centre comparison",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6860"
+  },
+  {
+    "headRefOid": "48162f5ebf703078cd27c8c3ead463713570763d",
     "number": 6854,
     "title": "Coalgebra projections and generalized cocycle deformations",
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6854"

@@ -19,8 +19,10 @@ Read the conventions, the module/bimodule definitions and sections labelled
 `middle associativity`, `2functor B`, `dXM`, `coh1`, `coh2`,
 `def alpha ind`, `def partial M` and `def partial`. The beginning of the
 centre comparison (`Here Phi is defined`) was also read. The full later
-centre/Picard proof and pointed computation were not independently audited
-in this continuation.
+finite centre/Picard and kernel/cokernel proofs, as well as the Azumaya
+tensor-product and Peiffer arguments, have now been read from the original
+TeX. The pointed computation and the original external [OZ] proof were not
+independently audited in this continuation.
 
 ## Concrete formulas and distinctions
 
@@ -73,11 +75,48 @@ comparison: the two induction constraints and unit/tensor comparisons,
 the coherent one-sided 2-functor, and the actual finite Picard boundary
 with its action/Peiffer and centre comparisons. Keep the existing fusion
 specialization under its owner; do not create a competing Picard group.
-Before publishing, inspect all current upstream/open-PR targets and read
-the remaining original proofs and the finite factorizability supplier.
+Current main 0d4dfa08a retains the fusion-only owner. The original open
+PR #6631 at 2727390f3 specifies TensorMoritaAndCentres §1.3's general
+α-induction formulas; this section is not on main. The published finite
+addition consumes that real supplier directly. Attribution was verified
+by checking all recorded original PR heads and #6631's live head/text;
+the intermediate assignment to #6418 was incorrect and has been fixed.
+Finite factorizability is an actual target of BraidedFusionAndModularData
+§5.4 in PR #6845 at 6603bb812, with §§5.1/5.5 supplying finite
+subcategories and centralizers. The new six-section existing-owner
+addition is PR #6860, latest head b6fbffa8; it does not duplicate #6817's fusion
+higher-homotopy/extension scope. Open Mathlib Picard and alpha-induction
+searches produced no matching tensor-category development, rather than
+proof of exhaustive absence.
 The source cites a fusion nondegeneracy result while discussing finite
 categories; the finite comparison must use its actual theorem, not inherit
 that citation as an unverified extension. The literal EGNO §8.7 comparison
 remains distinct from this verified source construction.
+
+## Proof and statement boundaries retained in the new contribution
+
+The centre inverse must retain the specified braided autoequivalence,
+not merely produce some Morita witness with equal centres. The source's
+restriction-of-exact-action shortcut is replaced by the actual exact
+simple-quotient construction already specified in TensorMoritaAndCentres
+§3.3, followed by a target proving the prescribed centre comparison and
+the one-sided structure descend to that model. This is a proof obligation,
+not a completed proof or a claim that the source theorem is false.
+
+Tensor-trivializable means existence of a monoidal natural isomorphism
+i⋙F≅i. A group element carries no chosen trivialization. Its inverse uses
+Mathlib Equivalence.IsMonoidal to retain coherent unit/counit data.
+Separate trivializations on C₊ and C₋ are not automatically glued on their
+join; the published kernel target stops at the separate characterization.
+Transparent induction, triviality of the boundary on C', and the cokernel
+restriction map are specified, with no unsupported exact sequence or
+surjectivity claim. The factorizable isomorphism uses the finite supplier,
+not its fusion-only cited nondegeneracy theorem.
+
+The static audit checks six new sections, nine internal edges, 27 TeX
+labels and one real definition/four admitted basic API signatures. It
+does not prove theorems, compile Lean or validate the complete upstream
+supplier graph; those states are recorded separately in the publication
+receipt.
 
 Jin-Cheng Guu <jcguu95@gmail.com>; aided by Muse Spark and Codex.
