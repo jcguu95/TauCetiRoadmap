@@ -536,3 +536,5 @@ actual action data with no finite-dimensional target restriction, and
 commutative ring (no noetherianness needed for that monoidal structure).
 The current 57-PR inventory at 22:39:52 UTC−6 still has 54 successful
 builds and three pending; the new alias requires fresh exact-head CI.
+
+G05 concrete bimodule-action follow-up: original [#6631](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631) adds TensorMoritaAndCentres §§4.1–4.3 for EGNO 7.4.2/7.4.4/7.4.5. Full-product regular action, separately chosen opposite dual actions and both diagonal-unit block actions are explicit. Fourteen old statements and Lean code are preserved; no general proof is counted. [Receipt](bimodule-examples-publication-20261217.json).

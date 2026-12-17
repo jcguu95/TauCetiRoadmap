@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:30:17.136Z",
-  "observedAtUtcMinus6": "2026-12-16 23:30:17 UTC−6",
+  "observedAtUtc": "2026-12-17T05:35:07.408Z",
+  "observedAtUtcMinus6": "2026-12-16 23:35:07 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -79,11 +79,14 @@
       "sections": [
         "0.3",
         "0.1",
+        "4.1",
         "2.1",
+        "4.2",
         "2.2",
+        "4.3",
         "2.4"
       ],
-      "source": "aggregate HEAD original/main scopes",
+      "source": "6c0e42f6d136da8cf143a58f4899c0c46a0777c3",
       "missing": 0
     },
     {
@@ -1047,6 +1050,18 @@
       "summary": "Let C be a multitensor category. Then one considers M = C as a module category over C ⊠ Cᵒᵖ via (X ⊠ Y) ⊗ Z := X ⊗ Z ⊗ Y. (This can be extended to the entire category C ⊠ Cᵒᵖ by resolving objects of this category by injective ⊠-decomposable objects). The associativity and unit constraints for this category are defined using associativity and unit constraints in C. This module category corresponds to the algebra considered as a bimodule over itself.",
       "providers": [
         {
+          "scope": "Left-right regular action through the finite Deligne product",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "4.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
           "scope": "Finite Deligne product carrier",
           "provider": "TauCetiRoadmap",
           "roadmap": "FiniteTensorAndExactModuleCategories",
@@ -1072,7 +1087,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "Make the left-right regular action (X,Y,Z) ↦ X⊗Z⊗Y and extension from decomposables explicit. Tensor reversal must not reverse arrows."
+        "The new 4.1 target specifies the full-product extension, five-factor associator, unit and injective-presentation comparison. These remain proof targets; tensor reversal does not reverse arrows."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -1136,6 +1151,18 @@
       "summary": "Let M be a (C, D)-bimodule category. Show that the dual category M∨ is a (D, C)-bimodule category. (The left and right module category structures on M∨ were defined in Remark 7.1.5).",
       "providers": [
         {
+          "scope": "Actual opposite carrier with both dual-transported actions and mixed coherence",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "4.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
           "scope": "Opposite/dual bimodule and action reversal in the Morita interface",
           "provider": "TauCetiRoadmap",
           "roadmap": "TensorMoritaAndCentres",
@@ -1150,7 +1177,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "Audit M∨ and the two transported actions; arrow opposite and reversed tensor are different operations."
+        "The new 4.2 target fixes the dual choices by evaluation directions and supplies the actual opposite actions and mixed square. General dual-mate naturality remains a target; no pivotal identification is inserted."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -1169,6 +1196,18 @@
       },
       "summary": "Let C be a multitensor category and let C = ⨁ᵢ,ⱼ Cᵢⱼ be its decomposition into components (see Remark 4.3.4). Then obviously Cᵢⱼ is a (Cᵢᵢ, Cⱼⱼ)-bimodule category.",
       "providers": [
+        {
+          "scope": "Restricted diagonal-unit actions on every unit block",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "4.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
         {
           "scope": "Multitensor component exchange",
           "provider": "TauCetiRoadmap",
@@ -1195,7 +1234,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "The regular off-diagonal block actions need their own explicit component formulas; general exchange alone is not a source-shaped example."
+        "The new 4.3 target specifies both restricted tensor actions, their diagonal unit maps and commuting constraint. Zero cross blocks are retained, and nonzeroness/invertibility are stronger separate conclusions."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",

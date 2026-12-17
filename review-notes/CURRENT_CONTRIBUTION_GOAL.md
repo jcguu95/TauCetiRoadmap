@@ -4,12 +4,20 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- Original #6631 now adds three independent source-shaped targets for
+  EGNO 7.4.2/7.4.4/7.4.5: regular Deligne action, opposite-dual bimodule
+  and diagonal-unit block actions. Fourteen old statements and all Lean
+  remain unchanged. Native dual evaluation directions, two internal edges
+  and S3/matrix-unit controls pass. Head 6c0e42f6 requires fresh CI;
+  no general proof or primary-book certification is claimed.
+  [Receipt](bimodule-examples-publication-20261217.json).
+
 - Original #6873 now explicitly requires the unique Hopf structure on
   the fixed smash algebra with its two specified Hopf embeddings:
   generator factorization determines coproduct/counit and convolution
   inverse uniqueness determines the antipode. This is equality of maps,
   with no finite-group hypothesis. Head 1e4c222b is README-only;
-  fresh CI remains required and no proof is newly counted.
+  build/validate/sections passed at this head; no proof is newly counted.
 
 - G05 now maps 44 individual historical examples/definitions/exercises
   across §§2.3, 2.5, 5.5 and 7.4. All ten §5.5 nodes have specific

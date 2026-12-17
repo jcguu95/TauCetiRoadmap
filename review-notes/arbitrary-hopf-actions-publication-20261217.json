@@ -49,43 +49,93 @@
     ]
   },
   "ci": {
+    "headRefOid": "1e4c222b1eaeae61d6089595ea4436767f6c5af0",
     "number": 6873,
-    "title": "Generalize Hopf smash equivariantization to arbitrary discrete groups",
-    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873",
-    "head": "2638fc6c5bed6936acd7590431543a0a120491d2",
-    "labels": [
-      "awaiting-review"
+    "reviewDecision": "REVIEW_REQUIRED",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:29:41Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984088669/job/154071985339",
+        "name": "enable",
+        "startedAt": "2026-12-17T05:29:50Z",
+        "status": "COMPLETED",
+        "workflowName": "auto-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:29:27Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984060640/job/154071827903",
+        "name": "resolve",
+        "startedAt": "2026-12-17T05:29:28Z",
+        "status": "COMPLETED",
+        "workflowName": "progress-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:30:08Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984062260/job/154071830837",
+        "name": "build",
+        "startedAt": "2026-12-17T05:29:42Z",
+        "status": "COMPLETED",
+        "workflowName": "CI"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:31:20Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984062303/job/154071831457",
+        "name": "validate",
+        "startedAt": "2026-12-17T05:29:35Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:29:46Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984060253/job/154071823903",
+        "name": "enable",
+        "startedAt": "2026-12-17T05:29:39Z",
+        "status": "COMPLETED",
+        "workflowName": "auto-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:29:27Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984060640/job/154071828703",
+        "name": "gate",
+        "startedAt": "2026-12-17T05:29:28Z",
+        "status": "COMPLETED",
+        "workflowName": "progress-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:30:36Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984062303/job/154071831195",
+        "name": "sections",
+        "startedAt": "2026-12-17T05:29:31Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:31:20Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984062303/job/154072657700",
+        "name": "check",
+        "startedAt": "2026-12-17T05:31:20Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      }
     ],
-    "build": {
-      "__typename": "CheckRun",
-      "completedAt": "0001-01-01T00:00:00Z",
-      "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356283/job/154023626527",
-      "name": "build",
-      "startedAt": "2026-12-17T03:39:19Z",
-      "status": "IN_PROGRESS",
-      "workflowName": "CI"
-    },
-    "validate": {
-      "__typename": "CheckRun",
-      "completedAt": "2026-12-17T03:40:46Z",
-      "conclusion": "SUCCESS",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356379/job/154023505582",
-      "name": "validate",
-      "startedAt": "2026-12-17T03:38:58Z",
-      "status": "COMPLETED",
-      "workflowName": "Goals"
-    },
-    "sections": {
-      "__typename": "CheckRun",
-      "completedAt": "2026-12-17T03:39:51Z",
-      "conclusion": "SUCCESS",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356379/job/154023505991",
-      "name": "sections",
-      "startedAt": "2026-12-17T03:38:58Z",
-      "status": "COMPLETED",
-      "workflowName": "Goals"
-    }
+    "title": "Generalize Hopf smash equivariantization to arbitrary discrete groups",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873"
   },
   "completedProofs": 0,
   "scope": "Arbitrary discrete-group basic Hopf action/all-module equivalence and finite-dimensional restriction; no arbitrary-group averaging or finite-category assertion",
@@ -103,7 +153,7 @@
     "conclusion": "Equality of Hopf structure maps with the specified embeddings, not just an unmarked isomorphism",
     "proofsAdded": 0,
     "leanChanges": 0,
-    "ci": "fresh README-only head pending; prior 2638fc6c passed build/validate/sections"
+    "ci": "exact head build/validate/sections SUCCESS"
   },
   "observedAtUtc": "2026-12-17T05:30:14.540Z"
 }
