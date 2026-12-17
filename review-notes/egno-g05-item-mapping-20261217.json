@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:48:01.748Z",
-  "observedAtUtcMinus6": "2026-12-16 23:48:01 UTC−6",
+  "observedAtUtc": "2026-12-17T06:11:11.766Z",
+  "observedAtUtcMinus6": "2026-12-17 00:11:11 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -85,10 +85,11 @@
         "2.2",
         "4.3",
         "2.4",
+        "4.6",
         "4.4",
         "4.5"
       ],
-      "source": "0f5153f9a9319ee5c9430ee8440e3f9e88593441",
+      "source": "82b64ea6bbb4880b3a68caf0e775fdeef06c7788",
       "missing": 0
     },
     {
@@ -1274,7 +1275,8 @@
           "provider": "TauCetiRoadmap",
           "roadmap": "TensorMoritaAndCentres",
           "sections": [
-            "0.3"
+            "0.3",
+            "4.6"
           ],
           "stage": "open_pr_specification",
           "pr": 6631,
@@ -1295,7 +1297,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "The historical summary writes an ambiguous End_C(M). Verify the actual book notation and action↔fibre-functor bijection; do not certify that subscript from the retained summary."
+        "The historical summary writes an ambiguous End_C(M). The new 4.6 target constructs the action↔fibre-functor equivalence and distinguishes ordinary End from C-module End. The actual book subscript remains unverified; do not certify it from the retained summary."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",

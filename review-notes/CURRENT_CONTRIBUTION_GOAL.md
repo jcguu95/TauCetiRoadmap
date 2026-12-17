@@ -4,6 +4,18 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- Original #6631 now includes §4.6: finite vector-space actions versus
+  exact strong monoidal fibre functors, distinguishing ordinary End(Vec)
+  from C-module endofunctors. Nineteen old statements and all Lean are
+  preserved. The new head 82b64ea6 requires fresh CI; the genuine #6418
+  unit-block prerequisite remains. No new proof or primary-source
+  certification is counted. [Receipt](vector-fibre-actions-publication-20261217.json).
+
+- Scope reconciliation: general nonunitary infinite SL_N reconstruction
+  is already specified in #6789 at 04c6b6f8. It must not be queued as
+  unwritten. The independent original KW source remains unread; source
+  restatements and unmerged #6723 are explicitly distinguished.
+
 - G01 now has explicit native convention comparisons in original
   #6418/#6630. All A1–A3 clauses, common-image/kernel-cokernel maps and
   strict/weak 2-category composition directions are preserved. Seven
@@ -301,50 +313,29 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Next concrete work queue
 
-The elementary G05 inventory is now [itemized for all 34 nodes](egno-g05-item-mapping-20261217.json):
-15 in §2.3, six in §2.5 and 13 in §7.4. All 34 now have a related native
-candidate or main/proposed roadmap provider, including the new geometric
-tangle specifications in original #6630. Every record retains
-its historical source locator and distinguishes provider scope from primary
-statement fidelity and proof completion. Multi-case examples still include
-unqualified geometric/proalgebraic branches. Continue qualifying those
-branches and explicit module-action comparison details, instead of treating
-the 34 provider mappings as completed translations.
+This is the current queue. Work-order sections below are dated historical
+records and do not override it. The G05 inventory now maps all 44 nodes:
+15 in §2.3, six in §2.5, ten in §5.5 and 13 in §7.4. Provider mappings
+are neither literal statement certifications nor proof counts.
 
-1. Prioritize new reviewer requests and actual CI diagnostics on published
-   PRs, fixing original branches and reporting their exact tested heads.
-2. Finish new-head CI/review for #6884/#6630/#6631. The skew-primitive
-   extension #6418 now has a successful exact-head native build.
-   Repaired #6871/#6879 now
-   have successful native builds, finished 22:20:39/22:23:56 UTC−6. Repaired #6873 and #6876
-   now have successful exact-head builds. #6419, #6630, #6860 and #6854 now
-   have successful repaired native builds; retain #6860's explicit
-   unmerged #6845/#6631 supplier distinction.
-3. The DN pointed audit and absent coordinate targets are now published
-   in #6862 with native build success. Finish reviewer corrections, preserving
-   the verified C4/sVec source corrections rather than importing false
-   source assertions.
-4. Reconcile the complete G01–G18 gap matrix with actual published heads.
-   The numerical SU(2) G13 scope is now specified in #6867; follow its
-   CI and review while keeping general categorical realization distinct.
-   Verify G17's Deligne universal-property primary source and G04's
-   literal weak-based-ring source rather than declaring their historical
-   review limits cleared by adjacent topics.
-5. Continue the EGNO tensor-category gap matrix. Published roadmaps,
-   elaborated admitted statements and completed proofs remain separate
-   quantities; none of the present batches exhausts the full goal.
-6. The concrete finite triangular-Hopf/septuple classification is published
-   in #6876, consuming the existing Deligne theorem rather than duplicating it.
-   [Original-source preparation](TRIANGULAR_CLASSIFICATION_SOURCE_PREPARATION.md)
-   distinguishes the 2000 Chevalley-conditional theorem from its later
-   unconditional characteristic-zero resolution. The 2009 positive-field
-   proof loses parity when it asserts ordinary symmetric Rep(G); retain
-   the verified F₃ sVec counterexample instead of copying that stronger claim.
-7. The EGNO 5.5 Taft adapter is published in #6879, and native skew-primitive
-   calculus in original #6418. Continue the remaining item-level G05
-   examples in §§2.3, 2.5 and 7.4, checking actual parameters and native
-   model/functor contracts before broad topic references. The historical
-   ledger is not a newly reread primary source or proof certificate.
+1. Address new reviewer requests and actual CI diagnostics on original
+   branches first. New README heads #6418 a584646c, #6630 1f8c39e7 and
+   #6631 82b64ea6 require their own checks; preserve real unmerged suppliers.
+2. Reconcile G01–G18 against exact published heads. In particular #6789
+   already specifies general nonunitary infinite SL_N reconstruction;
+   #6778 is its distinct finite VOA scope, and #6867 is numerical SU(2)
+   modular-invariant classification rather than categorical realization.
+3. Finish source/comparison questions that remain: G04's literal weak-based
+   ring axioms, G17's original Deligne universal-property source, the original
+   KW reconstruction source, and the ambiguous historical End subscript
+   in EGNO 7.4.6. Do not replace these sources by invented axioms.
+4. Check remaining item-level native-to-source comparison scopes and
+   prerequisites, distinguishing definitions/native theorems from proposed
+   comparison targets. #6890/#6892/#6894 cover the rational, Lie and geometric
+   branches; #6631 now covers the explicit module examples and fibre action.
+5. Keep published specifications, admitted elaborated interfaces and
+   completed Lean proofs separate. Do not reopen already-published scope
+   or declare the full tensor-category contribution goal exhausted.
 
 ## Earlier concrete outputs
 
@@ -547,7 +538,7 @@ the 34 provider mappings as completed translations.
 
 - SUTypeUnitaryReconstruction, PR #6723: nine sections toward the infinite SU(d) C*-specialization of G10, including native parameter/letter reversal, standard Markov traces, determinant phase, full Hom reconstruction, ordinary braiding existence, morphism-generated recognition and compact realizations. Source norm/phase and projection-proof corrections have finite controls. Two admitted native Hecke signatures are not completed proofs. General nonunitary infinite reconstruction and VOA comparisons remain separate scope.
 
-## Work order
+## Historical work order (superseded by the current queue)
 
 The [finite type-A VOA endpoint check](TYPE_A_VOA_RECONSTRUCTION_ENDPOINT_CHECK.md)
 continues the realization scope left outside #6695. Original 2611.41450v2 TeX confirms an

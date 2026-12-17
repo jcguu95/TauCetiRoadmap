@@ -1,0 +1,73 @@
+{
+  "goalStatus": "active",
+  "pr": 6631,
+  "intention": 6897,
+  "head": "82b64ea6bbb4880b3a68caf0e775fdeef06c7788",
+  "priorHead": "0f5153f9a9319ee5c9430ee8440e3f9e88593441",
+  "observedAtUtc": "2026-12-17T06:11:10.448Z",
+  "observedAtUtcMinus6": "2026-12-17 00:11:10 UTC−6",
+  "audit": {
+    "newTarget": "TensorMoritaAndCentres 4.6",
+    "preservedSections": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5"
+    ],
+    "newInternalEdges": [
+      [
+        "4.6",
+        "0.3"
+      ]
+    ],
+    "cycles": 0,
+    "leanChanges": 0,
+    "proofsAdded": 0,
+    "comparisons": {
+      "finite": "ordinary k-linear right-exact End(Vec_fd), evaluated at k",
+      "all": "colimit-preserving k-linear End(Vec_all)",
+      "actionToFibre": "F(X)=X acting on k, inverse module associator gives tensorator",
+      "moduleEnd": "Fun_C(Vec,Vec) has additional constraints; not ordinarily Vec"
+    },
+    "controls": {
+      "field": "F5",
+      "scaledIdentityTensorators": 4,
+      "unitEquations": 8,
+      "inverseReconstruction": 8,
+      "wrongForwardTensoratorFailures": 2
+    },
+    "source": "Historical EGNO 7.4.6/7.4.13 locators; End subscript not primary-certified",
+    "limits": [
+      "No classification from a bare End-object isomorphism",
+      "No finite-category assertion for all Vec",
+      "Finite controls do not prove general action/fibre equivalence or faithfulness",
+      "No new proof or local Lean/Lake/Python"
+    ]
+  },
+  "unmergedSupplier": {
+    "pr": 6418,
+    "head": "a584646c73e038504c4aff2e384dba3efe44730a",
+    "roadmap": "FiniteTensorAndExactModuleCategories",
+    "section": "0.6"
+  },
+  "ci": "Fresh head requires its own CI; prior head one declared foreign unresolved reference, validate passed, build running at observation.",
+  "completedProofs": 0,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7797003459"
+}
