@@ -354,3 +354,23 @@ or an itemwise EGNO §8.27.11 coverage claim. General realization and
 classification for arbitrary modular categories remain distinct.
 [Receipt](su2-ciz-publication-20261217.json), published head 1d49cf08,
 observed 2026-12-16 20:36:57 UTC−6, new-head CI pending.
+
+G17 native-interface follow-up: original [#6419](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419)
+now states explicit special Frobenius equations, duality and
+structure-preserving-arrow inverse targets in §2.1, with one native
+class, two definitions and five admitted laws. Original Comes–Ostrik v2
+TeX/bibliography and tiny exact split-algebra/dual-number controls pass.
+The commented TeX explanation is excluded from published evidence, and
+Deligne 2007 §8.3 remains unread. This is a source-qualified native
+interface improvement, not closure of the historical primary-source gap.
+Head 5e204473 is awaiting fresh CI/review.
+[Receipt](deligne-universal-native-publication-20261217.json).
+
+Latest exact-head CI at 2026-12-16 20:51:11 UTC−6:
+[52 open own PRs](own-pr-ci-inventory-latest-20261217.json), 48 builds
+successful and four in progress (#6867/#6862/#6630/#6419), with no
+current-head failure or absent build. #6854 and #6860 now passed their
+complete repaired native builds. #6630's three source/target-group
+identity errors were corrected in original head 3d519aea; a new build
+is running. The older snapshots remain historical, and no build count
+is a theorem-proof or exact-book-node count.

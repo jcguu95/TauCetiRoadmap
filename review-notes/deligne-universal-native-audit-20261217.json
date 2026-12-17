@@ -1,0 +1,107 @@
+{
+  "base": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+  "sectionIdsPreserved": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "3.1",
+    "3.2",
+    "4.1",
+    "4.2"
+  ],
+  "newNumberedSections": 0,
+  "source": {
+    "arxiv": "0910.5695v2",
+    "sha256": "e503c1352f5937e927badc6b798ecd495b8db0c9b6e6429577a729b6ef2e7f79",
+    "originalTexBytes": 145855,
+    "liveLocator": "Deligne 8.3 immediately before Definition 6.7",
+    "commentedDraftExcluded": true,
+    "bibliography": "Deligne 2007, Algebraic groups and homogeneous spaces, pp.209–273",
+    "delignePrimaryTexRead": false
+  },
+  "nativeApi": {
+    "Mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "types": [
+      "MonObj",
+      "ComonObj",
+      "IsCommMonObj",
+      "IsMonHom",
+      "IsComonHom"
+    ],
+    "explicitSectionHypothesis": "include sf"
+  },
+  "classes": [
+    "SpecialFrobeniusObj"
+  ],
+  "definitions": [
+    "pairing",
+    "copairing"
+  ],
+  "admittedTheorems": [
+    "cocommutative",
+    "triangle_left",
+    "triangle_right",
+    "isIso_of_structure_maps",
+    "dimension_loop"
+  ],
+  "completedProofs": 0,
+  "controls": {
+    "split": {
+      "name": "split k×k",
+      "Frobenius": true,
+      "triangles": true,
+      "special": true,
+      "handle": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "chosenCounit": [
+        1,
+        1
+      ],
+      "canonicalTrace": [
+        1,
+        1
+      ],
+      "canonicalPairingDeterminant": 1,
+      "loop": 2
+    },
+    "dualNumbers": {
+      "name": "dual numbers",
+      "Frobenius": true,
+      "triangles": true,
+      "special": false,
+      "handle": [
+        [
+          0,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "chosenCounit": [
+        0,
+        1
+      ],
+      "canonicalTrace": [
+        2,
+        0
+      ],
+      "canonicalPairingDeterminant": 0,
+      "loop": 2
+    }
+  },
+  "leanCompiled": false,
+  "scope": "Static heading/source/native-form audit and tiny exact linear maps, not full universal-property proof, primary-source verification or Lean elaboration."
+}

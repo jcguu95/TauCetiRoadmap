@@ -67,13 +67,31 @@
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "disclosure": "aided by Muse Spark and Codex",
   "latestCiRepair": {
-    "head": "4ecd7ef01ed70fd07ac84ef9ab472cd07b25424e",
-    "previousHead": "f9ef2afc2f36f85d908b659b7062a268e4af300a",
-    "run": 49952085381,
-    "errorCount": 4,
-    "root": "Unspecified quotient-object and identity-label types in associator/unitor clauses inferred Group Nat; final occurs check cascaded",
-    "changes": "Explicit M.QuotientCategory object binders and (1 : H), retaining every coherence condition",
-    "comment": 7792604383,
+    "head": "3d519aea6beddcefae1c114fb38f31b20ef35f41",
+    "previousHead": "4ecd7ef01ed70fd07ac84ef9ab472cd07b25424e",
+    "previousBuildJob": 153984509371,
+    "previousBuildResult": "failure",
+    "previousBuildStartUtc": "2026-12-17T02:14:33Z",
+    "previousBuildEndUtc": "2026-12-17T02:43:58Z",
+    "previousBuildStartUtcMinus6": "2026-12-16 20:14:33 UTC−6",
+    "previousBuildEndUtcMinus6": "2026-12-16 20:43:58 UTC−6",
+    "errorCount": 3,
+    "root": "Arrow labels belong to T, not the object group H; previous explicitly typed identities were wrong",
+    "changes": "All three associator/unitor identity labels changed to (1 : T); every coherence condition retained",
+    "nativeSource": "TauCeti/Algebra/Group/CrossedModule/QuotientCategory.lean: label returns T and objEquiv identifies H with objects",
+    "comment": 7793186336,
     "ci": "New head pending; no elaboration success claimed"
-  }
+  },
+  "ciRepairHistory": [
+    {
+      "head": "4ecd7ef01ed70fd07ac84ef9ab472cd07b25424e",
+      "previousHead": "f9ef2afc2f36f85d908b659b7062a268e4af300a",
+      "run": 49952085381,
+      "errorCount": 4,
+      "root": "Unspecified quotient-object and identity-label types in associator/unitor clauses inferred Group Nat; final occurs check cascaded",
+      "changes": "Explicit M.QuotientCategory object binders and (1 : H), retaining every coherence condition",
+      "comment": 7792604383,
+      "ci": "New head pending; no elaboration success claimed"
+    }
+  ]
 }

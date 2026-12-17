@@ -4,6 +4,18 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Original Deligne interface update #6419](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419)
+  expands existing §2.1 and replaces its empty interface note with a
+  native special Frobenius property, pairing/copairing and five admitted
+  cocommutativity, triangle, morphism-inverse and dimension-loop goals.
+  The special hypothesis is retained explicitly with `include sf`.
+  Ten section ids are preserved, and exact k×k/dual-number controls pass.
+  Original Comes–Ostrik v2 TeX and bibliography were read; its commented
+  universal-property explanation is excluded. Deligne's primary §8.3
+  remains unread, and G17 is not claimed cleared. New head 5e204473 needs
+  fresh CI/review; older approval/build results concern the old head.
+  [Receipt](deligne-universal-native-publication-20261217.json).
+
 - [Numerical SU(2) CIZ classification #6867](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867)
   adds 15 targets and 46 new internal edges for the complete all-height
   A/D/E matrix classification, its uniform vacuum-label arithmetic and
@@ -35,13 +47,14 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   [Receipt](pointed-picard-publication-20261217.json). Head 93fc6e56 is
   published with native/global CI pending, not proved categorical results.
 
-  The unified 51-PR CI inventory found 47 successful builds. Four PRs
-  required verification: #6862/#6860/#6854 were running, while #6630
-  just failed on four coherence-label type errors. Its original branch is
-  now updated at 4ecd7ef0 with explicit quotient objects and `(1 : H)`;
-  all unit/associator/unitor conditions remain. New-head CI is pending.
-  [Inventory](own-pr-ci-inventory-20261217.json) records the observed heads,
-  including the historical failed f9ef2afc2 rather than disguising it.
+  The refreshed [52-PR inventory](own-pr-ci-inventory-latest-20261217.json)
+  at 2026-12-16 20:51:11 UTC−6 has 48 successful builds, four in progress
+  (#6867/#6862/#6630/#6419), no current-head failures and no missing build.
+  The historical 51-PR snapshot is retained separately. #6630's intermediate
+  4ecd7ef0 failed on three identities wrongly typed in H; the native
+  arrow labels are in T. Original branch head 3d519aea corrects all three
+  to `(1 : T)`, retaining every unit/associator/unitor condition, and
+  needs fresh CI. This does not count old successes at superseded heads.
   #6418 now has a successful exact-head build at c41bff44e, finished
   2026-12-16 20:05:25 UTC−6; validate and sections also passed. Its
   seven admitted goals and literal weak-based-ring source boundary remain.
@@ -59,15 +72,17 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   #6631, verified at its actual live head; it is not main or #6418.
   Initial sections reported zero cycles, six unresolved references solely
   to these two unmerged suppliers and no other findings; validate passed.
-  Head b6fbffa8 is published and ready for review; its CI is pending,
-  with no Lean build or proof success claimed.
+  Head b6fbffa8 now has a successful complete native build, finished
+  2026-12-16 20:35:31 UTC−6. Its four goals remain admitted; the
+  sections failure is only the declared unmerged suppliers.
   [Receipt](finite-braided-picard-publication-20261217.json).
 
   The earlier #6854 CI found four errors stemming from incompatible
   independent algebra instances and the failed SplittingDatum declaration.
   Head 48162f5eb explicitly binds its Hopf/bialgebra parameters and uses
   inherited algebra structures, retaining all mathematical conditions.
-  The original PR is updated with an explanation; new-head CI is pending.
+  The original PR's repaired head now has a successful complete build,
+  finished 2026-12-16 20:37:45 UTC−6; validate and sections also passed.
   The #6723 native complex-scalar repair now has a successful exact-head
   build at aa69ae5b6, in addition to validate and sections.
 
@@ -75,8 +90,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
-2. Check #6860's global section graph and native signatures against CI;
-   distinguish its explicit unmerged #6845/#6631 suppliers from new defects.
+2. Finish new-head CI/review for #6630 and #6419. #6860 and #6854 now
+   have successful repaired native builds; retain #6860's explicit
+   unmerged #6845/#6631 supplier distinction.
 3. The DN pointed audit and absent coordinate targets are now published
    in #6862. Finish its native/global CI and reviewer corrections, preserving
    the verified C4/sVec source corrections rather than importing false

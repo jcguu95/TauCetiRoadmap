@@ -300,7 +300,20 @@
     "root": "Independent Algebra parameters and implicit structure parameters prevented compatible coalgebra instances; later SplittingDatum errors cascaded",
     "changes": "Explicit field/ring/Hopf/bialgebra binders and inherited algebra instances; no mathematical condition weakened",
     "comment": 7792205499,
-    "ci": "New head pending; no Lean success claimed",
+    "ci": "Exact repaired head build, validate and sections passed; admitted targets remain unproved",
     "localLean": false
+  },
+  "latestHeadCI": {
+    "head": "48162f5ebf703078cd27c8c3ead463713570763d",
+    "build": "success",
+    "validate": "success",
+    "sections": "success",
+    "buildJob": 153975043928,
+    "startUtc": "2026-12-17T01:54:51Z",
+    "endUtc": "2026-12-17T02:37:45Z",
+    "startUtcMinus6": "2026-12-16 19:54:51 UTC−6",
+    "endUtcMinus6": "2026-12-16 20:37:45 UTC−6",
+    "comment": 7793270865,
+    "completedProofs": 0
   }
 }

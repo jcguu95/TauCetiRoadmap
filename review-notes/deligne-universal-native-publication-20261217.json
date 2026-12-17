@@ -1,0 +1,43 @@
+{
+  "observedAtUtc": "2026-12-17T02:51:11Z",
+  "observedAtUtcMinus6": "2026-12-16 20:51:11 UTC−6",
+  "pr": 6419,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419",
+  "intention": 6868,
+  "claimComment": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6868#issuecomment-7793208633",
+  "head": "5e204473c8fdb85398aeb1d2affb3b818d0b2e02",
+  "previousHead": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+  "branch": "jcguu95/deligne-interpolation-roadmap-20261215",
+  "worktree": "/private/tmp/tauceti-deligne-universal-native-20261217",
+  "preservedSectionIds": 10,
+  "newNumberedSections": 0,
+  "nativeClass": "SpecialFrobeniusObj",
+  "nativeDefinitions": ["pairing", "copairing"],
+  "admittedTheorems": [
+    "cocommutative", "triangle_left", "triangle_right",
+    "isIso_of_structure_maps", "dimension_loop"
+  ],
+  "completedProofs": 0,
+  "hypothesisGuard": "include sf preserves the special Frobenius assumption in every theorem",
+  "mathlib": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+  "nativeApi": ["MonObj", "ComonObj", "IsCommMonObj", "IsMonHom", "IsComonHom"],
+  "source": {
+    "arxiv": "0910.5695v2",
+    "read": "Original blocks.tex and blocks.bbl; live universal-property invocation immediately before Definition 6.7",
+    "commentedDraftExcluded": true,
+    "deligne2007OriginalRead": false,
+    "primarySourceBoundary": "Deligne 2007 section 8.3 remains unread; no verbatim primary-source claim",
+    "bibliography": "Algebraic groups and homogeneous spaces, TIFR, Mumbai, 2007, pages 209–273"
+  },
+  "tinyExactControls": {
+    "splitAlgebra": "k×k: both Frobenius equations and duality triangles; specialness; canonical counit; loop 2",
+    "dualNumbers": "Both Frobenius equations and triangles hold; handle maps 1 to 2x; specialness fails",
+    "canonicalTrace": "Dual numbers have canonical trace (2,0), degenerate pairing; distinguish chosen Frobenius counit (0,1)"
+  },
+  "audit": "deligne-universal-native-audit-20261217.json",
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419#issuecomment-7793253783",
+  "ci": "New native head in progress; historical comment-only head success does not validate it",
+  "noLocalLeanLakePythonCache": true,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex"
+}
