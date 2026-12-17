@@ -1,0 +1,31 @@
+{
+  "sections": {
+    "SemisimpleCentralDoubleQuotients": 14
+  },
+  "newTargets": 14,
+  "directEdges": 100,
+  "supplierRoadmaps": 7,
+  "newTargetCycles": 0,
+  "sourceLabels": {
+    "Z": [
+      "def2.1.2",
+      "ex2.1.5",
+      "lem3.2.x",
+      "lem3.3.x",
+      "coro3.1",
+      "pro3.1.x",
+      "thm2.x",
+      "eqr",
+      "lem3.0.0.x",
+      "pro4.3",
+      "coro4.1",
+      "lem4.1",
+      "pro4.2.x"
+    ],
+    "S": [],
+    "LW": []
+  },
+  "sourceLabelCount": 13,
+  "missing": [],
+  "limits": "Targeted direct-heading/source-label audit; no full independent proof verification or global CI"
+}

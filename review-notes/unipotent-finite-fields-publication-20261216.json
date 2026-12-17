@@ -90,5 +90,15 @@
       "status": "new head queued",
       "localLean": "not run"
     }
-  ]
+  ],
+  "latestVerifiedBuild": {
+    "head": "4da4f0bd5e90e78ee7cfc631c8e2effa377c23ff",
+    "job": 153882216981,
+    "status": "SUCCESS",
+    "completedUTC": "2026-12-17T00:00:44Z",
+    "completedUTCMinus6": "2026-12-16T18:00:44-06:00",
+    "validate": "SUCCESS",
+    "sections": "18 genuine unmerged #6721 supplier references",
+    "comment": 7790021787
+  }
 }

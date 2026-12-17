@@ -1,0 +1,39 @@
+{
+  "parameters": {
+    "p": 7,
+    "q": 3,
+    "t": 2
+  },
+  "sourceDerivedR": "sum omega^(-jk) e_(a^i b^j) x^k tensor y^i z_k x^(-j)",
+  "printedR": "sum omega^(jk) e_(a^i b^j) x^k tensor y^i z_k x^j",
+  "quotientControl": {
+    "printedGroupMap": "a^i b^j -> a^i b^(-j)",
+    "lhs": [
+      2,
+      2
+    ],
+    "rhs": [
+      4,
+      2
+    ],
+    "homomorphic": false
+  },
+  "invertibleCharacterPairs": 81,
+  "pointedCentralizerCharacters": 3,
+  "pointedFactor": {
+    "label": "l",
+    "x": "omega^(-l)",
+    "e": "delta_(g,b^l)",
+    "z": "delta_(k,l)",
+    "y": "1",
+    "braiding": "omega^(-lL)",
+    "twist": "omega^(-l^2)"
+  },
+  "dimensions": {
+    "A0": 63,
+    "A": 1323,
+    "DGroup": 441,
+    "pointedFactor": 3
+  },
+  "limits": "Tiny exact group/character exponent controls, not full Hopf algebra or category proofs"
+}

@@ -1,0 +1,97 @@
+{
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6849",
+  "intention": 6848,
+  "head": "4a01deda9b0801c6df977e63bb54da791359b2e3",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "targets": 14,
+  "directEdges": 100,
+  "supplierRoadmaps": 7,
+  "sourceLabels": 13,
+  "suppliers": [
+    {
+      "pr": 6845,
+      "head": "e4a43d43539af47e78c3423a8738f29f0fd952cf"
+    },
+    {
+      "pr": 6847,
+      "head": "8acedeaea8178964ee9059a8d79f3174c667ef28"
+    }
+  ],
+  "source": {
+    "arxiv": "2403.02643v2",
+    "format": "original TeX",
+    "sha256": "07b2b347f4a769b97e8f6045e27edb5b379293c0b86ed4c7b0da471756587bfc"
+  },
+  "checks": {
+    "missingDirectLocators": 0,
+    "newTargetCycles": 0,
+    "diff": "passed",
+    "smallExact": {
+      "parameters": {
+        "p": 7,
+        "q": 3,
+        "t": 2
+      },
+      "sourceDerivedR": "sum omega^(-jk) e_(a^i b^j) x^k tensor y^i z_k x^(-j)",
+      "printedR": "sum omega^(jk) e_(a^i b^j) x^k tensor y^i z_k x^j",
+      "quotientControl": {
+        "printedGroupMap": "a^i b^j -> a^i b^(-j)",
+        "lhs": [
+          2,
+          2
+        ],
+        "rhs": [
+          4,
+          2
+        ],
+        "homomorphic": false
+      },
+      "invertibleCharacterPairs": 81,
+      "pointedCentralizerCharacters": 3,
+      "pointedFactor": {
+        "label": "l",
+        "x": "omega^(-l)",
+        "e": "delta_(g,b^l)",
+        "z": "delta_(k,l)",
+        "y": "1",
+        "braiding": "omega^(-lL)",
+        "twist": "omega^(-l^2)"
+      },
+      "dimensions": {
+        "A0": 63,
+        "A": 1323,
+        "DGroup": 441,
+        "pointedFactor": 3
+      },
+      "limits": "Tiny exact group/character exponent controls, not full Hopf algebra or category proofs"
+    },
+    "remoteCI": "queued",
+    "buildJob": 153917676460,
+    "validateJob": 153917677813,
+    "sectionsJob": 153917677352,
+    "localLean": "not run",
+    "localPython": "not run"
+  },
+  "corrections": [
+    "Derive R from actual Fourier dual basis, negative jk and negative j group exponent",
+    "Construct actual pointed lines, not assume Rep(B) inclusion",
+    "Compute complete quotient grouplikes from actual coalgebra basis",
+    "Both group/function Hopf tensor obstructions distinct from categorical factorization"
+  ],
+  "limits": [
+    "Specification and admitted signatures, not completed proofs",
+    "External classification not independently formalized",
+    "Exotic pointed families excluded",
+    "No PDF/image inspection"
+  ],
+  "labelsRequested": [
+    7790018311,
+    7790019544
+  ],
+  "timelineUTCMinus6": {
+    "published": "2026-12-16 18:04:46"
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

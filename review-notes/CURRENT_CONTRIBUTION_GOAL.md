@@ -375,3 +375,9 @@ Published 14 central quotient/matrix/ribbon targets and seven finite nonsemisimp
 ## Finite-group double subcategories: published #6847
 
 Published 22 classification/lattice/centralizer/prime/Gauss-sum/pointed-de-equivariantization targets and two generic projective scalar-block induction/trace suppliers. Direct audit: 180 edges, 11 suppliers, 39 original labels, no missing direct heading or new-target cycle. All 55 old induction/restriction section IDs are preserved. Tiny C2 exact controls distinguish prime ordinary double from two nondegenerate semion factors of the twisted double. Remote CI pending; specification, not completed proofs. Receipt: finite-group-double-subcategories-publication-20261216.json. Continue qualifying concrete central Hopf quotient examples against the actual source coordinates, particularly A(p,q) R-matrix signs and categorical factor inclusions; goal remains active.
+
+## Semisimple central double quotients: published #6849
+
+Published 14 A(p,q) targets, 100 direct edges, seven suppliers and 13 original labels. Original Fourier dual-basis calculation corrects the displayed R sign; actual pointed lines give the categorical inclusion. Both Hopf tensor-factor obstructions are explicit, distinct from categorical prime factorization. Tiny exact (7,3,2) controls passed. Genuine unmerged #6845/#6847 suppliers retained; CI queued. Receipt: semisimple-central-double-quotients-publication-20261216.json. Goal remains active. Next: qualify reduced-Yetter–Drinfeld doubles and exotic pointed modular families against actual character and ribbon hypotheses.
+
+#6792 repaired-head Lean build passed at 18:00:44 UTC−6; validate successful, sections concern only genuine unmerged #6721. Admitted interfaces, not theorem proofs.
