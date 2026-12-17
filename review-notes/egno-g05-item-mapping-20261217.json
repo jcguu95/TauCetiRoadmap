@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:04:03.249Z",
-  "observedAtUtcMinus6": "2026-12-16 23:04:03 UTC−6",
+  "observedAtUtc": "2026-12-17T05:07:13.514Z",
+  "observedAtUtcMinus6": "2026-12-16 23:07:13 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -607,10 +607,45 @@
           "pr": 6631,
           "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
           "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native scheme-module and QCoh symmetric tensor categories",
+          "provider": "Mathlib",
+          "module": "TauCeti.AlgebraicGeometry.Modules.Tensor.Product",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native affine QCoh equivalence and strong monoidal tilde",
+          "provider": "Mathlib",
+          "module": "TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Finite-presentation tensor and locally-Noetherian kernel closure",
+          "provider": "Mathlib",
+          "module": "TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Finite-locally-free monoidal property and QCoh dualizable criterion",
+          "provider": "Mathlib",
+          "module": "TauCeti.AlgebraicGeometry.VectorBundle.Dual.Dualizable",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Finite locally constant sheaf tensor/kernel/cokernel closure, with site hypotheses",
+          "provider": "Mathlib",
+          "module": "TauCeti.CategoryTheory.Sites.LocallyConstant.Tensor",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
         }
       ],
       "remainingSourceQuestions": [
-        "QCoh on schemes, the affine comparison, coherent sheaves on noetherian schemes, vector bundles and local systems are distinct geometric cases. The bimodule provider does not cover them."
+        "Five geometric cases have verified native suppliers; this is not a source-shaped whole-example certification. Site hypotheses and full-subcategory/affine tensor comparisons remain explicit review items. See geometric-tensor-native-supplier-survey-20261217.json."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",

@@ -4,6 +4,15 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- The geometric example EGNO 2.3.13 now has eleven exact pinned native
+  source suppliers: scheme/QCoh monoidality, affine tilde, coherent
+  closure, finite-locally-free/dualizable comparisons and finite locally
+  constant tensor/kernel/cokernel closure. The remaining work is explicit
+  category/affine/forgetful packaging and topological-site hypothesis
+  discharge, not rebuilding these native theorems. No full book-node
+  certification is claimed.
+  [Survey](geometric-tensor-native-supplier-survey-20261217.json).
+
 - [Native Lie-representation tensor comparisons #6892](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6892)
   adds HopfBraidingAndDoubles §§4.1–4.2 on native LieModuleCat/FGLieModuleCat.
   Existing enveloping action, Hom, submodule, Hopf, tensor and dual theorems
