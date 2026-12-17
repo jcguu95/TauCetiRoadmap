@@ -118,10 +118,32 @@
   ],
   "sourceScope": "Original TeX §§5.1–5.5 fully read; public arXiv lists v1 only; no PDF/images, journal text or original external Carnovale proof read",
   "correctionNote": "POINTED_PICARD_SOURCE_CORRECTIONS.md",
-  "ci": "Initial checks pending; no elaboration success claimed",
+  "ci": "Validate passed; sections has only the seven explicit unmerged-supplier references; build in progress, no elaboration success claimed",
   "comment": 7792539301,
   "recordedOriginalHeadsChecked": 50,
   "overlappingNewSectionIds": 0,
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
-  "assistance": "aided by Muse Spark and Codex"
+  "assistance": "aided by Muse Spark and Codex",
+  "initialCi": {
+    "head": "93fc6e5609083cc0ccbdc183f55bb411cdd8b8e9",
+    "sections": {
+      "job": 153982461883,
+      "conclusion": "failure",
+      "cycles": 0,
+      "unresolved": 7,
+      "otherFindings": 0,
+      "supplierBreakdown": {
+        "pr6631": 1,
+        "pr6860": 6
+      }
+    },
+    "validate": {
+      "job": 153982461425,
+      "conclusion": "success"
+    },
+    "build": {
+      "job": 153982461122,
+      "status": "in_progress_at_observation"
+    }
+  }
 }
