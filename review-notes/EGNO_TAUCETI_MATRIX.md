@@ -353,7 +353,8 @@ D permutation's vacuum error and E7's non-PSD example are explicit. The
 or an itemwise EGNO §8.27.11 coverage claim. General realization and
 classification for arbitrary modular categories remain distinct.
 [Receipt](su2-ciz-publication-20261217.json), published head 1d49cf08,
-observed 2026-12-16 20:36:57 UTC−6, new-head CI pending.
+observed build success at 2026-12-16 21:05:54 UTC−6; validate passed,
+with only the declared unmerged full-centre reference in sections.
 
 G17 native-interface follow-up: original [#6419](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419)
 now states explicit special Frobenius equations, duality and
@@ -366,11 +367,24 @@ interface improvement, not closure of the historical primary-source gap.
 Head 5e204473 is awaiting fresh CI/review.
 [Receipt](deligne-universal-native-publication-20261217.json).
 
-Latest exact-head CI at 2026-12-16 20:51:11 UTC−6:
-[52 open own PRs](own-pr-ci-inventory-latest-20261217.json), 48 builds
-successful and four in progress (#6867/#6862/#6630/#6419), with no
+Latest recorded exact-head CI at 2026-12-16 21:08:24 UTC−6:
+[53 open own PRs](own-pr-ci-inventory-latest-20261217.json), 50 builds
+successful and three in progress (#6871/#6630/#6419), with no
 current-head failure or absent build. #6854 and #6860 now passed their
 complete repaired native builds. #6630's three source/target-group
 identity errors were corrected in original head 3d519aea; a new build
 is running. The older snapshots remain historical, and no build count
 is a theorem-proof or exact-book-node count.
+
+G05 concrete E(n) follow-up: [#6871](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871)
+adds sixteen all-rank exterior-bosonization/representation/R-matrix targets,
+42 internal edges and eleven native definitions/structures with four admitted
+goals. Both general bosonization and R-matrix suppliers are in main.
+The actual x_i ↦ d_i c adapter, super differential X_i P, determinant
+sign, transpose inverse, noncentral monodromy and marked twist/congruence
+operations are explicit. Original CC/PSV TeX and tiny exact rank-0/1/2
+controls pass; the EGNO Example 5.5.8 locator is from the retained ledger,
+not a newly reread primary book source. This improves one individual Hopf
+example family, not all of G05 or arbitrary braided-category classification.
+Head 0a504c8b is published, with CI running.
+[Receipt](exterior-bosonization-publication-20261217.json).

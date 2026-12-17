@@ -18,7 +18,15 @@
   "admittedTheorems": 4,
   "completedProofs": 0,
   "tinyExactControls": {
-    "heights": [3, 4, 6, 8, 12, 18, 30],
+    "heights": [
+      3,
+      4,
+      6,
+      8,
+      12,
+      18,
+      30
+    ],
     "candidateMatrices": 16,
     "TSupport": "exact integer congruences",
     "SCommutation": "exact reduction of sine commutators modulo Phi_(2n)",
@@ -60,9 +68,11 @@
       "finishedAtUtc": "2026-12-17T02:36:55Z"
     },
     "build": {
-      "result": "in_progress",
+      "result": "success",
       "job": 153994968992,
-      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703190/job/153994968992"
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703190/job/153994968992",
+      "startedAtUtc": "2026-12-17T02:36:30Z",
+      "finishedAtUtc": "2026-12-17T03:05:54Z"
     },
     "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867#issuecomment-7793084494",
     "scope": "Initial exact-head CI read; no elaboration or proof success claimed."
@@ -71,5 +81,34 @@
   "noLocalCache": true,
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "aiDisclosure": "aided by Muse Spark and Codex",
-  "scope": "Numerical CIZ roadmap and explicit categorical necessary-condition adapter; not categorical realization of every matrix, complete uniform proof, or exact coverage of every EGNO node."
+  "scope": "Numerical CIZ roadmap and explicit categorical necessary-condition adapter; not categorical realization of every matrix, complete uniform proof, or exact coverage of every EGNO node.",
+  "latestHeadCI": {
+    "head": "1d49cf0814286c3989db7f0032651cf92cea410d",
+    "build": {
+      "name": "build",
+      "conclusion": "SUCCESS",
+      "status": "COMPLETED",
+      "startedAt": "2026-12-17T02:36:30Z",
+      "completedAt": "2026-12-17T03:05:54Z",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703190/job/153994968992"
+    },
+    "validate": {
+      "name": "validate",
+      "conclusion": "SUCCESS",
+      "status": "COMPLETED",
+      "startedAt": "2026-12-17T02:36:30Z",
+      "completedAt": "2026-12-17T02:38:56Z",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703095/job/153994968488"
+    },
+    "sections": {
+      "name": "sections",
+      "conclusion": "FAILURE",
+      "status": "COMPLETED",
+      "startedAt": "2026-12-17T02:36:29Z",
+      "completedAt": "2026-12-17T02:36:57Z",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703095/job/153994968865"
+    },
+    "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867#issuecomment-7793607140",
+    "scope": "Complete current-head native build passed; admitted theorem signatures remain unproved; sections only has already recorded unmerged suppliers"
+  }
 }

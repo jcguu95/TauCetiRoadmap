@@ -1,0 +1,71 @@
+{
+  "targets": 16,
+  "internalEdges": 42,
+  "cycles": 0,
+  "suppliersVerified": [
+    "HopfologicalAlgebra",
+    "HopfBraidingAndDoubles"
+  ],
+  "sourceLabelsVerified": 7,
+  "nativeDefinitions": 11,
+  "admittedTheorems": 4,
+  "exactControls": {
+    "field": "F_101",
+    "ranks": [
+      {
+        "rank": 0,
+        "dimension": 2,
+        "passed": [
+          "coproduct relations",
+          "super differential conversion",
+          "zero",
+          "additive twists",
+          "transpose product",
+          "mixed R identity",
+          "inverse",
+          "twist transport"
+        ]
+      },
+      {
+        "rank": 1,
+        "dimension": 4,
+        "passed": [
+          "coproduct relations",
+          "super differential conversion",
+          "zero",
+          "additive twists",
+          "transpose product",
+          "mixed R identity",
+          "inverse",
+          "twist transport"
+        ]
+      },
+      {
+        "rank": 2,
+        "dimension": 8,
+        "passed": [
+          "coproduct relations",
+          "super differential conversion",
+          "zero",
+          "additive twists",
+          "transpose product",
+          "mixed R identity",
+          "inverse",
+          "twist transport",
+          "negative determinant",
+          "noncentral witness"
+        ]
+      }
+    ]
+  },
+  "sourceHashes": {
+    "PSV": "40ad7b1be545ec6002e45f063d765bf180e065deb9931384615f4f33d2bafffc",
+    "CC": "bc0fa0669d93f252c599549e9b782d9e7018bbcf5022adc5ed45ad20bbd4212c"
+  },
+  "limits": [
+    "No Lean elaboration or proofs performed locally",
+    "Finite-field controls do not prove all-rank/all-field theorems",
+    "1999 original classification and EGNO primary example not reread",
+    "Zulip live search requires authentication; no absence claim"
+  ]
+}

@@ -1,31 +1,57 @@
 {
-  "observedAtUtc": "2026-12-17T02:51:11Z",
-  "observedAtUtcMinus6": "2026-12-16 20:51:11 UTC−6",
+  "observedAtUtc": "2026-12-17T03:08:24Z",
+  "observedAtUtcMinus6": "2026-12-16 21:08:24 UTC−6",
   "query": "All open author jcguu95 PRs; exact current head status rollups",
-  "reportedCount": 52,
-  "returned": 52,
+  "reportedCount": 53,
+  "returned": 53,
   "totals": {
-    "success": 48,
+    "success": 50,
     "failure": 0,
-    "pending": 4,
+    "pending": 3,
     "absent": 0
   },
   "prs": [
+    {
+      "number": 6871,
+      "title": "Add all-rank exterior bosonization tensor categories and braiding computations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871",
+      "head": "0a504c8ba68259abd493222bc08560d837e3501a",
+      "build": {
+        "name": "build",
+        "conclusion": null,
+        "status": "IN_PROGRESS",
+        "startedAt": "2026-12-17T03:07:39Z",
+        "completedAt": null,
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976686/job/154009052378"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": null,
+        "status": "IN_PROGRESS",
+        "startedAt": "2026-12-17T03:07:38Z",
+        "completedAt": null,
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976569/job/154009051836"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": null,
+        "status": "IN_PROGRESS",
+        "startedAt": "2026-12-17T03:07:39Z",
+        "completedAt": null,
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976569/job/154009051444"
+      }
+    },
     {
       "number": 6867,
       "title": "Specify numerical SU2 CIZ A-D-E classification and categorical comparison",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867",
       "head": "1d49cf0814286c3989db7f0032651cf92cea410d",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
-        "conclusion": null,
-        "status": "IN_PROGRESS",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
         "startedAt": "2026-12-17T02:36:30Z",
-        "completedAt": null,
+        "completedAt": "2026-12-17T03:05:54Z",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703190/job/153994968992"
       },
       "validate": {
@@ -50,16 +76,12 @@
       "title": "roadmap: explicit pointed Picard crossed module and cokernel quotients",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862",
       "head": "93fc6e5609083cc0ccbdc183f55bb411cdd8b8e9",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
-        "conclusion": null,
-        "status": "IN_PROGRESS",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
         "startedAt": "2026-12-17T02:10:20Z",
-        "completedAt": null,
+        "completedAt": "2026-12-17T02:55:16Z",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49956965650/job/153982461122"
       },
       "validate": {
@@ -84,10 +106,6 @@
       "title": "roadmap: finite braided Picard crossed module and centre comparison",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6860",
       "head": "b6fbffa8ed79179560134604073677cac54460f4",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -118,9 +136,6 @@
       "title": "Coalgebra projections and generalized cocycle deformations",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6854",
       "head": "48162f5ebf703078cd27c8c3ead463713570763d",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -151,10 +166,6 @@
       "title": "Finite reduced YD doubles and prime ribbon H categories",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6852",
       "head": "96879a639468535e3ee634eb3b3d928135adce7e",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -185,10 +196,6 @@
       "title": "Semisimple central double quotients and explicit prime factors",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6849",
       "head": "4a01deda9b0801c6df977e63bb54da791359b2e3",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -219,10 +226,6 @@
       "title": "Finite-group double subcategories and prime factors",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6847",
       "head": "277de91f7cfd7ad50c04eecaf5ed4906dd2641e1",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -253,9 +256,6 @@
       "title": "Central Hopf quotients and finite ribbon centralizers",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6845",
       "head": "6603bb812e141d54c798f82ff78d79939ccdbb09",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -286,9 +286,6 @@
       "title": "Fiber functors on equivariantizations and coherent Clifford data",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6843",
       "head": "86c18bdc95d9d54c33020223c1fd1882d191b3d2",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -319,10 +316,6 @@
       "title": "Arithmetic Nichols rigidity and positive-characteristic pointed generation",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6841",
       "head": "e8d403a06a48319a7cd1f47661c8b5b1364d4f41",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -353,10 +346,6 @@
       "title": "Coherent Hopf bi-Galois foldings and graded representations",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6838",
       "head": "5bd951b9dbbc4efd482743fd64c650dc04c20a10",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -387,10 +376,6 @@
       "title": "Specify odd-order Nichols support and integral obstruction library",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6835",
       "head": "613631eeda4922d7a013e2ca6dbe81c0fcccc1e2",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -421,10 +406,6 @@
       "title": "Add principal diagonal Hopf liftings and comodule equivalences roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6833",
       "head": "6be06dd147587d92f7d84151f18336ce47a5d67d",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -455,10 +436,6 @@
       "title": "Add Deligne abelian envelopes and tensor ideal roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6828",
       "head": "8a1a9900c454a858bad6df2859856d9a2d1c4fe3",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -489,10 +466,6 @@
       "title": "Specify diagonal Nichols presentations and pointed Hopf generation",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6822",
       "head": "e03c70e543fce0038aa6844e17fbdbae869554a5",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -523,9 +496,6 @@
       "title": "Specify Brauer–Picard homotopy classification and higher-groupoid nerves",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6817",
       "head": "42308638019655e1aec7fd4e9783e42f4b82a4ca",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -556,10 +526,6 @@
       "title": "Specify CS5 braid computation and circuit fault-tolerance suppliers",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6810",
       "head": "d1860fdf049f3837c3b7454a6d624c82ea2d8d3d",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -590,10 +556,6 @@
       "title": "Specify topological quantum order and spectral stability",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6798",
       "head": "9684c7a93099b54e32f6c79e9ea0ffc175473a9f",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -624,10 +586,6 @@
       "title": "Specify modular functors, anomaly correction and genus-zero reconstruction",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6794",
       "head": "108139c0124f6e1ef59ef65f9bfd19fc022220c5",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -658,10 +616,6 @@
       "title": "Unipotent character sheaves over finite fields and all pure inner forms",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6792",
       "head": "4da4f0bd5e90e78ee7cfc631c8e2effa377c23ff",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -692,10 +646,6 @@
       "title": "General SL_N tensor reconstruction and complex determinant model",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6789",
       "head": "04c6b6f8b11c5fa9ebf064b43339599fa0874439",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -726,10 +676,6 @@
       "title": "Accessible tensor towers, localization necessity and compact reconstruction",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6785",
       "head": "909aba870da8d6fc82642e20c5354c2cc95cf7bc",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -760,10 +706,6 @@
       "title": "Add finite type-A VOA realization and quantum W-algebra roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778",
       "head": "bc6a4c261a3ed852a113264d1dd8bb7bcb3b36e5",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -794,10 +736,6 @@
       "title": "Specify geometric braided functors and braid semisimplicity",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6773",
       "head": "8853f1a02463cfa39c895815adc47ea4a878555a",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -828,10 +766,6 @@
       "title": "Specify canonical tensor deformations of local systems",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6771",
       "head": "7bfbea6e7fbf50bc952c0d81429554a3a7513d02",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -862,9 +796,6 @@
       "title": "Extend InductionRestriction with finite-index semisimplicity transfer",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6769",
       "head": "2428a6a61f612b9ce6b6a3698d2d47262c133398",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -895,9 +826,6 @@
       "title": "Universal abelian tensor factorizations",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6766",
       "head": "55c9e68c7c6d166a6248311a09abf85b2a6fcd3b",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -928,10 +856,6 @@
       "title": "Constructive tensor endomorphism localizations",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6764",
       "head": "ac909ef4803204be035a8928ad6bee231a563032",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -962,10 +886,6 @@
       "title": "G2 tensor-category reconstruction with corrected small levels",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6762",
       "head": "b92a213305bc9d6e78499862f3a5edfe725d72b0",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -996,9 +916,6 @@
       "title": "Cubic braid algebras and G2 path rigidity",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6759",
       "head": "833bfafd4ce1ceee797ffc4d8aa2b0b74672f718",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1029,10 +946,6 @@
       "title": "Specify polynomial G2 bases, recognition and pivotal deformations",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6755",
       "head": "a62a09960fcda9d2566c7656a8484fce7648f93b",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1063,10 +976,6 @@
       "title": "Add Deligne skein recognition and deformation roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738",
       "head": "b5daf0584c9f05722f1b4940ae0eca604e48fb90",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1097,9 +1006,6 @@
       "title": "Add finite-group lattice anyon roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6729",
       "head": "d9e233c66d427a75b96d8386ac3b76920b3b8f16",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1130,10 +1036,6 @@
       "title": "Add graded centres and graph-HQFT comparison roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725",
       "head": "56fc70a8c92c7e4e711a6705234bed41e6ac32fd",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1164,9 +1066,6 @@
       "title": "Add SU(d)-type unitary reconstruction roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723",
       "head": "aa69ae5b6381a65ef24a9c8778a00290b6afd48e",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1197,9 +1096,6 @@
       "title": "Unipotent character sheaves and modular packets: seven sections",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6721",
       "head": "31eb8d8814feb855f606bab670ddcfeaf6e1afed",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1230,10 +1126,6 @@
       "title": "Specify the Turaev-Viro ribbon-centre TQFT comparison",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6718",
       "head": "37baa516283a7c1828709b4fc18f8ca997785b46",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1264,10 +1156,6 @@
       "title": "Add crossed-module homotopy state-sum roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6715",
       "head": "0d8b1f1596081bce5f51885d8fc371559d6b3348",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1298,10 +1186,6 @@
       "title": "Add weakly group-theoretical braid-image roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6700",
       "head": "c047a2aee09292a01825f29212e5751c3c64a5fc",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1332,9 +1216,6 @@
       "title": "Add type-A Verlinde fusion reconstruction roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695",
       "head": "4e36205229df9909d34bb6e27825595cc553c4ab",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1365,9 +1246,6 @@
       "title": "Specify finite-group central algebras, local modules and characters",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6691",
       "head": "cc4684538f038c84e6f11c8c122de401e357fe11",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1398,9 +1276,6 @@
       "title": "Specify full centres, algebra Morita classes and categorical modular invariants",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6689",
       "head": "35749890cbbe387c7fe7467b470917b491bda5f5",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1431,9 +1306,6 @@
       "title": "Specify finite braid images of twisted doubles and group-theoretical categories",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6687",
       "head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1464,10 +1336,6 @@
       "title": "Specify Turaev-Viro state sums and projector state spaces",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681",
       "head": "708c8cc42d922539c6517a198f0089c15a2340ea",
-      "labels": [
-        "awaiting-review",
-        "awaiting-dependencies"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1498,9 +1366,6 @@
       "title": "Specify Reshetikhin-Turaev surgery invariants",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675",
       "head": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1531,11 +1396,6 @@
       "title": "Extend finite-tensor Morita theory with induction, duality and Lagrange",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
       "head": "2727390f38b643a25edf4e0fc4d0bff9c7a2aa13",
-      "labels": [
-        "awaiting-review",
-        "ai-found-no-errors",
-        "awaiting-human-approval"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1566,9 +1426,6 @@
       "title": "Specify general monoidal strictification and categorical groups",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
       "head": "3d519aea6beddcefae1c114fb38f31b20ef35f41",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": null,
@@ -1599,9 +1456,6 @@
       "title": "Clarify VOA translation, morphism and weak-module transplant interfaces",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6434",
       "head": "999b2919bf3a6578ecf508ed94e52b96406ba5c5",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1632,11 +1486,6 @@
       "title": "Add Drinfeld associators and quantization roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420",
       "head": "337296f8efbb324fdead61a9965ed794bd261207",
-      "labels": [
-        "awaiting-review",
-        "ai-found-no-errors",
-        "awaiting-human-approval"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1667,11 +1516,6 @@
       "title": "Add Deligne interpolation categories roadmap",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419",
       "head": "5e204473c8fdb85398aeb1d2affb3b818d0b2e02",
-      "labels": [
-        "awaiting-review",
-        "ai-found-no-errors",
-        "awaiting-human-approval"
-      ],
       "build": {
         "name": "build",
         "conclusion": null,
@@ -1682,10 +1526,10 @@
       },
       "validate": {
         "name": "validate",
-        "conclusion": null,
-        "status": "IN_PROGRESS",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
         "startedAt": "2026-12-17T02:48:57Z",
-        "completedAt": null,
+        "completedAt": "2026-12-17T02:51:16Z",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49962409885/job/154000629149"
       },
       "sections": {
@@ -1702,9 +1546,6 @@
       "title": "Add finite and fusion tensor-category roadmap extensions",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
       "head": "c41bff44e1bf349e3bc1d3301f51b4508506a4c6",
-      "labels": [
-        "awaiting-review"
-      ],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1735,7 +1576,6 @@
       "title": "Specify finite-group double modular data and rank-bounded finiteness",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/5469",
       "head": "36fcc05877e7a9c82ed2ba9c0bc2cef70f232375",
-      "labels": [],
       "build": {
         "name": "build",
         "conclusion": "SUCCESS",
@@ -1762,5 +1602,5 @@
       }
     }
   ],
-  "scope": "Build results verify native elaboration at the recorded head, not mathematical proof or source fidelity."
+  "scope": "Current-head native build status only; not all-checks-passed, proof completion or exact-book-node counts"
 }

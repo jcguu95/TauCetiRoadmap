@@ -4,6 +4,17 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Exterior bosonization tensor categories #6871](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871)
+  adds 16 all-rank E(n) targets and 42 internal edges for the actual
+  exterior/crossed-product Hopf model, super-module tensor comparison,
+  radicals/projectives/Ext¹, determinant R-matrices, pseudosymmetry and
+  explicit marked twist/congruence orbits. Both suppliers are in main.
+  Eleven actual native definitions/structures and four admitted goals
+  accompany original CC/PSV TeX and exact rank-0/1/2 F_101 controls.
+  The source boundary, unmarked-equivalence distinction and subgroup
+  limitation are explicit. Head 0a504c8b is published, with Lean CI running.
+  [Receipt](exterior-bosonization-publication-20261217.json).
+
 - [Original Deligne interface update #6419](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419)
   expands existing §2.1 and replaces its empty interface note with a
   native special Frobenius property, pairing/copairing and five admitted
@@ -28,9 +39,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   value. Head 1d49cf08 is published for review. CI is pending; numerical
   classification is not general categorical realization. Only the
   categorical application consumes unmerged full-centre supplier #6689.
-  Initial CI validate passed; sections reports zero cycles, one
+  Exact-head native build and validate passed; sections reports zero cycles, one
   unresolved reference solely to the declared #6689 supplier, and
-  zero other findings. Native build remains in progress.
+  zero other findings. Four goals remain admitted.
   [Receipt](su2-ciz-publication-20261217.json).
 
 - [Explicit pointed Picard computation #6862](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862)
@@ -45,12 +56,13 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   [the source audit](POINTED_PICARD_SOURCE_CORRECTIONS.md); the roadmap
   retains the real quadratic conditions instead of copying those assertions.
   [Receipt](pointed-picard-publication-20261217.json). Head 93fc6e56 is
-  published with native/global CI pending, not proved categorical results.
+  published with native build and validate passed. Sections retains only
+  seven declared unmerged references; these are not proved categorical results.
 
-  The refreshed [52-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 20:51:11 UTC−6 has 48 successful builds, four in progress
-  (#6867/#6862/#6630/#6419), no current-head failures and no missing build.
-  The historical 51-PR snapshot is retained separately. #6630's intermediate
+  The refreshed [53-PR inventory](own-pr-ci-inventory-latest-20261217.json)
+  at 2026-12-16 21:08:24 UTC−6 has 50 successful builds, three in progress
+  (#6871/#6630/#6419), no current-head failures and no missing build.
+  The historical 51/52-PR snapshots are retained separately. #6630's intermediate
   4ecd7ef0 failed on three identities wrongly typed in H; the native
   arrow labels are in T. Original branch head 3d519aea corrects all three
   to `(1 : T)`, retaining every unit/associator/unitor condition, and
@@ -94,7 +106,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
    have successful repaired native builds; retain #6860's explicit
    unmerged #6845/#6631 supplier distinction.
 3. The DN pointed audit and absent coordinate targets are now published
-   in #6862. Finish its native/global CI and reviewer corrections, preserving
+   in #6862 with native build success. Finish reviewer corrections, preserving
    the verified C4/sVec source corrections rather than importing false
    source assertions.
 4. Reconcile the complete G01–G18 gap matrix with actual published heads.

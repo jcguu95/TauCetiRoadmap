@@ -1,0 +1,123 @@
+{
+  "goalStatus": "active",
+  "observedAtUtcMinus6": "2026-12-16 21:08:24 UTC−6",
+  "pr": 6871,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871",
+  "intention": 6870,
+  "head": "0a504c8ba68259abd493222bc08560d837e3501a",
+  "base": "65685a00fc5107bc6ae496493620b968af23d6b8",
+  "branch": "jcguu95/exterior-bosonization-20261217",
+  "tauCetiPin": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+  "mathlibPin": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+  "audit": {
+    "targets": 16,
+    "internalEdges": 42,
+    "cycles": 0,
+    "suppliersVerified": [
+      "HopfologicalAlgebra",
+      "HopfBraidingAndDoubles"
+    ],
+    "sourceLabelsVerified": 7,
+    "nativeDefinitions": 11,
+    "admittedTheorems": 4,
+    "exactControls": {
+      "field": "F_101",
+      "ranks": [
+        {
+          "rank": 0,
+          "dimension": 2,
+          "passed": [
+            "coproduct relations",
+            "super differential conversion",
+            "zero",
+            "additive twists",
+            "transpose product",
+            "mixed R identity",
+            "inverse",
+            "twist transport"
+          ]
+        },
+        {
+          "rank": 1,
+          "dimension": 4,
+          "passed": [
+            "coproduct relations",
+            "super differential conversion",
+            "zero",
+            "additive twists",
+            "transpose product",
+            "mixed R identity",
+            "inverse",
+            "twist transport"
+          ]
+        },
+        {
+          "rank": 2,
+          "dimension": 8,
+          "passed": [
+            "coproduct relations",
+            "super differential conversion",
+            "zero",
+            "additive twists",
+            "transpose product",
+            "mixed R identity",
+            "inverse",
+            "twist transport",
+            "negative determinant",
+            "noncentral witness"
+          ]
+        }
+      ]
+    },
+    "sourceHashes": {
+      "PSV": "40ad7b1be545ec6002e45f063d765bf180e065deb9931384615f4f33d2bafffc",
+      "CC": "bc0fa0669d93f252c599549e9b782d9e7018bbcf5022adc5ed45ad20bbd4212c"
+    },
+    "limits": [
+      "No Lean elaboration or proofs performed locally",
+      "Finite-field controls do not prove all-rank/all-field theorems",
+      "1999 original classification and EGNO primary example not reread",
+      "Zulip live search requires authentication; no absence claim"
+    ]
+  },
+  "sourceScope": "Original CC v1 §§1.2–2 and PSV v1 §§2–3 TeX read; EGNO example locator retained from ledger, primary book and 1999 classification not reread",
+  "supplierScope": "Current main HopfologicalAlgebra 7.3 and HopfBraidingAndDoubles 0.1/1.1/1.2; no unmerged supplier",
+  "publicSurvey": "Focused main topic files/names and public PR/issue topic searches checked. GitHub E(n) token search returned unrelated matches and is not absence evidence; Zulip search returned HTTP 401. No blanket absence claim.",
+  "ci": {
+    "number": 6871,
+    "title": "Add all-rank exterior bosonization tensor categories and braiding computations",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871",
+    "head": "0a504c8ba68259abd493222bc08560d837e3501a",
+    "build": {
+      "name": "build",
+      "conclusion": null,
+      "status": "IN_PROGRESS",
+      "startedAt": "2026-12-17T03:07:39Z",
+      "completedAt": null,
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976686/job/154009052378"
+    },
+    "validate": {
+      "name": "validate",
+      "conclusion": null,
+      "status": "IN_PROGRESS",
+      "startedAt": "2026-12-17T03:07:38Z",
+      "completedAt": null,
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976569/job/154009051836"
+    },
+    "sections": {
+      "name": "sections",
+      "conclusion": null,
+      "status": "IN_PROGRESS",
+      "startedAt": "2026-12-17T03:07:39Z",
+      "completedAt": null,
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976569/job/154009051444"
+    }
+  },
+  "completedProofs": 0,
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871#issuecomment-7793605993",
+  "noLocalLeanLakePython": true,
+  "noLocalCache": true,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "scope": "All-rank concrete Hopf/finite-module/R-matrix roadmap and explicit marked orbit computations; not arbitrary braided-category classification or completed EGNO formalization"
+}
