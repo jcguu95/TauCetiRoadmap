@@ -4,6 +4,16 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Monoid grading and noninvertible transformations #6884](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884)
+  adds nine targets and 14 direct internal edges on native graded objects.
+  Finite total dimension, scalar skeletal morphisms, infinite-fibre
+  pushforward, all identity endomorphisms and unnormalized cocycle unitors
+  are explicit. Existing normalized group/pivotal ownership remains.
+  Two genuine structures, eight definitions, one graded alias, one category
+  instance and three admitted statements accompany exact C2/C3 controls
+  and counterexamples. Head 25846d1b has fresh CI pending.
+  [Receipt](monoid-graded-publication-20261217.json).
+
 - [Original Eilenberg–Watts comparison #6631](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631)
   adds TensorMoritaAndCentres §0.3, preserving all 13 old ids. The finite
   k-linear right-exact and all-module colimit-preserving statements use
@@ -119,8 +129,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   seven declared unmerged references; these are not proved categorical results.
 
   The refreshed [56-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 21:57:55 UTC−6 has 50 successful builds, six in progress
-  (#6879/#6876/#6873/#6871/#6418/#6631), no current-head failures and no missing build.
+  at 2026-12-16 22:14:57 UTC−6 has 52 successful builds, five in progress
+  (#6884/#6879/#6871/#6418/#6631), no current-head failures and no missing build.
   #6418 has a new native head, so its older success is not counted again.
   The historical 51/52/53/54/55-PR snapshots are retained separately. #6630's intermediate
   4ecd7ef0 failed on three identities wrongly typed in H; the native
@@ -166,7 +176,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
-2. Finish new-head CI/review for #6879/#6876/#6871/#6873/#6418/#6631. #6419, #6630, #6860 and #6854 now
+2. Finish new-head CI/review for #6884/#6879/#6871/#6418/#6631. Repaired #6873 and #6876
+   now have successful exact-head builds. #6419, #6630, #6860 and #6854 now
    have successful repaired native builds; retain #6860's explicit
    unmerged #6845/#6631 supplier distinction.
 3. The DN pointed audit and absent coordinate targets are now published

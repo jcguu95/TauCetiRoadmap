@@ -1,0 +1,92 @@
+{
+  "observedAtUtc": "2026-12-17T04:14:57.900Z",
+  "observedAtUtcMinus6": "2026-12-16 22:14:57 UTC−6",
+  "prs": [
+    {
+      "number": 6876,
+      "title": "feat: finite triangular Hopf septuple classification",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876",
+      "head": "1cd6dd9b2f05a9e2ca99748791dda0b199395170",
+      "labels": [
+        "awaiting-review",
+        "awaiting-dependencies"
+      ],
+      "build": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T04:11:12Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969362772/job/154023657994",
+        "name": "build",
+        "startedAt": "2026-12-17T03:39:24Z",
+        "status": "COMPLETED",
+        "workflowName": "CI"
+      },
+      "validate": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T03:41:23Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969362800/job/154023529339",
+        "name": "validate",
+        "startedAt": "2026-12-17T03:39:02Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      "sections": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T03:39:39Z",
+        "conclusion": "FAILURE",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969362800/job/154023528928",
+        "name": "sections",
+        "startedAt": "2026-12-17T03:39:01Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      }
+    },
+    {
+      "number": 6873,
+      "title": "Generalize Hopf smash equivariantization to arbitrary discrete groups",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873",
+      "head": "2638fc6c5bed6936acd7590431543a0a120491d2",
+      "labels": [
+        "awaiting-review"
+      ],
+      "build": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T04:12:02Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356283/job/154023626527",
+        "name": "build",
+        "startedAt": "2026-12-17T03:39:19Z",
+        "status": "COMPLETED",
+        "workflowName": "CI"
+      },
+      "validate": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T03:40:46Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356379/job/154023505582",
+        "name": "validate",
+        "startedAt": "2026-12-17T03:38:58Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      "sections": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T03:39:51Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356379/job/154023505991",
+        "name": "sections",
+        "startedAt": "2026-12-17T03:38:58Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      }
+    }
+  ],
+  "triangularSectionFindings": {
+    "cycles": 0,
+    "unresolved": 6,
+    "otherFindings": 0,
+    "supplier": "All six refer exclusively to declared unmerged CoalgebraFiltrationsAndChevalley in #6418"
+  },
+  "scope": "Repaired-head native builds, not admitted theorem proofs"
+}

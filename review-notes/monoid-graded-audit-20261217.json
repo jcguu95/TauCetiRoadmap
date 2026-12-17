@@ -1,0 +1,96 @@
+{
+  "targets": [
+    "0.1",
+    "0.2",
+    "1.1",
+    "1.2",
+    "2.1",
+    "2.2",
+    "2.3",
+    "3.1",
+    "3.2"
+  ],
+  "internalEdges": 14,
+  "cycles": 0,
+  "supplierSections": [
+    [
+      "CohomologyOfGroups",
+      "6.1"
+    ],
+    [
+      "PivotalSpherical",
+      "8.1"
+    ]
+  ],
+  "nativePrototype": {
+    "structures": 2,
+    "definitions": 8,
+    "aliases": 1,
+    "categoryInstances": 1,
+    "admittedTheorems": 3
+  },
+  "controls": {
+    "pentagons": 194,
+    "triangles": 13,
+    "gaugeCases": 35,
+    "generalUnitCases": 10,
+    "scalarInterchange": 81,
+    "noncommutativeObjectWitness": true,
+    "normalizedSlots": 105,
+    "wrongTensoratorWitnesses": 28,
+    "wrongUnitWitnesses": 11,
+    "phasePairs": 25,
+    "pushforwardTotal": 11,
+    "pushforwardComponents": {
+      "0": 4,
+      "1": 7
+    },
+    "examples": [
+      {
+        "group": "C2",
+        "leftUnitor": 68,
+        "rightUnitor": 61,
+        "triangle": 41
+      },
+      {
+        "group": "C3",
+        "leftUnitor": 68,
+        "rightUnitor": 58,
+        "triangle": 87
+      }
+    ]
+  },
+  "sourceFiles": [
+    {
+      "path": "/private/tmp/mathlib-graded-object-20261217.lean",
+      "bytes": 18589,
+      "sha256": "5c8faeda174397bc487fd0e995df812faeb9155dd428817ceb12a75ccfbfeda3"
+    },
+    {
+      "path": "/private/tmp/mathlib-graded-single-20261217.lean",
+      "bytes": 3341,
+      "sha256": "c0bc7591ec4fb687ed6afe4775a07381a93edcd92057570a17153d9d921e1618"
+    },
+    {
+      "path": "/private/tmp/mathlib-graded-monoidal-20261217.lean",
+      "bytes": 30038,
+      "sha256": "4ee7beaae82c080babeef47ae29d641f214024b23643cda0715cd6f72e184496"
+    },
+    {
+      "path": "/private/tmp/mathlib-module-basic-20261217.lean",
+      "bytes": 22261,
+      "sha256": "b085570f71faaa0933e2855cd8f69892eb4fa8d57ded66fb8536e6850a4693bc"
+    },
+    {
+      "path": "/private/tmp/mathlib-module-monoidal-20261217.lean",
+      "bytes": 17873,
+      "sha256": "b564dfded67491859d30a08c33cb6e01dae8ba28d856ca835a85ce9e3b7b9fc0"
+    }
+  ],
+  "limitations": [
+    "No local Lean/Lake/Python",
+    "Tiny exact controls are not proofs",
+    "EGNO numbers are retained historical ledger locators; no primary book reread",
+    "No global nodewise coverage or semantic certification claimed"
+  ]
+}

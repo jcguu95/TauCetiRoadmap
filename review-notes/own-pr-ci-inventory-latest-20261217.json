@@ -1,16 +1,53 @@
 {
-  "observedAtUtc": "2026-12-17T03:57:55Z",
-  "observedAtUtcMinus6": "2026-12-16 21:57:55 UTC−6",
-  "query": "All open author jcguu95 PRs; exact current head status rollups",
-  "reportedCount": 56,
-  "returned": 56,
+  "observedAtUtc": "2026-12-17T04:14:57.900Z",
+  "observedAtUtcMinus6": "2026-12-16 22:14:57 UTC−6",
+  "query": "All open author jcguu95 PRs; exact current head rollups",
+  "reportedCount": 57,
+  "returned": 57,
   "totals": {
-    "success": 50,
+    "success": 52,
+    "pending": 5,
     "failure": 0,
-    "pending": 6,
     "absent": 0
   },
   "prs": [
+    {
+      "number": 6884,
+      "title": "Specify monoid-graded tensor categories and noninvertible transformations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+      "head": "25846d1b2d3f93c57e3cafba42a90b143c005489",
+      "labels": [],
+      "build": {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49973969069/job/154038774116",
+        "name": "build",
+        "startedAt": "2026-12-17T04:13:59Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "CI"
+      },
+      "validate": {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49973969099/job/154038774044",
+        "name": "validate",
+        "startedAt": "2026-12-17T04:13:38Z",
+        "status": "QUEUED",
+        "workflowName": "Goals"
+      },
+      "sections": {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49973969099/job/154038773772",
+        "name": "sections",
+        "startedAt": "2026-12-17T04:13:38Z",
+        "status": "QUEUED",
+        "workflowName": "Goals"
+      }
+    },
     {
       "number": 6879,
       "title": "feat: Taft convention, tensor actions and dual comparison",
@@ -61,12 +98,12 @@
       ],
       "build": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T04:11:12Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969362772/job/154023657994",
         "name": "build",
         "startedAt": "2026-12-17T03:39:24Z",
-        "status": "IN_PROGRESS",
+        "status": "COMPLETED",
         "workflowName": "CI"
       },
       "validate": {
@@ -100,12 +137,12 @@
       ],
       "build": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T04:12:02Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356283/job/154023626527",
         "name": "build",
         "startedAt": "2026-12-17T03:39:19Z",
-        "status": "IN_PROGRESS",
+        "status": "COMPLETED",
         "workflowName": "CI"
       },
       "validate": {
@@ -1959,9 +1996,7 @@
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
       "head": "aaac2d5a01461d24641ca6fb18ff3042f43f40a7",
       "labels": [
-        "awaiting-review",
-        "ai-found-no-errors",
-        "awaiting-human-approval"
+        "awaiting-review"
       ],
       "build": {
         "__typename": "CheckRun",
@@ -1975,12 +2010,12 @@
       },
       "validate": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T03:58:12Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49971582155/job/154030874735",
         "name": "validate",
         "startedAt": "2026-12-17T03:55:53Z",
-        "status": "IN_PROGRESS",
+        "status": "COMPLETED",
         "workflowName": "Goals"
       },
       "sections": {
@@ -2229,5 +2264,5 @@
       }
     }
   ],
-  "scope": "Build statuses only; not proof or exact-node completion"
+  "scope": "Build statuses only; not proofs or node completion"
 }

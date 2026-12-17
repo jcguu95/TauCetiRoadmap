@@ -462,3 +462,19 @@ or missing builds. The #6876 sections log has six unresolved citations,
 all exclusively to its declared unmerged coalgebra supplier #6418; zero
 cycles or other section findings. These observations do not count proofs
 or certify all EGNO statements.
+
+G05 general monoid grading: [#6884](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884)
+adds nine targets on native `GradedObject`, finite total dimension,
+grading pushforward with infinite fibres, genuine scalar skeletal Hom,
+all monoidal identity endomorphisms (zeros allowed) and unnormalized
+cocycle unitors with inverse-cochain tensorators. Two existing supplier
+sections and 14 internal edges are checked without a cycle.
+[Receipt](monoid-graded-publication-20261217.json). Historical book
+locators do not constitute a primary-source reread or exact node coverage.
+
+At 2026-12-16 22:14:57 UTC−6 the latest author inventory has 57 open
+PRs, 52 successful exact-head builds and five in progress, with no build
+failures or absent builds. Repaired #6873 and #6876 builds finished
+at 22:12:02 and 22:11:12 UTC−6 respectively. #6876 retains only its
+six declared unmerged supplier section findings. This is interface
+elaboration evidence, not completed proofs.
