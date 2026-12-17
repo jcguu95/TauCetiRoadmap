@@ -340,3 +340,17 @@ G07 finite Picard follow-up: [#6860](https://github.com/TauCetiProject/TauCetiRo
 G05/G07 pointed follow-up: [#6862](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862) adds six explicit pointed module/centre/Picard targets, complete character coordinates, the typed boundary/action and actual finite kernel/cokernel quotient. Exact C4 and sVec controls contradict two inspected arXiv-v1 assertions, documented in [the source audit](POINTED_PICARD_SOURCE_CORRECTIONS.md). The contribution retains the actual quadratic diagonal condition and does not import a false Hom-group quotient. This supplements pointed examples and Picard comparisons; it does not exhaust every book example or change the historical node counts. See pointed-picard-publication-20261217.json.
 
 The [51-PR CI inventory](own-pr-ci-inventory-20261217.json) records 47 successful builds at observed heads, three in progress, and the just-failed #6630 head subsequently repaired at 4ecd7ef0. CI success is not proof completion. #6418 now has a successful full build at c41bff44e, with seven admitted native goals still unproved. The broad G01–G18 contribution/source audit remains active.
+
+G13 numerical follow-up: [#6867](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867)
+specifies the complete numerical SU(2) CIZ A/D/E classification at all
+heights, with 15 new targets and 46 internal edges. It defines the actual
+matrices, uniform arithmetic restrictions and categorical SU(2) scalar/index
+adapter. The sole unmerged full-centre supplier #6689 is needed only for
+the categorical necessary-condition application. Original Gannon v2 TeX,
+ten equations and 16 tiny exact candidate controls pass; A3/D3, the printed
+D permutation's vacuum error and E7's non-PSD example are explicit. The
+14 native definitions and four admitted theorems are not completed proofs
+or an itemwise EGNO §8.27.11 coverage claim. General realization and
+classification for arbitrary modular categories remain distinct.
+[Receipt](su2-ciz-publication-20261217.json), published head 1d49cf08,
+observed 2026-12-16 20:36:57 UTC−6, new-head CI pending.

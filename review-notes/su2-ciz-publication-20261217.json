@@ -1,0 +1,51 @@
+{
+  "observedAtUtc": "2026-12-17T02:36:57Z",
+  "observedAtUtcMinus6": "2026-12-16 20:36:57 UTC−6",
+  "goal": "Contribute missing EGNO-related tensor-category roadmaps to TauCeti",
+  "intention": 6864,
+  "claimComment": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6864#issuecomment-7792933331",
+  "pr": 6867,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867",
+  "head": "1d49cf0814286c3989db7f0032651cf92cea410d",
+  "base": "e3eb9d9fdbb28ab657283d6e71a685a2db4fb4d1",
+  "branch": "jcguu95/su2-ciz-classification-20261217",
+  "worktree": "/private/tmp/tauceti-su2-ciz-20261217",
+  "roadmap": "SU2ModularInvariantClassification",
+  "newSections": 15,
+  "newInternalEdges": 46,
+  "newInternalCycles": 0,
+  "nativeDefinitions": 14,
+  "admittedTheorems": 4,
+  "completedProofs": 0,
+  "tinyExactControls": {
+    "heights": [3, 4, 6, 8, 12, 18, 30],
+    "candidateMatrices": 16,
+    "TSupport": "exact integer congruences",
+    "SCommutation": "exact reduction of sine commutators modulo Phi_(2n)",
+    "vacuumAdmissibility": "all unit residues at those seven heights",
+    "coincidence": "A3 = D3",
+    "printedPermutationDVacuum": 0,
+    "correctedPermutationDVacuum": 1,
+    "E7QuadraticFormValue": -1
+  },
+  "source": {
+    "arxiv": "math/9902064v2",
+    "originalTexBytes": 30899,
+    "sha256": "30caf7938786fcdb7faf84847a10accb375b1cb9ebadf586633abe01a25dd65a",
+    "sections": "1–3; closing scope remarks in 4",
+    "numberedEquations": 10
+  },
+  "declaredUnmergedSupplier": {
+    "pr": 6689,
+    "head": "35749890cbbe387c7fe7467b470917b491bda5f5",
+    "target": "FullCentresAndModularInvariants 2.2",
+    "consumer": "4.1 only"
+  },
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867#issuecomment-7793018504",
+  "ci": "new PR pending; no Lean elaboration success claimed",
+  "noLocalLeanLakePython": true,
+  "noLocalCache": true,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "scope": "Numerical CIZ roadmap and explicit categorical necessary-condition adapter; not categorical realization of every matrix, complete uniform proof, or exact coverage of every EGNO node."
+}

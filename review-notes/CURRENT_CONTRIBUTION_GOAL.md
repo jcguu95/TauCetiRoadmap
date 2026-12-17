@@ -4,6 +4,20 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Numerical SU(2) CIZ classification #6867](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867)
+  adds 15 targets and 46 new internal edges for the complete all-height
+  A/D/E matrix classification, its uniform vacuum-label arithmetic and
+  an explicit SU(2) categorical-data/full-centre necessary-condition
+  adapter. The 14 native definitions retain all actual candidate matrices;
+  four theorems remain admitted. Original Gannon v2 TeX and ten equations
+  were checked. Tiny exact controls cover 16 matrices at seven heights,
+  T congruences, cyclotomic sine commutators, admissible vacuum residues,
+  A3 = D3, the corrected D vacuum permutation and E7's negative quadratic
+  value. Head 1d49cf08 is published for review. CI is pending; numerical
+  classification is not general categorical realization. Only the
+  categorical application consumes unmerged full-centre supplier #6689.
+  [Receipt](su2-ciz-publication-20261217.json).
+
 - [Explicit pointed Picard computation #6862](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862)
   adds six sections under ConcreteFusionCategories and
   FusionExtensionsAndBrauerPicard: nonsymmetric bilinear module coordinates,
@@ -64,11 +78,12 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
    in #6862. Finish its native/global CI and reviewer corrections, preserving
    the verified C4/sVec source corrections rather than importing false
    source assertions.
-4. Reconcile the complete G01–G18 gap matrix with actual published heads;
-   inspect the known SU(2) numerical modular-invariant classification for
-   the remaining G13 scope, first checking its source and existing owners.
-   General numerical realization/classification is not an unconditional
-   theorem for arbitrary modular categories.
+4. Reconcile the complete G01–G18 gap matrix with actual published heads.
+   The numerical SU(2) G13 scope is now specified in #6867; follow its
+   CI and review while keeping general categorical realization distinct.
+   Verify G17's Deligne universal-property primary source and G04's
+   literal weak-based-ring source rather than declaring their historical
+   review limits cleared by adjacent topics.
 5. Continue the EGNO tensor-category gap matrix. Published roadmaps,
    elaborated admitted statements and completed proofs remain separate
    quantities; none of the present batches exhausts the full goal.
