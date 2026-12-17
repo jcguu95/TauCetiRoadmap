@@ -14,7 +14,7 @@ assert.equal(cleanedCode,oldCode);
 assert(newCode.includes('[HasWeakSheafify J (ModuleCat.{u} k)]'));
 assert(newCode.includes('F.IsLocallyConstantIn J fun M : ModuleCat.{u} k => Module.Finite k M'));
 assert(newCode.includes('(finiteLocalSystemProperty C J k).FullSubcategory'));
-assert(!b.find(x=>x.id==='6.3').body.match(/\*Needs:\*[\s\S]*?(?=\n\n)/)[0].includes('§')); 
+assert(!b.find(x=>x.id==='6.3').body.match(/\*Needs:\*[\s\S]*?(?=\n\n)/)[0].includes('§'));
 const ps=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]],compose=(p,q)=>q.map(x=>p[x]);
 const matrix=p=>Array.from({length:3},(_,i)=>Array.from({length:3},(_,j)=>+(p[j]===i)));
 const mm=(a,b)=>a.map(row=>b[0].map((_,j)=>row.reduce((s,v,i)=>s+v*b[i][j],0)));
