@@ -1,0 +1,100 @@
+{
+  "sources": [
+    {
+      "module": "Mathlib.CategoryTheory.Monoidal.Cartesian.Basic",
+      "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+      "bytes": 42220,
+      "sha256": "2b96c1beb6420d60c8fa9956ad75829c4805a35bbebee56f9ed0fd69bff683ad",
+      "verifiedInterfaces": [
+        "abbrev ofChosenFiniteProducts",
+        "abbrev ofHasFiniteProducts"
+      ]
+    },
+    {
+      "module": "Mathlib.CategoryTheory.Monoidal.OfHasFiniteProducts",
+      "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+      "bytes": 4466,
+      "sha256": "3404af81a23262cdfe3f39eff3ea7d3419ccf44785150eb8ae469eb18dd164d3",
+      "verifiedInterfaces": [
+        "def monoidalOfHasFiniteCoproducts",
+        "tensorObj X Y := X ⨿ Y",
+        "tensorUnit := ⊥_ C"
+      ]
+    },
+    {
+      "module": "Mathlib.RepresentationTheory.Rep.Basic",
+      "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+      "bytes": 40894,
+      "sha256": "b161ef715cde1188d84a5247897777b524eaf8f20e4e7e592652261fbfe00c09",
+      "verifiedInterfaces": [
+        "tensorObj X Y := of (X.ρ.tprod Y.ρ)",
+        "tensorUnit := Rep.trivial k G k",
+        "tensorHom f g := ofHom (f.hom.tensor g.hom)",
+        "instance : SymmetricCategory"
+      ]
+    },
+    {
+      "module": "Mathlib.RepresentationTheory.Basic",
+      "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+      "bytes": 26768,
+      "sha256": "f86feef53a509938277dee7936b92b84d7b5789625986532cbc22c55012c2877",
+      "verifiedInterfaces": [
+        "noncomputable def tprod",
+        "theorem tprod_apply"
+      ]
+    },
+    {
+      "module": "Mathlib.RepresentationTheory.FDRep",
+      "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+      "bytes": 8539,
+      "sha256": "81ea7d06f1f0944b188c15ccfd17c4b8e7a5bbe6be0c3a70f19495e2d92a56b1",
+      "verifiedInterfaces": [
+        "MonoidalCategory (FDRep R G)",
+        "forget₂ := (forget₂ (FGModuleCat R) (ModuleCat R)).mapAction G",
+        "(forget₂ (FDRep R G) (Rep R G)).Full"
+      ]
+    },
+    {
+      "module": "Mathlib.RepresentationTheory.Rep.Res",
+      "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+      "bytes": 6060,
+      "sha256": "12f1ee53f61e3352ccda9d10b80686a0cb714ad9f59c4bb45b4f5c925d5912d8",
+      "verifiedInterfaces": [
+        "abbrev resFunctor",
+        "(resFunctor (k := k) f).Faithful",
+        "(resFunctor (k := k) f).Linear k"
+      ]
+    }
+  ],
+  "nodes": [
+    "2.3.1",
+    "2.3.2",
+    "2.3.4",
+    "2.5.1"
+  ],
+  "corrections": [
+    {
+      "old": "Mathlib.Algebra.Category.Rep.Monoidal",
+      "status": "404 at pinned revision",
+      "actual": [
+        "Mathlib.RepresentationTheory.Rep.Basic",
+        "Mathlib.RepresentationTheory.FDRep",
+        "Mathlib.RepresentationTheory.Rep.Res"
+      ]
+    },
+    {
+      "old": "OfHasFiniteProducts as cartesian constructor",
+      "actual": "Cartesian.Basic.ofHasFiniteProducts; OfHasFiniteProducts supplies coproduct tensor"
+    }
+  ],
+  "comparisons": {
+    "2.3.1": "Generic finite-product tensor is native. Finite sets, GrpCat and topological spaces need their particular product comparisons, not private structures.",
+    "2.3.2": "Native finite-coproduct tensor must be compared with the additive biproduct and chosen zero unit.",
+    "2.3.4": "All Rep tensor and finite-generated FDRep tensor are native. No finite-G or semisimplicity hypothesis is required.",
+    "2.5.1": "Native ordinary restriction is faithful and linear. Rep.Res does not itself declare the strong monoidal packaging; use identity underlying tensor/unit comparisons and verify coherence before claiming that signature."
+  },
+  "proofCompletion": "not_counted",
+  "sourceFidelity": "historical book summaries, no newly reread primary certification",
+  "noNewRoadmap": "Do not duplicate existing native tensor categories just to replace invalid module paths",
+  "noLocalLeanLakePython": true
+}

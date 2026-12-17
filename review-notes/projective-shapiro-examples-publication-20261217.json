@@ -1,0 +1,202 @@
+{
+  "pr": 6631,
+  "intention": 6897,
+  "head": "0f5153f9a9319ee5c9430ee8440e3f9e88593441",
+  "priorHead": "6c0e42f6d136da8cf143a58f4899c0c46a0777c3",
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7796564397",
+  "observedAtUtc": "2026-12-17T05:48:00.489Z",
+  "audit": {
+    "newSections": [
+      "4.4",
+      "4.5"
+    ],
+    "preservedSections": [
+      "0.1",
+      "0.2",
+      "0.3",
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4",
+      "4.1",
+      "4.2",
+      "4.3"
+    ],
+    "leanChanges": 0,
+    "proofsAdded": 0,
+    "internalEdges": [
+      [
+        "4.4",
+        "0.3"
+      ],
+      [
+        "4.5",
+        "2.2"
+      ],
+      [
+        "4.5",
+        "4.4"
+      ]
+    ],
+    "cycles": 0,
+    "mainSuppliers": [
+      [
+        "TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md",
+        [
+          "7.2",
+          "7.3"
+        ]
+      ],
+      [
+        "TauCetiRoadmap/CohomologyOfGroups/README.md",
+        [
+          "1.4",
+          "6.1"
+        ]
+      ],
+      [
+        "TauCetiRoadmap/ConcreteFusionCategories/README.md",
+        [
+          "1.1",
+          "1.2"
+        ]
+      ],
+      [
+        "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md",
+        [
+          "1.1",
+          "2.1"
+        ]
+      ]
+    ],
+    "nativeShapiro": {
+      "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Shapiro",
+      "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+      "sha256": "818815cb657f461938717073b71d12c598282870603604d3abd5d7f34bb89f5f",
+      "coefficient": "Z-module Additive(k units)"
+    },
+    "controls": {
+      "shapiroGroup": "S3",
+      "subgroup": "C2",
+      "cosets": 3,
+      "field": "F5",
+      "reconstructedCocycleEquations": 648,
+      "restrictedPairs": 4,
+      "wrongUnshiftedFailures": 198,
+      "projectiveGroup": "C2xC2",
+      "tensorFactorPairs": 16,
+      "wrongSquaredFactor": 4,
+      "twistedFreeIntertwining": 4
+    },
+    "source": "Historical 7.4.9–7.4.12 and 7.12.20 summaries/locators; not newly reread primary book",
+    "limits": [
+      "Finite controls do not prove general projectivity, Shapiro reconstruction or Morita classification",
+      "Exact module category does not imply semisimple category",
+      "No local Lean/Lake/Python or new admitted proofs"
+    ],
+    "nativeProjective": {
+      "module": "TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic",
+      "revision": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+      "sha256": "98af20c15f05102deb1c642defdc5b37a4a3c2c1d8edbc04826a6652bded8020",
+      "reusedTheorems": [
+        "IsProjectiveRep.tensorProduct",
+        "IsProjectiveRep.comp",
+        "isProjectiveRepEquivAlgHom"
+      ]
+    }
+  },
+  "ci": "fresh README-only head requires its own CI; one declared unmerged #6418 supplier persists",
+  "completedProofs": 0,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "goalStatus": "active",
+  "currentCi": {
+    "headRefOid": "0f5153f9a9319ee5c9430ee8440e3f9e88593441",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986444979/job/154079683068",
+        "name": "build",
+        "startedAt": "2026-12-17T05:47:35Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "CI"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986444944/job/154079534697",
+        "name": "validate",
+        "startedAt": "2026-12-17T05:47:03Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Goals"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:47:03Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986450777/job/154079555407",
+        "name": "enable",
+        "startedAt": "2026-12-17T05:47:04Z",
+        "status": "COMPLETED",
+        "workflowName": "auto-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:46:59Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986440285/job/154079524075",
+        "name": "resolve",
+        "startedAt": "2026-12-17T05:47:00Z",
+        "status": "COMPLETED",
+        "workflowName": "progress-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:47:10Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986439864/job/154079519632",
+        "name": "enable",
+        "startedAt": "2026-12-17T05:47:01Z",
+        "status": "COMPLETED",
+        "workflowName": "auto-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:48:01Z",
+        "conclusion": "FAILURE",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986444944/job/154079535394",
+        "name": "sections",
+        "startedAt": "2026-12-17T05:47:05Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:46:59Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986440285/job/154079524830",
+        "name": "gate",
+        "startedAt": "2026-12-17T05:47:00Z",
+        "status": "COMPLETED",
+        "workflowName": "progress-merge"
+      }
+    ]
+  },
+  "observedAtUtcMinus6": "2026-12-16 23:48:24 UTC−6",
+  "currentCiInterpretation": "Current-head sections FAILURE: exactly one declared unmerged #6418 unit-block supplier; zero cycles/local missing headings. Build/validate running at observation.",
+  "currentSectionsDiagnostic": [
+    "2026-12-17T05:47:58.4915862Z UNRESOLVED: TauCetiRoadmap/TensorMoritaAndCentres/README.md:562: FiniteTensorAndExactModuleCategories §0.6: not in the README",
+    "2026-12-17T05:47:58.4917061Z check_sections: new against HEAD^1 in 2 changed READMEs: 0 CYCLE, 1 UNRESOLVED, 0 HELD, 0 NO-NEEDS, 0 UNSECTIONED, 0 SLUG; 1 error.",
+    "2026-12-17T05:47:59.4211636Z ##[error]Process completed with exit code 1."
+  ]
+}

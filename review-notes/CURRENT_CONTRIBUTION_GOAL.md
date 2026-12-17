@@ -4,6 +4,25 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- Original #6631 now adds two further targets, §§4.4–4.5, for
+  EGNO 7.4.9–7.4.12: native projective subgroup actions, twisted-free
+  projectivity, and explicit shifted-cochain/Shapiro/Morita comparisons.
+  Native tensorProduct/comp and coindIso are reused. Seventeen previous
+  sections and all Lean are unchanged. The 648 cochain identities, Pauli
+  factor controls and four twisted-free maps pass; general proofs remain
+  targets. Head 0f5153f9 sections reports exactly one unmerged #6418
+  unit-block prerequisite, with zero cycles/local missing headings;
+  build/validate remain running at observation.
+  [Receipt](projective-shapiro-examples-publication-20261217.json).
+
+- Four elementary G05 examples now cite six checked pinned native sources.
+  The invalid old Rep.Monoidal path is replaced by Rep.Basic/FDRep/Res;
+  cartesian tensor uses Cartesian.Basic, while the similarly named older
+  file supplies coproduct tensor. Restriction strong-monoidal packaging
+  and additive biproduct/zero comparisons remain explicit. Existing native
+  categories are reused rather than duplicated in another roadmap.
+  [Audit](elementary-native-models-audit-20261217.json).
+
 - Original #6631 now adds three independent source-shaped targets for
   EGNO 7.4.2/7.4.4/7.4.5: regular Deligne action, opposite-dual bimodule
   and diagonal-unit block actions. Fourteen old statements and all Lean

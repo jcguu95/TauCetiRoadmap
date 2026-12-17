@@ -2,14 +2,14 @@ const fs=require('fs'),cp=require('child_process'),crypto=require('crypto'),asse
 const root='/private/tmp/tauceti-duality-induction-20261216',path='TauCetiRoadmap/TensorMoritaAndCentres';
 const before=fs.readFileSync('/private/tmp/tensor-morita-before-bimodule-examples-20261217.md','utf8'),now=fs.readFileSync(root+'/'+path+'/README.md','utf8');
 const ids=s=>[...s.matchAll(/^### (\d+\.\d+) /gm)].map(m=>m[1]);
-const old=ids(before),all=ids(now);assert.equal(all.length,old.length+3);assert.equal(new Set(all).size,all.length);
+const old=ids(before),all=ids(now);assert.equal(all.length,old.length+5);assert.equal(new Set(all).size,all.length);
 for(const id of old){assert(all.includes(id));const re=new RegExp('^### '+id.replace('.','\\.')+' [\\s\\S]*?(?=^### |^## |$(?![\\s\\S]))','m');assert.equal(now.match(re)[0],before.match(re)[0],'original numbered statement '+id);}
 const lean=fs.readFileSync(root+'/'+path+'/Suggested.lean');assert(lean.equals(cp.execFileSync('git',['show','HEAD:'+path+'/Suggested.lean'],{cwd:root})), 'original Lean unchanged');
 const sourcePath='/private/tmp/mathlib-rigid-basic-comparison-20261217.lean',rigid=fs.readFileSync(sourcePath,'utf8');
 assert(rigid.includes('[exact : ExactPairing leftDual Y]'));assert(rigid.includes('[exact : ExactPairing X rightDual]'));
 assert(rigid.includes('evaluation\' : Y ⊗ X ⟶ 𝟙_ C'));assert(rigid.includes('coevaluation\' : 𝟙_ C ⟶ X ⊗ Y'));
 for(const n of ['leftDualTensorIso','rightDualTensorIso'])assert(rigid.includes('def '+n));
-const supplierPath='TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md',supplier=cp.execFileSync('git',['show','HEAD:'+supplierPath],{cwd:'/private/tmp/tauceti-egno-roadmaps-20261215',encoding:'utf8'});
+const supplierPath='TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md',supplier=cp.execFileSync('git',['show','79fab785571c6c9bddc0faee3daf6d0d0ace4b53:'+supplierPath],{cwd:'/private/tmp/tauceti-egno-roadmaps-20261215',encoding:'utf8'});
 for(const id of ['0.2','0.4','0.6','1.1'])assert(supplier.includes('### '+id+' '));
 const perms=[];for(let a=0;a<3;a++)for(let b=0;b<3;b++)for(let c=0;c<3;c++)if(new Set([a,b,c]).size===3)perms.push([a,b,c]);
 const mul=(a,b)=>a.map((_,i)=>a[b[i]]),key=a=>a.join(''),eq=(a,b)=>key(a)===key(b),inv=a=>a.map((_,i)=>a.indexOf(i)),e=[0,1,2];
@@ -32,9 +32,10 @@ for(let i=0;i<3;i++)for(let j=0;j<3;j++){
  for(let k=0;k<3;k++)if(k!==i){assert.equal(mm([k,k],m),null);wrongUnits++;}
  for(let k=0;k<3;k++)if(k!==j){assert.equal(mm(m,[k,k]),null);wrongUnits++;}
 }
-const report={newSections:['4.1','4.2','4.3'],preservedOldSections:old,leanChanges:0,proofsAdded:0,
- internalEdges:[['4.1','0.3'],['4.3','4.1']],cycles:0,
+const report={newSections:['4.1','4.2','4.3','4.4','4.5'],preservedOldSections:old,leanChanges:0,proofsAdded:0,
+ internalEdges:[['4.1','0.3'],['4.3','4.1'],['4.4','0.3'],['4.5','2.2'],['4.5','4.4']],cycles:0,
  supplierSections:{FiniteTensorAndExactModuleCategories:['0.2','0.4','0.6','1.1']},
+ unmergedSupplier:{pr:6418,head:'79fab785571c6c9bddc0faee3daf6d0d0ace4b53',section:'FiniteTensorAndExactModuleCategories 0.6',mainPresent:false,ciFinding:'one unresolved section at current main; no local missing heading or cycle'},
  nativeRigid:{path:'Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean',revision:'9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52',sha256:crypto.createHash('sha256').update(rigid).digest('hex'),postfixSourceDual:'Mathlib leftDual; evaluation X⊗dual→1',prefixSourceDual:'Mathlib rightDual; evaluation dual⊗X→1'},
  controls:{group:'S3',regularAssociativity:regular,oppositeAssociativity:dual,mixedSquares:mixed,wrongSecondOrder:wrongRegular,wrongDualOrder:wrongDual,matrixUnitAssociativity:matrixAssoc,blockUnitComparisons:blockUnits,wrongDiagonalUnit:wrongUnits},
  source:{nodes:['7.4.2','7.4.4','7.4.5'],dualConvention:'7.1.5',printedPages:[132,136],status:'historical ledger summaries/locators; not newly reread primary book'},

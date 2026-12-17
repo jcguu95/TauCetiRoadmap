@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:35:07.408Z",
-  "observedAtUtcMinus6": "2026-12-16 23:35:07 UTC−6",
+  "observedAtUtc": "2026-12-17T05:48:01.748Z",
+  "observedAtUtcMinus6": "2026-12-16 23:48:01 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -84,9 +84,11 @@
         "4.2",
         "2.2",
         "4.3",
-        "2.4"
+        "2.4",
+        "4.4",
+        "4.5"
       ],
-      "source": "6c0e42f6d136da8cf143a58f4899c0c46a0777c3",
+      "source": "0f5153f9a9319ee5c9430ee8440e3f9e88593441",
       "missing": 0
     },
     {
@@ -203,10 +205,10 @@
       "summary": "The category Sets of sets is monoidal under Cartesian product, with a one-element set as unit object and the evident structure morphisms a, ι, l, r. The same holds for finite sets, and more generally for sets equipped with structure, such as groups or topological spaces. Footnote 5 explains that boldface denotes the absence of a finiteness condition and Roman type its presence.",
       "providers": [
         {
-          "scope": "Cartesian product in sets and structured-set categories",
+          "scope": "Generic cartesian tensor; structured-set product comparisons remain separate",
           "provider": "Mathlib",
-          "module": "Mathlib.CategoryTheory.Monoidal.OfHasFiniteProducts",
-          "stage": "native_candidate",
+          "module": "Mathlib.CategoryTheory.Monoidal.Cartesian.Basic",
+          "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         }
       ],
@@ -231,10 +233,10 @@
       "summary": "Any additive category (Definition 1.2.1) is monoidal, with the direct-sum functor ⊕ as tensor product and the zero object as unit object.",
       "providers": [
         {
-          "scope": "Finite biproduct/direct-sum tensor via product comparison",
+          "scope": "Finite coproduct tensor; compare additive biproduct and chosen zero",
           "provider": "Mathlib",
           "module": "Mathlib.CategoryTheory.Monoidal.OfHasFiniteProducts",
-          "stage": "native_candidate",
+          "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         }
       ],
@@ -306,15 +308,22 @@
       "summary": "For a group G, the category **Rep**ₖ(G) of all representations over k is monoidal under tensor product, with ρ_{V ⊗ W}(g) := ρ_V(g) ⊗ ρ_W(g) and unit the trivial representation 1 = k. The same holds for the category Repₖ(G) of finite-dimensional representations.",
       "providers": [
         {
-          "scope": "All and finite-dimensional discrete group representations with diagonal action",
+          "scope": "All discrete representations with native diagonal tensor",
           "provider": "Mathlib",
-          "module": "Mathlib.Algebra.Category.Rep.Monoidal",
-          "stage": "native_candidate",
+          "module": "Mathlib.RepresentationTheory.Rep.Basic",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Finite-generated representations, finite-dimensional over a field",
+          "provider": "Mathlib",
+          "module": "Mathlib.RepresentationTheory.FDRep",
+          "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         }
       ],
       "remainingSourceQuestions": [
-        "Check actual current all/fd Rep signatures and the distinction between these two categories."
+        "All/fd native tensor signatures are checked at the exact pin. No finite-G or semisimplicity hypothesis is needed; whole-book first-presentation fidelity remains unchecked."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -810,15 +819,22 @@
       "summary": "Forgetful functors, including Rep(G) ⥤ Vec, carry evident monoidal structures. If H ⊂ G, restriction gives a monoidal functor Rep(G) ⥤ Rep(H); more generally, a homomorphism f : H → G induces a monoidal pullback functor f* : Rep(G) ⥤ Rep(H).",
       "providers": [
         {
-          "scope": "Forgetful, subgroup restriction and group-homomorphism pullback of representations",
+          "scope": "Native group-homomorphism pullback and subgroup restriction",
           "provider": "Mathlib",
-          "module": "Mathlib.Algebra.Category.Rep.Monoidal",
-          "stage": "native_candidate",
+          "module": "Mathlib.RepresentationTheory.Rep.Res",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Underlying Rep tensor/forgetful comparisons",
+          "provider": "Mathlib",
+          "module": "Mathlib.RepresentationTheory.Rep.Basic",
+          "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         }
       ],
       "remainingSourceQuestions": [
-        "Read and match the current strong monoidal functor signatures; ordinary underlying restriction is insufficient."
+        "Ordinary restriction is native, faithful and linear. Rep.Res does not itself declare strong monoidality: the identity underlying tensor/unit maps and their coherence still need packaging/source comparison. This bounded file audit does not assert absence across all libraries."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -1391,6 +1407,25 @@
       "summary": "Let G be a finite group and L ⊂ G a subgroup. Restriction Res : Rep(G) → Rep(L) makes Rep(L) a module category over C = Rep(G) by Example 7.4.7. More generally, for a 2-cocycle ψ ∈ Z²(L, k×), let Rep_ψ(L) be the abelian category of projective representations ρ : L → GL(V) satisfying ρ(g) ◦ ρ(h) = ψ(g, h)ρ(gh), equivalently representations of the twisted group algebra kL_ψ with g · h = ψ(g, h)gh. The usual tensor product, associativity, and unit constraints make Rep_ψ(L) a Rep(G)-module category. Every semisimple indecomposable Rep(G)-module category is of this form (Corollary 7.12.20).",
       "providers": [
         {
+          "scope": "Actual native-twisted-module subgroup action and twisted-free projectivity",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "4.4"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native projective tensor/inflation and twisted algebra dictionary",
+          "provider": "TauCeti",
+          "module": "TauCeti.RepresentationTheory.ProjectiveRepresentation.Basic",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
           "scope": "Native projective multiplier and twisted group algebra",
           "provider": "TauCetiRoadmap",
           "roadmap": "InductionRestriction",
@@ -1430,7 +1465,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "The explicit Rep(G)-action on projective Repψ(L) and exhaustion must preserve the source field/semisimplicity assumptions and multiplier convention."
+        "The new target reuses native tensorProduct/comp, packages the actual category action and proves projectivity via twisted-free comparison. Exactness does not assume semisimplicity; classification is supplied by the Morita/pointed comparison in 4.5, not by the tensor formula alone."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -1449,6 +1484,25 @@
       },
       "summary": "Let C = Vec_G. A module category M over C is an abelian category with autoequivalences F_g : M ↦ δ_g ⊗ M and isomorphisms η_{g,h} : F_g ∘ F_h → F_{gh} for g,h ∈ G satisfying η_{gh,k} ∘ η_{g,h} = η_{g,hk} ∘ η_{h,k} as natural isomorphisms F_g ∘ F_h ∘ F_k → F_{ghk} for all g,h,k ∈ G; equivalently, G acts on M. For an indecomposable semisimple module category, the simple objects form X = G/L. Identifying Fun(G/L,k×) with Coind_L^G k×, the associator m defines Ψ : G × G → Coind_L^G k× by Ψ(x,y,b) = m_{x,y,y⁻¹x⁻¹b}; the pentagon gives Ψ ∈ Z²(G,Coind_L^G k×). Restriction Ψ ↦ ψ induces Shapiro's isomorphism H²(G,Coind_L^G k×) ≅ H²(L,k×), so the category is determined by (L,ψ) and denoted M(L,ψ).",
       "providers": [
+        {
+          "scope": "Shifted simple-object cocycle, explicit coinduced reconstruction and Shapiro",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "4.5"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native degree-2 Shapiro with integral units coefficient",
+          "provider": "Mathlib",
+          "module": "Mathlib.RepresentationTheory.Homological.GroupCohomology.Shapiro",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
         {
           "scope": "Weak discrete actions and equivariant objects",
           "provider": "TauCetiRoadmap",
@@ -1477,7 +1531,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "The direct coinduced cocycle/Shapiro presentation should be matched separately; an alternative algebra-object proof is not literally the same presentation."
+        "The new 4.5 target gives Ψ(g,h,b)=m(g,h,h⁻¹g⁻¹b), its cochain-level reconstruction and the native Shapiro comparison over Additive(kˣ). Full simple-object presentation/gauge equivalence remains a target, not a primary-book certification."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -1496,6 +1550,18 @@
       },
       "summary": "Show that the Vec_G-module categories M(L, ψ) and M(L′, ψ′) are equivalent if and only if there is g ∈ G such that L′ = gLg⁻¹ and ψ′ is cohomologous to ψᵍ in H²(L′, k×), where ψᵍ(x, y) := ψ(gxg⁻¹, gyg⁻¹) for all x, y ∈ L. Here ψ and ψ′ are identified, by abuse of notation, with cocycles representing their cohomology classes.",
       "providers": [
+        {
+          "scope": "Correct-domain subgroup conjugacy in the coinduced presentation",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "4.5"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
         {
           "scope": "Corrected subgroup-conjugacy and cohomology criterion",
           "provider": "TauCetiRoadmap",
@@ -1529,6 +1595,18 @@
       },
       "summary": "Note that indecomposable Rep(G)-module categories in Example 7.4.9 and indecomposable Vec_G-module categories in Example 7.4.10 are parametrized by the same set of data. We will see in Section 7.16 below that this is not merely a coincidence.",
       "providers": [
+        {
+          "scope": "Actual Rep(G)/Vec_G Morita comparison of the two parametrizations",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "4.5"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
         {
           "scope": "Morita explanation of the two parametrizations",
           "provider": "TauCetiRoadmap",

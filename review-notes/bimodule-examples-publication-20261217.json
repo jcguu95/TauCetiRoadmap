@@ -1,14 +1,16 @@
 {
   "pr": 6631,
   "intention": 6897,
-  "head": "6c0e42f6d136da8cf143a58f4899c0c46a0777c3",
+  "head": "0f5153f9a9319ee5c9430ee8440e3f9e88593441",
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
   "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7796324013",
   "audit": {
     "newSections": [
       "4.1",
       "4.2",
-      "4.3"
+      "4.3",
+      "4.4",
+      "4.5"
     ],
     "preservedOldSections": [
       "0.1",
@@ -36,6 +38,18 @@
       [
         "4.3",
         "4.1"
+      ],
+      [
+        "4.4",
+        "0.3"
+      ],
+      [
+        "4.5",
+        "2.2"
+      ],
+      [
+        "4.5",
+        "4.4"
       ]
     ],
     "cycles": 0,
@@ -46,6 +60,13 @@
         "0.6",
         "1.1"
       ]
+    },
+    "unmergedSupplier": {
+      "pr": 6418,
+      "head": "79fab785571c6c9bddc0faee3daf6d0d0ace4b53",
+      "section": "FiniteTensorAndExactModuleCategories 0.6",
+      "mainPresent": false,
+      "ciFinding": "one unresolved section at current main; no local missing heading or cycle"
     },
     "nativeRigid": {
       "path": "Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean",
@@ -84,10 +105,179 @@
       "No new admitted proof or local Lean/Lake/Python"
     ]
   },
-  "ciStatus": "fresh README-only head pending; preceding 25a passed sections/validate, build still running at handoff",
+  "ciStatus": "fresh README-only head pending; preceding head had exactly one unresolved unmerged #6418 supplier",
   "observedAtUtc": "2026-12-17T05:35:06.147Z",
   "completedProofs": 0,
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "aiDisclosure": "aided by Muse Spark and Codex",
-  "goalStatus": "active"
+  "goalStatus": "active",
+  "diagnostic": "/private/tmp/bimodule-sections-diagnostics-20261217.log",
+  "supplierClarification": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7796430426",
+  "previousCi": {
+    "headRefOid": "6c0e42f6d136da8cf143a58f4899c0c46a0777c3",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984760547/job/154074198156",
+        "name": "build",
+        "startedAt": "2026-12-17T05:34:52Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "CI"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:34:37Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984773362/job/154074112625",
+        "name": "enable",
+        "startedAt": "2026-12-17T05:34:37Z",
+        "status": "COMPLETED",
+        "workflowName": "auto-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:34:30Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984758761/job/154074064426",
+        "name": "resolve",
+        "startedAt": "2026-12-17T05:34:31Z",
+        "status": "COMPLETED",
+        "workflowName": "progress-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:36:35Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984760628/job/154074067744",
+        "name": "validate",
+        "startedAt": "2026-12-17T05:34:34Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:34:38Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984758318/job/154074059511",
+        "name": "enable",
+        "startedAt": "2026-12-17T05:34:32Z",
+        "status": "COMPLETED",
+        "workflowName": "auto-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:35:33Z",
+        "conclusion": "FAILURE",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984760628/job/154074067238",
+        "name": "sections",
+        "startedAt": "2026-12-17T05:34:33Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:34:30Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984758761/job/154074124235",
+        "name": "gate",
+        "startedAt": "2026-12-17T05:34:39Z",
+        "status": "COMPLETED",
+        "workflowName": "progress-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:36:35Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49984760628/job/154074987192",
+        "name": "check",
+        "startedAt": "2026-12-17T05:36:35Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      }
+    ]
+  },
+  "currentCi": {
+    "headRefOid": "0f5153f9a9319ee5c9430ee8440e3f9e88593441",
+    "statusCheckRollup": [
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986444979/job/154079683068",
+        "name": "build",
+        "startedAt": "2026-12-17T05:47:35Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "CI"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986444944/job/154079534697",
+        "name": "validate",
+        "startedAt": "2026-12-17T05:47:03Z",
+        "status": "IN_PROGRESS",
+        "workflowName": "Goals"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:47:03Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986450777/job/154079555407",
+        "name": "enable",
+        "startedAt": "2026-12-17T05:47:04Z",
+        "status": "COMPLETED",
+        "workflowName": "auto-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:46:59Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986440285/job/154079524075",
+        "name": "resolve",
+        "startedAt": "2026-12-17T05:47:00Z",
+        "status": "COMPLETED",
+        "workflowName": "progress-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:47:10Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986439864/job/154079519632",
+        "name": "enable",
+        "startedAt": "2026-12-17T05:47:01Z",
+        "status": "COMPLETED",
+        "workflowName": "auto-merge"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:48:01Z",
+        "conclusion": "FAILURE",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986444944/job/154079535394",
+        "name": "sections",
+        "startedAt": "2026-12-17T05:47:05Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T05:46:59Z",
+        "conclusion": "SKIPPED",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49986440285/job/154079524830",
+        "name": "gate",
+        "startedAt": "2026-12-17T05:47:00Z",
+        "status": "COMPLETED",
+        "workflowName": "progress-merge"
+      }
+    ]
+  },
+  "observedAtUtcMinus6": "2026-12-16 23:48:24 UTC−6",
+  "currentCiInterpretation": "Current-head sections FAILURE: exactly one declared unmerged #6418 unit-block supplier; zero cycles/local missing headings. Build/validate running at observation.",
+  "currentSectionsDiagnostic": [
+    "2026-12-17T05:47:58.4915862Z UNRESOLVED: TauCetiRoadmap/TensorMoritaAndCentres/README.md:562: FiniteTensorAndExactModuleCategories §0.6: not in the README",
+    "2026-12-17T05:47:58.4917061Z check_sections: new against HEAD^1 in 2 changed READMEs: 0 CYCLE, 1 UNRESOLVED, 0 HELD, 0 NO-NEEDS, 0 UNSECTIONED, 0 SLUG; 1 error.",
+    "2026-12-17T05:47:59.4211636Z ##[error]Process completed with exit code 1."
+  ]
 }
