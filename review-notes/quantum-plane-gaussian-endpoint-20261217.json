@@ -1,0 +1,102 @@
+{
+  "source": "0906.0239v3, eq: gm equality",
+  "coefficientRing": "Z[Q]",
+  "modulus": "Q^2+Q+1",
+  "checks": [
+    {
+      "n": 3,
+      "j": 0,
+      "expected": [
+        1,
+        0
+      ],
+      "polynomial": [
+        1
+      ],
+      "remainder": [
+        1,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "n": 4,
+      "j": 1,
+      "expected": [
+        1,
+        0
+      ],
+      "polynomial": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "remainder": [
+        1,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "n": 5,
+      "j": 2,
+      "expected": [
+        1,
+        0
+      ],
+      "polynomial": [
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remainder": [
+        1,
+        0
+      ],
+      "pass": true
+    },
+    {
+      "n": 6,
+      "j": 3,
+      "expected": [
+        2,
+        0
+      ],
+      "polynomial": [
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "remainder": [
+        2,
+        0
+      ],
+      "pass": true
+    }
+  ],
+  "correction": "Use 0<=k<r, not k<=r, in G(r+k,k)(q)=1. The PBW cocycle proof needs only k<r.",
+  "limit": "Four exact polynomial controls at r=3; not proof of the general root specialization or the cocycle theorem."
+}

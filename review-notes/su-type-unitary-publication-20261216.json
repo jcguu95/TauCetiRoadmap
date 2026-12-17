@@ -131,5 +131,16 @@
       }
     ],
     "limit": "Previous successful sections/validate observations belong to the first head, not automatically to this revision."
+  },
+  "latestCiRepair": {
+    "head": "aa69ae5b6381a65ef24a9c8778a00290b6afd48e",
+    "previousHead": "0fb6812d1896054b95fba35e0c8b7bc2be534fa9",
+    "failedJob": 153780113298,
+    "diagnostic": "exteriorProjection depends on noncomputable Complex inverse",
+    "fix": "Mark exteriorProjection noncomputable",
+    "statementChanged": false,
+    "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723#issuecomment-7791108110",
+    "localLeanExecuted": false,
+    "ci": "pending at new head"
   }
 }

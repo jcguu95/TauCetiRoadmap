@@ -22,7 +22,7 @@ const labels=['def: Psi','lem: Psi','lem: Phi','re: Phi','rem: v e v^-1 lin',
 'sec: splittingdatum','sec: A co H','sec: correspondence','eq: DeltaA','eq: BmultPhi','te: Rassoc',
 'lem: balanced','form: cocycle1','form: cocycle2','te:main1','re: splitting','teo: smash gamma','sec: qlps',
 'pr: gamma(ai)','co: gammai cocycle','co: building cocycles','gamma a','pr: cocycle','de: qls','pr: lift',
-'ex: qlp','ndifferentfromm'];
+'ex: qlp','ndifferentfromm','eq: kassel','eq: qminus1','eq: gm equality'];
 const available=new Set([...tex.matchAll(/\\label\s*\{([^}]+)\}/g)].map(m=>m[1].replace(/\s+/g,' ').trim()));
 const missing=labels.filter(x=>!available.has(x));
 const supplier=cp.execFileSync('git',['show','HEAD:TauCetiRoadmap/NonsymmetricTannakaReconstruction/README.md'],{cwd:root,encoding:'utf8'});
