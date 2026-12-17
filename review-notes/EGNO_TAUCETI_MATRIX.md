@@ -518,3 +518,12 @@ This is reuse of existing proofs, not a new proof count. The latest
 57-PR snapshot at 22:31:49 UTC−6 has 54 successful current-head builds
 and three pending, without build failures or missing builds; original
 #6418 now has exact-head build success for the skew-primitive extension.
+
+The finite-vector inclusion audit at 7fe18653 adds a fourth native alias
+to #6631: `finiteVectorAction` uses the monoidal full-subcategory inclusion
+of `FGModuleCat k` into unrestricted `ModuleCat k`. G05 7.4.13 now has
+actual action data with no finite-dimensional target restriction, and
+2.3.3 cites the checked FGModuleCat finite-type tensor over every
+commutative ring (no noetherianness needed for that monoidal structure).
+The current 57-PR inventory at 22:39:52 UTC−6 still has 54 successful
+builds and three pending; the new alias requires fresh exact-head CI.

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T04:32:02.756Z",
-  "observedAtUtcMinus6": "2026-12-16 22:32:02 UTC−6",
+  "observedAtUtc": "2026-12-17T04:38:52.063Z",
+  "observedAtUtcMinus6": "2026-12-16 22:38:52 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -202,6 +202,13 @@
           "proofStatus": "not_counted_here"
         },
         {
+          "scope": "Finite-type modules over every commutative ring, finite-dimensional vectors over fields",
+          "provider": "Mathlib",
+          "module": "Mathlib.Algebra.Category.FGModuleCat.Basic",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
           "scope": "Finite-total k-vector spaces at the trivial monoid",
           "provider": "TauCetiRoadmap",
           "roadmap": "MonoidGradedMonoidalCategories",
@@ -215,7 +222,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "The arbitrary commutative-ring finite-type subcategory is a separate native candidate; the field-only new roadmap does not replace it."
+        "FGModuleCat tensor requires only a commutative ring, not noetherianness; source first-presentation fidelity remains unassessed."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -1391,15 +1398,34 @@
       "summary": "Here is an example which we consider as somewhat pathological with respect to finiteness properties: let C = Vec and let M = Vec be the category of all (possibly infinite dimensional) vector spaces. Then the usual tensor product and the usual associativity and unit constraints determine the structure of a module category over C on M.",
       "providers": [
         {
-          "scope": "Tensoring finite-dimensional vectors with all vector spaces",
+          "scope": "Finite-dimensional-vector monoidal inclusion into all vectors",
           "provider": "Mathlib",
-          "module": "Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic",
+          "module": "Mathlib.Algebra.Category.FGModuleCat.Basic",
           "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native inverse action construction and canonical module tensor",
+          "provider": "Mathlib",
+          "module": "Mathlib.CategoryTheory.Monoidal.Action.End",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Actual finiteVectorAction alias with the all-dimensional target",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
           "proofStatus": "not_counted_here"
         }
       ],
       "remainingSourceQuestions": [
-        "Write the actual restriction action and coherence on the all-dimensional target; finite-category roadmaps do not supply its finiteness and must not assume it."
+        "Exact-head CI for the new alias remains pending; do not infer that all-dimensional ModuleCat k is a finite category."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",

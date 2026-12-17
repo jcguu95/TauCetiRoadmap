@@ -30,12 +30,15 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   the native monoidal opposite of endofunctors, retaining source tensor
   order. Current Tau Ceti has Eilenberg–Watts, while the roadmap's pinned
   dependency does not; specialize its existing API shape without changing
-  the pin. Three native aliases, two admitted component signatures and
+  the pin. Four native aliases, two admitted component signatures and
   an inferred existing monoidal instance accompany 16 tensor/64 associator controls
-  and a right-exact but nonexact dual-number example. Head e1741fa4 reuses
+  and a right-exact but nonexact dual-number example. Head 7fe18653 reuses
   pinned Mathlib's source-ordered regular action and its proved coherence,
   removing the admitted replacement instance. The restricted-action
-  alias records F(X)⊗Y with inverse tensorator/unit formulas.
+  alias records F(X)⊗Y with inverse tensorator/unit formulas. The native
+  finite-vector inclusion gives the action of finite Vec on all Vec,
+  preserving the unrestricted target; FGModuleCat also supplies the
+  finite-type module tensor over every commutative ring.
   Fresh build and review remain required.
   [Receipt](eilenberg-watts-native-actions-update-20261217.json).
 
@@ -143,7 +146,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   seven declared unmerged references; these are not proved categorical results.
 
   The refreshed [56-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 22:31:49 UTC−6 has 54 successful builds, three pending
+  at 2026-12-16 22:39:52 UTC−6 has 54 successful builds, three pending
   (#6884/#6631/#6630), no current-head failures and no missing build.
   #6418 has a new native head, so its older success is not counted again.
   The historical 51/52/53/54/55-PR snapshots are retained separately. #6630's intermediate

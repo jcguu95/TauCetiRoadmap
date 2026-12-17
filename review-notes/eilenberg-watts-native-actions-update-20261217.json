@@ -1,10 +1,10 @@
 {
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T04:31:49.419Z",
-  "observedAtUtcMinus6": "2026-12-16 22:31:49 UTC−6",
+  "observedAtUtc": "2026-12-17T04:39:52.478Z",
+  "observedAtUtcMinus6": "2026-12-16 22:39:52 UTC−6",
   "pr": 6631,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-  "head": "e1741fa4e18ade70fa0052c648b8dbcab351057a",
+  "head": "7fe186537ebd3c9e47bfc75c8317924d0303f6dc",
   "branch": "jcguu95/egno-duality-induction-20261216",
   "sources": [
     {
@@ -21,6 +21,16 @@
       "name": "mathlib-action-linearfunctor",
       "bytes": 14132,
       "sha256": "94f4ecc2c641f1bc91e07557378390f79f7a489ac45267d05594220b18079b1d"
+    },
+    {
+      "name": "mathlib-fgmodule-basic",
+      "bytes": 10165,
+      "sha256": "2feced6cc19fecaee4095c48303c636704fe51f1e47b1bce690d999e501eefc4"
+    },
+    {
+      "name": "mathlib-monoidal-subcategory",
+      "bytes": 6647,
+      "sha256": "4a05f0d2c8d6e801643b0e27ed28d8bcc11e64301c1b259ddd04c4a91116c700"
     },
     {
       "name": "tauceti-action-basic",
@@ -63,7 +73,7 @@
     ],
     "cycles": 0,
     "nativeDefinitions": 0,
-    "nativeAliases": 3,
+    "nativeAliases": 4,
     "admittedTheorems": 2,
     "admittedMonoidalInstances": 0,
     "nativeMonoidalInstances": 1,
@@ -82,6 +92,16 @@
         "name": "MathlibActionsAsEnd",
         "bytes": 8580,
         "sha256": "a6010d3149ef3b740ea86348599478ba3517abe332b009831d9dd8a2be5218d6"
+      },
+      {
+        "name": "MathlibFiniteModules",
+        "bytes": 10165,
+        "sha256": "2feced6cc19fecaee4095c48303c636704fe51f1e47b1bce690d999e501eefc4"
+      },
+      {
+        "name": "MathlibMonoidalSubcategory",
+        "bytes": 6647,
+        "sha256": "4a05f0d2c8d6e801643b0e27ed28d8bcc11e64301c1b259ddd04c4a91116c700"
       },
       {
         "name": "TauCetiEilenbergWatts",
@@ -139,15 +159,18 @@
     "MonoidalCategory.selfLeftAction",
     "MonoidalLeftAction.curriedActionMop",
     "MonoidalLeftAction.curriedActionMopMonoidal",
-    "MonoidalLeftAction.actionOfMonoidalFunctorToEndofunctorMop"
+    "MonoidalLeftAction.actionOfMonoidalFunctorToEndofunctorMop",
+    "ModuleCat.isFG.IsMonoidal",
+    "ObjectProperty.monoidalι"
   ],
   "admittedReplacementInstanceRemoved": true,
+  "finiteVectorActionTarget": "ModuleCat k: all vector spaces, not FGModuleCat k",
   "newProofs": 0,
   "ci": {
     "number": 6631,
     "title": "Specify tensor Morita duality, induction and endofunctor comparisons",
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-    "head": "e1741fa4e18ade70fa0052c648b8dbcab351057a",
+    "head": "7fe186537ebd3c9e47bfc75c8317924d0303f6dc",
     "labels": [
       "awaiting-review"
     ],
@@ -155,19 +178,19 @@
       "__typename": "CheckRun",
       "completedAt": "0001-01-01T00:00:00Z",
       "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49976124627/job/154046049716",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321650/job/154049912467",
       "name": "build",
-      "startedAt": "2026-12-17T04:30:16Z",
-      "status": "QUEUED",
+      "startedAt": "2026-12-17T04:39:19Z",
+      "status": "IN_PROGRESS",
       "workflowName": "CI"
     },
     "validate": {
       "__typename": "CheckRun",
       "completedAt": "0001-01-01T00:00:00Z",
       "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49976124576/job/154045909022",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321736/job/154049807509",
       "name": "validate",
-      "startedAt": "2026-12-17T04:30:17Z",
+      "startedAt": "2026-12-17T04:39:08Z",
       "status": "IN_PROGRESS",
       "workflowName": "Goals"
     },
@@ -175,10 +198,10 @@
       "__typename": "CheckRun",
       "completedAt": "0001-01-01T00:00:00Z",
       "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49976124576/job/154045909440",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321736/job/154049807131",
       "name": "sections",
-      "startedAt": "2026-12-17T04:29:57Z",
-      "status": "QUEUED",
+      "startedAt": "2026-12-17T04:39:04Z",
+      "status": "IN_PROGRESS",
       "workflowName": "Goals"
     }
   },

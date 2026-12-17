@@ -23,7 +23,7 @@
   ],
   "cycles": 0,
   "nativeDefinitions": 0,
-  "nativeAliases": 3,
+  "nativeAliases": 4,
   "admittedTheorems": 2,
   "admittedMonoidalInstances": 0,
   "nativeMonoidalInstances": 1,
@@ -42,6 +42,16 @@
       "name": "MathlibActionsAsEnd",
       "bytes": 8580,
       "sha256": "a6010d3149ef3b740ea86348599478ba3517abe332b009831d9dd8a2be5218d6"
+    },
+    {
+      "name": "MathlibFiniteModules",
+      "bytes": 10165,
+      "sha256": "2feced6cc19fecaee4095c48303c636704fe51f1e47b1bce690d999e501eefc4"
+    },
+    {
+      "name": "MathlibMonoidalSubcategory",
+      "bytes": 6647,
+      "sha256": "4a05f0d2c8d6e801643b0e27ed28d8bcc11e64301c1b259ddd04c4a91116c700"
     },
     {
       "name": "TauCetiEilenbergWatts",

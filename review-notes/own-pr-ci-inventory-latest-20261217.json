@@ -1,6 +1,6 @@
 {
-  "observedAtUtc": "2026-12-17T04:31:49.419Z",
-  "observedAtUtcMinus6": "2026-12-16 22:31:49 UTC−6",
+  "observedAtUtc": "2026-12-17T04:39:52.478Z",
+  "observedAtUtcMinus6": "2026-12-16 22:39:52 UTC−6",
   "query": "All open author jcguu95 PRs; exact current head rollups",
   "reportedCount": 57,
   "returned": 57,
@@ -1994,7 +1994,7 @@
       "number": 6631,
       "title": "Specify tensor Morita duality, induction and endofunctor comparisons",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-      "head": "e1741fa4e18ade70fa0052c648b8dbcab351057a",
+      "head": "7fe186537ebd3c9e47bfc75c8317924d0303f6dc",
       "labels": [
         "awaiting-review"
       ],
@@ -2002,19 +2002,19 @@
         "__typename": "CheckRun",
         "completedAt": "0001-01-01T00:00:00Z",
         "conclusion": "",
-        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49976124627/job/154046049716",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321650/job/154049912467",
         "name": "build",
-        "startedAt": "2026-12-17T04:30:16Z",
-        "status": "QUEUED",
+        "startedAt": "2026-12-17T04:39:19Z",
+        "status": "IN_PROGRESS",
         "workflowName": "CI"
       },
       "validate": {
         "__typename": "CheckRun",
         "completedAt": "0001-01-01T00:00:00Z",
         "conclusion": "",
-        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49976124576/job/154045909022",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321736/job/154049807509",
         "name": "validate",
-        "startedAt": "2026-12-17T04:30:17Z",
+        "startedAt": "2026-12-17T04:39:08Z",
         "status": "IN_PROGRESS",
         "workflowName": "Goals"
       },
@@ -2022,10 +2022,10 @@
         "__typename": "CheckRun",
         "completedAt": "0001-01-01T00:00:00Z",
         "conclusion": "",
-        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49976124576/job/154045909440",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321736/job/154049807131",
         "name": "sections",
-        "startedAt": "2026-12-17T04:29:57Z",
-        "status": "QUEUED",
+        "startedAt": "2026-12-17T04:39:04Z",
+        "status": "IN_PROGRESS",
         "workflowName": "Goals"
       }
     },
@@ -2049,22 +2049,22 @@
       },
       "validate": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T04:36:56Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975496781/job/154043798681",
         "name": "validate",
-        "startedAt": "2026-12-17T04:25:03Z",
-        "status": "QUEUED",
+        "startedAt": "2026-12-17T04:34:57Z",
+        "status": "COMPLETED",
         "workflowName": "Goals"
       },
       "sections": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T04:36:33Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975496781/job/154043799297",
         "name": "sections",
-        "startedAt": "2026-12-17T04:25:03Z",
-        "status": "QUEUED",
+        "startedAt": "2026-12-17T04:35:53Z",
+        "status": "COMPLETED",
         "workflowName": "Goals"
       }
     },
