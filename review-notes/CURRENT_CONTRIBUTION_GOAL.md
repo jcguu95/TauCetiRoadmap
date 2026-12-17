@@ -39,13 +39,18 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   [Receipt](lie-tensor-publication-20261217.json).
 
 - [Rational and proalgebraic comparisons #6890](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6890)
-  adds TannakianCategories §§6.1–6.2: the all/finite natural-action dictionary,
+  adds TannakianCategories §§6.1–6.3: the all/finite natural-action dictionary,
   finite-stage descent modulo eventual equality, and jet-group comparisons.
   All 22 old numbered sections and old native code remain; two aliases
   reuse native right-comodule carriers, adding no admitted proof.
   Three direct edges and finite noncommutative/tensor/α₂ controls pass.
+  Section 6.3 adds native finite-local-system full subcategories,
+  sheafification and site hypotheses, inverse-transpose dual gluing and
+  the connected/nonempty faithful-stalk comparison. Three aliases and
+  one actual native-sheaf property add no admitted proofs; discrete
+  two-point and wrong-transpose controls preserve the scope boundary.
   Jet lifting retains formal smoothness; abstract k-point actions do not
-  replace rational actions. New head 07456f37 needs CI/review.
+  replace rational actions. New head 4fc3cfbc needs CI/review.
   [Receipt](rational-proalgebraic-publication-20261217.json).
 
 - [Original coherence/tangle update #6630](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630)

@@ -1,22 +1,24 @@
 {
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T04:55:03.242Z",
-  "observedAtUtcMinus6": "2026-12-16 22:55:03 UTC−6",
+  "observedAtUtc": "2026-12-17T05:19:10.302Z",
+  "observedAtUtcMinus6": "2026-12-16 23:19:10 UTC−6",
   "pr": 6890,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6890",
-  "head": "07456f374859c9dc0359196387331feb4fe18286",
+  "head": "4fc3cfbcd3a689f5ce3abb362d84933213cc8aa7",
   "branch": "jcguu95/rational-proalgebraic-representations-20261217",
   "intention": 6889,
   "audit": {
     "newTargets": [
       "6.1",
-      "6.2"
+      "6.2",
+      "6.3"
     ],
     "preservedNumberedSections": 22,
     "newInternalEdges": 3,
     "cycles": 0,
     "preservedNativeCode": true,
-    "newNativeAliases": 2,
+    "newNativeAliases": 3,
+    "newNativeDefinitions": 1,
     "admittedProofsAdded": 0,
     "sources": [
       {
@@ -33,6 +35,21 @@
         "path": "/private/tmp/tauceti-comodule-tannaka-points-pinned-20261217.lean",
         "bytes": 9467,
         "sha256": "692d875f04cf62ba347ff3bc04805a3e27142b2e724dcff833093f9477887df4"
+      },
+      {
+        "path": "/private/tmp/tauceti-locally-constant-basic-pinned-20261217.lean",
+        "bytes": 10351,
+        "sha256": "14b3cc24ff92348937b3e6d8dbecaec3a7fbf5ee8dffff61c86dc3eda19328b4"
+      },
+      {
+        "path": "/private/tmp/tauceti-local-system-tensor-pinned-20261217.lean",
+        "bytes": 5593,
+        "sha256": "9c0e5c9e64947f73777548b4b3a058b96c8da3df36af37f17bd416b10681cfa8"
+      },
+      {
+        "path": "/private/tmp/tauceti-local-system-module-pinned-20261217.lean",
+        "bytes": 16557,
+        "sha256": "972017fd6635ec580fbe27faff76eb44c2950da67f732e2dc70c356a07613587"
       }
     ],
     "controls": {
@@ -48,7 +65,11 @@
         4,
         4
       ],
-      "failedLifts": 2
+      "failedLifts": 2,
+      "dualTransitionComponents": 64,
+      "dualGluingEvaluations": 64,
+      "wrongTransposeWitnesses": 31,
+      "disconnectedStalkCounterexample": 1
     },
     "limits": [
       "Tiny controls do not prove the natural-action dictionary or general finite-stage descent",
@@ -59,7 +80,15 @@
       "No individual FiniteComoduleLinearDual content accessed"
     ]
   },
-  "ci": "new head pending; no earlier-head credit",
+  "ci": "exact new head pending; original-head results remain historical",
   "authorEmail": "jcguu95@gmail.com",
-  "disclosure": "aided by Muse Spark and Codex"
+  "disclosure": "aided by Muse Spark and Codex",
+  "previousHead": "07456f374859c9dc0359196387331feb4fe18286",
+  "additionalIntention": 6895,
+  "update": {
+    "section": "6.3",
+    "scope": "finite-dimensional local-system native full subcategory, tensor/dual/stalk comparisons and topological-site hypothesis discharge",
+    "reply": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6890#issuecomment-7796031941",
+    "oldPrimaryBookClaimsChanged": false
+  }
 }
