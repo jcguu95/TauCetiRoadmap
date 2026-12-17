@@ -42,7 +42,31 @@
     "consumer": "4.1 only"
   },
   "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867#issuecomment-7793018504",
-  "ci": "new PR pending; no Lean elaboration success claimed",
+  "ci": {
+    "head": "1d49cf0814286c3989db7f0032651cf92cea410d",
+    "validate": {
+      "result": "success",
+      "job": 153994968488,
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703095/job/153994968488"
+    },
+    "sections": {
+      "result": "failure",
+      "job": 153994968865,
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703095/job/153994968865",
+      "cycles": 0,
+      "unresolvedReferences": 1,
+      "otherFindings": 0,
+      "soleReference": "FullCentresAndModularInvariants 2.2 from declared unmerged #6689",
+      "finishedAtUtc": "2026-12-17T02:36:55Z"
+    },
+    "build": {
+      "result": "in_progress",
+      "job": 153994968992,
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703190/job/153994968992"
+    },
+    "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867#issuecomment-7793084494",
+    "scope": "Initial exact-head CI read; no elaboration or proof success claimed."
+  },
   "noLocalLeanLakePython": true,
   "noLocalCache": true,
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",

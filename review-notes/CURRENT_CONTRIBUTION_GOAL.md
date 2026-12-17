@@ -16,6 +16,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   value. Head 1d49cf08 is published for review. CI is pending; numerical
   classification is not general categorical realization. Only the
   categorical application consumes unmerged full-centre supplier #6689.
+  Initial CI validate passed; sections reports zero cycles, one
+  unresolved reference solely to the declared #6689 supplier, and
+  zero other findings. Native build remains in progress.
   [Receipt](su2-ciz-publication-20261217.json).
 
 - [Explicit pointed Picard computation #6862](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862)
