@@ -1,0 +1,32 @@
+{
+  "newTarget": "CoalgebraFiltrationsAndChevalley 1.0",
+  "newEdges": [
+    [
+      "1.0",
+      "0.2"
+    ],
+    [
+      "1.1",
+      "1.0"
+    ]
+  ],
+  "nativeDefinitions": 0,
+  "admittedTheorems": 3,
+  "nativeSupplier": "Mathlib Coalgebra.IsSkewPrimitiveElem, skewPrimitive and its comultiplication-only equivalence",
+  "namespaceRepair": "UniversalEnvelopingAlgebra.isPrimitiveElem_iff_mem_range_ι in both README locations",
+  "exactControls": {
+    "field": "F13",
+    "group": "S3",
+    "antipodeCases": 36,
+    "translationCases": 1296,
+    "wrongTranslationWitnesses": 720,
+    "taftNontrivialAntipodeOrderWitness": true
+  },
+  "scopeClosuresChecked": 5,
+  "limits": [
+    "No local Lean/Lake/Python",
+    "Group-algebra controls are trivial skew primitives; the separate Taft witness is nontrivial",
+    "Book locators use the retained ledger, not primary-book reread",
+    "Three signatures and quotient comparisons remain proof targets"
+  ]
+}

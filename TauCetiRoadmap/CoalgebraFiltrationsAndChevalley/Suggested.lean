@@ -69,4 +69,37 @@ theorem primitive_eq_zero {k H : Type*} [Field k] [CharZero k] [Ring H]
     (hx : Bialgebra.IsPrimitiveElem k x) : x = 0 := by
   sorry
 
+/-! ## Native skew-primitive calculus, README 1.0
+
+These are suggested forms, never an exhaustive checklist; README.md is
+definitive. The three new signatures reuse the native predicate and remain
+admitted targets, in addition to the original filtration/Chevalley goals.
+-/
+
+universe u v
+
+theorem skewPrimitive_antipode {k : Type u} [Field k] {H : Type v}
+    [Ring H] [HopfAlgebra k H] (g h : Hˣ) (x : H)
+    (hg : Coalgebra.comul (R := k) (g : H) = (g : H) ⊗ₜ[k] (g : H))
+    (hh : Coalgebra.comul (R := k) (h : H) = (h : H) ⊗ₜ[k] (h : H))
+    (hx : Coalgebra.IsSkewPrimitiveElem k (g : H) (h : H) x) :
+    HopfAlgebra.antipode k x = -(↑(g⁻¹) * x * ↑(h⁻¹)) := by
+  sorry
+
+theorem skewPrimitive_translate {k : Type u} [Field k] {H : Type v}
+    [Ring H] [Bialgebra k H] (a b : Hˣ) (g h x : H)
+    (ha : Coalgebra.comul (R := k) (a : H) = (a : H) ⊗ₜ[k] (a : H))
+    (hb : Coalgebra.comul (R := k) (b : H) = (b : H) ⊗ₜ[k] (b : H))
+    (hx : Coalgebra.IsSkewPrimitiveElem k g h x) :
+    Coalgebra.IsSkewPrimitiveElem k ((a : H) * g * (b : H))
+      ((a : H) * h * (b : H)) ((a : H) * x * (b : H)) := by
+  sorry
+
+theorem skewPrimitive_difference {k : Type u} [Field k] {H : Type v}
+    [Ring H] [Bialgebra k H] (g h : Hˣ)
+    (hg : Coalgebra.comul (R := k) (g : H) = (g : H) ⊗ₜ[k] (g : H))
+    (hh : Coalgebra.comul (R := k) (h : H) = (h : H) ⊗ₜ[k] (h : H)) :
+    Coalgebra.IsSkewPrimitiveElem k (g : H) (h : H) ((g : H) - (h : H)) := by
+  sorry
+
 end TauCetiRoadmap.CoalgebraFiltrationsAndChevalley

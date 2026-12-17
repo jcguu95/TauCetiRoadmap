@@ -1,10 +1,10 @@
 {
   "goalStatus": "active",
-  "observedAtUtcMinus6": "2026-12-16 21:19:00 UTC−6",
+  "observedAtUtcMinus6": "2026-12-16 21:47:15 UTC−6",
   "pr": 6873,
   "intention": 6872,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873",
-  "head": "abfcf2eef400753674f27ad44bc1b56cf06c6319",
+  "head": "2638fc6c5bed6936acd7590431543a0a120491d2",
   "branch": "jcguu95/arbitrary-hopf-actions-20261217",
   "base": "65685a00fc5107bc6ae496493620b968af23d6b8",
   "audit": {
@@ -52,31 +52,39 @@
     "number": 6873,
     "title": "Generalize Hopf smash equivariantization to arbitrary discrete groups",
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873",
-    "head": "abfcf2eef400753674f27ad44bc1b56cf06c6319",
-    "labels": [],
+    "head": "2638fc6c5bed6936acd7590431543a0a120491d2",
+    "labels": [
+      "awaiting-review"
+    ],
     "build": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356283/job/154023626527",
       "name": "build",
-      "conclusion": null,
+      "startedAt": "2026-12-17T03:39:19Z",
       "status": "IN_PROGRESS",
-      "startedAt": "2026-12-17T03:14:32Z",
-      "completedAt": null,
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49965937290/job/154012253753"
+      "workflowName": "CI"
     },
     "validate": {
-      "name": "validate",
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T03:40:46Z",
       "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356379/job/154023505582",
+      "name": "validate",
+      "startedAt": "2026-12-17T03:38:58Z",
       "status": "COMPLETED",
-      "startedAt": "2026-12-17T03:14:32Z",
-      "completedAt": "2026-12-17T03:16:52Z",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49965937299/job/154012252907"
+      "workflowName": "Goals"
     },
     "sections": {
-      "name": "sections",
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T03:39:51Z",
       "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969356379/job/154023505991",
+      "name": "sections",
+      "startedAt": "2026-12-17T03:38:58Z",
       "status": "COMPLETED",
-      "startedAt": "2026-12-17T03:14:37Z",
-      "completedAt": "2026-12-17T03:15:40Z",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49965937299/job/154012253597"
+      "workflowName": "Goals"
     }
   },
   "completedProofs": 0,
@@ -85,5 +93,7 @@
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "aiDisclosure": "aided by Muse Spark and Codex",
   "noLocalLeanLakePython": true,
-  "noLocalCache": true
+  "noLocalCache": true,
+  "previousPublishedHead": "abfcf2eef400753674f27ad44bc1b56cf06c6319",
+  "scopeRepairReceipt": "noncomputable-scope-repair-20261217.json"
 }

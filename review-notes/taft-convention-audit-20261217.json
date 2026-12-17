@@ -1,0 +1,136 @@
+{
+  "oldSections": [
+    "1.1",
+    "1.2",
+    "1.3",
+    "1.4",
+    "2.1",
+    "2.2",
+    "3.1",
+    "3.2",
+    "3.3",
+    "4.1",
+    "4.2",
+    "5.1",
+    "5.2",
+    "5.3",
+    "6.1",
+    "7.1",
+    "7.2",
+    "7.3",
+    "8.1",
+    "8.2"
+  ],
+  "newSections": [
+    "7.3a",
+    "7.3b"
+  ],
+  "newInternalEdges": 10,
+  "edges": [
+    [
+      "7.3a",
+      "1.1"
+    ],
+    [
+      "7.3a",
+      "1.2"
+    ],
+    [
+      "7.3a",
+      "1.3"
+    ],
+    [
+      "7.3a",
+      "7.3"
+    ],
+    [
+      "7.3b",
+      "2.1"
+    ],
+    [
+      "7.3b",
+      "2.2"
+    ],
+    [
+      "7.3b",
+      "3.1"
+    ],
+    [
+      "7.3b",
+      "6.1"
+    ],
+    [
+      "7.3b",
+      "7.3"
+    ],
+    [
+      "7.3b",
+      "7.3a"
+    ]
+  ],
+  "cycles": 0,
+  "externalSupplier": "HopfBraidingAndDoubles 0.1 (main)",
+  "nativeDefinitions": 3,
+  "admittedTheorems": 4,
+  "source": {
+    "Qi": {
+      "version": "1205.1814v2",
+      "label": "eg-hopf-algebras",
+      "read": "Section 2 eg-hopf-algebras Taft part, module-algebra examples and Section 4.3 Taft computation",
+      "sha256": "2dc5d54bea708bdbb692139c5788ef471298f48a78782fbb29a0b7e2708b8756",
+      "bytes": 199446
+    },
+    "EGNO": "5.5.6 locator and summary from historical ledger; primary book not reread"
+  },
+  "exactControls": [
+    {
+      "field": "F13",
+      "order": 3,
+      "ownerRoot": 3,
+      "bookRoot": 9,
+      "basisCases": 9,
+      "checks": [
+        "g/x relations",
+        "coproduct",
+        "antipode",
+        "antipode square",
+        "inverse map",
+        "basis coefficient and permutation",
+        "module tensor conversion",
+        "left/right dual relation"
+      ],
+      "negativeControls": [
+        "unchanged d",
+        "unchanged root",
+        "wrong tensor side"
+      ]
+    },
+    {
+      "field": "F13",
+      "order": 4,
+      "ownerRoot": 5,
+      "bookRoot": 8,
+      "basisCases": 16,
+      "checks": [
+        "g/x relations",
+        "coproduct",
+        "antipode",
+        "antipode square",
+        "inverse map",
+        "basis coefficient and permutation",
+        "module tensor conversion",
+        "left/right dual relation"
+      ],
+      "negativeControls": [
+        "unchanged d",
+        "unchanged root",
+        "wrong tensor side"
+      ]
+    }
+  ],
+  "limits": [
+    "No local Lean/Lake/Python",
+    "Tiny finite-field controls are not all-field proofs",
+    "Actual Hopf presentation and categorical comparison are roadmap targets, not completed proofs"
+  ]
+}

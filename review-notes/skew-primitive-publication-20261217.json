@@ -1,0 +1,91 @@
+{
+  "goalStatus": "active",
+  "observedAtUtcMinus6": "2026-12-16 21:47:15 UTC−6",
+  "base": "65685a00fc5107bc6ae496493620b968af23d6b8",
+  "completedProofs": 0,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "noLocalLeanLakePython": true,
+  "noLocalCache": true,
+  "pr": 6418,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+  "head": "79fab785571c6c9bddc0faee3daf6d0d0ace4b53",
+  "audit": {
+    "newTarget": "CoalgebraFiltrationsAndChevalley 1.0",
+    "newEdges": [
+      [
+        "1.0",
+        "0.2"
+      ],
+      [
+        "1.1",
+        "1.0"
+      ]
+    ],
+    "nativeDefinitions": 0,
+    "admittedTheorems": 3,
+    "nativeSupplier": "Mathlib Coalgebra.IsSkewPrimitiveElem, skewPrimitive and its comultiplication-only equivalence",
+    "namespaceRepair": "UniversalEnvelopingAlgebra.isPrimitiveElem_iff_mem_range_ι in both README locations",
+    "exactControls": {
+      "field": "F13",
+      "group": "S3",
+      "antipodeCases": 36,
+      "translationCases": 1296,
+      "wrongTranslationWitnesses": 720,
+      "taftNontrivialAntipodeOrderWitness": true
+    },
+    "scopeClosuresChecked": 5,
+    "limits": [
+      "No local Lean/Lake/Python",
+      "Group-algebra controls are trivial skew primitives; the separate Taft witness is nontrivial",
+      "Book locators use the retained ledger, not primary-book reread",
+      "Three signatures and quotient comparisons remain proof targets"
+    ]
+  },
+  "ci": {
+    "number": 6418,
+    "title": "Add finite and fusion tensor-category roadmap extensions",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+    "head": "79fab785571c6c9bddc0faee3daf6d0d0ace4b53",
+    "labels": [
+      "awaiting-review"
+    ],
+    "build": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49970410973/job/154027120596",
+      "name": "build",
+      "startedAt": "2026-12-17T03:47:11Z",
+      "status": "IN_PROGRESS",
+      "workflowName": "CI"
+    },
+    "validate": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49970410939/job/154026999907",
+      "name": "validate",
+      "startedAt": "2026-12-17T03:46:54Z",
+      "status": "IN_PROGRESS",
+      "workflowName": "Goals"
+    },
+    "sections": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49970410939/job/154026999537",
+      "name": "sections",
+      "startedAt": "2026-12-17T03:46:54Z",
+      "status": "IN_PROGRESS",
+      "workflowName": "Goals"
+    }
+  },
+  "preservedOriginalNative": {
+    "imports": true,
+    "definitions": 2,
+    "theorems": 4,
+    "comparison": "Verbatim prefix from a6dcfe1546798104a14daad09874aaea3e35cc9b; new signatures appended"
+  },
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7794343754"
+}

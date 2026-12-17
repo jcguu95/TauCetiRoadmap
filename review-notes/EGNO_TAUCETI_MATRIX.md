@@ -426,3 +426,22 @@ primary universal-property source remains a separate G17 source limit.
 The refreshed [55-PR inventory](own-pr-ci-inventory-latest-20261217.json)
 records 52 successful builds and three in progress at 21:35:15 UTC−6,
 with zero current-head failures or missing builds; these are build counts.
+
+G05 Taft and skew-primitive follow-up: [#6879](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6879)
+adds two HopfologicalAlgebra targets, preserving all 20 old ids. The actual
+change g = K⁻¹, x = dK⁻¹, q = Q⁻¹ retains basis, coproduct, antipode,
+all-module tensor and dual comparisons. Original Qi TeX and exact F₁₃
+order-3/4 controls check all 9/16 basis vectors and wrong-convention witnesses.
+[Receipt](taft-convention-publication-20261217.json).
+Original [#6418](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418)
+adds the native skew-primitive calculus §1.0 before Taft–Wilson with three
+admitted signatures, preserving every existing coalgebra signature.
+[Receipt](skew-primitive-publication-20261217.json). These source-shaped
+specifications do not exhaust the remaining concrete examples in G05.
+
+The latest [56-PR inventory](own-pr-ci-inventory-latest-20261217.json)
+at 2026-12-16 21:47:15 UTC−6 has 51 successful current-head builds and
+five in progress. The earlier E(n) build failed on one missing anonymous
+scope closure; all three affected new prototypes were repaired in batch,
+with their mathematics unchanged. Current #6418 also adds native statements
+and requires fresh CI. [Repair receipt](noncomputable-scope-repair-20261217.json).

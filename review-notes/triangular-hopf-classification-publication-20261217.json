@@ -1,10 +1,10 @@
 {
   "goalStatus": "active",
-  "observedAtUtcMinus6": "2026-12-16 21:35:15 UTC−6",
+  "observedAtUtcMinus6": "2026-12-16 21:47:15 UTC−6",
   "pr": 6876,
   "intention": 6875,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876",
-  "head": "da36a6f0bc2b9311b1dd3fa6d7e86cd9eb24c6a9",
+  "head": "1cd6dd9b2f05a9e2ca99748791dda0b199395170",
   "branch": "jcguu95/triangular-hopf-classification-20261217",
   "base": "65685a00fc5107bc6ae496493620b968af23d6b8",
   "audit": {
@@ -193,7 +193,7 @@
     "number": 6876,
     "title": "feat: finite triangular Hopf septuple classification",
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876",
-    "head": "da36a6f0bc2b9311b1dd3fa6d7e86cd9eb24c6a9",
+    "head": "1cd6dd9b2f05a9e2ca99748791dda0b199395170",
     "labels": [
       "awaiting-review"
     ],
@@ -201,29 +201,29 @@
       "__typename": "CheckRun",
       "completedAt": "0001-01-01T00:00:00Z",
       "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49968607221/job/154021174869",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969362772/job/154023657994",
       "name": "build",
-      "startedAt": "2026-12-17T03:33:41Z",
+      "startedAt": "2026-12-17T03:39:24Z",
       "status": "IN_PROGRESS",
       "workflowName": "CI"
     },
     "validate": {
       "__typename": "CheckRun",
-      "completedAt": "0001-01-01T00:00:00Z",
-      "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49968607038/job/154021063313",
+      "completedAt": "2026-12-17T03:41:23Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969362800/job/154023529339",
       "name": "validate",
-      "startedAt": "2026-12-17T03:33:25Z",
-      "status": "IN_PROGRESS",
+      "startedAt": "2026-12-17T03:39:02Z",
+      "status": "COMPLETED",
       "workflowName": "Goals"
     },
     "sections": {
       "__typename": "CheckRun",
-      "completedAt": "2026-12-17T03:34:03Z",
+      "completedAt": "2026-12-17T03:39:39Z",
       "conclusion": "FAILURE",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49968607038/job/154021063763",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969362800/job/154023528928",
       "name": "sections",
-      "startedAt": "2026-12-17T03:33:26Z",
+      "startedAt": "2026-12-17T03:39:01Z",
       "status": "COMPLETED",
       "workflowName": "Goals"
     }
@@ -234,5 +234,7 @@
   "aiDisclosure": "aided by Muse Spark and Codex",
   "noLocalLeanLakePython": true,
   "noLocalCache": true,
-  "scope": "Finite characteristic-zero triangular Hopf classification and symmetric-category realization; not unmarked tensor equivalence or positive-characteristic ordinary symmetric reconstruction"
+  "scope": "Finite characteristic-zero triangular Hopf classification and symmetric-category realization; not unmarked tensor equivalence or positive-characteristic ordinary symmetric reconstruction",
+  "previousPublishedHead": "da36a6f0bc2b9311b1dd3fa6d7e86cd9eb24c6a9",
+  "scopeRepairReceipt": "noncomputable-scope-repair-20261217.json"
 }

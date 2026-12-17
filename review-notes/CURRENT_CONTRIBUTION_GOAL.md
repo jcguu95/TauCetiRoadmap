@@ -4,6 +4,27 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Taft convention and tensor comparisons #6879](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6879)
+  adds §§7.3a–7.3b to HopfologicalAlgebra while preserving all 20 old ids.
+  Ten new internal edges, three native definitions and four admitted
+  signatures accompany original Qi TeX and exact F₁₃ order-3/4 controls.
+  The same graded module has U = P⁻¹, X = DU and tensor action
+  X_M⊗U_N + id_M⊗X_N; the parameter also inverts. All 9/16 monomial
+  basis vectors and antipode/dual controls pass, including wrong-convention
+  witnesses. Head 414ef6e9 has fresh CI running.
+  [Receipt](taft-convention-publication-20261217.json).
+
+- [Original #6418 skew-primitive extension](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418)
+  adds CoalgebraFiltrationsAndChevalley §1.0 before Taft–Wilson, reusing
+  the native predicate and displayed-equation equivalence. Antipode,
+  noncommuting translations, trivial-subspace quotients and inverse maps
+  are explicit. Three new signatures are appended; all original imports,
+  two definitions and four coalgebra signatures are preserved verbatim.
+  Exact S₃ controls check 36 antipode cases and 1296 translations;
+  720 wrong-order witnesses and a nontrivial Taft witness pass. Both
+  primitive-theorem supplier spellings are corrected. Head 79fab785
+  requires fresh native CI. [Receipt](skew-primitive-publication-20261217.json).
+
 - [Finite triangular Hopf classification #6876](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876)
   specifies 19 targets and 60 internal edges, consuming the existing
   Deligne, projective-representation and generic twist suppliers. The
@@ -13,7 +34,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   unconditional classification and finite symmetric-category realization.
   The coalgebra supplier is explicitly unmerged #6418; Hopf isomorphisms,
   tensor equivalences, finiteness and formal rigidity stay distinct.
-  Current head da36a6f0 is published, with CI pending.
+  Current head 1cd6dd9b closes the unnamed noncomputable scope and
+  is published with fresh CI pending; mathematical content is unchanged.
   [Receipt](triangular-hopf-classification-publication-20261217.json).
 
 - [Arbitrary-group Hopf comparison #6873](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873)
@@ -23,7 +45,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   cardinality and averaging remain conditional. Two native definitions
   and three admitted goals accompany exact ℚ/ℤ matrix controls and the
   existing general discrete equivariant-object supplier. All old ids
-  remain; validate and sections passed, with native build running.
+  remain. Current head 2638fc6c closes the unnamed scope, with fresh
+  CI running; older validate/sections belong to the previous head.
   [Receipt](arbitrary-hopf-actions-publication-20261217.json).
 
 - [Exterior bosonization tensor categories #6871](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871)
@@ -34,8 +57,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   Eleven actual native definitions/structures and four admitted goals
   accompany original CC/PSV TeX and exact rank-0/1/2 F_101 controls.
   The source boundary, unmarked-equivalence distinction and subgroup
-  limitation are explicit. Head 0a504c8b has validate and sections success,
-  with native Lean CI running.
+  limitation are explicit. Old head 0a504c8b failed on one unnamed-section
+  closure, with no other native diagnostic. Head cd2c5445 repairs it and
+  has fresh CI running. No statement, formula or hypothesis changed.
   [Receipt](exterior-bosonization-publication-20261217.json).
 
 - [Original Deligne interface update #6419](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419)
@@ -83,10 +107,11 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   published with native build and validate passed. Sections retains only
   seven declared unmerged references; these are not proved categorical results.
 
-  The refreshed [55-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 21:35:15 UTC−6 has 52 successful builds, three in progress
-  (#6876/#6873/#6871), no current-head failures and no missing build.
-  The historical 51/52/53/54-PR snapshots are retained separately. #6630's intermediate
+  The refreshed [56-PR inventory](own-pr-ci-inventory-latest-20261217.json)
+  at 2026-12-16 21:47:15 UTC−6 has 51 successful builds, five in progress
+  (#6879/#6876/#6873/#6871/#6418), no current-head failures and no missing build.
+  #6418 has a new native head, so its older success is not counted again.
+  The historical 51/52/53/54/55-PR snapshots are retained separately. #6630's intermediate
   4ecd7ef0 failed on three identities wrongly typed in H; the native
   arrow labels are in T. Original branch head 3d519aea corrects all three
   to `(1 : T)`, retaining every unit/associator/unitor condition, and
@@ -130,7 +155,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
-2. Finish new-head CI/review for #6876/#6871/#6873. #6419, #6630, #6860 and #6854 now
+2. Finish new-head CI/review for #6879/#6876/#6871/#6873/#6418. #6419, #6630, #6860 and #6854 now
    have successful repaired native builds; retain #6860's explicit
    unmerged #6845/#6631 supplier distinction.
 3. The DN pointed audit and absent coordinate targets are now published
@@ -153,12 +178,11 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
    unconditional characteristic-zero resolution. The 2009 positive-field
    proof loses parity when it asserts ordinary symmetric Rep(G); retain
    the verified F₃ sVec counterexample instead of copying that stronger claim.
-7. Fill the remaining EGNO 5.5 Taft convention adapter in the existing
-   HopfologicalAlgebra owner: g = K⁻¹, x = dK⁻¹ and q_book = q_owner⁻¹,
-   retaining coproduct, antipode square, basis and left-module tensor actions.
-   Verify against original Qi TeX and exact nonsuper root-of-unity controls;
-   do not duplicate the Taft construction or treat the historical ledger
-   as a freshly reread primary book source.
+7. The EGNO 5.5 Taft adapter is published in #6879, and native skew-primitive
+   calculus in original #6418. Continue the remaining item-level G05
+   examples in §§2.3, 2.5 and 7.4, checking actual parameters and native
+   model/functor contracts before broad topic references. The historical
+   ledger is not a newly reread primary source or proof certificate.
 
 ## Earlier concrete outputs
 
