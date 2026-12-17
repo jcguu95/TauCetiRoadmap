@@ -77,5 +77,42 @@
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "aiDisclosure": "aided by Muse Spark and Codex",
   "noLocalLeanLakePython": true,
-  "noLocalCache": true
+  "noLocalCache": true,
+  "latestExactHeadChecks": {
+    "number": 6630,
+    "title": "Specify monoidal strictification, categorical groups and unframed tangles",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+    "head": "69c54303f1f8c4221121370c97740f1c0ff3cf70",
+    "reviewDecision": "CHANGES_REQUESTED",
+    "build": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T05:09:59Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975497132/job/154043800218",
+      "name": "build",
+      "startedAt": "2026-12-17T04:31:40Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    "validate": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T04:36:56Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975496781/job/154043798681",
+      "name": "validate",
+      "startedAt": "2026-12-17T04:34:57Z",
+      "status": "COMPLETED",
+      "workflowName": "Goals"
+    },
+    "sections": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T04:36:33Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975496781/job/154043799297",
+      "name": "sections",
+      "startedAt": "2026-12-17T04:35:53Z",
+      "status": "COMPLETED",
+      "workflowName": "Goals"
+    }
+  }
 }

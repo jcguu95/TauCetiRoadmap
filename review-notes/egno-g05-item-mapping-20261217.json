@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:07:13.514Z",
-  "observedAtUtcMinus6": "2026-12-16 23:07:13 UTC−6",
+  "observedAtUtc": "2026-12-17T05:15:08.833Z",
+  "observedAtUtcMinus6": "2026-12-16 23:15:08 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -82,6 +82,16 @@
         "2.4"
       ],
       "source": "aggregate HEAD original/main scopes",
+      "missing": 0
+    },
+    {
+      "roadmap": "AlgebraicVectorBundles",
+      "path": "TauCetiRoadmap/AlgebraicVectorBundles/README.md",
+      "sections": [
+        "5.1",
+        "5.2"
+      ],
+      "source": "fcb2591841e43a9db714f0c3a3089ad57fca489a",
       "missing": 0
     },
     {
@@ -595,6 +605,19 @@
       },
       "summary": "For an associative unital ring A, the category of A-bimodules is monoidal under tensor product over A, with A as unit. If A is commutative, A-modules form a full monoidal subcategory. More generally QCoh(X) is monoidal, and for affine X with A = O_X it is A-mod. Finite-dimensional A-bimodules, coherent sheaves Coh(X) on a Noetherian scheme, vector bundles VB(X), and finite-dimensional local systems Loc(X) give further natural monoidal categories.",
       "providers": [
+        {
+          "scope": "Geometric tensor and affine/finite restriction comparison targets",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "AlgebraicVectorBundles",
+          "sections": [
+            "5.1",
+            "5.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6894,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6894",
+          "proofStatus": "not_counted_here"
+        },
         {
           "scope": "Associative algebra bimodules and tensor/endofunctor comparison",
           "provider": "TauCetiRoadmap",

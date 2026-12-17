@@ -12,6 +12,7 @@ assert(mop.includes('tensorObj X Y := mop (unmop Y ⊗ unmop X)'),'native tensor
 for(const n of ['abbrev eilenbergWatts','def tensorLeftEilenbergWattsIso','def eilenbergWattsTensorLeftIso'])assert(ew.includes(n),'current native supplier '+n);
 assert(ew.includes('PreservesColimitsOfSize'),'native colimit hypothesis');
 assert((lean.match(/^theorem sourceEnd/gm)||[]).length===2,'two admitted component signatures');
+assert(lean.includes('open CategoryTheory MonoidalCategory'),'source tensor notation scope');
 assert(lean.includes('instance tensoringLeftSourceMonoidal')&&lean.includes('infer_instance'),'native proved monoidal instance');
 assert(lean.includes('MonoidalCategory.MonoidalLeftAction.curriedActionMop C C'),'native source-order action alias');
 assert(lean.includes('actionThroughTensorFunctor (ModuleCat.isFG.{u} k).ι'),'native finite-vector inclusion action');

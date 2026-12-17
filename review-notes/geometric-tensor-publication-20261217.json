@@ -1,0 +1,106 @@
+{
+  "goalStatus": "active",
+  "observedAtUtc": "2026-12-17T05:15:07.810Z",
+  "observedAtUtcMinus6": "2026-12-16 23:15:07 UTC−6",
+  "pr": 6894,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6894",
+  "head": "fcb2591841e43a9db714f0c3a3089ad57fca489a",
+  "intention": 6893,
+  "audit": {
+    "newTargets": [
+      "5.1",
+      "5.2"
+    ],
+    "preservedNumberedSections": 10,
+    "preservedOldLean": true,
+    "newNativeAliases": 2,
+    "newAdmittedProofs": 0,
+    "newDirectInternalEdges": [
+      [
+        "5.1",
+        "1.2"
+      ],
+      [
+        "5.2",
+        "5.1"
+      ]
+    ],
+    "cycles": 0,
+    "sources": [
+      {
+        "path": "/private/tmp/tauceti-scheme-tensor-pinned-20261217.lean",
+        "bytes": 11147,
+        "sha256": "d591e4db86e5810eeb538bc226f15a965a97ac2057ec77389156d20a4f1968be"
+      },
+      {
+        "path": "/private/tmp/tauceti-scheme-tensor-affine-pinned-20261217.lean",
+        "bytes": 9141,
+        "sha256": "95d8d8537afc672b4661509738668412750dcf1f1e3d970d4fe5c9b007f11c6f"
+      },
+      {
+        "path": "/private/tmp/tauceti-qcoh-basic-pinned-20261217.lean",
+        "bytes": 13694,
+        "sha256": "8fd50e052c1b963576f37cc751823ed8a0ba8d1ae9f77995fc3cef98cd4e5139"
+      },
+      {
+        "path": "/private/tmp/tauceti-qcoh-affine-pinned-20261217.lean",
+        "bytes": 7813,
+        "sha256": "85946ec80b60278ddcb08ae3786dac8b446709ed3b9268358b5ce29ebf775803"
+      },
+      {
+        "path": "/private/tmp/tauceti-tilde-monoidal-pinned-20261217.lean",
+        "bytes": 13674,
+        "sha256": "976f48ba040c5c57b07052e198cacd90f6e0ae3edcdbc11be0b942a008b1230c"
+      },
+      {
+        "path": "/private/tmp/tauceti-coherent-basic-pinned-20261217.lean",
+        "bytes": 23435,
+        "sha256": "cee7dcf689cefceb9560c43399d79cf711f1657e43352f2fc54d8e13edbb40ef"
+      },
+      {
+        "path": "/private/tmp/tauceti-coherent-abelian-pinned-20261217.lean",
+        "bytes": 5544,
+        "sha256": "669ca0f4db5b839cdb62b1d9992e01fde42eebc0b0d51a810d708e2c8748749c"
+      },
+      {
+        "path": "/private/tmp/tauceti-vector-finite-locally-free-pinned-20261217.lean",
+        "bytes": 12455,
+        "sha256": "78e03cc5ee723647f5122e8cea215118eb3486230ab00f8204b07458376fe3ff"
+      },
+      {
+        "path": "/private/tmp/tauceti-vector-dualizable-pinned-20261217.lean",
+        "bytes": 4700,
+        "sha256": "ac98272ad797b156a34a9beef28a82e7b62dac0af93ec97c6a544c10edd21809"
+      },
+      {
+        "path": "/private/tmp/tauceti-vector-affine-basic-pinned-20261217.lean",
+        "bytes": 18786,
+        "sha256": "6ddb5b5cea637530d673370583d66bcb05a42a2d0fc080ffef2d427a8e865cec"
+      },
+      {
+        "path": "/private/tmp/tauceti-vector-affine-monoidal-pinned-20261217.lean",
+        "bytes": 4013,
+        "sha256": "a6f2043bdd5f1a9df990e9679c703ea695e2937f06fa3035a713e84c28affb6b"
+      }
+    ],
+    "controls": {
+      "localizationPair": 324,
+      "localizationRepresentativeIndependence": 3888,
+      "bilinearity": 54,
+      "associativity": 27,
+      "wrongDenominatorWitnesses": 48,
+      "nonexactTensorWitness": 1,
+      "varyingRankWitness": 1
+    },
+    "limits": [
+      "Finite localization controls are not general sheaf/affine/coherence proofs",
+      "Vector-bundle mono+epi and projective-torsion-free arguments remain actual proof targets",
+      "No primary EGNO reread or exact-node coverage",
+      "No local Lean/Lake/Python or cache",
+      "No individual FiniteComoduleLinearDual file accessed"
+    ]
+  },
+  "ci": "new exact head pending build; sections successful",
+  "authorEmail": "jcguu95@gmail.com",
+  "disclosure": "aided by Muse Spark and Codex"
+}

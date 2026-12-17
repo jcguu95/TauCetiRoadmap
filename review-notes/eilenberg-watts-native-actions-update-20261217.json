@@ -1,10 +1,10 @@
 {
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T04:39:52.478Z",
-  "observedAtUtcMinus6": "2026-12-16 22:39:52 UTC−6",
+  "observedAtUtc": "2026-12-17T05:15:07.810Z",
+  "observedAtUtcMinus6": "2026-12-16 23:15:07 UTC−6",
   "pr": 6631,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-  "head": "7fe186537ebd3c9e47bfc75c8317924d0303f6dc",
+  "head": "25a526183bfdfaaab74b706137a36edd35d437a0",
   "branch": "jcguu95/egno-duality-induction-20261216",
   "sources": [
     {
@@ -166,49 +166,22 @@
   "admittedReplacementInstanceRemoved": true,
   "finiteVectorActionTarget": "ModuleCat k: all vector spaces, not FGModuleCat k",
   "newProofs": 0,
-  "ci": {
-    "number": 6631,
-    "title": "Specify tensor Morita duality, induction and endofunctor comparisons",
-    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
-    "head": "7fe186537ebd3c9e47bfc75c8317924d0303f6dc",
-    "labels": [
-      "awaiting-review"
-    ],
-    "build": {
-      "__typename": "CheckRun",
-      "completedAt": "0001-01-01T00:00:00Z",
-      "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321650/job/154049912467",
-      "name": "build",
-      "startedAt": "2026-12-17T04:39:19Z",
-      "status": "IN_PROGRESS",
-      "workflowName": "CI"
-    },
-    "validate": {
-      "__typename": "CheckRun",
-      "completedAt": "0001-01-01T00:00:00Z",
-      "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321736/job/154049807509",
-      "name": "validate",
-      "startedAt": "2026-12-17T04:39:08Z",
-      "status": "IN_PROGRESS",
-      "workflowName": "Goals"
-    },
-    "sections": {
-      "__typename": "CheckRun",
-      "completedAt": "0001-01-01T00:00:00Z",
-      "conclusion": "",
-      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49977321736/job/154049807131",
-      "name": "sections",
-      "startedAt": "2026-12-17T04:39:04Z",
-      "status": "IN_PROGRESS",
-      "workflowName": "Goals"
-    }
-  },
+  "ci": "exact new head pending; old parser failure is superseded",
   "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7795170961",
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "aiDisclosure": "aided by Muse Spark and Codex",
   "noLocalLeanLakePython": true,
   "noLocalCache": true,
-  "limit": "Source shapes checked; new aliases still require exact-head CI; native existing coherence is not a new theorem proof"
+  "limit": "Source shapes checked; new aliases still require exact-head CI; native existing coherence is not a new theorem proof",
+  "previousHead": "7fe186537ebd3c9e47bfc75c8317924d0303f6dc",
+  "correction": {
+    "previousHead": "7fe186537ebd3c9e47bfc75c8317924d0303f6dc",
+    "diagnostics": [
+      "expected token at object tensor",
+      "expected token at morphism tensor"
+    ],
+    "fix": "open CategoryTheory MonoidalCategory",
+    "mathematicalStatementChanges": 0,
+    "reply": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7795950595"
+  }
 }

@@ -4,6 +4,18 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Geometric tensor-category comparisons #6894](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6894)
+  adds AlgebraicVectorBundles §§5.1–5.2, preserving ten old sections
+  and old Lean code. Native QCoh/tilde/finite-projective monoidal
+  equivalences, coherent closure and vector-bundle dualizability are
+  suppliers; chosen inclusion/affine/dual diagrams are the targets.
+  Two native aliases add no admitted proof. Localization controls
+  include 324 pairings, 3888 representative comparisons and 48 wrong
+  denominator witnesses. Nonflat tensor, mono+epi/noniso bundles,
+  varying ranks and nonsimple unit retain the geometric scope limits.
+  Head fcb25918 passed sections; build remains pending.
+  [Receipt](geometric-tensor-publication-20261217.json).
+
 - The geometric example EGNO 2.3.13 now has eleven exact pinned native
   source suppliers: scheme/QCoh monoidality, affine tilde, coherent
   closure, finite-locally-free/dualizable comparisons and finite locally
@@ -43,8 +55,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   independent Layer 9 avoids burdening older coherence prerequisites.
   Seven direct edges and 69/56/441 finite incidence controls pass. Collar
   straightening, actual isotopy and framing/orientation lifts remain
-  geometric proof targets, not incidence surrogates. Head 69c54303 needs
-  fresh CI/review. [Receipt](unframed-tangle-publication-20261217.json).
+  geometric proof targets, not incidence surrogates. Head 69c54303 passed build, validate and sections, with build
+  finished 2026-12-16 23:09:59 UTC−6; review remains required. [Receipt](unframed-tangle-publication-20261217.json).
 
 - [Monoid grading and noninvertible transformations #6884](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884)
   adds nine targets and 14 direct internal edges on native graded objects.
@@ -72,6 +84,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   finite-vector inclusion gives the action of finite Vec on all Vec,
   preserving the unrestricted target; FGModuleCat also supplies the
   finite-type module tensor over every commutative ring.
+  Head 7fe18653 had two parser errors from the omitted monoidal
+  notation scope; head 25a52618 opens it without statement changes.
   Fresh build and review remain required.
   [Receipt](eilenberg-watts-native-actions-update-20261217.json).
 
