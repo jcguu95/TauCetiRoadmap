@@ -51,7 +51,7 @@ const cp=require('child_process'), supplierContracts=[];
 const seen=new Set();
 for(const n of records)for(const p of n.providers.filter(p=>p.provider==='TauCetiRoadmap')) {
  const key=p.roadmap;if(seen.has(key))continue;seen.add(key);
- const file='TauCetiRoadmap/'+key+'/README.md';
+ const file=key==='InductionRestriction'?'TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md':'TauCetiRoadmap/'+key+'/README.md';
  const content=cp.execFileSync('git',['show','HEAD:'+file],{cwd:root,encoding:'utf8'});
  const ids=new Set([...content.matchAll(/^### (\d+\.\d+[a-z]?)\b/gm)].map(m=>m[1]));
  const required=[...new Set(records.flatMap(r=>r.providers.filter(q=>q.roadmap===key).flatMap(q=>q.sections)))];
