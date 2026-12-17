@@ -36,4 +36,4 @@ const result={targets:ids.length,targetIds:ids,directInternalEdges:edges.length,
  leanScope:'Three native definitions; no local Lean or Lake execution; pending CI, not theorem proofs.',
  unresolvedGeneralBridge:'No claim that every odd-order ambient-group lifting admits the required scalar cocycle or principal realization.'};
 console.log(JSON.stringify(result,null,2));
-if(absent.length||missing.length||missingSuppliers.length||ids.length!==10)process.exitCode=1;
+if(absent.length||missing.length||missingSuppliers.length||ids.length!==11)process.exitCode=1;

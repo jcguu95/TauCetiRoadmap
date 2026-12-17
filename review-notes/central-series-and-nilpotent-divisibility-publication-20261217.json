@@ -342,5 +342,14 @@
     "sections": "success",
     "validate": "success",
     "limit": "This job validates documentation metadata, not new Lean elaboration or mathematical proofs."
+  },
+  "projectiveActionSupplement": {
+    "pr": 6418,
+    "head": "a0efb41d4",
+    "source": "Etingof-Ostrik math/0301027, tensprod and tensprod1",
+    "section": "FiniteTensorAndExactModuleCategories 0.5",
+    "scope": "Explicit left/right projective tensor-action matrices and Cartan comparison; no new node count or weak-based-ring completion",
+    "ci": "pending",
+    "note": "WEAK_BASED_RING_SOURCE_BOUNDARY.md"
   }
 }

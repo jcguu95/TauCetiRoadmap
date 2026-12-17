@@ -4,14 +4,14 @@
   "pullRequest": 6854,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6854",
   "intention": 6853,
-  "head": "4e13e109b2afc8141553b7aa6d9551d20ce7d1c2",
-  "targets": 10,
+  "head": "1073d499347c05c2462d5ff8966d728f408cff62",
+  "targets": 11,
   "source": {
     "arxiv": "0906.0239v3",
     "sha256": "663ee8fa2e8337c3aa325d65b0087ac102dfb297cfbcd74e27d90d260c059b0b"
   },
   "audit": {
-    "targets": 10,
+    "targets": 11,
     "targetIds": [
       "0.1",
       "1.1",
@@ -22,9 +22,10 @@
       "3.1",
       "3.2",
       "4.1",
-      "4.2"
+      "4.2",
+      "4.3"
     ],
-    "directInternalEdges": 16,
+    "directInternalEdges": 21,
     "edges": [
       [
         "1.1",
@@ -89,10 +90,30 @@
       [
         "4.2",
         "4.1"
+      ],
+      [
+        "4.3",
+        "1.2"
+      ],
+      [
+        "4.3",
+        "1.3"
+      ],
+      [
+        "4.3",
+        "2.2"
+      ],
+      [
+        "4.3",
+        "3.1"
+      ],
+      [
+        "4.3",
+        "4.1"
       ]
     ],
     "missingNeeds": [],
-    "sourceLabels": 34,
+    "sourceLabels": 37,
     "missingSourceLabels": [],
     "suppliers": [
       {
@@ -131,14 +152,145 @@
   },
   "assistance": "aided by Muse Spark and Codex",
   "latestUpdate": {
-    "head": "4b50bd6aeeb92484553bd389a99ec4aa13e5ffd2",
+    "head": "1073d499347c05c2462d5ff8966d728f408cff62",
     "sourceLabels": 37,
-    "internalEdges": 16,
+    "internalEdges": 21,
     "sourceEndpointCorrection": "G(r+k,k)(q)=1 requires k<r; G(6,3) modulo Phi_3 equals 2",
     "categoricalGuard": "Bijective antipode required for the actual left-left YD BraidedCategory; preliminary splitting interfaces remain weaker",
     "scalarTwist": "m_R^v(z)=(v(z1) v^-1(z3)) • m_R(z2), with no associative convolution algebra on maps to R presumed",
     "ci": "pending",
     "sourceControls": "quantum-plane-gaussian-endpoint-20261217.json",
-    "localLeanExecuted": false
+    "localLeanExecuted": false,
+    "targets": 11,
+    "derivedExample": {
+      "group": "(C25)^3 semidirect C3 with cyclic factor permutation",
+      "groupOrder": 46875,
+      "nicholsDimension": 125,
+      "hopfDimension": 5859375,
+      "cocycle": "Symmetric product of three equal-parameter root-power cochains",
+      "nonprincipal": "The ambient group permutes the three noncentral degrees; N characters do not extend to G",
+      "deformation": "x_i^5=a(1-g_i^5)",
+      "limitation": "Explicit derived worked example, not a source theorem or general nonprincipal lifting classification",
+      "note": "NONPRINCIPAL_EQUIVARIANT_ROOT_POWER_EXAMPLE.md"
+    },
+    "observedAtUTCMinus6": "2026-12-16 19:16:30 UTC-6"
+  },
+  "initialPublication": {
+    "head": "4e13e109b2afc8141553b7aa6d9551d20ce7d1c2",
+    "targets": 10,
+    "audit": {
+      "targets": 10,
+      "targetIds": [
+        "0.1",
+        "1.1",
+        "1.2",
+        "1.3",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "4.1",
+        "4.2"
+      ],
+      "directInternalEdges": 16,
+      "edges": [
+        [
+          "1.1",
+          "0.1"
+        ],
+        [
+          "1.2",
+          "1.1"
+        ],
+        [
+          "1.3",
+          "0.1"
+        ],
+        [
+          "1.3",
+          "1.1"
+        ],
+        [
+          "2.1",
+          "0.1"
+        ],
+        [
+          "2.1",
+          "1.2"
+        ],
+        [
+          "2.2",
+          "2.1"
+        ],
+        [
+          "3.1",
+          "1.2"
+        ],
+        [
+          "3.1",
+          "2.2"
+        ],
+        [
+          "3.2",
+          "1.3"
+        ],
+        [
+          "3.2",
+          "3.1"
+        ],
+        [
+          "4.1",
+          "2.2"
+        ],
+        [
+          "4.1",
+          "3.1"
+        ],
+        [
+          "4.1",
+          "3.2"
+        ],
+        [
+          "4.2",
+          "1.2"
+        ],
+        [
+          "4.2",
+          "4.1"
+        ]
+      ],
+      "missingNeeds": [],
+      "sourceLabels": 34,
+      "missingSourceLabels": [],
+      "suppliers": [
+        {
+          "roadmap": "NonsymmetricTannakaReconstruction",
+          "sections": [
+            "0.1",
+            "4.2",
+            "5.4"
+          ],
+          "missing": []
+        }
+      ],
+      "source": {
+        "arxiv": "0906.0239v3",
+        "sha256": "663ee8fa2e8337c3aa325d65b0087ac102dfb297cfbcd74e27d90d260c059b0b"
+      },
+      "sourceScope": "Original TeX definitions and full main bijection and twist-comparison proofs read; quantum-plane cocycle calculations and presentation checked; cited earlier PBW/classification proofs not independently reread.",
+      "leanScope": "Three native definitions; no local Lean or Lake execution; pending CI, not theorem proofs.",
+      "unresolvedGeneralBridge": "No claim that every odd-order ambient-group lifting admits the required scalar cocycle or principal realization."
+    },
+    "observedAtUTCMinus6": "2026-12-16 18:55:54 UTC-6"
+  },
+  "latestVerifiedSections": {
+    "head": "1073d499347c05c2462d5ff8966d728f408cff62",
+    "run": 49948176156,
+    "sectionsJob": 153953060383,
+    "validateJob": 153953060912,
+    "validate": "success",
+    "sections": "success",
+    "build": "in progress",
+    "limit": "No theorem proofs or completed Lean-build result claimed"
   }
 }
