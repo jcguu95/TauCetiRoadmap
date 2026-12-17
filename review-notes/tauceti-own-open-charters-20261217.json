@@ -258,7 +258,7 @@
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631"
   },
   {
-    "headRefOid": "2b5b6de53f957552f21ba95a0b2c1df375b2428d",
+    "headRefOid": "f9ef2afc2f36f85d908b659b7062a268e4af300a",
     "number": 6630,
     "title": "Specify general monoidal strictification and categorical groups",
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630"
@@ -282,7 +282,7 @@
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419"
   },
   {
-    "headRefOid": "a0efb41d421733c7a48d7b576ff7fcc99577bdd8",
+    "headRefOid": "c41bff44e1bf349e3bc1d3301f51b4508506a4c6",
     "number": 6418,
     "title": "Add finite and fusion tensor-category roadmap extensions",
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418"

@@ -17,3 +17,10 @@ The proposed changes also merge already-merged PR #5627 into #6418, preserving b
 Jin-Cheng Guu, jcguu95@gmail.com; aided by Muse Spark and Codex.
 
 Publication: [PR #6418](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418) at 772865c09b829f500cc4d88a9e9ae63872e41abe. Its [current-head check receipt](finite-quadratic-witt-publication-20261216.json) records queued checks separately from prior validation.
+
+The subsequent reviewer request is addressed at c41bff44e: the native Witt
+relation now has a real definition, with three admitted signatures for the
+maximal-isotropic quotient comparison, transitivity and metabolic criterion.
+The metric-group convention and independent Witt quotient construction are
+explicit. See the [new review receipt](positive-ring-and-quadratic-review-publication-20261217.json).
+This does not complete the quotient group, its Gauss map or any theorem proof.

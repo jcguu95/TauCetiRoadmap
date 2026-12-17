@@ -1,0 +1,23 @@
+{
+  "goalStatus": "active",
+  "observedUTCMinus6": "2026-12-16 19:38:10 UTC-6",
+  "pr": 6630,
+  "head": "f9ef2afc2f36f85d908b659b7062a268e4af300a",
+  "branch": "jcguu95/egno-categorical-groups-20261216",
+  "pushConfirmed": true,
+  "reviewedHeads": {"GrCategoriesAndCrossedModules": "2b5b6de53f957552f21ba95a0b2c1df375b2428d", "DiagrammaticCoherence": "4e74d73009baec05736fee4ae6fb9cdf2194fb8d"},
+  "reviewComments": [7785050341, 7781628152],
+  "response": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630#issuecomment-7791855742",
+  "addressedItems": {"GrCategoriesAndCrossedModules": ["F01", "C01", "C02", "C03", "C04", "C05", "C06", "N01", "N02"], "DiagrammaticCoherence": ["C01", "C02"]},
+  "mathematicalChange": "Fix the tensor unit, associator and unitors of the crossed-module quotient; objects/arrows alone permitted the wrong H3 class",
+  "nativeSignatures": {"newTheorems": ["groupObject_isGroupoid", "brownSpencer"], "correctedTheorem": "exists_monoidal", "totalDeclarations": 5, "newRoadmapSections": 0, "proofsCompleted": 0},
+  "staticAudit": {"targets": 7, "directInternalEdges": 11, "missingTargets": 0, "cycles": 0, "cocycleTuples": 16, "normalizedCoboundaries": 2, "nonzeroClassDetected": true},
+  "sourceBoundary": "Brown–Spencer original 1976 paper remains independently unread; original locator is pages 296–302. Native category declarations checked at the pins.",
+  "initialNewHeadCI": {"build": "QUEUED", "validate": "QUEUED", "sections": "QUEUED", "buildRun": 49952085381, "buildJob": 153966221161, "executionStartedUTCMinus6": null},
+  "reviewStatus": "Corrected and replied; no reapproval claimed",
+  "retainedAccidentalBranch": "jcguu95/gr-categories-crossed-modules-roadmap-20261216",
+  "cleanupLimit": "Automatic approval review rejected deletion of the accidentally created remote branch for lack of explicit deletion authorization. It remains unused; the correct original PR was updated successfully.",
+  "execution": "No local Lean, Lake or Python; small Node static/finite controls only",
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "disclosure": "aided by Muse Spark and Codex"
+}

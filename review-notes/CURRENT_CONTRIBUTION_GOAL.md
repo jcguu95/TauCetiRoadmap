@@ -4,6 +4,22 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Original #6630 Brown–Spencer and coherence repair](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630)
+  fixes the crossed-module tensor's unit and coherence labels, adds the
+  native Brown–Spencer and underlying-groupoid signatures, and reuses the
+  abelian two-term-complex Picard model. Eleven reviewer items across
+  GrCategoriesAndCrossedModules and DiagrammaticCoherence have an itemized
+  response. The seven-target, eleven-edge graph and exact C₂ cocycle
+  obstruction controls pass; latest-head CI is queued at f9ef2afc2.
+  This revises existing targets, not new theorem proofs or new numbered
+  sections. [Receipt](brown-spencer-review-publication-20261217.json).
+
+  The earlier #6715 missing-Submodule import repair now has an exact-head
+  successful Lean build: 0d8b1f159, job 153947016299, finished
+  2026-12-16 19:31:30 UTC−6. Validate passed; sections still reports only
+  its ten declared references to unmerged #6630/#6681. This does not mean
+  all required CI or theorem proofs passed.
+
 - [Original #6418 positive-ring and quadratic review revision](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418)
   adds two derived targets, dual-positive transitivity (0.3) and positive-module
   finiteness without a based trace law (2.3), with explicit rank ≤ N and
