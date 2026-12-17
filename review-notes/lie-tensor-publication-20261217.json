@@ -1,10 +1,10 @@
 {
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:01:24.129Z",
-  "observedAtUtcMinus6": "2026-12-16 23:01:24 UTC−6",
+  "observedAtUtc": "2026-12-17T05:04:02.155Z",
+  "observedAtUtcMinus6": "2026-12-16 23:04:02 UTC−6",
   "pr": 6892,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6892",
-  "head": "69ba0fb0f1e593b6be8384ffd413137d8bfd1b87",
+  "head": "d1fb8d15fb3bef6016f25ff19cf58cd39cc95851",
   "intention": 6891,
   "audit": {
     "targets": [
@@ -26,7 +26,7 @@
       ]
     ],
     "cycles": 0,
-    "optionalUnmergedSupplier": {
+    "relatedUnmergedComparison": {
       "roadmap": "TannakianCategories",
       "section": "6.1",
       "pr": 6890
@@ -91,5 +91,13 @@
   },
   "ci": "exact new head pending",
   "authorEmail": "jcguu95@gmail.com",
-  "disclosure": "aided by Muse Spark and Codex"
+  "disclosure": "aided by Muse Spark and Codex",
+  "previousHead": "69ba0fb0f1e593b6be8384ffd413137d8bfd1b87",
+  "correction": {
+    "supersededHead": "69ba0fb0f1e593b6be8384ffd413137d8bfd1b87",
+    "sectionsDiagnostic": "one unresolved unmerged TannakianCategories 6.1 reference",
+    "fix": "rational integration is an independent consistency check, not a native restriction prerequisite",
+    "sourceMathChanged": false,
+    "reply": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6892#issuecomment-7795757053"
+  }
 }

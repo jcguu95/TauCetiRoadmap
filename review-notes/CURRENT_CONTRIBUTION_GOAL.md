@@ -12,7 +12,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   are preserved, with two native aliases and no new admitted proofs.
   F₅ bracket/dual/restriction controls and the nonsplit Jordan example
   prevent a false finite-tensor or semisimplicity conclusion. New head
-  69ba0fb0 needs CI/review.
+  d1fb8d15 repairs one unresolved proposed-section reference, making
+  rational integration an independent consistency check; fresh CI/review
+  is required.
   [Receipt](lie-tensor-publication-20261217.json).
 
 - [Rational and proalgebraic comparisons #6890](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6890)

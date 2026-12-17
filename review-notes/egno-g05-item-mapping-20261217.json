@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:01:25.169Z",
-  "observedAtUtcMinus6": "2026-12-16 23:01:25 UTC−6",
+  "observedAtUtc": "2026-12-17T05:04:03.249Z",
+  "observedAtUtcMinus6": "2026-12-16 23:04:03 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -35,7 +35,7 @@
         "4.1",
         "4.2"
       ],
-      "source": "69ba0fb0f1e593b6be8384ffd413137d8bfd1b87",
+      "source": "d1fb8d15fb3bef6016f25ff19cf58cd39cc95851",
       "missing": 0
     },
     {

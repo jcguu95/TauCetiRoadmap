@@ -52,7 +52,7 @@ const seen=new Set();
 for(const n of records)for(const p of n.providers.filter(p=>p.provider==='TauCetiRoadmap')) {
  const key=p.roadmap;if(seen.has(key))continue;seen.add(key);
  const file=key==='InductionRestriction'?'TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md':'TauCetiRoadmap/'+key+'/README.md';
- const revision=key==='DiagrammaticCoherence'?'69c54303f1f8c4221121370c97740f1c0ff3cf70':key==='TannakianCategories'?'07456f374859c9dc0359196387331feb4fe18286':key==='HopfBraidingAndDoubles'?'69ba0fb0f1e593b6be8384ffd413137d8bfd1b87':'HEAD';
+ const revision=key==='DiagrammaticCoherence'?'69c54303f1f8c4221121370c97740f1c0ff3cf70':key==='TannakianCategories'?'07456f374859c9dc0359196387331feb4fe18286':key==='HopfBraidingAndDoubles'?'d1fb8d15fb3bef6016f25ff19cf58cd39cc95851':'HEAD';
  const content=cp.execFileSync('git',['show',revision+':'+file],{cwd:root,encoding:'utf8'});
  const ids=new Set([...content.matchAll(/^### (\d+\.\d+[a-z]?)\b/gm)].map(m=>m[1]));
  const required=[...new Set(records.flatMap(r=>r.providers.filter(q=>q.roadmap===key).flatMap(q=>q.sections)))];
