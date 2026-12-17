@@ -4,6 +4,14 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- G01 now has explicit native convention comparisons in original
+  #6418/#6630. All A1–A3 clauses, common-image/kernel-cokernel maps and
+  strict/weak 2-category composition directions are preserved. Seven
+  pinned sources, old numbered paragraphs and untouched Lean are checked;
+  no new mathematical target or proof is counted. Fresh README heads
+  a584646c / 1f8c39e7 require their own CI.
+  [Receipt](native-category-conventions-publication-20261217.json).
+
 - Original #6631 now adds two further targets, §§4.4–4.5, for
   EGNO 7.4.9–7.4.12: native projective subgroup actions, twisted-free
   projectivity, and explicit shifted-cochain/Shapiro/Morita comparisons.

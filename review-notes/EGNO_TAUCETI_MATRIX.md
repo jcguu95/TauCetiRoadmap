@@ -1,3 +1,5 @@
+Current G01 native convention comparisons are published in original #6418/#6630. They preserve additive A1–A3, compare the book's common-image decomposition with native Abelian, and translate strict/weak 2-category compositions via native Bicategory/Strict. This supersedes the historical normal-morphism-only characterization of the book definition below; it does not certify a fresh primary-book transcription. [Receipt](native-category-conventions-publication-20261217.json).
+
 # EGNO → Tau Ceti review matrix
 
 The latest [G05 item map](egno-g05-item-mapping-20261217.json) matches

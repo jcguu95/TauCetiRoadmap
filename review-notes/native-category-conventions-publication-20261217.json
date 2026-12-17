@@ -1,0 +1,196 @@
+{
+  "observedAtUtc": "2026-12-17T06:04:28.492Z",
+  "observedAtUtcMinus6": "2026-12-17 00:04:28 UTC−6",
+  "prHeads": [
+    {
+      "pr": 6418,
+      "head": "a584646c73e038504c4aff2e384dba3efe44730a",
+      "changed": "native additive/common-image convention comparison"
+    },
+    {
+      "pr": 6630,
+      "head": "1f8c39e7ca06228fe0a19a41ad3c577db81dc2f7",
+      "changed": "source strict/weak 2-category convention comparison"
+    }
+  ],
+  "audit": {
+    "scope": "G01 native additive, common-image abelian and strict/weak 2-category convention comparisons",
+    "preserved": [
+      {
+        "name": "FiniteTensorAndExactModuleCategories",
+        "sections": [
+          "0.1",
+          "0.2",
+          "0.3",
+          "0.4",
+          "0.5",
+          "0.6",
+          "1.1",
+          "1.2",
+          "2.1",
+          "2.2",
+          "3.1",
+          "3.2",
+          "3.3"
+        ],
+        "newSections": 0,
+        "leanChanges": 0
+      },
+      {
+        "name": "GrCategoriesAndCrossedModules",
+        "sections": [
+          "0.1",
+          "0.2",
+          "1.1",
+          "1.2",
+          "1.3",
+          "2.1",
+          "2.2"
+        ],
+        "newSections": 0,
+        "leanChanges": 0
+      }
+    ],
+    "sources": [
+      {
+        "module": "Mathlib.CategoryTheory.Preadditive.Basic",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "65de7dfce1264b654d3746d8baa0978757aaa7cd41ef7f41f5f76e56e2ac4ec3",
+        "verifiedInterfaces": [
+          "class Preadditive",
+          "homGroup",
+          "add_comp",
+          "comp_add"
+        ]
+      },
+      {
+        "module": "Mathlib.CategoryTheory.Preadditive.Biproducts",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "81684d391065e3dc815744d2203a6796e73b6ccf14f863169e8952b1844a026e",
+        "verifiedInterfaces": [
+          "hasBinaryBiproduct_of_total",
+          "theorem biprod.total"
+        ]
+      },
+      {
+        "module": "Mathlib.CategoryTheory.Limits.Shapes.BinaryBiproducts",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "936e5132fc5ef707634a7f78b44a6c9a28d4aa4ff53f1752b174623f7acb3fd1",
+        "verifiedInterfaces": [
+          "structure BinaryBicone",
+          "inl_snd",
+          "inr_fst",
+          "def biprodIso"
+        ]
+      },
+      {
+        "module": "Mathlib.CategoryTheory.Abelian.Basic",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "0624de3e99287f5ddbde0aa72257a6fa264161670225b3b2a328dbe8add6088a",
+        "verifiedInterfaces": [
+          "class Abelian extends Preadditive",
+          "ofCoimageImageComparisonIsIso",
+          "coimageIsoImage"
+        ]
+      },
+      {
+        "module": "Mathlib.CategoryTheory.Abelian.Images",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "51d92454028967d411d44d30b29d6f162e3f6c34594cf606553f699e64d900e2",
+        "verifiedInterfaces": [
+          "protected abbrev image",
+          "coimageImageComparison"
+        ]
+      },
+      {
+        "module": "Mathlib.CategoryTheory.Bicategory.Basic",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "78c34942f369fac447f99af72fc4b66095d69aece1b12d040bb4197163962932",
+        "verifiedInterfaces": [
+          "extends CategoryStruct",
+          "homCategory",
+          "whisker_exchange"
+        ]
+      },
+      {
+        "module": "Mathlib.CategoryTheory.Bicategory.Strict.Basic",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "9f64aa925ce3a62fe27d2e53da12d72b755299e0fd64227615cad8c888ebbb36",
+        "verifiedInterfaces": [
+          "class Bicategory.Strict",
+          "StrictBicategory.category",
+          "associator_eqToIso"
+        ]
+      }
+    ],
+    "sourceNodes": [
+      {
+        "number": "1.2.1",
+        "source": {
+          "printed_page": 1,
+          "printed_page_end": 2,
+          "pdf_page": 18,
+          "pdf_page_end": 19,
+          "section": "1.2 Additive categories"
+        },
+        "summary": "An additive category is a category C satisfying: (A1) every Hom_C(X,Y) is an abelian group and composition is biadditive; (A2) there is a zero object 0 with Hom_C(0,0)=0; and (A3) for every X1,X2 there are an object Y, projections p1:Y→X1 and p2:Y→X2, and inclusions i1:X1→Y and i2:X2→Y such that p1 i1=id_X1, p2 i2=id_X2, and i1 p1+i2 p2=id_Y. The object Y is unique up to unique isomorphism, is denoted X1⊕X2, and makes ⊕ a bifunctor C×C→C."
+      },
+      {
+        "number": "1.3.1",
+        "source": {
+          "printed_page": 2,
+          "pdf_page": 19,
+          "section": "1.3 Definition of abelian category"
+        },
+        "summary": "An abelian category is an additive category C in which every morphism φ : X → Y has a canonical decomposition K → X → I → Y → Coker: the middle composite is φ, (K,k) = Ker(φ), (Coker,c) = Coker(φ), (I,i) = Coker(k), and (I,j) = Ker(c). The object I is the image Im(φ)."
+      },
+      {
+        "number": "2.12.1",
+        "source": {
+          "printed_page": 45,
+          "pdf_page": 62,
+          "section": "2.12 2-categories"
+        },
+        "summary": "A strict 2-category C has objects, 1-morphisms, and 2-morphisms subject to five axioms: (1) objects and 1-morphisms form a category under ∘; (2) each hom C(A,B) is a category whose composition β · α is vertical composition and whose identities are id_f; (3) there is unital associative horizontal composition β ∘ α : h ∘ f ⟹ i ∘ g, with identities id_{id_A}; (4) the interchange law (δ ∘ β) · (γ ∘ α) = (δ · γ) ∘ (β · α) holds; and (5) horizontal composition preserves vertical units, id_i ∘ id_f = id_{i ∘ f}."
+      },
+      {
+        "number": "2.12.2",
+        "source": {
+          "printed_page": 45,
+          "pdf_page": 62,
+          "section": "2.12 2-categories"
+        },
+        "summary": "A 2-category has the same data as a strict 2-category, but 1-morphism composition is unital and associative only up to natural invertible 2-morphisms α_{f,g,h} : h ∘ (g ∘ f) ⟹ (h ∘ g) ∘ f, λ_f : f ∘ id_A ⟹ f, and ρ_f : id_B ∘ f ⟹ f. These satisfy the pentagon axiom α_{f,g,i∘h} · α_{g∘f,h,i} = (id_i ∘ α_{h,g,f}) · α_{f,h∘g,i} · (α_{g,h,i} ∘ id_f) and triangle axiom (id_{id_A} ∘ λ_f) · α_{f,id_B,g} = ρ_g ∘ id_f."
+      }
+    ],
+    "controls": {
+      "field": "F3",
+      "basisChanges": 48,
+      "diagonal": 96,
+      "cross": 96,
+      "total": 48,
+      "diagonalOnlyCounterexamples": 1
+    },
+    "conclusions": {
+      "A1": "Preadditive",
+      "A2": "HasZeroObject",
+      "A3": "native binary biproduct with derived cross equations",
+      "abelian": "native coimageIsoImage and ofCoimageImageComparisonIsIso",
+      "weak2category": "Bicategory with Hom categories and whisker interchange",
+      "strict2category": "Bicategory.Strict with equality coherence; Category on 1-cells follows"
+    },
+    "proofsAdded": 0,
+    "sourceFidelity": "Historical source summaries/locators; no primary-book recertification",
+    "limits": [
+      "Native structures are reused, not duplicated",
+      "Finite basis controls do not certify all source clauses",
+      "No local Lean/Lake/Python or toolchain/cache"
+    ]
+  },
+  "newTargets": 0,
+  "proofsAdded": 0,
+  "ci": "fresh README-only heads pending; earlier heads passed build/validate/sections",
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "goalStatus": "active"
+}
