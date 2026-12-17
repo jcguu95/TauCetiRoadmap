@@ -1,5 +1,11 @@
 [
   {
+    "headRefOid": "4e13e109b2afc8141553b7aa6d9551d20ce7d1c2",
+    "number": 6854,
+    "title": "Coalgebra projections and generalized cocycle deformations",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6854"
+  },
+  {
     "headRefOid": "96879a639468535e3ee634eb3b3d928135adce7e",
     "number": 6852,
     "title": "Finite reduced YD doubles and prime ribbon H categories",

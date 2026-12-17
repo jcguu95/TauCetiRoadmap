@@ -1,0 +1,133 @@
+{
+  "goalStatus": "active",
+  "observedAtUTCMinus6": "2026-12-16 18:55:54 UTC-6",
+  "pullRequest": 6854,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6854",
+  "intention": 6853,
+  "head": "4e13e109b2afc8141553b7aa6d9551d20ce7d1c2",
+  "targets": 10,
+  "source": {
+    "arxiv": "0906.0239v3",
+    "sha256": "663ee8fa2e8337c3aa325d65b0087ac102dfb297cfbcd74e27d90d260c059b0b"
+  },
+  "audit": {
+    "targets": 10,
+    "targetIds": [
+      "0.1",
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "3.1",
+      "3.2",
+      "4.1",
+      "4.2"
+    ],
+    "directInternalEdges": 16,
+    "edges": [
+      [
+        "1.1",
+        "0.1"
+      ],
+      [
+        "1.2",
+        "1.1"
+      ],
+      [
+        "1.3",
+        "0.1"
+      ],
+      [
+        "1.3",
+        "1.1"
+      ],
+      [
+        "2.1",
+        "0.1"
+      ],
+      [
+        "2.1",
+        "1.2"
+      ],
+      [
+        "2.2",
+        "2.1"
+      ],
+      [
+        "3.1",
+        "1.2"
+      ],
+      [
+        "3.1",
+        "2.2"
+      ],
+      [
+        "3.2",
+        "1.3"
+      ],
+      [
+        "3.2",
+        "3.1"
+      ],
+      [
+        "4.1",
+        "2.2"
+      ],
+      [
+        "4.1",
+        "3.1"
+      ],
+      [
+        "4.1",
+        "3.2"
+      ],
+      [
+        "4.2",
+        "1.2"
+      ],
+      [
+        "4.2",
+        "4.1"
+      ]
+    ],
+    "missingNeeds": [],
+    "sourceLabels": 34,
+    "missingSourceLabels": [],
+    "suppliers": [
+      {
+        "roadmap": "NonsymmetricTannakaReconstruction",
+        "sections": [
+          "0.1",
+          "4.2",
+          "5.4"
+        ],
+        "missing": []
+      }
+    ],
+    "source": {
+      "arxiv": "0906.0239v3",
+      "sha256": "663ee8fa2e8337c3aa325d65b0087ac102dfb297cfbcd74e27d90d260c059b0b"
+    },
+    "sourceScope": "Original TeX definitions and full main bijection and twist-comparison proofs read; quantum-plane cocycle calculations and presentation checked; cited earlier PBW/classification proofs not independently reread.",
+    "leanScope": "Three native definitions; no local Lean or Lake execution; pending CI, not theorem proofs.",
+    "unresolvedGeneralBridge": "No claim that every odd-order ambient-group lifting admits the required scalar cocycle or principal realization."
+  },
+  "corrections": [
+    "Correct codomain of the source Radford projection to epsilon_R(r) h",
+    "Normalize scalar v with 1_R and epsilon_R, not H subscripts",
+    "Use two different Sweedler indices in the adjoint action",
+    "The quantum-plane linked relation uses a(1-g_1g_2) consistently",
+    "The right-minus-left associativity defect is a(1-q^2)x_1, rather than the source opposite sign"
+  ],
+  "mathematicalLimits": [
+    "Roadmap targets, not proved Lean theorems",
+    "General odd-order ambient-group lifting remains unresolved",
+    "Earlier cited PBW/classification proofs not independently read"
+  ],
+  "ci": {
+    "state": "pending at latest head",
+    "localLeanExecuted": false
+  },
+  "assistance": "aided by Muse Spark and Codex"
+}

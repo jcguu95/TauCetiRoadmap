@@ -1,0 +1,103 @@
+{
+  "targets": 10,
+  "targetIds": [
+    "0.1",
+    "1.1",
+    "1.2",
+    "1.3",
+    "2.1",
+    "2.2",
+    "3.1",
+    "3.2",
+    "4.1",
+    "4.2"
+  ],
+  "directInternalEdges": 16,
+  "edges": [
+    [
+      "1.1",
+      "0.1"
+    ],
+    [
+      "1.2",
+      "1.1"
+    ],
+    [
+      "1.3",
+      "0.1"
+    ],
+    [
+      "1.3",
+      "1.1"
+    ],
+    [
+      "2.1",
+      "0.1"
+    ],
+    [
+      "2.1",
+      "1.2"
+    ],
+    [
+      "2.2",
+      "2.1"
+    ],
+    [
+      "3.1",
+      "1.2"
+    ],
+    [
+      "3.1",
+      "2.2"
+    ],
+    [
+      "3.2",
+      "1.3"
+    ],
+    [
+      "3.2",
+      "3.1"
+    ],
+    [
+      "4.1",
+      "2.2"
+    ],
+    [
+      "4.1",
+      "3.1"
+    ],
+    [
+      "4.1",
+      "3.2"
+    ],
+    [
+      "4.2",
+      "1.2"
+    ],
+    [
+      "4.2",
+      "4.1"
+    ]
+  ],
+  "missingNeeds": [],
+  "sourceLabels": 34,
+  "missingSourceLabels": [],
+  "suppliers": [
+    {
+      "roadmap": "NonsymmetricTannakaReconstruction",
+      "sections": [
+        "0.1",
+        "4.2",
+        "5.4"
+      ],
+      "missing": []
+    }
+  ],
+  "source": {
+    "arxiv": "0906.0239v3",
+    "sha256": "663ee8fa2e8337c3aa325d65b0087ac102dfb297cfbcd74e27d90d260c059b0b"
+  },
+  "sourceScope": "Original TeX definitions and full main bijection and twist-comparison proofs read; quantum-plane cocycle calculations and presentation checked; cited earlier PBW/classification proofs not independently reread.",
+  "leanScope": "Three native definitions; no local Lean or Lake execution; pending CI, not theorem proofs.",
+  "unresolvedGeneralBridge": "No claim that every odd-order ambient-group lifting admits the required scalar cocycle or principal realization."
+}

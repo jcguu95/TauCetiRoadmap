@@ -329,5 +329,18 @@
       7790829008
     ],
     "proofs": "not claimed"
+  },
+  "latestVerifiedCi": {
+    "pr": 6418,
+    "head": "55505f699eedf81fcb7f5ab6189d65183e30a1bd",
+    "run": 49944066757,
+    "buildJob": 153939195863,
+    "conclusion": "success",
+    "startedAtUTCMinus6": "2026-12-16 18:53:32 UTC-6",
+    "completedAtUTCMinus6": "2026-12-16 18:53:54 UTC-6",
+    "leanBuildStep": "skipped because this revision changed documentation only",
+    "sections": "success",
+    "validate": "success",
+    "limit": "This job validates documentation metadata, not new Lean elaboration or mathematical proofs."
   }
 }
