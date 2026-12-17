@@ -1,14 +1,15 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:19:11.277Z",
-  "observedAtUtcMinus6": "2026-12-16 23:19:11 UTC−6",
+  "observedAtUtc": "2026-12-17T05:24:55.599Z",
+  "observedAtUtcMinus6": "2026-12-16 23:24:55 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
     "2.3": 15,
     "2.5": 6,
-    "7.4": 13
+    "7.4": 13,
+    "5.5": 10
   },
   "supplierContracts": [
     {
@@ -142,7 +143,44 @@
       "path": "TauCetiRoadmap/TensorGroupActionsAndEquivariantization/README.md",
       "sections": [
         "0.1",
-        "1.1"
+        "1.1",
+        "1.1a"
+      ],
+      "source": "aggregate HEAD original/main scopes",
+      "missing": 0
+    },
+    {
+      "roadmap": "CoalgebraFiltrationsAndChevalley",
+      "path": "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
+      "sections": [
+        "1.0",
+        "4.1",
+        "3.3"
+      ],
+      "source": "aggregate HEAD original/main scopes",
+      "missing": 0
+    },
+    {
+      "roadmap": "HopfologicalAlgebra",
+      "path": "TauCetiRoadmap/HopfologicalAlgebra/README.md",
+      "sections": [
+        "7.3",
+        "7.3a",
+        "7.3b",
+        "3.1"
+      ],
+      "source": "aggregate HEAD original/main scopes",
+      "missing": 0
+    },
+    {
+      "roadmap": "ExteriorBosonizationTensorCategories",
+      "path": "TauCetiRoadmap/ExteriorBosonizationTensorCategories/README.md",
+      "sections": [
+        "0.1",
+        "0.2",
+        "0.3",
+        "1.1",
+        "1.2"
       ],
       "source": "aggregate HEAD original/main scopes",
       "missing": 0
@@ -646,35 +684,35 @@
         },
         {
           "scope": "Native scheme-module and QCoh symmetric tensor categories",
-          "provider": "Mathlib",
+          "provider": "TauCeti",
           "module": "TauCeti.AlgebraicGeometry.Modules.Tensor.Product",
           "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         },
         {
           "scope": "Native affine QCoh equivalence and strong monoidal tilde",
-          "provider": "Mathlib",
+          "provider": "TauCeti",
           "module": "TauCeti.AlgebraicGeometry.Modules.Tilde.Monoidal",
           "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         },
         {
           "scope": "Finite-presentation tensor and locally-Noetherian kernel closure",
-          "provider": "Mathlib",
+          "provider": "TauCeti",
           "module": "TauCeti.AlgebraicGeometry.Modules.FinitePresentation.Abelian",
           "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         },
         {
           "scope": "Finite-locally-free monoidal property and QCoh dualizable criterion",
-          "provider": "Mathlib",
+          "provider": "TauCeti",
           "module": "TauCeti.AlgebraicGeometry.VectorBundle.Dual.Dualizable",
           "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         },
         {
           "scope": "Finite locally constant sheaf tensor/kernel/cokernel closure, with site hypotheses",
-          "provider": "Mathlib",
+          "provider": "TauCeti",
           "module": "TauCeti.CategoryTheory.Sites.LocallyConstant.Tensor",
           "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
@@ -1529,11 +1567,441 @@
       "semanticCertification": "not_claimed",
       "translationRelation": "provider_scope_mapping_only",
       "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.1",
+      "number": "5.5.1",
+      "kind": "example",
+      "title": "Enveloping algebras",
+      "source": {
+        "printed_page": 99,
+        "pdf_page": 116,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Let g be a Lie algebra, and let H = U(g) be its universal enveloping algebra. Define the coproduct on generators by Δ(x) = x ⊗ 1 + 1 ⊗ x for x ∈ g. This extends to all of H and makes H a Hopf algebra. Moreover, the tensor category Rep(H) is equivalent to Rep(g).",
+      "providers": [
+        {
+          "scope": "Enveloping Hopf structure on native U(L)",
+          "provider": "TauCeti",
+          "module": "TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native enveloping module, tensor and dual dictionary",
+          "provider": "TauCeti",
+          "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Module",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "All/finite Lie-category tensor comparison on native carriers",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "HopfBraidingAndDoubles",
+          "sections": [
+            "4.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6892,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6892",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "No characteristic-zero or finite-dimensional-L hypothesis on the Hopf/dictionary construction; category-level comparison remains a target."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.2",
+      "number": "5.5.2",
+      "kind": "definition",
+      "title": "Primitive elements",
+      "source": {
+        "printed_page": 99,
+        "pdf_page": 116,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "An element x of a bialgebra H is primitive if Δ(x) = x ⊗ 1 + 1 ⊗ x. The space of primitive elements is denoted Prim(H); in the notation of Section 1.9, Prim(H) = Prim₁,₁(H).",
+      "providers": [
+        {
+          "scope": "Primitive predicate and its displayed-equation equivalence",
+          "provider": "Mathlib",
+          "module": "Mathlib.RingTheory.Bialgebra.Primitive",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Prim as the (1,1)-skew-primitive submodule",
+          "provider": "Mathlib",
+          "module": "Mathlib.RingTheory.Coalgebra.Primitive",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "The native predicate includes counit zero; its native iff proves this follows from the book coproduct equation, so do not report literal definition identity."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.3",
+      "number": "5.5.3",
+      "kind": "exercise",
+      "title": "Primitive elements under the commutator, counit, and antipode",
+      "source": {
+        "printed_page": 100,
+        "pdf_page": 117,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Let H be a bialgebra. (i) Show that Prim(H) is a Lie algebra under the commutator. (ii) Show that if x is primitive, then ε(x) = 0; if H has an antipode S, show moreover that S(x) = -x.",
+      "providers": [
+        {
+          "scope": "Primitive commutator closure and counit zero",
+          "provider": "Mathlib",
+          "module": "Mathlib.RingTheory.Bialgebra.Primitive",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native primitive antipode equals negative",
+          "provider": "Mathlib",
+          "module": "Mathlib.RingTheory.HopfAlgebra.Primitive",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Primitive specialization of the native skew calculus",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "CoalgebraFiltrationsAndChevalley",
+          "sections": [
+            "1.0",
+            "4.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6418,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Preserve the distinction between a bialgebra and an additional Hopf antipode; the generic Hopf reconstruction target has stronger hypotheses than this elementary Lie closure."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.4",
+      "number": "5.5.4",
+      "kind": "proposition",
+      "title": "Primitive elements of symmetric and enveloping algebras",
+      "source": {
+        "printed_page": 100,
+        "pdf_page": 117,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Let V be a vector space and SV its symmetric algebra, viewed as the universal enveloping Hopf algebra of the abelian Lie algebra V. If k has characteristic zero, then (i) Prim(SV) = V, and (ii) Prim(U(g)) = g for every Lie algebra g over k.",
+      "providers": [
+        {
+          "scope": "Symmetric primitive equals canonical generator image over a rational algebra",
+          "provider": "TauCeti",
+          "module": "TauCeti.LinearAlgebra.SymmetricAlgebra.Primitive",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Enveloping primitive equals canonical Lie image and linear equivalence",
+          "provider": "TauCeti",
+          "module": "TauCeti.Algebra.Lie.UniversalEnveloping.Primitive",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Use of primitive and PBW dictionaries",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "CoalgebraFiltrationsAndChevalley",
+          "sections": [
+            "4.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6418,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Characteristic zero is essential; native theorems assume Algebra ℚ R and specialize to a characteristic-zero field. Canonical images must be compared with the book inclusions, not silently identified as sets."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.5",
+      "number": "5.5.5",
+      "kind": "remark",
+      "title": "Failure in characteristic p",
+      "source": {
+        "printed_page": 100,
+        "pdf_page": 117,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Proposition 5.5.4 fails in characteristic p: if V is one-dimensional and spanned by x, then x^p is primitive in SV. The proof fails because, in characteristic p, a polynomial whose derivative is constant need not be linear.",
+      "providers": [
+        {
+          "scope": "Binomial coproduct formula for powers of a primitive",
+          "provider": "TauCeti",
+          "module": "TauCeti.Algebra.Bialgebra.Primitive",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Characteristic-p primitive counterexamples",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "CoalgebraFiltrationsAndChevalley",
+          "sections": [
+            "3.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6418,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Specialize the binomial identity to x^p in the symmetric algebra and exhibit its nonlinear nonzero generator degree; the finite truncated counterexample is a related example, not the same one."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.6",
+      "number": "5.5.6",
+      "kind": "example",
+      "title": "Taft algebras",
+      "source": {
+        "printed_page": 100,
+        "pdf_page": 117,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Let q be a primitive n-th root of unity in k, n ≥ 2. The Taft algebra H is the n²-dimensional algebra generated by g and x with gⁿ = 1, xⁿ = 0, and gxg⁻¹ = qx, equipped with Δ(g) = g ⊗ g and Δ(x) = x ⊗ g + 1 ⊗ x. For n = 2 this is the four-dimensional Sweedler Hopf algebra. It is neither commutative nor cocommutative, and S² ≠ 1 because S²(x) = qx. The following unnumbered note observes that x is a nontrivial skew-primitive element, not a difference of grouplike elements.",
+      "providers": [
+        {
+          "scope": "Book-oriented Taft generators, inverse parameter and Hopf/module comparisons",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "HopfologicalAlgebra",
+          "sections": [
+            "7.3",
+            "7.3a",
+            "7.3b"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6879,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6879",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "q=Q⁻¹, g=K⁻¹, x=dK⁻¹; Δx=x⊗g+1⊗x and S²x=qx. Root primitivity and N≥2 are retained. The nontrivial skew-primitive statement uses the monomial basis."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.7",
+      "number": "5.5.7",
+      "kind": "exercise",
+      "title": "Skew-primitive elements",
+      "source": {
+        "printed_page": 100,
+        "pdf_page": 117,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Let x be a (g, h)-skew-primitive element in a Hopf algebra H (Definition 1.9.10). (i) Show that ε(x) = 0 and S(x) = −g⁻¹xh⁻¹. (ii) Show that if a, b ∈ H are grouplike elements, then axb is an (agb, ahb)-skew-primitive element.",
+      "providers": [
+        {
+          "scope": "Native skew-primitive predicate and submodule",
+          "provider": "Mathlib",
+          "module": "Mathlib.RingTheory.Coalgebra.Primitive",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Actual noncommuting translation and antipode calculus",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "CoalgebraFiltrationsAndChevalley",
+          "sections": [
+            "1.0"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6418,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "For Δx=g⊗x+x⊗h, Sx=−g⁻¹xh⁻¹ and axb has indices (agb,ahb). Book Taft x has indices (1,g), not (g,1)."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.8",
+      "number": "5.5.8",
+      "kind": "example",
+      "title": "Nichols Hopf algebras of dimension 2ⁿ⁺¹",
+      "source": {
+        "printed_page": 100,
+        "pdf_page": 117,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Let H = ℂ[ℤ/2ℤ] ⋉ ∧(x₁, …, xₙ), where the generator g of ℤ/2ℤ acts by gxᵢg⁻¹ = −xᵢ. Make g grouplike and define Δ(xᵢ) := xᵢ ⊗ g + 1 ⊗ xᵢ, so the xᵢ are skew-primitive. Then H is a Hopf algebra of dimension 2ⁿ⁺¹; for n = 1 it is the Sweedler Hopf algebra from Example 5.5.6.",
+      "providers": [
+        {
+          "scope": "All-rank sign exterior crossed product, ordered basis, Hopf and module tensor model",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "ExteriorBosonizationTensorCategories",
+          "sections": [
+            "0.1",
+            "0.2",
+            "0.3",
+            "1.1",
+            "1.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6871,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "The source is over ℂ with dimension 2^(n+1); the broader field/char≠2 target must specialize explicitly. n=1 agrees with Sweedler in the book orientation."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.9",
+      "number": "5.5.9",
+      "kind": "exercise",
+      "title": "Well-definedness of the preceding Hopf algebras",
+      "source": {
+        "printed_page": 101,
+        "pdf_page": 118,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Show that the Hopf algebras of Examples 5.5.1, 5.5.6, and 5.5.8 are well defined.",
+      "providers": [
+        {
+          "scope": "Native enveloping Hopf instance",
+          "provider": "TauCeti",
+          "module": "TauCeti.Algebra.Lie.UniversalEnveloping.HopfAlgebra",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Taft presentation/basis and generator Hopf-map comparison",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "HopfologicalAlgebra",
+          "sections": [
+            "7.3",
+            "7.3a"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6879,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6879",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Exterior ideal, parity crossed product and Hopf compatibility",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "ExteriorBosonizationTensorCategories",
+          "sections": [
+            "0.1",
+            "0.2",
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6871,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "These are concrete model/construction suppliers; no proof of the whole book exercise is counted from an admitted roadmap interface."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-5.5.10",
+      "number": "5.5.10",
+      "kind": "exercise",
+      "title": "Semidirect product Hopf algebras",
+      "source": {
+        "printed_page": 101,
+        "pdf_page": 118,
+        "section": "5.5 More examples of Hopf algebras"
+      },
+      "summary": "Let H be a Hopf algebra, let G be a group of automorphisms of H, and let A = H ⋊ kG. (i) Show that A admits a unique Hopf algebra structure in which kG and H are Hopf subalgebras. (ii) Show that the action of G on H induces an action of G on Rep(H) such that Rep(A) = Rep(H)^G; see Section 4.15.",
+      "providers": [
+        {
+          "scope": "Arbitrary-discrete Hopf automorphism smash and all/finite equivariant module comparison",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorGroupActionsAndEquivariantization",
+          "sections": [
+            "0.1",
+            "1.1a"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6873,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native-covariance smash algebra and universal property",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "HopfologicalAlgebra",
+          "sections": [
+            "3.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Actions must preserve the Hopf structure, not just multiplication. The source action uses T_g via φ_(g⁻¹), and (h#g)v=π(h)u_g(v). Uniqueness of the Hopf structure from the generator embeddings should be stated explicitly; no finite-group or averaging hypothesis is required."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
     }
   ],
   "summary": {
-    "total": 34,
-    "withMappedProvider": 34,
+    "total": 44,
+    "withMappedProvider": 44,
     "withoutMappedProvider": [],
     "primaryStatementsCertified": 0,
     "proofsCounted": 0

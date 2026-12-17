@@ -1,5 +1,14 @@
 # EGNO → Tau Ceti review matrix
 
+The latest [G05 item map](egno-g05-item-mapping-20261217.json) matches
+44 historical nodes in §§2.3, 2.5, 5.5 and 7.4 to concrete native or proposed
+providers, including the rational/proalgebraic/local-system targets #6890,
+native Lie-category comparisons #6892 and geometric affine restrictions #6894.
+[Hopf-example evidence](egno-g05-hopf-example-mapping-20261217.json) records
+the ten §5.5 nodes individually and preserves parameters and hypotheses.
+This does not alter the original 1230-node snapshot below or certify literal
+book equivalences/proofs; all current heads and scope limits remain separate.
+
 [FiniteTypeAVOARealization #6778](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778)
 adds the full finite potentially nonunitary VOA realization scope toward
 G10, with principal-W/BRST and canonical extension suppliers in the same

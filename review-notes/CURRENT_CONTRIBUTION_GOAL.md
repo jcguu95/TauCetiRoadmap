@@ -4,6 +4,16 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- G05 now maps 44 individual historical examples/definitions/exercises
+  across §§2.3, 2.5, 5.5 and 7.4. All ten §5.5 nodes have specific
+  native or proposed suppliers, preserving characteristic-zero primitive
+  hypotheses, the Taft inverse parameter, (1,g) skew orientation, the
+  all-rank E(n) model and arbitrary-discrete smash conventions. Native
+  Tau Ceti provider labels are corrected separately from Mathlib.
+  These are provider-scope mappings, with zero exact primary-book
+  certifications and zero newly counted proofs.
+  [Hopf example record](egno-g05-hopf-example-mapping-20261217.json).
+
 - [Geometric tensor-category comparisons #6894](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6894)
   adds AlgebraicVectorBundles §§5.1–5.2, preserving ten old sections
   and old Lean code. Native QCoh/tilde/finite-projective monoidal
