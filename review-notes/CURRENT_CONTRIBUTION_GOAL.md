@@ -4,6 +4,16 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Rational and proalgebraic comparisons #6890](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6890)
+  adds TannakianCategories §§6.1–6.2: the all/finite natural-action dictionary,
+  finite-stage descent modulo eventual equality, and jet-group comparisons.
+  All 22 old numbered sections and old native code remain; two aliases
+  reuse native right-comodule carriers, adding no admitted proof.
+  Three direct edges and finite noncommutative/tensor/α₂ controls pass.
+  Jet lifting retains formal smoothness; abstract k-point actions do not
+  replace rational actions. New head 07456f37 needs CI/review.
+  [Receipt](rational-proalgebraic-publication-20261217.json).
+
 - [Original coherence/tangle update #6630](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630)
   adds DiagrammaticCoherence §§9.1–9.3: the unframed unoriented geometric
   category, its side-by-side tensor and the ribbon-forgetful comparison.
@@ -21,7 +31,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   are explicit. Existing normalized group/pivotal ownership remains.
   Two genuine structures, eight definitions, one graded alias, one category
   instance and three admitted statements accompany exact C2/C3 controls
-  and counterexamples. Head 25846d1b has fresh CI pending.
+  and counterexamples. Head 25846d1b passed build, validate and sections; build finished
+  2026-12-16 22:50:22 UTC−6. Mathematical targets remain unproved.
   [Receipt](monoid-graded-publication-20261217.json).
 
 - [Original Eilenberg–Watts comparison #6631](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631)

@@ -1,0 +1,65 @@
+{
+  "goalStatus": "active",
+  "observedAtUtc": "2026-12-17T04:55:03.242Z",
+  "observedAtUtcMinus6": "2026-12-16 22:55:03 UTC−6",
+  "pr": 6890,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6890",
+  "head": "07456f374859c9dc0359196387331feb4fe18286",
+  "branch": "jcguu95/rational-proalgebraic-representations-20261217",
+  "intention": 6889,
+  "audit": {
+    "newTargets": [
+      "6.1",
+      "6.2"
+    ],
+    "preservedNumberedSections": 22,
+    "newInternalEdges": 3,
+    "cycles": 0,
+    "preservedNativeCode": true,
+    "newNativeAliases": 2,
+    "admittedProofsAdded": 0,
+    "sources": [
+      {
+        "path": "/private/tmp/tauceti-comodule-finite-monoidal-pinned-20261217.lean",
+        "bytes": 14746,
+        "sha256": "80b130a5e9777bc8889f3658d7c5c4f51f21e5a7d544adf7d0c40d506ae0e8cc"
+      },
+      {
+        "path": "/private/tmp/tauceti-comodule-finite-abelian-pinned-20261217.lean",
+        "bytes": 4139,
+        "sha256": "817a4f36ab615edfe701832f6d825951801a3af6381487083ef9daef90d11d87"
+      },
+      {
+        "path": "/private/tmp/tauceti-comodule-tannaka-points-pinned-20261217.lean",
+        "bytes": 9467,
+        "sha256": "692d875f04cf62ba347ff3bc04805a3e27142b2e724dcff833093f9477887df4"
+      }
+    ],
+    "controls": {
+      "groupProducts": 36,
+      "coassociativity": 324,
+      "wrongGroupOrderWitnesses": 18,
+      "tensorCoefficientComponents": 486,
+      "abstractAdditions": 16,
+      "jetAlpha2PointCounts": [
+        1,
+        2,
+        2,
+        4,
+        4
+      ],
+      "failedLifts": 2
+    },
+    "limits": [
+      "Tiny controls do not prove the natural-action dictionary or general finite-stage descent",
+      "Universal algebra-point actions, not only k-points",
+      "Old Tannaka proof statements are unchanged and still admitted",
+      "No primary EGNO reread or exact-node coverage claimed",
+      "No local Lean/Lake/Python or cache",
+      "No individual FiniteComoduleLinearDual content accessed"
+    ]
+  },
+  "ci": "new head pending; no earlier-head credit",
+  "authorEmail": "jcguu95@gmail.com",
+  "disclosure": "aided by Muse Spark and Codex"
+}

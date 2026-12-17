@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T04:38:52.063Z",
-  "observedAtUtcMinus6": "2026-12-16 22:38:52 UTC−6",
+  "observedAtUtc": "2026-12-17T04:55:13.637Z",
+  "observedAtUtcMinus6": "2026-12-16 22:55:13 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -33,9 +33,11 @@
       "path": "TauCetiRoadmap/TannakianCategories/README.md",
       "sections": [
         "1.1",
-        "2.1"
+        "2.1",
+        "6.1",
+        "6.2"
       ],
-      "source": "aggregate HEAD original/main scopes",
+      "source": "07456f374859c9dc0359196387331feb4fe18286",
       "missing": 0
     },
     {
@@ -277,21 +279,23 @@
           "proofStatus": "not_counted_here"
         },
         {
-          "scope": "Flat Hopf comodules and affine groupoid representations",
+          "scope": "All/finite rational actions, inverse affine groups and finite-stage jet representations",
           "provider": "TauCetiRoadmap",
           "roadmap": "TannakianCategories",
           "sections": [
             "1.1",
-            "2.1"
+            "2.1",
+            "6.1",
+            "6.2"
           ],
-          "stage": "main_roadmap_specification",
-          "pr": null,
-          "url": null,
+          "stage": "open_pr_specification",
+          "pr": 6890,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6890",
           "proofStatus": "not_counted_here"
         }
       ],
       "remainingSourceQuestions": [
-        "Rational/algebraic representations of affine/proalgebraic groups are not ordinary abstract-group representations. A precise provider for each of the proalgebraic and Lie module-tensor comparisons still needs source qualification."
+        "Rational/algebraic representations of affine/proalgebraic groups are not ordinary abstract-group representations. The rational/proalgebraic branches now have explicit targets, not completed proofs. The Lie module-tensor comparison still needs a qualified native supplier; the primary book statement remains unchecked."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
