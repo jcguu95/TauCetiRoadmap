@@ -4,6 +4,17 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Original Eilenberg–Watts comparison #6631](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631)
+  adds TensorMoritaAndCentres §0.3, preserving all 13 old ids. The finite
+  k-linear right-exact and all-module colimit-preserving statements use
+  the native monoidal opposite of endofunctors, retaining source tensor
+  order. Current Tau Ceti has Eilenberg–Watts, while the roadmap's pinned
+  dependency does not; specialize its existing API shape without changing
+  the pin. One native alias, one functor, two admitted signatures and one
+  admitted monoidal instance accompany 16 tensor/64 associator controls
+  and a right-exact but nonexact dual-number example. Head aaac2d5a needs
+  fresh build and review. [Receipt](eilenberg-watts-source-publication-20261217.json).
+
 - [Taft convention and tensor comparisons #6879](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6879)
   adds §§7.3a–7.3b to HopfologicalAlgebra while preserving all 20 old ids.
   Ten new internal edges, three native definitions and four admitted
@@ -108,8 +119,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   seven declared unmerged references; these are not proved categorical results.
 
   The refreshed [56-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 21:47:15 UTC−6 has 51 successful builds, five in progress
-  (#6879/#6876/#6873/#6871/#6418), no current-head failures and no missing build.
+  at 2026-12-16 21:57:55 UTC−6 has 50 successful builds, six in progress
+  (#6879/#6876/#6873/#6871/#6418/#6631), no current-head failures and no missing build.
   #6418 has a new native head, so its older success is not counted again.
   The historical 51/52/53/54/55-PR snapshots are retained separately. #6630's intermediate
   4ecd7ef0 failed on three identities wrongly typed in H; the native
@@ -155,7 +166,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
-2. Finish new-head CI/review for #6879/#6876/#6871/#6873/#6418. #6419, #6630, #6860 and #6854 now
+2. Finish new-head CI/review for #6879/#6876/#6871/#6873/#6418/#6631. #6419, #6630, #6860 and #6854 now
    have successful repaired native builds; retain #6860's explicit
    unmerged #6845/#6631 supplier distinction.
 3. The DN pointed audit and absent coordinate targets are now published

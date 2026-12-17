@@ -445,3 +445,20 @@ five in progress. The earlier E(n) build failed on one missing anonymous
 scope closure; all three affected new prototypes were repaired in batch,
 with their mathematics unchanged. Current #6418 also adds native statements
 and requires fresh CI. [Repair receipt](noncomputable-scope-repair-20261217.json).
+
+G05 ordinary endofunctor comparison: original [#6631](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631)
+now adds TensorMoritaAndCentres §0.3. Finite k-linear right-exact and
+all-module colimit-preserving Eilenberg–Watts are distinguished; native
+`MonoidalOpposite` restores the source's composition order. Current Tau Ceti
+has a genuine Eilenberg–Watts implementation absent at the roadmap pin;
+the new target specializes that API, without pretending it is already
+available to the pinned build. All 13 old ids remain unchanged.
+[Receipt](eilenberg-watts-source-publication-20261217.json).
+
+The latest 56-PR snapshot at 2026-12-16 21:57:55 UTC−6 has 50 successful
+current-head builds and six in progress, because #6631 now has new native
+signatures requiring fresh CI. There are no current-head build failures
+or missing builds. The #6876 sections log has six unresolved citations,
+all exclusively to its declared unmerged coalgebra supplier #6418; zero
+cycles or other section findings. These observations do not count proofs
+or certify all EGNO statements.

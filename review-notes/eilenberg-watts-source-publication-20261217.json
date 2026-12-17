@@ -1,0 +1,148 @@
+{
+  "goalStatus": "active",
+  "observedAtUtcMinus6": "2026-12-16 21:57:55 UTC−6",
+  "pr": 6631,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+  "head": "aaac2d5a01461d24641ca6fb18ff3042f43f40a7",
+  "branch": "jcguu95/egno-duality-induction-20261216",
+  "audit": {
+    "newTarget": "TensorMoritaAndCentres 0.3",
+    "preservedSections": [
+      "0.1",
+      "0.2",
+      "1.1",
+      "1.2",
+      "1.3",
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4"
+    ],
+    "newInternalEdges": [
+      [
+        "0.3",
+        "0.1"
+      ]
+    ],
+    "cycles": 0,
+    "nativeDefinitions": 1,
+    "nativeAliases": 1,
+    "admittedTheorems": 2,
+    "admittedMonoidalInstances": 1,
+    "nativeSources": [
+      {
+        "name": "MathlibEnd",
+        "bytes": 12431,
+        "sha256": "28ea64aa549c8d27210fcecbeeb6b259f2322a35b57ee3cd040a0f5f8cefbe6d"
+      },
+      {
+        "name": "MathlibMonoidalOpposite",
+        "bytes": 17573,
+        "sha256": "22d133f3ed2c9d89911e2934719047dba917c3abd3814e820dff430e59ff2b75"
+      },
+      {
+        "name": "TauCetiEilenbergWatts",
+        "bytes": 15030,
+        "sha256": "58da1dce24da1d368ed7614070e0b977918b0b0f79cbb846077b89a866248ed9"
+      }
+    ],
+    "TauCetiSupplier": {
+      "currentRevision": "3950d3e65adecfd7c8ff05aa7e8f406370c30566",
+      "pinnedRevision": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+      "presentAtPin": false,
+      "currentPath": "TauCeti/CategoryTheory/Preadditive/ModCat/Bimod/EilenbergWatts.lean",
+      "names": [
+        "TauCeti.ModCat.Bimod.eilenbergWatts",
+        "TauCeti.ModCat.Bimod.tensorLeftEilenbergWattsIso",
+        "TauCeti.ModCat.Bimod.eilenbergWattsTensorLeftIso"
+      ],
+      "contract": "Integrate and specialize the current native shape; no dependency pin change"
+    },
+    "exactControls": {
+      "algebra": "k² matrix-idempotent bimodules",
+      "tensorPairs": 16,
+      "associatorCases": 64,
+      "sourceVW": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "nativeVW": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "dualNumberQuotientInjectionRank": 0
+    },
+    "limits": [
+      "No local Lean/Lake/Python",
+      "Native monoidal opposite is used; no private endofunctor structure",
+      "Book summaries are historical ledger data, not primary-source reread",
+      "Finite k²/dual-number controls do not prove all-algebra Eilenberg–Watts",
+      "Current native supplier is not present at the roadmap pin"
+    ]
+  },
+  "ci": {
+    "number": 6631,
+    "title": "Specify tensor Morita duality, induction and endofunctor comparisons",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+    "head": "aaac2d5a01461d24641ca6fb18ff3042f43f40a7",
+    "labels": [
+      "awaiting-review",
+      "ai-found-no-errors",
+      "awaiting-human-approval"
+    ],
+    "build": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49971582224/job/154030875002",
+      "name": "build",
+      "startedAt": "2026-12-17T03:55:53Z",
+      "status": "IN_PROGRESS",
+      "workflowName": "CI"
+    },
+    "validate": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49971582155/job/154030874735",
+      "name": "validate",
+      "startedAt": "2026-12-17T03:55:53Z",
+      "status": "IN_PROGRESS",
+      "workflowName": "Goals"
+    },
+    "sections": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T03:56:47Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49971582155/job/154030874451",
+      "name": "sections",
+      "startedAt": "2026-12-17T03:55:52Z",
+      "status": "COMPLETED",
+      "workflowName": "Goals"
+    }
+  },
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7794507652",
+  "completedProofs": 0,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "noLocalLeanLakePython": true,
+  "noLocalCache": true,
+  "limit": "Existing AI/human-approval labels may concern the old head; new native head needs fresh CI and review",
+  "extraUnreviewedBranch": "jcguu95/egno-core-duality-induction-20261216 contains the same commit from an initial mistaken push; original PR branch was then correctly updated"
+}
