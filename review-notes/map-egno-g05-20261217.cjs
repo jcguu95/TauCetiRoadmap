@@ -23,8 +23,8 @@ put('2.3.10',[mono('Explicit normalization/gauge transports',['3.1','3.2']),owne
 put('2.3.11',[gr('General categorical groups and their cocycle models',['0.1','0.2','1.1','1.3'])]);
 put('2.3.12',[morita('Source-ordered all endofunctors and additive/exact restrictions',['0.3']),native('Native reversed-composition endofunctor tensor','Mathlib.CategoryTheory.Monoidal.End',true)]);
 put('2.3.13',[morita('Associative algebra bimodules and tensor/endofunctor comparison',['0.1','0.3'])],['QCoh on schemes, the affine comparison, coherent sheaves on noetherian schemes, vector bundles and local systems are distinct geometric cases. The bimodule provider does not cover them.']);
-put('2.3.14',[],['Geometric unframed tangle embeddings/isotopy/composition need a dedicated qualified source and actual geometry provider; an abstract ribbon/Temperley–Lieb diagram category is insufficient.']);
-put('2.3.15',[],['Well-defined geometric tangle tensor, associator and empty unit depend on the preceding actual embedding/isotopy model.']);
+put('2.3.14',[owner('Actual unframed/unoriented interval-circle embedding quotient and stacking','DiagrammaticCoherence',['9.1','9.2','9.3'],6630)],['Historical book locator only; the new geometric construction and collar-straightening proofs remain roadmap targets, not completed Lean geometry.']);
+put('2.3.15',[owner('Side-by-side tensor bifunctor, associator and empty unit on the geometric quotient','DiagrammaticCoherence',['9.2'],6630)],['Finite incidence interchange controls do not prove geometric isotopies or knot classification.']);
 put('2.5.1',[native('Forgetful, subgroup restriction and group-homomorphism pullback of representations','Mathlib.Algebra.Category.Rep.Monoidal')],['Read and match the current strong monoidal functor signatures; ordinary underlying restriction is insufficient.']);
 put('2.5.2',[mono('Pushforward along arbitrary monoid maps, including trivial target',['2.1'])]);
 put('2.5.3',[morita('Bimodule V tensoring on left A-modules into source End',['0.3'])]);
@@ -52,11 +52,12 @@ const seen=new Set();
 for(const n of records)for(const p of n.providers.filter(p=>p.provider==='TauCetiRoadmap')) {
  const key=p.roadmap;if(seen.has(key))continue;seen.add(key);
  const file=key==='InductionRestriction'?'TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md':'TauCetiRoadmap/'+key+'/README.md';
- const content=cp.execFileSync('git',['show','HEAD:'+file],{cwd:root,encoding:'utf8'});
+ const revision=key==='DiagrammaticCoherence'?'69c54303f1f8c4221121370c97740f1c0ff3cf70':'HEAD';
+ const content=cp.execFileSync('git',['show',revision+':'+file],{cwd:root,encoding:'utf8'});
  const ids=new Set([...content.matchAll(/^### (\d+\.\d+[a-z]?)\b/gm)].map(m=>m[1]));
  const required=[...new Set(records.flatMap(r=>r.providers.filter(q=>q.roadmap===key).flatMap(q=>q.sections)))];
  for(const id of required)assert(ids.has(id),key+' missing '+id);
- supplierContracts.push({roadmap:key,path:file,sections:required,source:'aggregate HEAD original/main scopes',missing:0});
+ supplierContracts.push({roadmap:key,path:file,sections:required,source:revision==='HEAD'?'aggregate HEAD original/main scopes':revision,missing:0});
 }
 const counts={};for(const n of records){const s=n.number.split('.').slice(0,2).join('.');counts[s]=(counts[s]||0)+1;}
 const now=new Date().toISOString();const result={schemaVersion:1,goalStatus:'active',observedAtUtc:now,observedAtUtcMinus6:new Date(Date.parse(now)-6*3600e3).toISOString().replace('T',' ').slice(0,19)+' UTC−6',sourceId:'EGNO-AMS-2015-PRINT',sourceScope:'Retained historical chapter ledgers; current supplier scopes checked where cited',counts,supplierContracts,records,

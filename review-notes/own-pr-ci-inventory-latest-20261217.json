@@ -1,13 +1,13 @@
 {
-  "observedAtUtc": "2026-12-17T04:14:57.900Z",
-  "observedAtUtcMinus6": "2026-12-16 22:14:57 UTC−6",
-  "query": "All open author jcguu95 PRs; exact current head rollups",
+  "observedAtUtc": "2026-12-17T04:25:24.528Z",
+  "observedAtUtcMinus6": "2026-12-16 22:25:24 UTC−6",
+  "query": "All open author jcguu95 PRs; exact current head status rollups",
   "reportedCount": 57,
   "returned": 57,
   "totals": {
-    "success": 52,
-    "pending": 5,
+    "success": 53,
     "failure": 0,
+    "pending": 4,
     "absent": 0
   },
   "prs": [
@@ -29,22 +29,22 @@
       },
       "validate": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T04:23:46Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49973969099/job/154038774044",
         "name": "validate",
-        "startedAt": "2026-12-17T04:13:38Z",
-        "status": "QUEUED",
+        "startedAt": "2026-12-17T04:21:05Z",
+        "status": "COMPLETED",
         "workflowName": "Goals"
       },
       "sections": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T04:21:07Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49973969099/job/154038773772",
         "name": "sections",
-        "startedAt": "2026-12-17T04:13:38Z",
-        "status": "QUEUED",
+        "startedAt": "2026-12-17T04:20:40Z",
+        "status": "COMPLETED",
         "workflowName": "Goals"
       }
     },
@@ -58,12 +58,12 @@
       ],
       "build": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T04:23:56Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969658999/job/154024494348",
         "name": "build",
         "startedAt": "2026-12-17T03:41:14Z",
-        "status": "IN_PROGRESS",
+        "status": "COMPLETED",
         "workflowName": "CI"
       },
       "validate": {
@@ -176,12 +176,12 @@
       ],
       "build": {
         "__typename": "CheckRun",
-        "completedAt": "0001-01-01T00:00:00Z",
-        "conclusion": "",
+        "completedAt": "2026-12-17T04:20:39Z",
+        "conclusion": "SUCCESS",
         "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969349977/job/154023483701",
         "name": "build",
         "startedAt": "2026-12-17T03:38:55Z",
-        "status": "IN_PROGRESS",
+        "status": "COMPLETED",
         "workflowName": "CI"
       },
       "validate": {
@@ -2031,40 +2031,40 @@
     },
     {
       "number": 6630,
-      "title": "Specify general monoidal strictification and categorical groups",
+      "title": "Specify monoidal strictification, categorical groups and unframed tangles",
       "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
-      "head": "3d519aea6beddcefae1c114fb38f31b20ef35f41",
+      "head": "69c54303f1f8c4221121370c97740f1c0ff3cf70",
       "labels": [
         "awaiting-review"
       ],
       "build": {
         "__typename": "CheckRun",
-        "completedAt": "2026-12-17T03:16:32Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49961950253/job/153999106529",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975497132/job/154043800218",
         "name": "build",
-        "startedAt": "2026-12-17T02:45:36Z",
-        "status": "COMPLETED",
+        "startedAt": "2026-12-17T04:25:03Z",
+        "status": "QUEUED",
         "workflowName": "CI"
       },
       "validate": {
         "__typename": "CheckRun",
-        "completedAt": "2026-12-17T02:47:24Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49961950261/job/153999106897",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975496781/job/154043798681",
         "name": "validate",
-        "startedAt": "2026-12-17T02:45:36Z",
-        "status": "COMPLETED",
+        "startedAt": "2026-12-17T04:25:03Z",
+        "status": "QUEUED",
         "workflowName": "Goals"
       },
       "sections": {
         "__typename": "CheckRun",
-        "completedAt": "2026-12-17T02:46:12Z",
-        "conclusion": "SUCCESS",
-        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49961950261/job/153999107318",
+        "completedAt": "0001-01-01T00:00:00Z",
+        "conclusion": "",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975496781/job/154043799297",
         "name": "sections",
-        "startedAt": "2026-12-17T02:45:36Z",
-        "status": "COMPLETED",
+        "startedAt": "2026-12-17T04:25:03Z",
+        "status": "QUEUED",
         "workflowName": "Goals"
       }
     },
@@ -2264,5 +2264,5 @@
       }
     }
   ],
-  "scope": "Build statuses only; not proofs or node completion"
+  "scope": "Build statuses only, not proofs or exact-node completion"
 }

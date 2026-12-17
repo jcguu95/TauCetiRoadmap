@@ -1,0 +1,27 @@
+{
+  "newTargets": [
+    "9.1",
+    "9.2",
+    "9.3"
+  ],
+  "preservedNumberedSections": 17,
+  "newEdges": 7,
+  "cycles": 0,
+  "oldNativeCodeUnchanged": true,
+  "controls": {
+    "compositionAssociativity": 69,
+    "unitAndEmptyTensor": 56,
+    "tensorCompositionInterchange": 441,
+    "cupCapCircles": 1,
+    "reverseCupCapNotIdentity": true,
+    "capIdentityLowerShift": 2,
+    "capIdentityUpperShift": 0,
+    "orientedCupBothOutward": false
+  },
+  "limits": [
+    "Incidence controls do not classify knots or prove geometric isotopies",
+    "EGNO numbers and page29 are retained historical locators, not a primary book reread",
+    "All geometry carriers and proof targets remain explicitly in README; no fake Lean Hom type",
+    "No local Lean/Lake/Python or cache"
+  ]
+}

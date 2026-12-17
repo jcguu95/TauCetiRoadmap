@@ -4,6 +4,16 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Original coherence/tangle update #6630](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630)
+  adds DiagrammaticCoherence §§9.1–9.3: the unframed unoriented geometric
+  category, its side-by-side tensor and the ribbon-forgetful comparison.
+  All 17 old numbered statements and native code are preserved; the
+  independent Layer 9 avoids burdening older coherence prerequisites.
+  Seven direct edges and 69/56/441 finite incidence controls pass. Collar
+  straightening, actual isotopy and framing/orientation lifts remain
+  geometric proof targets, not incidence surrogates. Head 69c54303 needs
+  fresh CI/review. [Receipt](unframed-tangle-publication-20261217.json).
+
 - [Monoid grading and noninvertible transformations #6884](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884)
   adds nine targets and 14 direct internal edges on native graded objects.
   Finite total dimension, scalar skeletal morphisms, infinite-fibre
@@ -129,8 +139,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   seven declared unmerged references; these are not proved categorical results.
 
   The refreshed [56-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 22:14:57 UTC−6 has 52 successful builds, five in progress
-  (#6884/#6879/#6871/#6418/#6631), no current-head failures and no missing build.
+  at 2026-12-16 22:25:24 UTC−6 has 53 successful builds, four pending
+  (#6884/#6418/#6631/#6630), no current-head failures and no missing build.
   #6418 has a new native head, so its older success is not counted again.
   The historical 51/52/53/54/55-PR snapshots are retained separately. #6630's intermediate
   4ecd7ef0 failed on three identities wrongly typed in H; the native
@@ -175,18 +185,19 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 ## Next concrete work queue
 
 The elementary G05 inventory is now [itemized for all 34 nodes](egno-g05-item-mapping-20261217.json):
-15 in §2.3, six in §2.5 and 13 in §7.4. Thirty-two have a related native
-candidate or main/proposed roadmap provider; geometric tangle Examples
-2.3.14–2.3.15 have no qualified provider in this pass. Every record retains
+15 in §2.3, six in §2.5 and 13 in §7.4. All 34 now have a related native
+candidate or main/proposed roadmap provider, including the new geometric
+tangle specifications in original #6630. Every record retains
 its historical source locator and distinguishes provider scope from primary
 statement fidelity and proof completion. Multi-case examples still include
 unqualified geometric/proalgebraic branches. Continue qualifying those
 branches and explicit module-action comparison details, instead of treating
-the 32 provider mappings as completed translations.
+the 34 provider mappings as completed translations.
 
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
-2. Finish new-head CI/review for #6884/#6879/#6871/#6418/#6631. Repaired #6873 and #6876
+2. Finish new-head CI/review for #6884/#6630/#6418/#6631. Repaired #6871/#6879 now
+   have successful native builds, finished 22:20:39/22:23:56 UTC−6. Repaired #6873 and #6876
    now have successful exact-head builds. #6419, #6630, #6860 and #6854 now
    have successful repaired native builds; retain #6860's explicit
    unmerged #6845/#6631 supplier distinction.

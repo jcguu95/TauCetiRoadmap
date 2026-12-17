@@ -1,0 +1,81 @@
+{
+  "goalStatus": "active",
+  "observedAtUtc": "2026-12-17T04:25:24.528Z",
+  "observedAtUtcMinus6": "2026-12-16 22:25:24 UTC−6",
+  "pr": 6630,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+  "head": "69c54303f1f8c4221121370c97740f1c0ff3cf70",
+  "branch": "jcguu95/egno-categorical-groups-20261216",
+  "intention": 6885,
+  "audit": {
+    "newTargets": [
+      "9.1",
+      "9.2",
+      "9.3"
+    ],
+    "preservedNumberedSections": 17,
+    "newEdges": 7,
+    "cycles": 0,
+    "oldNativeCodeUnchanged": true,
+    "controls": {
+      "compositionAssociativity": 69,
+      "unitAndEmptyTensor": 56,
+      "tensorCompositionInterchange": 441,
+      "cupCapCircles": 1,
+      "reverseCupCapNotIdentity": true,
+      "capIdentityLowerShift": 2,
+      "capIdentityUpperShift": 0,
+      "orientedCupBothOutward": false
+    },
+    "limits": [
+      "Incidence controls do not classify knots or prove geometric isotopies",
+      "EGNO numbers and page29 are retained historical locators, not a primary book reread",
+      "All geometry carriers and proof targets remain explicitly in README; no fake Lean Hom type",
+      "No local Lean/Lake/Python or cache"
+    ]
+  },
+  "ci": {
+    "number": 6630,
+    "title": "Specify monoidal strictification, categorical groups and unframed tangles",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+    "head": "69c54303f1f8c4221121370c97740f1c0ff3cf70",
+    "labels": [
+      "awaiting-review"
+    ],
+    "build": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975497132/job/154043800218",
+      "name": "build",
+      "startedAt": "2026-12-17T04:25:03Z",
+      "status": "QUEUED",
+      "workflowName": "CI"
+    },
+    "validate": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975496781/job/154043798681",
+      "name": "validate",
+      "startedAt": "2026-12-17T04:25:03Z",
+      "status": "QUEUED",
+      "workflowName": "Goals"
+    },
+    "sections": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49975496781/job/154043799297",
+      "name": "sections",
+      "startedAt": "2026-12-17T04:25:03Z",
+      "status": "QUEUED",
+      "workflowName": "Goals"
+    }
+  },
+  "completedProofs": 0,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "noLocalLeanLakePython": true,
+  "noLocalCache": true
+}

@@ -1,0 +1,85 @@
+{
+  "observedAtUtc": "2026-12-17T04:25:24.528Z",
+  "observedAtUtcMinus6": "2026-12-16 22:25:24 UTC−6",
+  "prs": [
+    {
+      "number": 6879,
+      "title": "feat: Taft convention, tensor actions and dual comparison",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6879",
+      "head": "414ef6e9e708a45def8a6ac6962be425c00239cb",
+      "labels": [
+        "awaiting-review"
+      ],
+      "build": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T04:23:56Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969658999/job/154024494348",
+        "name": "build",
+        "startedAt": "2026-12-17T03:41:14Z",
+        "status": "COMPLETED",
+        "workflowName": "CI"
+      },
+      "validate": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T03:43:33Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969659125/job/154024494549",
+        "name": "validate",
+        "startedAt": "2026-12-17T03:41:14Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      "sections": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T03:41:46Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969659125/job/154024494349",
+        "name": "sections",
+        "startedAt": "2026-12-17T03:41:14Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      }
+    },
+    {
+      "number": 6871,
+      "title": "Add all-rank exterior bosonization tensor categories and braiding computations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871",
+      "head": "cd2c54454b033fd31d5cd4e782da3852eacf6ccd",
+      "labels": [
+        "awaiting-review"
+      ],
+      "build": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T04:20:39Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969349977/job/154023483701",
+        "name": "build",
+        "startedAt": "2026-12-17T03:38:55Z",
+        "status": "COMPLETED",
+        "workflowName": "CI"
+      },
+      "validate": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T03:41:40Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969349960/job/154023483666",
+        "name": "validate",
+        "startedAt": "2026-12-17T03:38:55Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      },
+      "sections": {
+        "__typename": "CheckRun",
+        "completedAt": "2026-12-17T03:39:18Z",
+        "conclusion": "SUCCESS",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49969349960/job/154023482965",
+        "name": "sections",
+        "startedAt": "2026-12-17T03:38:55Z",
+        "status": "COMPLETED",
+        "workflowName": "Goals"
+      }
+    }
+  ],
+  "scope": "Exact-head native elaboration, not admitted theorem proofs"
+}

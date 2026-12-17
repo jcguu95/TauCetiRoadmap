@@ -487,3 +487,21 @@ provider. All cited roadmap headings are checked against the aggregate's
 actual source. Native candidates remain separate from sources checked this
 round. The mapping counts no proofs or primary-source-certified statements,
 and explicitly retains unresolved cases inside multi-case examples.
+
+The subsequent original [#6630](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630)
+update adds DiagrammaticCoherence §§9.1–9.3 for the actual unframed
+unoriented category, tensor and ribbon-forgetful comparison. All 17 old
+numbered statements and native code remain. The new floor reuses the
+existing geometric embeddings/gluing, rather than equating a finite
+endpoint matching with a tangle. Seven direct edges and 69/56/441
+incidence controls pass; geometric proofs remain targets.
+[Receipt](unframed-tangle-publication-20261217.json).
+
+The G05 mapping now gives all 34 records related providers, with 2.3.14
+and 2.3.15 supplied by these new open-PR targets. It still certifies zero
+primary book statements and counts zero proofs; multi-case geometric,
+proalgebraic and explicit module-action comparisons remain unqualified.
+At 2026-12-16 22:25:24 UTC−6, 57 open author PRs have 53 successful
+current-head builds and four pending, without build failures or absent
+builds. Repaired Taft #6879 and E(n) #6871 finished at 22:23:56 and
+22:20:39 UTC−6. New #6630 does not reuse its superseded build success.

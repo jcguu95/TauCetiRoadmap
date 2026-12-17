@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T04:18:14.265Z",
-  "observedAtUtcMinus6": "2026-12-16 22:18:14 UTC−6",
+  "observedAtUtc": "2026-12-17T04:26:27.212Z",
+  "observedAtUtcMinus6": "2026-12-16 22:26:27 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -70,6 +70,17 @@
         "2.4"
       ],
       "source": "aggregate HEAD original/main scopes",
+      "missing": 0
+    },
+    {
+      "roadmap": "DiagrammaticCoherence",
+      "path": "TauCetiRoadmap/DiagrammaticCoherence/README.md",
+      "sections": [
+        "9.1",
+        "9.2",
+        "9.3"
+      ],
+      "source": "69c54303f1f8c4221121370c97740f1c0ff3cf70",
       "missing": 0
     },
     {
@@ -583,9 +594,24 @@
         "section": "2.3 First examples of monoidal categories"
       },
       "summary": "A tangle is a smooth embedding of a disjoint union of circles and intervals into ℝ² × [0,1], taking boundary to boundary and interior to interior. Let T_{p,q} be isotopy classes of tangles with p inputs and q outputs on the line y = 0. Concatenation defines T_{p,q} × T_{q,r} → T_{p,r}, yielding a category T with nonnegative integers as objects, Hom_T(p,q) = T_{p,q}, and p vertical intervals as id_p. It is monoidal with m ⊗ n = m + n and tensor product of morphisms induced by side-by-side disjoint union.",
-      "providers": [],
+      "providers": [
+        {
+          "scope": "Actual unframed/unoriented interval-circle embedding quotient and stacking",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "DiagrammaticCoherence",
+          "sections": [
+            "9.1",
+            "9.2",
+            "9.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6630,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+          "proofStatus": "not_counted_here"
+        }
+      ],
       "remainingSourceQuestions": [
-        "Geometric unframed tangle embeddings/isotopy/composition need a dedicated qualified source and actual geometry provider; an abstract ribbon/Temperley–Lieb diagram category is insufficient."
+        "Historical book locator only; the new geometric construction and collar-straightening proofs remain roadmap targets, not completed Lean geometry."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -603,9 +629,22 @@
         "section": "2.3 First examples of monoidal categories"
       },
       "summary": "Check that the tensor product t₁ ⊗ t₂ of tangles is well defined and makes ⊗ a bifunctor, and that the evident associativity isomorphism turns the category 𝒯 of tangles into a monoidal category whose unit object is the empty tangle.",
-      "providers": [],
+      "providers": [
+        {
+          "scope": "Side-by-side tensor bifunctor, associator and empty unit on the geometric quotient",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "DiagrammaticCoherence",
+          "sections": [
+            "9.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6630,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+          "proofStatus": "not_counted_here"
+        }
+      ],
       "remainingSourceQuestions": [
-        "Well-defined geometric tangle tensor, associator and empty unit depend on the preceding actual embedding/isotopy model."
+        "Finite incidence interchange controls do not prove geometric isotopies or knot classification."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -1339,11 +1378,8 @@
   ],
   "summary": {
     "total": 34,
-    "withMappedProvider": 32,
-    "withoutMappedProvider": [
-      "2.3.14",
-      "2.3.15"
-    ],
+    "withMappedProvider": 34,
+    "withoutMappedProvider": [],
     "primaryStatementsCertified": 0,
     "proofsCounted": 0
   },
