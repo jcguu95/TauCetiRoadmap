@@ -1,0 +1,49 @@
+{
+  "newTargets": 18,
+  "directEdges": 119,
+  "supplierRoadmaps": 7,
+  "newTargetCycles": 0,
+  "sourceLabels": {
+    "ADH": [
+      "DefreducedYD-datum",
+      "Unondegenerate",
+      "associate",
+      "reducedlinking",
+      "Lemmareduced",
+      "Masuoka",
+      "decomposition",
+      "iota",
+      "form1",
+      "tausigma",
+      "form",
+      "form2",
+      "iso"
+    ],
+    "Z": [
+      "thm2.5",
+      "eq2.7",
+      "eq2.8",
+      "eq2.9",
+      "thm4.5",
+      "thm4.6",
+      "lem3.4",
+      "thm4.4",
+      "coro4.2",
+      "ex3.1.x",
+      "ex3.3.x",
+      "coro4.4",
+      "ex3.2.x",
+      "eq2.5.y",
+      "eq2.6.y"
+    ]
+  },
+  "sourceLabelCount": 28,
+  "missing": [],
+  "pins": {
+    "CoalgebraFiltrationsAndChevalley": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+    "DiagonalNicholsAlgebrasAndPointedGeneration": "e03c70e543fce0038aa6844e17fbdbae869554a5",
+    "HopfCentralQuotients": "e4a43d43539af47e78c3423a8738f29f0fd952cf",
+    "BraidedFusionAndModularData": "e4a43d43539af47e78c3423a8738f29f0fd952cf"
+  },
+  "limits": "Direct locator and original-label check, not theorem proofs or global dependency CI"
+}

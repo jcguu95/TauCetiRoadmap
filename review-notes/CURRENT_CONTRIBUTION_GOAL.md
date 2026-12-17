@@ -381,3 +381,15 @@ Published 22 classification/lattice/centralizer/prime/Gauss-sum/pointed-de-equiv
 Published 14 A(p,q) targets, 100 direct edges, seven suppliers and 13 original labels. Original Fourier dual-basis calculation corrects the displayed R sign; actual pointed lines give the categorical inclusion. Both Hopf tensor-factor obstructions are explicit, distinct from categorical prime factorization. Tiny exact (7,3,2) controls passed. Genuine unmerged #6845/#6847 suppliers retained; CI queued. Receipt: semisimple-central-double-quotients-publication-20261216.json. Goal remains active. Next: qualify reduced-Yetter–Drinfeld doubles and exotic pointed modular families against actual character and ribbon hypotheses.
 
 #6792 repaired-head Lean build passed at 18:00:44 UTC−6; validate successful, sections concern only genuine unmerged #6721. Admitted interfaces, not theorem proofs.
+
+## Reduced YD source qualification and repair
+
+The next full charter builds finite reduced-YD doubles and H(omega,n). Original ADH TeX confirms normalized negative-generator relations and skew pairing. A character-generation guard is needed for the actual graph quotient. Complete primitive subspaces and nonzero proper ideals replace source shortcuts. The literal K(alpha,n) matrix fails the character-generation condition for odd n=1 mod 3 and its named fourth root is zero; K is excluded until full Nichols recomputation. See REDUCED_YD_DOUBLES_SOURCE_QUALIFICATION.md.
+
+#6841 Lean build and validate passed at 17:59:13 UTC−6; genuine unmerged supplier findings retained. #6838 two reserved-Sigma binder errors repaired in original PR at 5bd951b9, pushed and explained; new CI pending.
+
+## Reduced YD doubles and H-family: published #6852
+
+Published 18 targets, 119 direct edges, seven suppliers and 28 original labels. Complete triangular bases, faithful character graph, finite dual, primitive subspaces, guarded proper quotient theorem and H-family pivot/ribbon/primeness are specified. Exact n=2/5 controls pass; K literal parameters and root presentation are excluded after explicit counterexamples. #6418/#6822/#6845 are genuine unmerged suppliers; remote CI pending. Receipt: reduced-yd-prime-ribbon-publication-20261216.json. Full goal active. Next: source-qualify ordinary finite-group double central-series formulas and fill the generic adjoint/commutator comparison without duplicating #6418 based-ring ownership.
+
+#6833 repaired-head Lean build and validate passed; completed 18:14:23 UTC−6. These are admitted interfaces, not theorem proofs.

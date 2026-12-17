@@ -101,5 +101,15 @@
     "localLean": "not run",
     "newCI": "pending",
     "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6833#issuecomment-7789232660"
+  },
+  "latestVerifiedBuild": {
+    "head": "6be06dd147587d92f7d84151f18336ce47a5d67d",
+    "job": 153898096255,
+    "conclusion": "SUCCESS",
+    "completedUTC": "2026-12-17T00:14:23Z",
+    "completedUTCMinus6": "2026-12-16T18:14:23-06:00",
+    "validate": "SUCCESS",
+    "sections": "36 genuine unmerged #6822/#6418 references",
+    "comment": 7790264777
   }
 }

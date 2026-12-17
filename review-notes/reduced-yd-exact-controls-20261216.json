@@ -1,0 +1,87 @@
+{
+  "H": [
+    {
+      "n": 2,
+      "N": 4,
+      "inverse7": 3,
+      "F": [
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "pivot": [
+        3,
+        0
+      ],
+      "characterImages": {
+        "Q": 16,
+        "sym": 16,
+        "C": 16
+      },
+      "signedCharacters": 4,
+      "diagonalPropagationExponent": 2,
+      "edgeExponent": 3,
+      "dimension": "65536"
+    },
+    {
+      "n": 5,
+      "N": 10,
+      "inverse7": 3,
+      "F": [
+        [
+          5,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "pivot": [
+        5,
+        4
+      ],
+      "characterImages": {
+        "Q": 100,
+        "sym": 100,
+        "C": 100
+      },
+      "signedCharacters": 4,
+      "diagonalPropagationExponent": 4,
+      "edgeExponent": 3,
+      "dimension": "100000000"
+    }
+  ],
+  "K": {
+    "n": 1,
+    "modulus": 3,
+    "kernel": [
+      [
+        0,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "sourceFourthRoot": "ad(v1)^2(v2)=0 since q11*q12*q21=1"
+  },
+  "graphCounterexample": {
+    "groupOrder": 6,
+    "characterOrder": 3,
+    "auxiliaryCentralPair": "gamma*f^(-1)",
+    "cube": "g^(-3)",
+    "originalGroupInjection": false
+  },
+  "limits": "Small exact character/group controls; not Hopf quotient, PBW or categorical theorem proofs"
+}

@@ -1,0 +1,215 @@
+{
+  "K": [
+    {
+      "n": 1,
+      "N": 3,
+      "det": -3,
+      "kernel": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "serre": "ad(v1)^2(v2)=0 because q11*q12*q21=1"
+    },
+    {
+      "n": 3,
+      "N": 9,
+      "det": -7,
+      "kernel": [
+        [
+          0,
+          0
+        ]
+      ],
+      "serre": "ad(v1)^2(v2)=0 because q11*q12*q21=1"
+    },
+    {
+      "n": 5,
+      "N": 15,
+      "det": -11,
+      "kernel": [
+        [
+          0,
+          0
+        ]
+      ],
+      "serre": "ad(v1)^2(v2)=0 because q11*q12*q21=1"
+    },
+    {
+      "n": 7,
+      "N": 21,
+      "det": -15,
+      "kernel": [
+        [
+          0,
+          0
+        ],
+        [
+          7,
+          14
+        ],
+        [
+          14,
+          7
+        ]
+      ],
+      "serre": "ad(v1)^2(v2)=0 because q11*q12*q21=1"
+    },
+    {
+      "n": 9,
+      "N": 27,
+      "det": -19,
+      "kernel": [
+        [
+          0,
+          0
+        ]
+      ],
+      "serre": "ad(v1)^2(v2)=0 because q11*q12*q21=1"
+    },
+    {
+      "n": 11,
+      "N": 33,
+      "det": -23,
+      "kernel": [
+        [
+          0,
+          0
+        ]
+      ],
+      "serre": "ad(v1)^2(v2)=0 because q11*q12*q21=1"
+    },
+    {
+      "n": 13,
+      "N": 39,
+      "det": -27,
+      "kernel": [
+        [
+          0,
+          0
+        ],
+        [
+          13,
+          26
+        ],
+        [
+          26,
+          13
+        ]
+      ],
+      "serre": "ad(v1)^2(v2)=0 because q11*q12*q21=1"
+    }
+  ],
+  "H": [
+    {
+      "n": 2,
+      "N": 4,
+      "inverse7": 3,
+      "f": [
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "charactersDistinct": true,
+      "detQ": 7,
+      "detSymQ": 27,
+      "detGplusF": "27/7",
+      "dimension": "65536"
+    },
+    {
+      "n": 4,
+      "N": 8,
+      "inverse7": 7,
+      "f": [
+        [
+          3,
+          3
+        ],
+        [
+          5,
+          0
+        ]
+      ],
+      "charactersDistinct": true,
+      "detQ": 7,
+      "detSymQ": 27,
+      "detGplusF": "27/7",
+      "dimension": "16777216"
+    },
+    {
+      "n": 5,
+      "N": 10,
+      "inverse7": 3,
+      "f": [
+        [
+          5,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "charactersDistinct": true,
+      "detQ": 7,
+      "detSymQ": 27,
+      "detGplusF": "27/7",
+      "dimension": "100000000"
+    },
+    {
+      "n": 8,
+      "N": 16,
+      "inverse7": 7,
+      "f": [
+        [
+          3,
+          11
+        ],
+        [
+          5,
+          8
+        ]
+      ],
+      "charactersDistinct": true,
+      "detQ": 7,
+      "detSymQ": 27,
+      "detGplusF": "27/7",
+      "dimension": "4294967296"
+    },
+    {
+      "n": 10,
+      "N": 20,
+      "inverse7": 3,
+      "f": [
+        [
+          15,
+          11
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "charactersDistinct": true,
+      "detQ": 7,
+      "detSymQ": 27,
+      "detGplusF": "27/7",
+      "dimension": "25600000000"
+    }
+  ],
+  "limits": "Tiny integer/character controls; no Nichols, ribbon or prime proofs"
+}

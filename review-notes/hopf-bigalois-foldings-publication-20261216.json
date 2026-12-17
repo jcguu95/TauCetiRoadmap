@@ -3,7 +3,7 @@
   "goalStatus": "active",
   "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6838",
   "intention": 6837,
-  "head": "687bc68d",
+  "head": "5bd951b9dbbc4efd482743fd64c650dc04c20a10",
   "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
   "branch": "jcguu95/hopf-bigalois-foldings-roadmap-20261216",
   "worktree": "/private/tmp/tauceti-hopf-bigalois-foldings-20261216",
@@ -16,19 +16,55 @@
   "missingDirectLocators": 0,
   "newTargetCycles": 0,
   "sources": [
-    {"arxiv": "2206.10726v1", "sha256": "5183794447b2946db53eba21ca2d0fed7e7e45ca3081e29434621a03482553eb", "read": "Complete folding and folding-of-liftings passages in original TeX"},
-    {"arxiv": "1306.5684v3", "member": "Version4.tex", "sha256": "77c99d9878c42b278aa090f760178c3eaf58bad6ce87b17ab09faf35fbeac858", "read": "Twisted symmetries, covering construction/proof and covering-Hopf remark"},
-    {"arxiv": "1402.2955v1", "member": "inv-bimod-Hopf-corrected.tex", "sha256": "26488d4e581c693dbdf8257323f4d6995926ff6cc4447f589b7a109f7a123a03", "read": "Hopf-Galois balanced comparison and bi-Galois/invertible-bimodule section"}
+    {
+      "arxiv": "2206.10726v1",
+      "sha256": "5183794447b2946db53eba21ca2d0fed7e7e45ca3081e29434621a03482553eb",
+      "read": "Complete folding and folding-of-liftings passages in original TeX"
+    },
+    {
+      "arxiv": "1306.5684v3",
+      "member": "Version4.tex",
+      "sha256": "77c99d9878c42b278aa090f760178c3eaf58bad6ce87b17ab09faf35fbeac858",
+      "read": "Twisted symmetries, covering construction/proof and covering-Hopf remark"
+    },
+    {
+      "arxiv": "1402.2955v1",
+      "member": "inv-bimod-Hopf-corrected.tex",
+      "sha256": "26488d4e581c693dbdf8257323f4d6995926ff6cc4447f589b7a109f7a123a03",
+      "read": "Hopf-Galois balanced comparison and bi-Galois/invertible-bimodule section"
+    }
   ],
-  "nativeMathlib": {"revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52", "interfaceChecked": "Mathlib/Algebra/MonoidAlgebra/Defs.lean single definition"},
+  "nativeMathlib": {
+    "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+    "interfaceChecked": "Mathlib/Algebra/MonoidAlgebra/Defs.lean single definition"
+  },
   "checks": {
     "diff": "passed",
     "leanLocal": "not run",
     "pythonLocal": "not run",
-    "smallFourierC3": {"orthogonalProducts": 9, "characterEigenvalues": 3, "sumToUnit": true, "oppositeCharacterConventionRejected": true},
-    "upstream": {"build": 153889087134, "validate": 153889086942, "sections": 153889086285, "status": "queued at publication"}
+    "smallFourierC3": {
+      "orthogonalProducts": 9,
+      "characterEigenvalues": 3,
+      "sumToUnit": true,
+      "oppositeCharacterConventionRejected": true
+    },
+    "upstream": {
+      "build": 153889087134,
+      "validate": 153889086942,
+      "sections": 153889086285,
+      "status": "queued at publication"
+    }
   },
-  "unmergedSuppliers": [{"pr": 6833, "head": "438c7077f4e81ca33ced9ece938713c2d77577a7"}, {"pr": 6418, "head": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5"}],
+  "unmergedSuppliers": [
+    {
+      "pr": 6833,
+      "head": "438c7077f4e81ca33ced9ece938713c2d77577a7"
+    },
+    {
+      "pr": 6418,
+      "head": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5"
+    }
+  ],
   "sourceCorrections": [
     "Nonabelian printed twisted action fails the S3 coboundary sanity check; normative specialization confined to abelian Gamma",
     "Representation blocks indexed by Sigma character group, not canonically Sigma",
@@ -44,7 +80,23 @@
     "No unrestricted nonprincipal ambient-group lifting bridge asserted",
     "No PDF/image inspection or local Lean/Lake/Python"
   ],
-  "timelineUTCMinus6": {"sourceContinuationStart": "2026-12-16 17:07:35", "publication": "2026-12-16 17:16"},
+  "timelineUTCMinus6": {
+    "sourceContinuationStart": "2026-12-16 17:07:35",
+    "publication": "2026-12-16 17:16"
+  },
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
-  "assistance": "aided by Muse Spark and Codex"
+  "assistance": "aided by Muse Spark and Codex",
+  "repairs": [
+    {
+      "oldHead": "687bc68d5a0c4e4200d24f5523f0f269fa05b477",
+      "oldBuild": 153889087134,
+      "errors": 2,
+      "kind": "Reserved Sigma binder token",
+      "fix": "Rename group parameter to SigmaGroup",
+      "head": "5bd951b9dbbc4efd482743fd64c650dc04c20a10",
+      "comment": 7790085891,
+      "remoteCI": "pending",
+      "localLean": "not run"
+    }
+  ]
 }

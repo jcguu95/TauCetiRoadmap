@@ -1,0 +1,195 @@
+{
+  "goalStatus": "active",
+  "pr": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6852",
+  "intention": 6851,
+  "claimRequestComment": 7790211623,
+  "claimAssignment": "not yet reported when published",
+  "head": "6bf707af86efd15b2cfcf9151c5aec2658f84703",
+  "base": "bca30b5814e445faca481ba1ea8d5469f2996242",
+  "targets": 18,
+  "directEdges": 119,
+  "supplierRoadmaps": 7,
+  "sourceLabels": 28,
+  "audit": {
+    "newTargets": 18,
+    "directEdges": 119,
+    "supplierRoadmaps": 7,
+    "newTargetCycles": 0,
+    "sourceLabels": {
+      "ADH": [
+        "DefreducedYD-datum",
+        "Unondegenerate",
+        "associate",
+        "reducedlinking",
+        "Lemmareduced",
+        "Masuoka",
+        "decomposition",
+        "iota",
+        "form1",
+        "tausigma",
+        "form",
+        "form2",
+        "iso"
+      ],
+      "Z": [
+        "thm2.5",
+        "eq2.7",
+        "eq2.8",
+        "eq2.9",
+        "thm4.5",
+        "thm4.6",
+        "lem3.4",
+        "thm4.4",
+        "coro4.2",
+        "ex3.1.x",
+        "ex3.3.x",
+        "coro4.4",
+        "ex3.2.x",
+        "eq2.5.y",
+        "eq2.6.y"
+      ]
+    },
+    "sourceLabelCount": 28,
+    "missing": [],
+    "pins": {
+      "CoalgebraFiltrationsAndChevalley": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+      "DiagonalNicholsAlgebrasAndPointedGeneration": "e03c70e543fce0038aa6844e17fbdbae869554a5",
+      "HopfCentralQuotients": "e4a43d43539af47e78c3423a8738f29f0fd952cf",
+      "BraidedFusionAndModularData": "e4a43d43539af47e78c3423a8738f29f0fd952cf"
+    },
+    "limits": "Direct locator and original-label check, not theorem proofs or global dependency CI"
+  },
+  "sources": [
+    {
+      "arxiv": "1001.3977v1",
+      "sha256": "a4e1aa77437610f79dc97fa1118945af754132b5cd113e1630cba2403c1b99bf",
+      "scope": "Reduced data, normalized mixed relation, skew pairing, cocycle quotient and triangular decomposition; not full highest-weight/reducibility proof audit"
+    },
+    {
+      "arxiv": "2403.02643v2",
+      "sha256": "07b2b347f4a769b97e8f6045e27edb5b379293c0b86ed4c7b0da471756587bfc",
+      "scope": "Reduced data, H/K presentation and full quotient/ribbon/prime passages"
+    }
+  ],
+  "genuineUnmerged": [
+    6418,
+    6822,
+    6845
+  ],
+  "checks": {
+    "diff": "passed",
+    "controls": {
+      "H": [
+        {
+          "n": 2,
+          "N": 4,
+          "inverse7": 3,
+          "F": [
+            [
+              3,
+              3
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "pivot": [
+            3,
+            0
+          ],
+          "characterImages": {
+            "Q": 16,
+            "sym": 16,
+            "C": 16
+          },
+          "signedCharacters": 4,
+          "diagonalPropagationExponent": 2,
+          "edgeExponent": 3,
+          "dimension": "65536"
+        },
+        {
+          "n": 5,
+          "N": 10,
+          "inverse7": 3,
+          "F": [
+            [
+              5,
+              1
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "pivot": [
+            5,
+            4
+          ],
+          "characterImages": {
+            "Q": 100,
+            "sym": 100,
+            "C": 100
+          },
+          "signedCharacters": 4,
+          "diagonalPropagationExponent": 4,
+          "edgeExponent": 3,
+          "dimension": "100000000"
+        }
+      ],
+      "K": {
+        "n": 1,
+        "modulus": 3,
+        "kernel": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "sourceFourthRoot": "ad(v1)^2(v2)=0 since q11*q12*q21=1"
+      },
+      "graphCounterexample": {
+        "groupOrder": 6,
+        "characterOrder": 3,
+        "auxiliaryCentralPair": "gamma*f^(-1)",
+        "cube": "g^(-3)",
+        "originalGroupInjection": false
+      },
+      "limits": "Small exact character/group controls; not Hopf quotient, PBW or categorical theorem proofs"
+    },
+    "remoteCI": "pending",
+    "buildJob": 153926456187,
+    "validateJob": 153926456378,
+    "sectionsJob": 153926455837,
+    "localLean": "not run",
+    "localPython": "not run"
+  },
+  "corrections": [
+    "Auxiliary gamma maps to functional gamma inverse; central graph gamma F(gamma) inverse, source original chi_i f_i via inverse generator",
+    "Actual original group inclusion needs a faithful character graph",
+    "Complete primitive subspaces and signed-character projections replace individual-generator shortcut",
+    "Only nonzero proper quotient theorem; identity quotient retained",
+    "Full H even-order pivot on both signs",
+    "K literal parameters fail character generation and fourth-root relation; excluded"
+  ],
+  "limits": [
+    "Specifications and admitted signatures, not completed proofs",
+    "Generic infinite reduced-data theory and all small-quantum-group comparisons excluded",
+    "No full K family or LW comparison",
+    "No local Lean/Lake/Python or PDF/image inspection"
+  ],
+  "labelsRequested": [
+    7790313072,
+    7790314590
+  ],
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

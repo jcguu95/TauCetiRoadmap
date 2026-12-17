@@ -310,3 +310,11 @@ Finite module/equivariantization extension: [#6843](https://github.com/TauCetiPr
 Finite braided/Hopf extension: [#6845](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6845) adds 14 HopfCentralQuotients targets and seven finite nonsemisimple BraidedFusionAndModularData targets: central augmentation quotients, Drinfeld character matrices, actual ribbon roots, relative centres and FP dimensions, double centralizers and finite prime ribbon decomposition. Source conventions and separate cyclic moduli are explicit. This is specification coverage; historical book-node counts are unchanged. See hopf-central-quotient-publication-20261216.json.
 
 Finite-group/group-theoretical extension: [#6847](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6847) adds 22 FiniteGroupDoubleSubcategories targets and two projective induction/trace suppliers. It specifies normal-subgroup twisted-bicharacter classification, lattice/centralizers, nondegenerate prime criteria, cyclic and prime-order semidirect examples, Gauss sums and pointed de-equivariantization. Tiny twisted C2 controls detect missing cocycle factors. This is specification coverage; historical book-node counts unchanged. See finite-group-double-subcategories-publication-20261216.json.
+
+### Semisimple central double quotients (#6849)
+
+Fourteen A(p,q) specification targets: complete Hopf/dual bases, Fourier R, ribbon/factorizability, actual pointed centralizer, two prime factors and Hopf tensor-factor obstruction. Admitted signatures, not exact EGNO coverage or completed proofs. [Receipt](review-notes/semisimple-central-double-quotients-publication-20261216.json).
+
+### Finite reduced YD prime ribbon categories (#6852)
+
+Eighteen specification targets cover finite linked quotients, faithful character-graph doubles, complete primitive spaces, proper quotients and the H(omega,n) prime ribbon family. Source corrections and excluded K branch retained in the [receipt](reduced-yd-prime-ribbon-publication-20261216.json). Not counted as exact EGNO node coverage or completed proofs.
