@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T06:11:11.766Z",
-  "observedAtUtcMinus6": "2026-12-17 00:11:11 UTC−6",
+  "observedAtUtc": "2026-12-17T06:25:48.964Z",
+  "observedAtUtcMinus6": "2026-12-17 00:25:48 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -27,6 +27,17 @@
         "2.3"
       ],
       "source": "aggregate HEAD original/main scopes",
+      "missing": 0
+    },
+    {
+      "roadmap": "InductionRestriction",
+      "path": "TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md",
+      "sections": [
+        "0.2",
+        "7.2",
+        "7.3"
+      ],
+      "source": "740557fb686730639cdefd485cf55a481a6d5a74",
       "missing": 0
     },
     {
@@ -120,16 +131,6 @@
         "1.1",
         "0.4",
         "2.1"
-      ],
-      "source": "aggregate HEAD original/main scopes",
-      "missing": 0
-    },
-    {
-      "roadmap": "InductionRestriction",
-      "path": "TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md",
-      "sections": [
-        "7.2",
-        "7.3"
       ],
       "source": "aggregate HEAD original/main scopes",
       "missing": 0
@@ -308,6 +309,18 @@
       },
       "summary": "For a group G, the category **Rep**ₖ(G) of all representations over k is monoidal under tensor product, with ρ_{V ⊗ W}(g) := ρ_V(g) ⊗ ρ_W(g) and unit the trivial representation 1 = k. The same holds for the category Repₖ(G) of finite-dimensional representations.",
       "providers": [
+        {
+          "scope": "Native group representation tensor/forgetful and finite/all comparisons",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "InductionRestriction",
+          "sections": [
+            "0.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6911,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6911",
+          "proofStatus": "not_counted_here"
+        },
         {
           "scope": "All discrete representations with native diagonal tensor",
           "provider": "Mathlib",
@@ -820,6 +833,18 @@
       "summary": "Forgetful functors, including Rep(G) ⥤ Vec, carry evident monoidal structures. If H ⊂ G, restriction gives a monoidal functor Rep(G) ⥤ Rep(H); more generally, a homomorphism f : H → G induces a monoidal pullback functor f* : Rep(G) ⥤ Rep(H).",
       "providers": [
         {
+          "scope": "Actual strong symmetric monoidal restriction, forgetting and all/finite comparison",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "InductionRestriction",
+          "sections": [
+            "0.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6911,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6911",
+          "proofStatus": "not_counted_here"
+        },
+        {
           "scope": "Native group-homomorphism pullback and subgroup restriction",
           "provider": "Mathlib",
           "module": "Mathlib.RepresentationTheory.Rep.Res",
@@ -835,7 +860,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "Ordinary restriction is native, faithful and linear. Rep.Res does not itself declare strong monoidality: the identity underlying tensor/unit maps and their coherence still need packaging/source comparison. This bounded file audit does not assert absence across all libraries."
+        "Ordinary restriction is native, faithful and linear. Rep.Res does not itself declare strong monoidality: the new InductionRestriction 0.2 target explicitly packages the identity underlying tensor/unit maps, coherence and finite/all comparison. Proofs and primary source certification are not claimed. This bounded file audit does not assert absence across all libraries."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",

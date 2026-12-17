@@ -1,0 +1,135 @@
+{
+  "goalStatus": "active",
+  "pr": 6911,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6911",
+  "intention": 6908,
+  "claim": {
+    "submitted": true,
+    "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/issues/6908#issuecomment-7797187246",
+    "botAssignmentConfirmed": false,
+    "lastEvidence": "Intention label applied; project/assignee not yet populated; original Intentions runs queued/pending. No claim-confirmation assertion."
+  },
+  "head": "740557fb686730639cdefd485cf55a481a6d5a74",
+  "baseMain": "22795f059fae5cb4c9ff860dae46288b3a08c8fb",
+  "observedAtUtc": "2026-12-17T06:25:47.857Z",
+  "observedAtUtcMinus6": "2026-12-17 00:25:47 UTC−6",
+  "audit": {
+    "baseMain": "22795f059fae5cb4c9ff860dae46288b3a08c8fb",
+    "newSection": "RepresentationTheory/InductionRestriction 0.2",
+    "preservedOldReadmeVerbatimAfterRemovingNewSection": true,
+    "preservedIds": [
+      "0.1",
+      "2.1.1",
+      "3.1",
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4",
+      "5.1",
+      "5.2",
+      "5.3",
+      "6.1",
+      "7.1",
+      "7.2",
+      "7.3",
+      "7.4",
+      "7.5",
+      "7.6",
+      "7.7",
+      "7.8"
+    ],
+    "leanChanges": 0,
+    "newInternalOrCrossRoadmapEdges": 0,
+    "cyclesIntroduced": 0,
+    "nativeSources": [
+      {
+        "module": "Mathlib/RepresentationTheory/Rep/Basic.lean",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "b161ef715cde1188d84a5247897777b524eaf8f20e4e7e592652261fbfe00c09",
+        "checked": [
+          "RepToAction",
+          "forgetNatIsoActionForget",
+          "tensor_ρ",
+          "hom_braiding"
+        ]
+      },
+      {
+        "module": "Mathlib/RepresentationTheory/Rep/Res.lean",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "12f1ee53f61e3352ccda9d10b80686a0cb714ad9f59c4bb45b4f5c925d5912d8",
+        "checked": [
+          "resFunctor",
+          "resMap",
+          "full_res",
+          "res_map_exact",
+          "PreservesLimits",
+          "PreservesColimits"
+        ]
+      },
+      {
+        "module": "Mathlib/RepresentationTheory/FDRep.lean",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "81ea7d06f1f0944b188c15ccfd17c4b8e7a5bbe6be0c3a70f19495e2d92a56b1",
+        "checked": [
+          "FDRep",
+          "forget₂HomLinearEquiv",
+          "MonoidalCategory"
+        ]
+      },
+      {
+        "module": "Mathlib/CategoryTheory/Action/Monoidal.lean",
+        "revision": "9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52",
+        "sha256": "752722c67891e756f4b4ec542360e6a2fa9e00d01d73cb9614bb10c5535029f3",
+        "checked": [
+          "forget_ε",
+          "forget_μ",
+          "mapAction_μ_hom"
+        ]
+      }
+    ],
+    "controls": {
+      "fieldForFullness": "F3",
+      "group": "S3→C2 sign",
+      "signMultiplicationEquations": 36,
+      "homBefore": 9,
+      "homAfterSurjectiveRestriction": 9,
+      "homAfterForgetting": 81,
+      "nonEquivariantOffDiagonalWitness": true,
+      "nonsplitField": "F2",
+      "invariantComplements": 0,
+      "splitComplementsAfterRestriction": 2
+    },
+    "limits": [
+      "Finite controls are not the strong-monoidal coherence or general exactness proofs",
+      "Native faithfulness/exactness and Action.forget monoidality are suppliers, not new proofs",
+      "Original EGNO examples are retained locators, not fresh primary certification",
+      "No local Lean/Lake/Python or cache"
+    ],
+    "proofsAdded": 0,
+    "goalStatus": "active"
+  },
+  "ci": "New head requires fresh CI and review",
+  "proofsAdded": 0,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "exactHeadChecks": {
+    "head": "740557fb686730639cdefd485cf55a481a6d5a74",
+    "checks": [
+      {
+        "name": "build",
+        "status": "QUEUED",
+        "conclusion": ""
+      },
+      {
+        "name": "validate",
+        "status": "QUEUED",
+        "conclusion": ""
+      },
+      {
+        "name": "sections",
+        "status": "QUEUED",
+        "conclusion": ""
+      }
+    ]
+  }
+}

@@ -32,6 +32,7 @@ Status: `source_gap_with_derived_targets`. Dual-positive/transitivity and positi
 Status: `itemized_provider_mapping`. All 44 retained nodes have a provider mapping, not literal semantic certification. Section 4.6 now distinguishes ordinary End(Vec) from C-module End. Historical 7.4.6 notation remains unverified.
 
 - [TensorMoritaAndCentres #6631](https://github.com/TauCetiProject/TauCetiRoadmap/blob/82b64ea6bbb4880b3a68caf0e775fdeef06c7788/TauCetiRoadmap/TensorMoritaAndCentres/README.md) at `82b64ea6`.
+- [RepresentationTheory/InductionRestriction #6911](https://github.com/TauCetiProject/TauCetiRoadmap/blob/740557fb686730639cdefd485cf55a481a6d5a74/TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md) at `740557fb`.
 - [TensorGroupActionsAndEquivariantization #6873](https://github.com/TauCetiProject/TauCetiRoadmap/blob/1e4c222b1eaeae61d6089595ea4436767f6c5af0/TauCetiRoadmap/TensorGroupActionsAndEquivariantization/README.md) at `1e4c222b`.
 - [TannakianCategories #6890](https://github.com/TauCetiProject/TauCetiRoadmap/blob/4fc3cfbcd3a689f5ce3abb362d84933213cc8aa7/TauCetiRoadmap/TannakianCategories/README.md) at `4fc3cfbc`.
 - [HopfBraidingAndDoubles #6892](https://github.com/TauCetiProject/TauCetiRoadmap/blob/d1fb8d15fb3bef6016f25ff19cf58cd39cc95851/TauCetiRoadmap/HopfBraidingAndDoubles/README.md) at `d1fb8d15`.

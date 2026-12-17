@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T06:15:13.721Z",
-  "observedAtUtcMinus6": "2026-12-17 00:15:13 UTC−6",
+  "observedAtUtc": "2026-12-17T06:26:16.303Z",
+  "observedAtUtcMinus6": "2026-12-17 00:26:16 UTC−6",
   "scope": "Current reconciliation superseding stale G01–G18 work queues; exact README content checked, not primary theorem/proof audit",
   "records": [
     {
@@ -455,6 +455,74 @@
               "name": "sections",
               "status": "COMPLETED",
               "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6911,
+          "head": "740557fb686730639cdefd485cf55a481a6d5a74",
+          "path": "TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/740557fb686730639cdefd485cf55a481a6d5a74/TauCetiRoadmap/RepresentationTheory/InductionRestriction/README.md",
+          "sha256": "608117b1607041faae87b202470f166dc0ca757c21e0c889b3b2dd06aa3daeac",
+          "readmeSummary": "# Roadmap: induction, restriction, and Mackey theory for finite groups\n\n**Summary.** Induction and restriction move representations between a group G and its\nsubgroups H, K and normal subgroups N, over a commutative ring k for statements about\nrepresentations and over a field k for characters and simplicity. The roadmap builds the classical\ntheory: transitivity and the projection formula, conjugate representations, finite-dimensional\ninduction, the induced character and Frobenius reciprocity, almost-conjugate subgroups, Mackey's\ndecomposition and irreducibility criterion, Clifford theory, the virtual-character ring with\nArtin's and Brauer's i",
+          "numberedHeadingCount": 20,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: induction, restriction, and Mackey theory for finite groups"
+            },
+            {
+              "line": 54,
+              "text": "## Conventions"
+            },
+            {
+              "line": 115,
+              "text": "## Layer 0: the functorial core -- transitivity and the projection formula"
+            },
+            {
+              "line": 145,
+              "text": "### 0.1 Induction in stages through an intermediate subgroup"
+            },
+            {
+              "line": 1153,
+              "text": "### 7.3 Coordinates on the twisted group algebra"
+            },
+            {
+              "line": 1177,
+              "text": "### 7.4 The central extension of a normalized factor set, and representation groups"
+            },
+            {
+              "line": 1219,
+              "text": "### 7.5 The scalar Clifford obstruction over an arbitrary field"
+            },
+            {
+              "line": 1282,
+              "text": "### 7.6 Division crossed systems"
+            },
+            {
+              "line": 1333,
+              "text": "### 7.7 Crossed-product modules and the isotypic category"
+            },
+            {
+              "line": 1376,
+              "text": "### 7.8 Restriction and induction between intermediate subgroups"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "QUEUED",
+              "conclusion": ""
+            },
+            {
+              "name": "validate",
+              "status": "QUEUED",
+              "conclusion": ""
+            },
+            {
+              "name": "sections",
+              "status": "QUEUED",
+              "conclusion": ""
             }
           ]
         },
