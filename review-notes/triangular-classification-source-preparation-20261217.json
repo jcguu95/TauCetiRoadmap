@@ -1,0 +1,39 @@
+{
+  "goalStatus": "active",
+  "sources": [
+    {
+      "id": "triangular-chevalley-0008232",
+      "bytes": 71463,
+      "sha256": "5eded9e9701777749cd355a4626d116a0f5e9df190b86bebc875c0537e85c270"
+    },
+    {
+      "id": "triangular-classification-0101049",
+      "bytes": 24853,
+      "sha256": "40ad83046c55a02db10dfcd02afcdc59956842165dbd375245b5d8b1cf302701"
+    },
+    {
+      "id": "finite-triangular-classification-0202258",
+      "bytes": 23381,
+      "sha256": "c6f78a7f9e42958b6dabe7fa64384b30dc6ee1c102237faded6a4c33e0e94229"
+    }
+  ],
+  "sourceFinding": {
+    "source": "math/0202258v3",
+    "label": "pchar",
+    "problem": "The proof upgrades the conclusion to an ordinary symmetric Rep(G) equivalence, losing parity",
+    "control": {
+      "field": "F3",
+      "category": "sVec",
+      "simpleDimensions": [
+        1,
+        -1
+      ],
+      "globalDimension": 2,
+      "oddSelfBraiding": 2,
+      "ordinaryRepSelfBraiding": 1
+    },
+    "boundary": "This does not contradict a plain tensor equivalence sVec ≃ Rep(C2). Do not copy the stronger symmetric statement or claim unmarked group uniqueness from plain tensor equivalence."
+  },
+  "remaining": "Check ownership/claims; register intention; draft the full characteristic-zero finite triangular/septuple classification with explicit supergroup/minimal-twist suppliers; preserve the positive-characteristic parity correction",
+  "noLocalLeanLakePython": true
+}

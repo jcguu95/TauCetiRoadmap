@@ -4,6 +4,16 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Arbitrary-group Hopf comparison #6873](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873)
+  broadens the existing action/smash sections to arbitrary discrete groups,
+  constructs the all-module equivalence before its finite-dimensional
+  restriction, and corrects the two antipode calculation labels. Finite
+  cardinality and averaging remain conditional. Two native definitions
+  and three admitted goals accompany exact ℚ/ℤ matrix controls and the
+  existing general discrete equivariant-object supplier. All old ids
+  remain; validate and sections passed, with native build running.
+  [Receipt](arbitrary-hopf-actions-publication-20261217.json).
+
 - [Exterior bosonization tensor categories #6871](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871)
   adds 16 all-rank E(n) targets and 42 internal edges for the actual
   exterior/crossed-product Hopf model, super-module tensor comparison,
@@ -12,7 +22,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   Eleven actual native definitions/structures and four admitted goals
   accompany original CC/PSV TeX and exact rank-0/1/2 F_101 controls.
   The source boundary, unmarked-equivalence distinction and subgroup
-  limitation are explicit. Head 0a504c8b is published, with Lean CI running.
+  limitation are explicit. Head 0a504c8b has validate and sections success,
+  with native Lean CI running.
   [Receipt](exterior-bosonization-publication-20261217.json).
 
 - [Original Deligne interface update #6419](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419)
@@ -59,17 +70,21 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   published with native build and validate passed. Sections retains only
   seven declared unmerged references; these are not proved categorical results.
 
-  The refreshed [53-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 21:08:24 UTC−6 has 50 successful builds, three in progress
-  (#6871/#6630/#6419), no current-head failures and no missing build.
-  The historical 51/52-PR snapshots are retained separately. #6630's intermediate
+  The refreshed [54-PR inventory](own-pr-ci-inventory-latest-20261217.json)
+  at 2026-12-16 21:19:00 UTC−6 has 51 successful builds, three in progress
+  (#6873/#6871/#6419), no current-head failures and no missing build.
+  The historical 51/52/53-PR snapshots are retained separately. #6630's intermediate
   4ecd7ef0 failed on three identities wrongly typed in H; the native
   arrow labels are in T. Original branch head 3d519aea corrects all three
   to `(1 : T)`, retaining every unit/associator/unitor condition, and
-  needs fresh CI. This does not count old successes at superseded heads.
+  now has successful build, validate and sections at the repaired head,
+  finished 2026-12-16 21:16:32 UTC−6. This does not count old successes at superseded heads.
   #6418 now has a successful exact-head build at c41bff44e, finished
   2026-12-16 20:05:25 UTC−6; validate and sections also passed. Its
   seven admitted goals and literal weak-based-ring source boundary remain.
+  Its new head a6dcfe15 corrects the primitive-theorem supplier namespace
+  in one README; the documentation-only build and sections passed, with
+  native files unchanged. [Locator receipt](primitive-supplier-namespace-repair-20261217.json).
 
 - [Finite braided Picard and centre comparison #6860](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6860)
   adds six sections to the existing FusionExtensionsAndBrauerPicard owner,
@@ -102,7 +117,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
-2. Finish new-head CI/review for #6630 and #6419. #6860 and #6854 now
+2. Finish new-head CI/review for #6419/#6871/#6873. #6630, #6860 and #6854 now
    have successful repaired native builds; retain #6860's explicit
    unmerged #6845/#6631 supplier distinction.
 3. The DN pointed audit and absent coordinate targets are now published
@@ -118,6 +133,13 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 5. Continue the EGNO tensor-category gap matrix. Published roadmaps,
    elaborated admitted statements and completed proofs remain separate
    quantities; none of the present batches exhausts the full goal.
+6. Draft the concrete finite triangular-Hopf/septuple classification,
+   consuming the existing Deligne theorem rather than duplicating it.
+   [Original-source preparation](TRIANGULAR_CLASSIFICATION_SOURCE_PREPARATION.md)
+   distinguishes the 2000 Chevalley-conditional theorem from its later
+   unconditional characteristic-zero resolution. The 2009 positive-field
+   proof loses parity when it asserts ordinary symmetric Rep(G); retain
+   the verified F₃ sVec counterexample instead of copying that stronger claim.
 
 ## Earlier concrete outputs
 

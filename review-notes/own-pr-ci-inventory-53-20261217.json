@@ -1,0 +1,1606 @@
+{
+  "observedAtUtc": "2026-12-17T03:08:24Z",
+  "observedAtUtcMinus6": "2026-12-16 21:08:24 UTC−6",
+  "query": "All open author jcguu95 PRs; exact current head status rollups",
+  "reportedCount": 53,
+  "returned": 53,
+  "totals": {
+    "success": 50,
+    "failure": 0,
+    "pending": 3,
+    "absent": 0
+  },
+  "prs": [
+    {
+      "number": 6871,
+      "title": "Add all-rank exterior bosonization tensor categories and braiding computations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871",
+      "head": "0a504c8ba68259abd493222bc08560d837e3501a",
+      "build": {
+        "name": "build",
+        "conclusion": null,
+        "status": "IN_PROGRESS",
+        "startedAt": "2026-12-17T03:07:39Z",
+        "completedAt": null,
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976686/job/154009052378"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": null,
+        "status": "IN_PROGRESS",
+        "startedAt": "2026-12-17T03:07:38Z",
+        "completedAt": null,
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976569/job/154009051836"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": null,
+        "status": "IN_PROGRESS",
+        "startedAt": "2026-12-17T03:07:39Z",
+        "completedAt": null,
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976569/job/154009051444"
+      }
+    },
+    {
+      "number": 6867,
+      "title": "Specify numerical SU2 CIZ A-D-E classification and categorical comparison",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867",
+      "head": "1d49cf0814286c3989db7f0032651cf92cea410d",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:36:30Z",
+        "completedAt": "2026-12-17T03:05:54Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703190/job/153994968992"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:36:30Z",
+        "completedAt": "2026-12-17T02:38:56Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703095/job/153994968488"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:36:29Z",
+        "completedAt": "2026-12-17T02:36:57Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49960703095/job/153994968865"
+      }
+    },
+    {
+      "number": 6862,
+      "title": "roadmap: explicit pointed Picard crossed module and cokernel quotients",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862",
+      "head": "93fc6e5609083cc0ccbdc183f55bb411cdd8b8e9",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:10:20Z",
+        "completedAt": "2026-12-17T02:55:16Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49956965650/job/153982461122"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:10:20Z",
+        "completedAt": "2026-12-17T02:13:02Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49956965646/job/153982461425"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:10:20Z",
+        "completedAt": "2026-12-17T02:11:09Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49956965646/job/153982461883"
+      }
+    },
+    {
+      "number": 6860,
+      "title": "roadmap: finite braided Picard crossed module and centre comparison",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6860",
+      "head": "b6fbffa8ed79179560134604073677cac54460f4",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:01:18Z",
+        "completedAt": "2026-12-17T02:35:31Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49955612210/job/153978042072"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:01:08Z",
+        "completedAt": "2026-12-17T02:03:23Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49955612289/job/153977907073"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:01:07Z",
+        "completedAt": "2026-12-17T02:01:56Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49955612289/job/153977906597"
+      }
+    },
+    {
+      "number": 6854,
+      "title": "Coalgebra projections and generalized cocycle deformations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6854",
+      "head": "48162f5ebf703078cd27c8c3ead463713570763d",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:54:51Z",
+        "completedAt": "2026-12-17T02:37:45Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49954743629/job/153975043928"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:54:51Z",
+        "completedAt": "2026-12-17T01:57:09Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49954743559/job/153975043843"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:54:51Z",
+        "completedAt": "2026-12-17T01:55:20Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49954743559/job/153975043385"
+      }
+    },
+    {
+      "number": 6852,
+      "title": "Finite reduced YD doubles and prime ribbon H categories",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6852",
+      "head": "96879a639468535e3ee634eb3b3d928135adce7e",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:29:06Z",
+        "completedAt": "2026-12-17T00:58:20Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941609418/job/153930965119"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:28:32Z",
+        "completedAt": "2026-12-17T00:30:33Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941609527/job/153930819167"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:28:40Z",
+        "completedAt": "2026-12-17T00:29:08Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941609527/job/153930819723"
+      }
+    },
+    {
+      "number": 6849,
+      "title": "Semisimple central double quotients and explicit prime factors",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6849",
+      "head": "4a01deda9b0801c6df977e63bb54da791359b2e3",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:11:04Z",
+        "completedAt": "2026-12-17T00:39:50Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49937789134/job/153917676460"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:16:01Z",
+        "completedAt": "2026-12-17T00:18:03Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49937789428/job/153917677813"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:15:19Z",
+        "completedAt": "2026-12-17T00:15:47Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49937789428/job/153917677352"
+      }
+    },
+    {
+      "number": 6847,
+      "title": "Finite-group double subcategories and prime factors",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6847",
+      "head": "277de91f7cfd7ad50c04eecaf5ed4906dd2641e1",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:45:37Z",
+        "completedAt": "2026-12-17T01:31:23Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49944075265/job/153939376573"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:49:04Z",
+        "completedAt": "2026-12-17T00:51:05Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49944075270/job/153939223475"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:47:30Z",
+        "completedAt": "2026-12-17T00:48:11Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49944075270/job/153939222942"
+      }
+    },
+    {
+      "number": 6845,
+      "title": "Central Hopf quotients and finite ribbon centralizers",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6845",
+      "head": "6603bb812e141d54c798f82ff78d79939ccdbb09",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:28:58Z",
+        "completedAt": "2026-12-17T01:01:26Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941593556/job/153930905633"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:28:19Z",
+        "completedAt": "2026-12-17T00:30:20Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941593536/job/153930765196"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:28:19Z",
+        "completedAt": "2026-12-17T00:28:56Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941593536/job/153930764839"
+      }
+    },
+    {
+      "number": 6843,
+      "title": "Fiber functors on equivariantizations and coherent Clifford data",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6843",
+      "head": "86c18bdc95d9d54c33020223c1fd1882d191b3d2",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:01:52Z",
+        "completedAt": "2026-12-17T00:33:23Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49933217020/job/153901915355"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:59:46Z",
+        "completedAt": "2026-12-17T00:01:59Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49933216776/job/153901913539"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:01:20Z",
+        "completedAt": "2026-12-17T00:01:51Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49933216776/job/153901913961"
+      }
+    },
+    {
+      "number": 6841,
+      "title": "Arithmetic Nichols rigidity and positive-characteristic pointed generation",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6841",
+      "head": "e8d403a06a48319a7cd1f47661c8b5b1364d4f41",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:28:21Z",
+        "completedAt": "2026-12-17T00:28:48Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941599759/job/153930786943"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:28:26Z",
+        "completedAt": "2026-12-17T00:30:41Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941599756/job/153930787352"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:28:24Z",
+        "completedAt": "2026-12-17T00:29:38Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49941599756/job/153930786898"
+      }
+    },
+    {
+      "number": 6838,
+      "title": "Coherent Hopf bi-Galois foldings and graded representations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6838",
+      "head": "5bd951b9dbbc4efd482743fd64c650dc04c20a10",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:14:10Z",
+        "completedAt": "2026-12-17T00:58:04Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49938642612/job/153920590426"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:15:03Z",
+        "completedAt": "2026-12-17T00:17:15Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49938642646/job/153920590447"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:14:25Z",
+        "completedAt": "2026-12-17T00:15:01Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49938642646/job/153920590046"
+      }
+    },
+    {
+      "number": 6835,
+      "title": "Specify odd-order Nichols support and integral obstruction library",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6835",
+      "head": "613631eeda4922d7a013e2ca6dbe81c0fcccc1e2",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:01:06Z",
+        "completedAt": "2026-12-16T23:31:27Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49926304976/job/153877948183"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:02:26Z",
+        "completedAt": "2026-12-16T23:04:38Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49926304928/job/153877949773"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:01:20Z",
+        "completedAt": "2026-12-16T23:01:55Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49926304928/job/153877949033"
+      }
+    },
+    {
+      "number": 6833,
+      "title": "Add principal diagonal Hopf liftings and comodule equivalences roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6833",
+      "head": "6be06dd147587d92f7d84151f18336ce47a5d67d",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:37:50Z",
+        "completedAt": "2026-12-17T00:14:23Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49932094940/job/153898096255"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:37:41Z",
+        "completedAt": "2026-12-16T23:39:41Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49932094913/job/153898095090"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:38:46Z",
+        "completedAt": "2026-12-16T23:39:19Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49932094913/job/153898095544"
+      }
+    },
+    {
+      "number": 6828,
+      "title": "Add Deligne abelian envelopes and tensor ideal roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6828",
+      "head": "8a1a9900c454a858bad6df2859856d9a2d1c4fe3",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:38:54Z",
+        "completedAt": "2026-12-16T23:22:50Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49922765738/job/153865496639"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:38:48Z",
+        "completedAt": "2026-12-16T22:40:31Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49922765627/job/153865495845"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:39:09Z",
+        "completedAt": "2026-12-16T22:39:54Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49922765627/job/153865496340"
+      }
+    },
+    {
+      "number": 6822,
+      "title": "Specify diagonal Nichols presentations and pointed Hopf generation",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6822",
+      "head": "e03c70e543fce0038aa6844e17fbdbae869554a5",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:29:00Z",
+        "completedAt": "2026-12-16T23:00:02Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49920194851/job/153856439450"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:28:35Z",
+        "completedAt": "2026-12-16T22:31:18Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49920194778/job/153856438569"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:28:49Z",
+        "completedAt": "2026-12-16T22:29:17Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49920194778/job/153856439320"
+      }
+    },
+    {
+      "number": 6817,
+      "title": "Specify Brauer–Picard homotopy classification and higher-groupoid nerves",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6817",
+      "head": "42308638019655e1aec7fd4e9783e42f4b82a4ca",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:21:31Z",
+        "completedAt": "2026-12-16T23:00:36Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49918500143/job/153850537900"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:25:59Z",
+        "completedAt": "2026-12-16T22:28:11Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49918502720/job/153850547605"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:21:19Z",
+        "completedAt": "2026-12-16T22:21:49Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49918502720/job/153850546803"
+      }
+    },
+    {
+      "number": 6810,
+      "title": "Specify CS5 braid computation and circuit fault-tolerance suppliers",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6810",
+      "head": "d1860fdf049f3837c3b7454a6d624c82ea2d8d3d",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T22:01:12Z",
+        "completedAt": "2026-12-16T22:38:01Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49914710200/job/153837162342"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T21:59:42Z",
+        "completedAt": "2026-12-16T22:02:00Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49914710184/job/153837157531"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T21:59:28Z",
+        "completedAt": "2026-12-16T22:00:10Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49914710184/job/153837156921"
+      }
+    },
+    {
+      "number": 6798,
+      "title": "Specify topological quantum order and spectral stability",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6798",
+      "head": "9684c7a93099b54e32f6c79e9ea0ffc175473a9f",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:12:47Z",
+        "completedAt": "2026-12-16T23:42:16Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49927523932/job/153882157210"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:14:30Z",
+        "completedAt": "2026-12-16T23:16:51Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49927523942/job/153882163810"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:13:13Z",
+        "completedAt": "2026-12-16T23:13:47Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49927523942/job/153882158460"
+      }
+    },
+    {
+      "number": 6794,
+      "title": "Specify modular functors, anomaly correction and genus-zero reconstruction",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6794",
+      "head": "108139c0124f6e1ef59ef65f9bfd19fc022220c5",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:04:35Z",
+        "completedAt": "2026-12-16T23:44:29Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49926693059/job/153879337014"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:04:46Z",
+        "completedAt": "2026-12-16T23:06:34Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49926693074/job/153879336945"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:01:59Z",
+        "completedAt": "2026-12-16T23:02:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49926693074/job/153879336285"
+      }
+    },
+    {
+      "number": 6792,
+      "title": "Unipotent character sheaves over finite fields and all pure inner forms",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6792",
+      "head": "4da4f0bd5e90e78ee7cfc631c8e2effa377c23ff",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:15:41Z",
+        "completedAt": "2026-12-17T00:00:44Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49927541914/job/153882216981"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:13:29Z",
+        "completedAt": "2026-12-16T23:15:15Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49927541961/job/153882217266"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T23:16:53Z",
+        "completedAt": "2026-12-16T23:17:56Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49927541961/job/153882217768"
+      }
+    },
+    {
+      "number": 6789,
+      "title": "General SL_N tensor reconstruction and complex determinant model",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6789",
+      "head": "04c6b6f8b11c5fa9ebf064b43339599fa0874439",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:44:11Z",
+        "completedAt": "2026-12-16T21:29:26Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49900387685/job/153785620675"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:43:53Z",
+        "completedAt": "2026-12-16T20:45:52Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49900387538/job/153785406604"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:43:53Z",
+        "completedAt": "2026-12-16T20:44:45Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49900387538/job/153785406140"
+      }
+    },
+    {
+      "number": 6785,
+      "title": "Accessible tensor towers, localization necessity and compact reconstruction",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6785",
+      "head": "909aba870da8d6fc82642e20c5354c2cc95cf7bc",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:25:29Z",
+        "completedAt": "2026-12-16T21:09:46Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49896337356/job/153770562356"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:24:54Z",
+        "completedAt": "2026-12-16T20:26:53Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49896337382/job/153770562190"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:25:30Z",
+        "completedAt": "2026-12-16T20:26:17Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49896337382/job/153770562687"
+      }
+    },
+    {
+      "number": 6778,
+      "title": "Add finite type-A VOA realization and quantum W-algebra roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778",
+      "head": "bc6a4c261a3ed852a113264d1dd8bb7bcb3b36e5",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:06:53Z",
+        "completedAt": "2026-12-16T20:50:49Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49892735728/job/153757960660"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:06:37Z",
+        "completedAt": "2026-12-16T20:09:00Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49892736141/job/153757772030"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:06:37Z",
+        "completedAt": "2026-12-16T20:07:43Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49892736141/job/153757772674"
+      }
+    },
+    {
+      "number": 6773,
+      "title": "Specify geometric braided functors and braid semisimplicity",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6773",
+      "head": "8853f1a02463cfa39c895815adc47ea4a878555a",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:35:18Z",
+        "completedAt": "2026-12-17T00:35:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49942707218/job/153934557238"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:35:18Z",
+        "completedAt": "2026-12-17T00:37:20Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49942707126/job/153934556759"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T00:35:18Z",
+        "completedAt": "2026-12-17T00:35:46Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49942707126/job/153934557208"
+      }
+    },
+    {
+      "number": 6771,
+      "title": "Specify canonical tensor deformations of local systems",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6771",
+      "head": "7bfbea6e7fbf50bc952c0d81429554a3a7513d02",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T19:22:20Z",
+        "completedAt": "2026-12-16T20:07:55Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49883500453/job/153725136114"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T19:22:20Z",
+        "completedAt": "2026-12-16T19:24:32Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49883500511/job/153725133922"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T19:22:20Z",
+        "completedAt": "2026-12-16T19:22:53Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49883500511/job/153725133119"
+      }
+    },
+    {
+      "number": 6769,
+      "title": "Extend InductionRestriction with finite-index semisimplicity transfer",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6769",
+      "head": "2428a6a61f612b9ce6b6a3698d2d47262c133398",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T19:13:06Z",
+        "completedAt": "2026-12-16T19:48:47Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49881557101/job/153718242389"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T19:13:07Z",
+        "completedAt": "2026-12-16T19:15:07Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49881556738/job/153718240757"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T19:13:07Z",
+        "completedAt": "2026-12-16T19:13:38Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49881556738/job/153718241422"
+      }
+    },
+    {
+      "number": 6766,
+      "title": "Universal abelian tensor factorizations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6766",
+      "head": "55c9e68c7c6d166a6248311a09abf85b2a6fcd3b",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:26:49Z",
+        "completedAt": "2026-12-16T19:00:07Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49871321047/job/153681983499"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:30:25Z",
+        "completedAt": "2026-12-16T18:32:32Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49871320738/job/153681983581"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:26:39Z",
+        "completedAt": "2026-12-16T18:27:06Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49871320738/job/153681982675"
+      }
+    },
+    {
+      "number": 6764,
+      "title": "Constructive tensor endomorphism localizations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6764",
+      "head": "ac909ef4803204be035a8928ad6bee231a563032",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:50:23Z",
+        "completedAt": "2026-12-16T19:27:04Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49876758985/job/153701333906"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:50:23Z",
+        "completedAt": "2026-12-16T18:53:07Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49876759226/job/153701333703"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:50:23Z",
+        "completedAt": "2026-12-16T18:50:45Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49876759226/job/153701334590"
+      }
+    },
+    {
+      "number": 6762,
+      "title": "G2 tensor-category reconstruction with corrected small levels",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6762",
+      "head": "b92a213305bc9d6e78499862f3a5edfe725d72b0",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:26:08Z",
+        "completedAt": "2026-12-16T19:04:50Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49871586957/job/153683155627"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:29:12Z",
+        "completedAt": "2026-12-16T18:31:14Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49871586939/job/153682939012"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T18:30:27Z",
+        "completedAt": "2026-12-16T18:31:11Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49871586939/job/153682938411"
+      }
+    },
+    {
+      "number": 6759,
+      "title": "Cubic braid algebras and G2 path rigidity",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6759",
+      "head": "833bfafd4ce1ceee797ffc4d8aa2b0b74672f718",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T17:25:15Z",
+        "completedAt": "2026-12-16T18:11:04Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49858767845/job/153637753534"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T17:24:57Z",
+        "completedAt": "2026-12-16T17:27:10Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49858767374/job/153637539064"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T17:24:57Z",
+        "completedAt": "2026-12-16T17:25:33Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49858767374/job/153637539739"
+      }
+    },
+    {
+      "number": 6755,
+      "title": "Specify polynomial G2 bases, recognition and pivotal deformations",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6755",
+      "head": "a62a09960fcda9d2566c7656a8484fce7648f93b",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T17:18:33Z",
+        "completedAt": "2026-12-16T18:04:39Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49857308744/job/153632597855"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T17:18:15Z",
+        "completedAt": "2026-12-16T17:20:56Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49857308673/job/153632374729"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T17:18:17Z",
+        "completedAt": "2026-12-16T17:19:06Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49857308673/job/153632374023"
+      }
+    },
+    {
+      "number": 6738,
+      "title": "Add Deligne skein recognition and deformation roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738",
+      "head": "b5daf0584c9f05722f1b4940ae0eca604e48fb90",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T16:00:19Z",
+        "completedAt": "2026-12-16T16:32:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49840093174/job/153571090834"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T16:03:25Z",
+        "completedAt": "2026-12-16T16:05:29Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49840093250/job/153571090534"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T16:01:58Z",
+        "completedAt": "2026-12-16T16:02:22Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49840093250/job/153571089841"
+      }
+    },
+    {
+      "number": 6729,
+      "title": "Add finite-group lattice anyon roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6729",
+      "head": "d9e233c66d427a75b96d8386ac3b76920b3b8f16",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T15:06:23Z",
+        "completedAt": "2026-12-16T15:42:32Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828127945/job/153528528112"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T15:06:23Z",
+        "completedAt": "2026-12-16T15:08:48Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828128174/job/153528528263"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T15:06:22Z",
+        "completedAt": "2026-12-16T15:06:46Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49828128174/job/153528527279"
+      }
+    },
+    {
+      "number": 6725,
+      "title": "Add graded centres and graph-HQFT comparison roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725",
+      "head": "56fc70a8c92c7e4e711a6705234bed41e6ac32fd",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T14:41:48Z",
+        "completedAt": "2026-12-16T15:18:53Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813074/job/153505943485"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T14:39:36Z",
+        "completedAt": "2026-12-16T14:41:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813130/job/153505943288"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T14:37:41Z",
+        "completedAt": "2026-12-16T14:38:17Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49821813130/job/153505942650"
+      }
+    },
+    {
+      "number": 6723,
+      "title": "Add SU(d)-type unitary reconstruction roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723",
+      "head": "aa69ae5b6381a65ef24a9c8778a00290b6afd48e",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:00:07Z",
+        "completedAt": "2026-12-17T01:37:53Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49946356908/job/153946967076"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:00:28Z",
+        "completedAt": "2026-12-17T01:03:11Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49946356870/job/153946966351"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:01:00Z",
+        "completedAt": "2026-12-17T01:01:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49946356870/job/153946966723"
+      }
+    },
+    {
+      "number": 6721,
+      "title": "Unipotent character sheaves and modular packets: seven sections",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6721",
+      "head": "31eb8d8814feb855f606bab670ddcfeaf6e1afed",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:57:16Z",
+        "completedAt": "2026-12-16T14:29:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49813457732/job/153476393713"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T14:00:16Z",
+        "completedAt": "2026-12-16T14:02:18Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49813457581/job/153476392169"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T14:01:02Z",
+        "completedAt": "2026-12-16T14:01:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49813457581/job/153476392685"
+      }
+    },
+    {
+      "number": 6718,
+      "title": "Specify the Turaev-Viro ribbon-centre TQFT comparison",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6718",
+      "head": "37baa516283a7c1828709b4fc18f8ca997785b46",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:44:59Z",
+        "completedAt": "2026-12-16T14:14:55Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49810154973/job/153464771891"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:44:18Z",
+        "completedAt": "2026-12-16T13:46:36Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49810154876/job/153464771691"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:44:08Z",
+        "completedAt": "2026-12-16T13:44:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49810154876/job/153464771038"
+      }
+    },
+    {
+      "number": 6715,
+      "title": "Add crossed-module homotopy state-sum roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6715",
+      "head": "0d8b1f1596081bce5f51885d8fc371559d6b3348",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:00:09Z",
+        "completedAt": "2026-12-17T01:31:30Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49946370974/job/153947016299"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:01:04Z",
+        "completedAt": "2026-12-17T01:02:48Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49946371031/job/153947016784"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:01:44Z",
+        "completedAt": "2026-12-17T01:02:13Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49946371031/job/153947017210"
+      }
+    },
+    {
+      "number": 6700,
+      "title": "Add weakly group-theoretical braid-image roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6700",
+      "head": "c047a2aee09292a01825f29212e5751c3c64a5fc",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:08:02Z",
+        "completedAt": "2026-12-16T13:39:36Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49803709936/job/153442257843"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:12:47Z",
+        "completedAt": "2026-12-16T13:14:49Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49803710600/job/153442183832"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "FAILURE",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:07:08Z",
+        "completedAt": "2026-12-16T13:07:39Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49803710600/job/153442172531"
+      }
+    },
+    {
+      "number": 6695,
+      "title": "Add type-A Verlinde fusion reconstruction roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695",
+      "head": "4e36205229df9909d34bb6e27825595cc553c4ab",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:34:21Z",
+        "completedAt": "2026-12-16T14:05:35Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49808452210/job/153458789049"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:38:02Z",
+        "completedAt": "2026-12-16T13:40:03Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49808452259/job/153458788725"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:39:38Z",
+        "completedAt": "2026-12-16T13:40:23Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49808452259/job/153458789284"
+      }
+    },
+    {
+      "number": 6691,
+      "title": "Specify finite-group central algebras, local modules and characters",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6691",
+      "head": "cc4684538f038c84e6f11c8c122de401e357fe11",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:23:34Z",
+        "completedAt": "2026-12-16T12:57:52Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49795735978/job/153414567093"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:23:34Z",
+        "completedAt": "2026-12-16T12:25:35Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49795735952/job/153414565777"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:23:34Z",
+        "completedAt": "2026-12-16T12:24:07Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49795735952/job/153414566326"
+      }
+    },
+    {
+      "number": 6689,
+      "title": "Specify full centres, algebra Morita classes and categorical modular invariants",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6689",
+      "head": "35749890cbbe387c7fe7467b470917b491bda5f5",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:16:19Z",
+        "completedAt": "2026-12-16T12:46:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49793533728/job/153406963560"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:16:16Z",
+        "completedAt": "2026-12-16T12:18:23Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49793533747/job/153406963988"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:15:33Z",
+        "completedAt": "2026-12-16T12:16:00Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49793533747/job/153406963248"
+      }
+    },
+    {
+      "number": 6687,
+      "title": "Specify finite braid images of twisted doubles and group-theoretical categories",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6687",
+      "head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:02:52Z",
+        "completedAt": "2026-12-16T12:32:46Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49791112715/job/153398659838"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:02:03Z",
+        "completedAt": "2026-12-16T12:04:22Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49791112712/job/153398658682"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:04:36Z",
+        "completedAt": "2026-12-16T12:05:10Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49791112712/job/153398659028"
+      }
+    },
+    {
+      "number": 6681,
+      "title": "Specify Turaev-Viro state sums and projector state spaces",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681",
+      "head": "708c8cc42d922539c6517a198f0089c15a2340ea",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:35:01Z",
+        "completedAt": "2026-12-16T14:06:32Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49808547205/job/153459125181"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:35:49Z",
+        "completedAt": "2026-12-16T13:37:49Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49808547329/job/153459125608"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T13:34:54Z",
+        "completedAt": "2026-12-16T13:35:26Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49808547329/job/153459125070"
+      }
+    },
+    {
+      "number": 6675,
+      "title": "Specify Reshetikhin-Turaev surgery invariants",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675",
+      "head": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T11:04:51Z",
+        "completedAt": "2026-12-16T11:44:02Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49781206213/job/153364777536"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T11:02:48Z",
+        "completedAt": "2026-12-16T11:05:30Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49781206810/job/153364625768"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T11:03:25Z",
+        "completedAt": "2026-12-16T11:03:55Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49781206810/job/153364626206"
+      }
+    },
+    {
+      "number": 6631,
+      "title": "Extend finite-tensor Morita theory with induction, duality and Lagrange",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+      "head": "2727390f38b643a25edf4e0fc4d0bff9c7a2aa13",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:43:03Z",
+        "completedAt": "2026-12-16T13:19:49Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49799299992/job/153426956248"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:43:03Z",
+        "completedAt": "2026-12-16T12:44:48Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49799300015/job/153426955942"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T12:43:03Z",
+        "completedAt": "2026-12-16T12:44:02Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49799300015/job/153426955300"
+      }
+    },
+    {
+      "number": 6630,
+      "title": "Specify general monoidal strictification and categorical groups",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+      "head": "3d519aea6beddcefae1c114fb38f31b20ef35f41",
+      "build": {
+        "name": "build",
+        "conclusion": null,
+        "status": "IN_PROGRESS",
+        "startedAt": "2026-12-17T02:45:36Z",
+        "completedAt": null,
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49961950253/job/153999106529"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:45:36Z",
+        "completedAt": "2026-12-17T02:47:24Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49961950261/job/153999106897"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:45:36Z",
+        "completedAt": "2026-12-17T02:46:12Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49961950261/job/153999107318"
+      }
+    },
+    {
+      "number": 6434,
+      "title": "Clarify VOA translation, morphism and weak-module transplant interfaces",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6434",
+      "head": "999b2919bf3a6578ecf508ed94e52b96406ba5c5",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:17:55Z",
+        "completedAt": "2026-12-17T02:18:13Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49958062720/job/153986139189"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:17:55Z",
+        "completedAt": "2026-12-17T02:19:56Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49958062523/job/153986138940"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:17:54Z",
+        "completedAt": "2026-12-17T02:18:39Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49958062523/job/153986138540"
+      }
+    },
+    {
+      "number": 6420,
+      "title": "Add Drinfeld associators and quantization roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420",
+      "head": "337296f8efbb324fdead61a9965ed794bd261207",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T07:01:19Z",
+        "completedAt": "2026-12-16T07:01:45Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49739917354/job/153225876012"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T07:01:19Z",
+        "completedAt": "2026-12-16T07:03:58Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49739917124/job/153225875080"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T07:01:19Z",
+        "completedAt": "2026-12-16T07:01:53Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49739917124/job/153225875641"
+      }
+    },
+    {
+      "number": 6419,
+      "title": "Add Deligne interpolation categories roadmap",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419",
+      "head": "5e204473c8fdb85398aeb1d2affb3b818d0b2e02",
+      "build": {
+        "name": "build",
+        "conclusion": null,
+        "status": "IN_PROGRESS",
+        "startedAt": "2026-12-17T02:48:57Z",
+        "completedAt": null,
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49962409921/job/154000628905"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:48:57Z",
+        "completedAt": "2026-12-17T02:51:16Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49962409885/job/154000629149"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T02:48:58Z",
+        "completedAt": "2026-12-17T02:49:37Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49962409885/job/154000629609"
+      }
+    },
+    {
+      "number": 6418,
+      "title": "Add finite and fusion tensor-category roadmap extensions",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+      "head": "c41bff44e1bf349e3bc1d3301f51b4508506a4c6",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:28:46Z",
+        "completedAt": "2026-12-17T02:05:25Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49950928596/job/153962377391"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:28:46Z",
+        "completedAt": "2026-12-17T01:30:49Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49950928582/job/153962377603"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-17T01:28:46Z",
+        "completedAt": "2026-12-17T01:29:24Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49950928582/job/153962377952"
+      }
+    },
+    {
+      "number": 5469,
+      "title": "Specify finite-group double modular data and rank-bounded finiteness",
+      "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/5469",
+      "head": "36fcc05877e7a9c82ed2ba9c0bc2cef70f232375",
+      "build": {
+        "name": "build",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:18:21Z",
+        "completedAt": "2026-12-16T20:18:45Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49895182090/job/153766398379"
+      },
+      "validate": {
+        "name": "validate",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:18:20Z",
+        "completedAt": "2026-12-16T20:20:32Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49895181839/job/153766398104"
+      },
+      "sections": {
+        "name": "sections",
+        "conclusion": "SUCCESS",
+        "status": "COMPLETED",
+        "startedAt": "2026-12-16T20:18:20Z",
+        "completedAt": "2026-12-16T20:19:08Z",
+        "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49895181839/job/153766398641"
+      }
+    }
+  ],
+  "scope": "Current-head native build status only; not all-checks-passed, proof completion or exact-book-node counts"
+}

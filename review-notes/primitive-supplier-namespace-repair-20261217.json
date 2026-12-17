@@ -1,0 +1,54 @@
+{
+  "pr": 6418,
+  "previousHead": "c41bff44e1bf349e3bc1d3301f51b4508506a4c6",
+  "head": "a6dcfe1546798104a14daad09874aaea3e35cc9b",
+  "file": "TauCetiRoadmap/CoalgebraFiltrationsAndChevalley/README.md",
+  "section": "4.1",
+  "wrongName": "TauCeti.UniversalEnvelopingAlgebra.isPrimitiveElem_iff_mem_range_ι",
+  "correctName": "UniversalEnvelopingAlgebra.isPrimitiveElem_iff_mem_range_ι",
+  "retainedCorrectName": "TauCeti.UniversalEnvelopingAlgebra.primitiveEquiv",
+  "nativeSource": "TauCeti/Algebra/Lie/UniversalEnveloping/Primitive.lean",
+  "nativePin": "f98bd9c3c208db35fc8f57a4d28b8c152fb83008",
+  "nativeSourceHash": "4b913aadd022e828ce0bfb1fa3d914d6c082fbd5f746349e8f49920acd82417f",
+  "nativeSourceLines": [
+    38,
+    51,
+    72,
+    86
+  ],
+  "ci": {
+    "number": 6418,
+    "title": "Add finite and fusion tensor-category roadmap extensions",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+    "head": "a6dcfe1546798104a14daad09874aaea3e35cc9b",
+    "labels": [
+      "awaiting-review"
+    ],
+    "build": {
+      "name": "build",
+      "conclusion": "SUCCESS",
+      "status": "COMPLETED",
+      "startedAt": "2026-12-17T03:16:47Z",
+      "completedAt": "2026-12-17T03:17:09Z",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49966264842/job/154013311379"
+    },
+    "validate": {
+      "name": "validate",
+      "conclusion": null,
+      "status": "IN_PROGRESS",
+      "startedAt": "2026-12-17T03:16:47Z",
+      "completedAt": null,
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49966264827/job/154013311082"
+    },
+    "sections": {
+      "name": "sections",
+      "conclusion": "SUCCESS",
+      "status": "COMPLETED",
+      "startedAt": "2026-12-17T03:16:47Z",
+      "completedAt": "2026-12-17T03:17:39Z",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49966264827/job/154013311589"
+    }
+  },
+  "scope": "README locator-only fix; unchanged native source; new-head build succeeded in a documentation-only run, not a fresh Lean elaboration experiment",
+  "comment": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7793817333"
+}

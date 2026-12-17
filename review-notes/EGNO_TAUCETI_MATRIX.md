@@ -367,13 +367,13 @@ interface improvement, not closure of the historical primary-source gap.
 Head 5e204473 is awaiting fresh CI/review.
 [Receipt](deligne-universal-native-publication-20261217.json).
 
-Latest recorded exact-head CI at 2026-12-16 21:08:24 UTC−6:
-[53 open own PRs](own-pr-ci-inventory-latest-20261217.json), 50 builds
-successful and three in progress (#6871/#6630/#6419), with no
+Latest recorded exact-head CI at 2026-12-16 21:19:00 UTC−6:
+[54 open own PRs](own-pr-ci-inventory-latest-20261217.json), 51 builds
+successful and three in progress (#6873/#6871/#6419), with no
 current-head failure or absent build. #6854 and #6860 now passed their
 complete repaired native builds. #6630's three source/target-group
-identity errors were corrected in original head 3d519aea; a new build
-is running. The older snapshots remain historical, and no build count
+identity errors were corrected in original head 3d519aea; its build,
+validate and sections passed. The older snapshots remain historical, and no build count
 is a theorem-proof or exact-book-node count.
 
 G05 concrete E(n) follow-up: [#6871](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871)
@@ -388,3 +388,21 @@ not a newly reread primary book source. This improves one individual Hopf
 example family, not all of G05 or arbitrary braided-category classification.
 Head 0a504c8b is published, with CI running.
 [Receipt](exterior-bosonization-publication-20261217.json).
+
+G05 arbitrary-group follow-up: [#6873](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873)
+removes an unnecessary finite-G restriction from the Hopf-action/smash
+comparison of the existing owner, keeping finite cardinality/averaging
+explicit. It constructs the all-module equivalence and its finite-dimensional
+restriction, corrects the antipode side labels, and retains all section ids.
+Two native definitions, three admitted goals and exact ℚ/ℤ controls are
+published; validate and sections passed. EGNO 5.5.10's locator/scope comes
+from the retained ledger, not a primary-book reread or proof certificate.
+[Receipt](arbitrary-hopf-actions-publication-20261217.json).
+
+Native supplier correction: original #6418 head a6dcfe15 removes the wrong
+`TauCeti.` prefix from `UniversalEnvelopingAlgebra.isPrimitiveElem_iff_mem_range_ι`
+in CoalgebraFiltrationsAndChevalley §4.1, verified in the pinned actual
+source. The distinct `TauCeti.UniversalEnvelopingAlgebra.primitiveEquiv`
+is retained. This changes one README locator, not a theorem or Lean file;
+the documentation-only build and sections passed.
+[Receipt](primitive-supplier-namespace-repair-20261217.json).

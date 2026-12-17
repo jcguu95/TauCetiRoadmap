@@ -119,5 +119,38 @@
   "noLocalCache": true,
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "aiDisclosure": "aided by Muse Spark and Codex",
-  "scope": "All-rank concrete Hopf/finite-module/R-matrix roadmap and explicit marked orbit computations; not arbitrary braided-category classification or completed EGNO formalization"
+  "scope": "All-rank concrete Hopf/finite-module/R-matrix roadmap and explicit marked orbit computations; not arbitrary braided-category classification or completed EGNO formalization",
+  "latestHeadCI": {
+    "number": 6871,
+    "title": "Add all-rank exterior bosonization tensor categories and braiding computations",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871",
+    "head": "0a504c8ba68259abd493222bc08560d837e3501a",
+    "labels": [
+      "awaiting-review"
+    ],
+    "build": {
+      "name": "build",
+      "conclusion": null,
+      "status": "IN_PROGRESS",
+      "startedAt": "2026-12-17T03:07:39Z",
+      "completedAt": null,
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976686/job/154009052378"
+    },
+    "validate": {
+      "name": "validate",
+      "conclusion": "SUCCESS",
+      "status": "COMPLETED",
+      "startedAt": "2026-12-17T03:07:38Z",
+      "completedAt": "2026-12-17T03:10:01Z",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976569/job/154009051836"
+    },
+    "sections": {
+      "name": "sections",
+      "conclusion": "SUCCESS",
+      "status": "COMPLETED",
+      "startedAt": "2026-12-17T03:07:39Z",
+      "completedAt": "2026-12-17T03:08:06Z",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49964976569/job/154009051444"
+    }
+  }
 }
