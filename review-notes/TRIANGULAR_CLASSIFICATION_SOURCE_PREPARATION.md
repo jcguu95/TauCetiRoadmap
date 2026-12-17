@@ -1,5 +1,10 @@
 # Concrete triangular Hopf classification: source preparation
 
+The candidate is now published as [PR #6876](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876).
+Its [publication receipt](triangular-hopf-classification-publication-20261217.json)
+records the completed source/section checks, exact controls and current
+head; the preparation history below does not supersede that receipt.
+
 The active tensor-category contribution goal continues beyond the E(n) and
 arbitrary-group comparison publications. The next candidate is the concrete
 classification of finite-dimensional triangular Hopf algebras and finite
@@ -10,7 +15,8 @@ the old Chevalley conjecture remains open: the later primary source resolves it.
 
 - Andruskiewitsch–Etingof–Gelaki, arXiv:math/0008232v2,
   *Triangular Hopf Algebras With The Chevalley Property*: introduction,
-  Theorem `main`, consequences and the historical Question `q1`.
+  §§2–5, parity/twist correspondences, Theorem `main`, consequences
+  and the historical Question `q1`.
   The theorem is conditional on the Chevalley property, over ℂ.
 - Etingof–Gelaki, arXiv:math/0101049v1,
   *Classification of Finite-Dimensional Triangular Hopf Algebras With
@@ -20,9 +26,10 @@ the old Chevalley conjecture remains open: the later primary source resolves it.
 - Etingof–Gelaki, arXiv:math/0202258v3,
   *The classification of finite-dimensional triangular Hopf algebras
   over an algebraically closed field of characteristic 0*: Deligne
-  section; Applications to Hopf algebras through `main5`; finite
-  symmetric category `main6`/`main7`. Read the remaining beginning,
-  completion of `main7` and positive-characteristic boundary before drafting.
+  complete mathematical body through the finite symmetric-category
+  `main6`/`main7` proofs and the positive-characteristic boundary.
+  The ordinary symmetric Rep(G) claim in that boundary loses parity;
+  the published roadmap excludes it and retains the F₃ sVec counterexample.
 
 The original sources are small TeX files under /private/tmp, not PDF/images.
 Record SHA-256 and actual author/title/version before publication.

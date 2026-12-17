@@ -1,0 +1,45 @@
+{
+  "observedAtUtcMinus6": "2026-12-16 21:35:15 UTC−6",
+  "ci": {
+    "number": 6419,
+    "title": "Add Deligne interpolation categories roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419",
+    "head": "5e204473c8fdb85398aeb1d2affb3b818d0b2e02",
+    "labels": [
+      "awaiting-review"
+    ],
+    "build": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T03:27:39Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49962409921/job/154000628905",
+      "name": "build",
+      "startedAt": "2026-12-17T02:48:57Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    "validate": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T02:51:16Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49962409885/job/154000629149",
+      "name": "validate",
+      "startedAt": "2026-12-17T02:48:57Z",
+      "status": "COMPLETED",
+      "workflowName": "Goals"
+    },
+    "sections": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T02:49:37Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49962409885/job/154000629609",
+      "name": "sections",
+      "startedAt": "2026-12-17T02:48:58Z",
+      "status": "COMPLETED",
+      "workflowName": "Goals"
+    }
+  },
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419#issuecomment-7794074379",
+  "completedProofs": 0,
+  "admittedTheorems": 5
+}

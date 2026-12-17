@@ -4,6 +4,18 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Finite triangular Hopf classification #6876](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876)
+  specifies 19 targets and 60 internal edges, consuming the existing
+  Deligne, projective-representation and generic twist suppliers. The
+  original three TeX papers, 24 labels, seven supplier contracts and
+  exact super-exterior/Pauli controls were checked. Four native definitions
+  and four admitted goals accompany the septuple construction, inverse,
+  unconditional classification and finite symmetric-category realization.
+  The coalgebra supplier is explicitly unmerged #6418; Hopf isomorphisms,
+  tensor equivalences, finiteness and formal rigidity stay distinct.
+  Current head da36a6f0 is published, with CI pending.
+  [Receipt](triangular-hopf-classification-publication-20261217.json).
+
 - [Arbitrary-group Hopf comparison #6873](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873)
   broadens the existing action/smash sections to arbitrary discrete groups,
   constructs the all-module equivalence before its finite-dimensional
@@ -34,8 +46,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   Ten section ids are preserved, and exact k×k/dual-number controls pass.
   Original Comes–Ostrik v2 TeX and bibliography were read; its commented
   universal-property explanation is excluded. Deligne's primary §8.3
-  remains unread, and G17 is not claimed cleared. New head 5e204473 needs
-  fresh CI/review; older approval/build results concern the old head.
+  remains unread, and G17 is not claimed cleared. New head 5e204473 now
+  has successful full build, validate and sections; review remains required.
+  Build finished 2026-12-16 21:27:39 UTC−6. Its five goals remain admitted.
   [Receipt](deligne-universal-native-publication-20261217.json).
 
 - [Numerical SU(2) CIZ classification #6867](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6867)
@@ -70,10 +83,10 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   published with native build and validate passed. Sections retains only
   seven declared unmerged references; these are not proved categorical results.
 
-  The refreshed [54-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 21:19:00 UTC−6 has 51 successful builds, three in progress
-  (#6873/#6871/#6419), no current-head failures and no missing build.
-  The historical 51/52/53-PR snapshots are retained separately. #6630's intermediate
+  The refreshed [55-PR inventory](own-pr-ci-inventory-latest-20261217.json)
+  at 2026-12-16 21:35:15 UTC−6 has 52 successful builds, three in progress
+  (#6876/#6873/#6871), no current-head failures and no missing build.
+  The historical 51/52/53/54-PR snapshots are retained separately. #6630's intermediate
   4ecd7ef0 failed on three identities wrongly typed in H; the native
   arrow labels are in T. Original branch head 3d519aea corrects all three
   to `(1 : T)`, retaining every unit/associator/unitor condition, and
@@ -117,7 +130,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
-2. Finish new-head CI/review for #6419/#6871/#6873. #6630, #6860 and #6854 now
+2. Finish new-head CI/review for #6876/#6871/#6873. #6419, #6630, #6860 and #6854 now
    have successful repaired native builds; retain #6860's explicit
    unmerged #6845/#6631 supplier distinction.
 3. The DN pointed audit and absent coordinate targets are now published
@@ -133,13 +146,19 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 5. Continue the EGNO tensor-category gap matrix. Published roadmaps,
    elaborated admitted statements and completed proofs remain separate
    quantities; none of the present batches exhausts the full goal.
-6. Draft the concrete finite triangular-Hopf/septuple classification,
-   consuming the existing Deligne theorem rather than duplicating it.
+6. The concrete finite triangular-Hopf/septuple classification is published
+   in #6876, consuming the existing Deligne theorem rather than duplicating it.
    [Original-source preparation](TRIANGULAR_CLASSIFICATION_SOURCE_PREPARATION.md)
    distinguishes the 2000 Chevalley-conditional theorem from its later
    unconditional characteristic-zero resolution. The 2009 positive-field
    proof loses parity when it asserts ordinary symmetric Rep(G); retain
    the verified F₃ sVec counterexample instead of copying that stronger claim.
+7. Fill the remaining EGNO 5.5 Taft convention adapter in the existing
+   HopfologicalAlgebra owner: g = K⁻¹, x = dK⁻¹ and q_book = q_owner⁻¹,
+   retaining coproduct, antipode square, basis and left-module tensor actions.
+   Verify against original Qi TeX and exact nonsuper root-of-unity controls;
+   do not duplicate the Taft construction or treat the historical ledger
+   as a freshly reread primary book source.
 
 ## Earlier concrete outputs
 

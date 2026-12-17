@@ -1,0 +1,238 @@
+{
+  "goalStatus": "active",
+  "observedAtUtcMinus6": "2026-12-16 21:35:15 UTC−6",
+  "pr": 6876,
+  "intention": 6875,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876",
+  "head": "da36a6f0bc2b9311b1dd3fa6d7e86cd9eb24c6a9",
+  "branch": "jcguu95/triangular-hopf-classification-20261217",
+  "base": "65685a00fc5107bc6ae496493620b968af23d6b8",
+  "audit": {
+    "targets": 19,
+    "internalEdges": 60,
+    "cycles": 0,
+    "suppliersVerified": [
+      "HopfologicalAlgebra",
+      "HopfBraidingAndDoubles",
+      "QuasiHopfAlgebrasAndTwists",
+      "InductionRestriction",
+      "TannakianCategories",
+      "CoalgebraFiltrationsAndChevalley",
+      "FiniteTensorAndExactModuleCategories"
+    ],
+    "declaredUnmergedSupplier": {
+      "pr": 6418,
+      "head": "a6dcfe1546798104a14daad09874aaea3e35cc9b",
+      "owner": "CoalgebraFiltrationsAndChevalley",
+      "sections": [
+        "0.2",
+        "1.2",
+        "2.1"
+      ]
+    },
+    "sourceLabelsVerified": 24,
+    "sourceHashes": [
+      {
+        "name": "triangular-chevalley-0008232",
+        "bytes": 71463,
+        "sha256": "5eded9e9701777749cd355a4626d116a0f5e9df190b86bebc875c0537e85c270"
+      },
+      {
+        "name": "triangular-classification-0101049",
+        "bytes": 24853,
+        "sha256": "40ad83046c55a02db10dfcd02afcdc59956842165dbd375245b5d8b1cf302701"
+      },
+      {
+        "name": "finite-triangular-classification-0202258",
+        "bytes": 23381,
+        "sha256": "c6f78a7f9e42958b6dabe7fa64384b30dc6ee1c102237faded6a4c33e0e94229"
+      }
+    ],
+    "nativeDefinitions": 4,
+    "admittedTheorems": 4,
+    "exactControls": {
+      "field": "F_101",
+      "superExterior": [
+        {
+          "oddRank": 0,
+          "symmetricMatrix": [],
+          "contractionRank": 0,
+          "rPairingRank": 1,
+          "passed": [
+            "super flip",
+            "inverse",
+            "twist identity",
+            "R formula",
+            "support"
+          ]
+        },
+        {
+          "oddRank": 1,
+          "symmetricMatrix": [
+            [
+              0
+            ]
+          ],
+          "contractionRank": 0,
+          "rPairingRank": 1,
+          "passed": [
+            "super flip",
+            "inverse",
+            "twist identity",
+            "R formula",
+            "support"
+          ]
+        },
+        {
+          "oddRank": 1,
+          "symmetricMatrix": [
+            [
+              3
+            ]
+          ],
+          "contractionRank": 1,
+          "rPairingRank": 2,
+          "passed": [
+            "super flip",
+            "inverse",
+            "twist identity",
+            "R formula",
+            "support"
+          ]
+        },
+        {
+          "oddRank": 2,
+          "symmetricMatrix": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ]
+          ],
+          "contractionRank": 2,
+          "rPairingRank": 4,
+          "passed": [
+            "super flip",
+            "inverse",
+            "twist identity",
+            "R formula",
+            "support"
+          ]
+        },
+        {
+          "oddRank": 2,
+          "symmetricMatrix": [
+            [
+              1,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ],
+          "contractionRank": 1,
+          "rPairingRank": 2,
+          "passed": [
+            "super flip",
+            "inverse",
+            "twist identity",
+            "R formula",
+            "support"
+          ]
+        },
+        {
+          "oddRank": 2,
+          "symmetricMatrix": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "contractionRank": 0,
+          "rPairingRank": 1,
+          "passed": [
+            "super flip",
+            "inverse",
+            "twist identity",
+            "R formula",
+            "support"
+          ]
+        }
+      ],
+      "nilpotentAddition": true,
+      "nilpotentNegation": true,
+      "projectiveProducts": 16,
+      "cocycles": 64,
+      "pauliSpanRank": 4,
+      "parityRRank": 2,
+      "existingParityModelDimension": 4,
+      "sourceBoundary": {
+        "field": "F3",
+        "category": "sVec",
+        "globalDimension": 2,
+        "oddSelfBraiding": -1,
+        "ordinarySelfBraiding": 1
+      }
+    },
+    "limits": [
+      "No local Lean or completed proofs",
+      "Finite-field controls do not prove all-rank characteristic-zero classification",
+      "Positive-characteristic ordinary symmetric Rep(G) claim not copied",
+      "Hopf isomorphism classification is distinct from unmarked tensor-category equivalence"
+    ]
+  },
+  "ci": {
+    "number": 6876,
+    "title": "feat: finite triangular Hopf septuple classification",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876",
+    "head": "da36a6f0bc2b9311b1dd3fa6d7e86cd9eb24c6a9",
+    "labels": [
+      "awaiting-review"
+    ],
+    "build": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49968607221/job/154021174869",
+      "name": "build",
+      "startedAt": "2026-12-17T03:33:41Z",
+      "status": "IN_PROGRESS",
+      "workflowName": "CI"
+    },
+    "validate": {
+      "__typename": "CheckRun",
+      "completedAt": "0001-01-01T00:00:00Z",
+      "conclusion": "",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49968607038/job/154021063313",
+      "name": "validate",
+      "startedAt": "2026-12-17T03:33:25Z",
+      "status": "IN_PROGRESS",
+      "workflowName": "Goals"
+    },
+    "sections": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T03:34:03Z",
+      "conclusion": "FAILURE",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49968607038/job/154021063763",
+      "name": "sections",
+      "startedAt": "2026-12-17T03:33:26Z",
+      "status": "COMPLETED",
+      "workflowName": "Goals"
+    }
+  },
+  "completedProofs": 0,
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876#issuecomment-7794073330",
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex",
+  "noLocalLeanLakePython": true,
+  "noLocalCache": true,
+  "scope": "Finite characteristic-zero triangular Hopf classification and symmetric-category realization; not unmarked tensor equivalence or positive-characteristic ordinary symmetric reconstruction"
+}

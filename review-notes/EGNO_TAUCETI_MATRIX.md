@@ -406,3 +406,23 @@ source. The distinct `TauCeti.UniversalEnvelopingAlgebra.primitiveEquiv`
 is retained. This changes one README locator, not a theorem or Lean file;
 the documentation-only build and sections passed.
 [Receipt](primitive-supplier-namespace-repair-20261217.json).
+
+Concrete symmetric-category follow-up: [#6876](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876)
+adds 19 triangular-Hopf/septuple classification targets and 60 internal
+edges. Original AEG/EG TeX and 24 labels distinguish the conditional
+Chevalley result from the later unconditional characteristic-zero theorem.
+The existing abstract Deligne and projective/twist owners are reused;
+the coalgebra supplier is explicitly unmerged #6418. Four native definitions
+and four admitted controls specify real parity, matrix and exponential data.
+This is roadmap specification, not completed proofs, nodewise book translation
+or classification of unmarked tensor categories. The positive-characteristic
+ordinary symmetric Rep(G) assertion is excluded by the F₃ sVec control.
+[Receipt](triangular-hopf-classification-publication-20261217.json).
+
+Original #6419 head 5e204473 now has successful complete native build,
+validate and sections, finished 2026-12-16 21:27:39 UTC−6. Its five
+special-Frobenius theorem signatures remain admitted, and Deligne's
+primary universal-property source remains a separate G17 source limit.
+The refreshed [55-PR inventory](own-pr-ci-inventory-latest-20261217.json)
+records 52 successful builds and three in progress at 21:35:15 UTC−6,
+with zero current-head failures or missing builds; these are build counts.
