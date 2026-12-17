@@ -4,6 +4,13 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- Original #6873 now explicitly requires the unique Hopf structure on
+  the fixed smash algebra with its two specified Hopf embeddings:
+  generator factorization determines coproduct/counit and convolution
+  inverse uniqueness determines the antipode. This is equality of maps,
+  with no finite-group hypothesis. Head 1e4c222b is README-only;
+  fresh CI remains required and no proof is newly counted.
+
 - G05 now maps 44 individual historical examples/definitions/exercises
   across §§2.3, 2.5, 5.5 and 7.4. All ten §5.5 nodes have specific
   native or proposed suppliers, preserving characteristic-zero primitive

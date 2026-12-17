@@ -1,10 +1,10 @@
 {
   "goalStatus": "active",
-  "observedAtUtcMinus6": "2026-12-16 21:47:15 UTC−6",
+  "observedAtUtcMinus6": "2026-12-16 23:30:14 UTC−6",
   "pr": 6873,
   "intention": 6872,
   "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873",
-  "head": "2638fc6c5bed6936acd7590431543a0a120491d2",
+  "head": "1e4c222b1eaeae61d6089595ea4436767f6c5af0",
   "branch": "jcguu95/arbitrary-hopf-actions-20261217",
   "base": "65685a00fc5107bc6ae496493620b968af23d6b8",
   "audit": {
@@ -95,5 +95,15 @@
   "noLocalLeanLakePython": true,
   "noLocalCache": true,
   "previousPublishedHead": "abfcf2eef400753674f27ad44bc1b56cf06c6319",
-  "scopeRepairReceipt": "noncomputable-scope-repair-20261217.json"
+  "scopeRepairReceipt": "noncomputable-scope-repair-20261217.json",
+  "previousHead": "2638fc6c5bed6936acd7590431543a0a120491d2",
+  "uniquenessUpdate": {
+    "target": "EGNO 5.5.10; TensorGroupActionsAndEquivariantization 1.1a",
+    "generatorFactorization": "h#g=(h#e)(1#g)",
+    "conclusion": "Equality of Hopf structure maps with the specified embeddings, not just an unmarked isomorphism",
+    "proofsAdded": 0,
+    "leanChanges": 0,
+    "ci": "fresh README-only head pending; prior 2638fc6c passed build/validate/sections"
+  },
+  "observedAtUtc": "2026-12-17T05:30:14.540Z"
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T05:24:55.599Z",
-  "observedAtUtcMinus6": "2026-12-16 23:24:55 UTC−6",
+  "observedAtUtc": "2026-12-17T05:30:17.136Z",
+  "observedAtUtcMinus6": "2026-12-16 23:30:17 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -146,7 +146,7 @@
         "1.1",
         "1.1a"
       ],
-      "source": "aggregate HEAD original/main scopes",
+      "source": "1e4c222b1eaeae61d6089595ea4436767f6c5af0",
       "missing": 0
     },
     {
@@ -1991,7 +1991,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "Actions must preserve the Hopf structure, not just multiplication. The source action uses T_g via φ_(g⁻¹), and (h#g)v=π(h)u_g(v). Uniqueness of the Hopf structure from the generator embeddings should be stated explicitly; no finite-group or averaging hypothesis is required."
+        "Actions must preserve the Hopf structure, not just multiplication. The source action uses T_g via φ_(g⁻¹), and (h#g)v=π(h)u_g(v). The target now explicitly requires equality of the unique Hopf structure maps determined by the generator embeddings; the proof remains a target. No finite-group or averaging hypothesis is required."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
