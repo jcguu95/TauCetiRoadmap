@@ -191,5 +191,26 @@
     7790314590
   ],
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
-  "assistance": "aided by Muse Spark and Codex"
+  "assistance": "aided by Muse Spark and Codex",
+  "latestUpdate": {
+    "head": "96879a639468535e3ee634eb3b3d928135adce7e",
+    "change": "Finite braided supplier references moved to 5.1,5.6–5.7",
+    "comment": 7790487368,
+    "observedUTCMinus6": "2026-12-16 18:44 UTC-6",
+    "CI": "new head pending",
+    "historicalPublicationFields": "Preserved; earlier counts/checks belong to their recorded heads",
+    "sections": {
+      "head": "96879a639468535e3ee634eb3b3d928135adce7e",
+      "job": 153930819723,
+      "unresolved": 38,
+      "cycles": 0,
+      "otherFormatErrors": 0,
+      "suppliers": [
+        6418,
+        6822,
+        6845
+      ],
+      "actualDiagnosticsRead": true
+    }
+  }
 }

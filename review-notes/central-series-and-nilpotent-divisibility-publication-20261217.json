@@ -1,0 +1,333 @@
+{
+  "goalStatus": "active",
+  "observedUTCMinus6": "2026-12-16 18:40:59 UTC-6",
+  "goal": "Contribute the tensor-category mathematics missing from Tau Ceti roadmaps, grounded in EGNO or its references",
+  "originalPRs": {
+    "generic": {
+      "pr": 6418,
+      "head": "e8043adbde5126d9fb48a6c60ea40fdc4fdfa194",
+      "newTargets": 6,
+      "sections": [
+        "BasedRingsAndFusionGradings 3.4–3.6",
+        "BraidedFusionAndModularData 4.4–4.5",
+        "FusionArithmeticAndLifting 0.4"
+      ]
+    },
+    "ordinaryDouble": {
+      "pr": 6847,
+      "head": "be610fd6803e0b59cece09e268381f507a924a8b",
+      "newTargets": 4,
+      "sections": [
+        "FiniteGroupDoubleSubcategories 6.1–6.4"
+      ]
+    },
+    "geometricConsumer": {
+      "pr": 6773,
+      "head": "8853f1a02463cfa39c895815adc47ea4a878555a",
+      "change": "Moved complete existing Vafa/common-level and braided spherical-cover text to original #6418; no duplicate supplier-file edits remain"
+    }
+  },
+  "newMathematicalTargets": 10,
+  "combinedAudit": {
+    "sections": {
+      "FiniteGroupDoubleSubcategories": 26,
+      "InductionRestriction": 2,
+      "BasedRingsAndFusionGradings": 3,
+      "BraidedFusionAndModularData": 2,
+      "FusionArithmeticAndLifting": 1
+    },
+    "newTargets": 34,
+    "newCentralSeriesTargets": 7,
+    "newNilpotentDivisibilityTargets": 3,
+    "directEdges": 247,
+    "supplierRoadmaps": 10,
+    "newTargetCycles": 0,
+    "sourceLabels": {
+      "NNW": [
+        "beta-defn",
+        "beta-reln",
+        "Gamma",
+        "d",
+        "lem-twisted",
+        "definition of twisted S(K,H,B)",
+        "FR",
+        "lem-KE",
+        "centralize",
+        "abelian subcat. is fusion",
+        "inv-bichar",
+        "rem:G-inv",
+        "four-relns",
+        "gamma beta relation 1",
+        "lemma:nu-beta-reln",
+        "lem-dimS",
+        "lemma:twisted-prime",
+        "prop-HDKD",
+        "lem-E",
+        "BD-defn",
+        "BD-alternate",
+        "bijection",
+        "theorem:twisted-main",
+        "prop:subcat",
+        "prop:subcat prime",
+        "prop:intersection and join",
+        "intersection and join",
+        "prop:Mueger center of S(K,H,B)",
+        "prop:z2",
+        "prop:sil",
+        "lemma:noname prime",
+        "S(K,H,B) is nondegenerate iff",
+        "thm:nondegenerate",
+        "prop:gauss sum",
+        "p^n",
+        "remark:braided",
+        "used in proof",
+        "interpretation",
+        "gens. of S(K,H,1)",
+        "adjoint of S(K,H,1)",
+        "centralize''"
+      ],
+      "GN": [
+        "key step",
+        "low = centralizer up",
+        "upp=low",
+        "cor2",
+        "com",
+        "comfus",
+        "lower central series",
+        "low central series",
+        "coad in adco",
+        "constructing a Aset",
+        "action of A",
+        "inductive step",
+        "inequality",
+        "lemma1",
+        "cor1",
+        "long remark",
+        "nilpotent divisibility"
+      ],
+      "Z": [
+        "pro4.3"
+      ]
+    },
+    "sourceLabelCount": 59,
+    "sourceSha256": {
+      "NNW": "e1ea7f61be2cdeadb526d28a75b301a81589c9a8837a0c1984f4b632c078091c",
+      "GN": "9f8a6f7bd62c514819aa650fe6fc3b5ba32fe4ef723d0024dcc26dd0ace96942",
+      "Z": "07b2b347f4a769b97e8f6045e27edb5b379293c0b86ed4c7b0da471756587bfc"
+    },
+    "missing": [],
+    "unmergedGenericSupplier": 6418,
+    "limits": "Direct section/source-label and new-target-cycle audit, not mathematical proof verification or full upstream dependency closure"
+  },
+  "finiteControls": "central-series-finite-controls-20261217.json",
+  "ownerAudit": {
+    "openPrs": 48,
+    "missingHeads": 0,
+    "newHeadingCollisions": 0,
+    "scope": "New section headings absent on pinned main, across available original PR heads; title differences require mathematical inspection. Forbidden path metadata excluded before reading."
+  },
+  "sourceReadScope": {
+    "GN": "Original TeX math/0610726v1: complete lower commutator/endpoint comparison, based-module decomposition/divisibility and positive modular centralizer/series proofs; not the entire paper",
+    "NNW": "Original TeX 0810.0032v2 §4.3: complete generators, adjoint triple and unlabelled two-part central-series corollary"
+  },
+  "mathematicalGuards": [
+    "Pseudounitary modular positive spherical structure for projective-centralizer equality",
+    "Commutative fusion ring for lower commutator closure; based-module divisibility does not assume commutativity",
+    "Transpose duality law for finite based modules, distinct from arbitrary positive modules",
+    "Module dimension ray rescaling and normalized squared-ratio statements distinguished",
+    "Ordinary double only for explicit group central-series formulas",
+    "Class compared only when nilpotent, Vec class zero",
+    "Unlabelled source corollary located by predecessor label and displayed formula, without an invented number"
+  ],
+  "comments": [
+    7790561092,
+    7790562314,
+    7790629761,
+    7790631095,
+    7790681878
+  ],
+  "localLean": "not run",
+  "localPython": "not run",
+  "proofCompletion": "not claimed",
+  "CI": "New heads pending; remote CI checks admitted signatures, not theorem proofs",
+  "limits": [
+    "Targeted direct-heading/source-label and small finite-group controls are not independent full mathematical review",
+    "Cross-PR heading audit does not check differing edits to pre-existing headings",
+    "The original historical EGNO 1230-node ledger and citation counts are unchanged"
+  ],
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex",
+  "latestUpdate": {
+    "observedUTCMinus6": "2026-12-16 18:44:38 UTC-6",
+    "newMathematicalTargetsThisContinuation": 11,
+    "genericNewTargets": 7,
+    "ordinaryDoubleNewTargets": 4,
+    "genericHead": "55505f699eedf81fcb7f5ab6189d65183e30a1bd",
+    "ordinaryDoubleHead": "277de91f7cfd7ad50c04eecaf5ed4906dd2641e1",
+    "addedSection": "BraidedFusionAndModularData 4.6: perfect modular monodromy pairing U(C)≃G(C)∨",
+    "ordinaryDoubleRefinement": "U(Rep(D(G)))≃Z(G)∨×G/[G,G], with actual invertible-object comparison",
+    "sourceLocatorCorrection": "GN positive modular central-series subsection is §6.2, not §6.3; verified original TeX headings",
+    "combinedAudit": {
+      "sections": {
+        "FiniteGroupDoubleSubcategories": 26,
+        "InductionRestriction": 2,
+        "BasedRingsAndFusionGradings": 3,
+        "BraidedFusionAndModularData": 3,
+        "FusionArithmeticAndLifting": 1
+      },
+      "newTargets": 35,
+      "newCentralSeriesTargets": 7,
+      "newNilpotentDivisibilityTargets": 3,
+      "newModularUniversalGradingTargets": 1,
+      "directEdges": 257,
+      "supplierRoadmaps": 10,
+      "newTargetCycles": 0,
+      "sourceLabels": {
+        "NNW": [
+          "beta-defn",
+          "beta-reln",
+          "Gamma",
+          "d",
+          "lem-twisted",
+          "definition of twisted S(K,H,B)",
+          "FR",
+          "lem-KE",
+          "centralize",
+          "abelian subcat. is fusion",
+          "inv-bichar",
+          "rem:G-inv",
+          "four-relns",
+          "gamma beta relation 1",
+          "lemma:nu-beta-reln",
+          "lem-dimS",
+          "lemma:twisted-prime",
+          "prop-HDKD",
+          "lem-E",
+          "BD-defn",
+          "BD-alternate",
+          "bijection",
+          "theorem:twisted-main",
+          "prop:subcat",
+          "prop:subcat prime",
+          "prop:intersection and join",
+          "intersection and join",
+          "prop:Mueger center of S(K,H,B)",
+          "prop:z2",
+          "prop:sil",
+          "lemma:noname prime",
+          "S(K,H,B) is nondegenerate iff",
+          "thm:nondegenerate",
+          "prop:gauss sum",
+          "p^n",
+          "remark:braided",
+          "used in proof",
+          "interpretation",
+          "gens. of S(K,H,1)",
+          "adjoint of S(K,H,1)",
+          "centralize''"
+        ],
+        "GN": [
+          "key step",
+          "low = centralizer up",
+          "upp=low",
+          "cor2",
+          "com",
+          "comfus",
+          "lower central series",
+          "low central series",
+          "coad in adco",
+          "constructing a Aset",
+          "action of A",
+          "inductive step",
+          "inequality",
+          "lemma1",
+          "cor1",
+          "long remark",
+          "invertible",
+          "action of Aut",
+          "Schneider's iso",
+          "Phi to h",
+          "ss=s",
+          "nilpotent divisibility"
+        ],
+        "Z": [
+          "pro4.3"
+        ]
+      },
+      "sourceLabelCount": 64,
+      "sourceSha256": {
+        "NNW": "e1ea7f61be2cdeadb526d28a75b301a81589c9a8837a0c1984f4b632c078091c",
+        "GN": "9f8a6f7bd62c514819aa650fe6fc3b5ba32fe4ef723d0024dcc26dd0ace96942",
+        "Z": "07b2b347f4a769b97e8f6045e27edb5b379293c0b86ed4c7b0da471756587bfc"
+      },
+      "missing": [],
+      "unmergedGenericSupplier": 6418,
+      "limits": "Direct section/source-label and new-target-cycle audit, not mathematical proof verification or full upstream dependency closure"
+    },
+    "ownerAudit": {
+      "openPrs": 48,
+      "missingHeads": [],
+      "candidateCollisions": [],
+      "scope": "New section headings absent on pinned main, across available original PR heads; title differences require mathematical inspection. Forbidden path metadata excluded before reading."
+    },
+    "verifiedBuilds": {
+      "6418": {
+        "head": "e8043adbde5126d9fb48a6c60ea40fdc4fdfa194",
+        "job": 153936041863,
+        "conclusion": "success",
+        "startUTCMinus6": "2026-12-16 18:38:06",
+        "finishUTCMinus6": "2026-12-16 18:38:32",
+        "validate": "success",
+        "sections": "success",
+        "limits": "Current head 55505f699 has a later documentation-only modular grading addition, pending CI"
+      },
+      "6773": {
+        "head": "8853f1a02463cfa39c895815adc47ea4a878555a",
+        "job": 153934557238,
+        "conclusion": "success",
+        "startUTCMinus6": "2026-12-16 18:35:18",
+        "finishUTCMinus6": "2026-12-16 18:35:37",
+        "validate": "success",
+        "sections": {
+          "job": 153934557208,
+          "unresolved": 11,
+          "cycles": 0,
+          "otherFormatErrors": 0,
+          "suppliers": [
+            6418,
+            6769,
+            6771
+          ],
+          "limits": "Actual diagnostics read, all are declared unmerged suppliers"
+        }
+      },
+      "6849": {
+        "head": "4a01deda9b0801c6df977e63bb54da791359b2e3",
+        "job": 153917676460,
+        "conclusion": "success",
+        "startUTCMinus6": "2026-12-16 18:11:04",
+        "finishUTCMinus6": "2026-12-16 18:39:50",
+        "validate": "success",
+        "sections": {
+          "job": 153917677352,
+          "unresolved": 21,
+          "cycles": 0,
+          "otherFormatErrors": 0,
+          "suppliers": [
+            6845,
+            6847
+          ],
+          "limits": "Actual diagnostics read before this update; all are declared unmerged suppliers"
+        }
+      }
+    },
+    "comments": [
+      7790821821,
+      7790823114,
+      7790824543,
+      7790825918,
+      7790829008
+    ],
+    "proofs": "not claimed"
+  }
+}

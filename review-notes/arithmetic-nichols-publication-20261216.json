@@ -56,5 +56,13 @@
     "validate": "SUCCESS",
     "sections": "35 genuine unmerged supplier references",
     "comment": 7790125598
+  },
+  "latestUpdate": {
+    "head": "e8d403a06a48319a7cd1f47661c8b5b1364d4f41",
+    "change": "Nonmodular character supplier and consumer moved from 4.7 to 4.8; #6792 retains 4.7",
+    "comment": 7790486205,
+    "observedUTCMinus6": "2026-12-16 18:40:59 UTC-6",
+    "CI": "new head pending",
+    "historicalPublicationFields": "Preserved; earlier counts/checks belong to their recorded heads"
   }
 }

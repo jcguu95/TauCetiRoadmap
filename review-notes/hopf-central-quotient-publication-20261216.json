@@ -63,5 +63,13 @@
     "published": "2026-12-16 17:48"
   },
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
-  "assistance": "aided by Muse Spark and Codex"
+  "assistance": "aided by Muse Spark and Codex",
+  "latestUpdate": {
+    "head": "6603bb812e141d54c798f82ff78d79939ccdbb09",
+    "change": "Finite nonsemisimple braided layer moved from 4.1–4.7 to 5.1–5.7; all internal and HopfCentral references updated",
+    "comment": 7790485062,
+    "observedUTCMinus6": "2026-12-16 18:40:59 UTC-6",
+    "CI": "new head pending",
+    "historicalPublicationFields": "Preserved; earlier counts/checks belong to their recorded heads"
+  }
 }

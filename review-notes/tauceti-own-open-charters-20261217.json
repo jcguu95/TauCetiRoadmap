@@ -1,0 +1,290 @@
+[
+  {
+    "headRefOid": "96879a639468535e3ee634eb3b3d928135adce7e",
+    "number": 6852,
+    "title": "Finite reduced YD doubles and prime ribbon H categories",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6852"
+  },
+  {
+    "headRefOid": "4a01deda9b0801c6df977e63bb54da791359b2e3",
+    "number": 6849,
+    "title": "Semisimple central double quotients and explicit prime factors",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6849"
+  },
+  {
+    "headRefOid": "277de91f7cfd7ad50c04eecaf5ed4906dd2641e1",
+    "number": 6847,
+    "title": "Finite-group double subcategories and prime factors",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6847"
+  },
+  {
+    "headRefOid": "6603bb812e141d54c798f82ff78d79939ccdbb09",
+    "number": 6845,
+    "title": "Central Hopf quotients and finite ribbon centralizers",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6845"
+  },
+  {
+    "headRefOid": "86c18bdc95d9d54c33020223c1fd1882d191b3d2",
+    "number": 6843,
+    "title": "Fiber functors on equivariantizations and coherent Clifford data",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6843"
+  },
+  {
+    "headRefOid": "e8d403a06a48319a7cd1f47661c8b5b1364d4f41",
+    "number": 6841,
+    "title": "Arithmetic Nichols rigidity and positive-characteristic pointed generation",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6841"
+  },
+  {
+    "headRefOid": "5bd951b9dbbc4efd482743fd64c650dc04c20a10",
+    "number": 6838,
+    "title": "Coherent Hopf bi-Galois foldings and graded representations",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6838"
+  },
+  {
+    "headRefOid": "613631eeda4922d7a013e2ca6dbe81c0fcccc1e2",
+    "number": 6835,
+    "title": "Specify odd-order Nichols support and integral obstruction library",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6835"
+  },
+  {
+    "headRefOid": "6be06dd147587d92f7d84151f18336ce47a5d67d",
+    "number": 6833,
+    "title": "Add principal diagonal Hopf liftings and comodule equivalences roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6833"
+  },
+  {
+    "headRefOid": "8a1a9900c454a858bad6df2859856d9a2d1c4fe3",
+    "number": 6828,
+    "title": "Add Deligne abelian envelopes and tensor ideal roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6828"
+  },
+  {
+    "headRefOid": "e03c70e543fce0038aa6844e17fbdbae869554a5",
+    "number": 6822,
+    "title": "Specify diagonal Nichols presentations and pointed Hopf generation",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6822"
+  },
+  {
+    "headRefOid": "42308638019655e1aec7fd4e9783e42f4b82a4ca",
+    "number": 6817,
+    "title": "Specify Brauer–Picard homotopy classification and higher-groupoid nerves",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6817"
+  },
+  {
+    "headRefOid": "d1860fdf049f3837c3b7454a6d624c82ea2d8d3d",
+    "number": 6810,
+    "title": "Specify CS5 braid computation and circuit fault-tolerance suppliers",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6810"
+  },
+  {
+    "headRefOid": "9684c7a93099b54e32f6c79e9ea0ffc175473a9f",
+    "number": 6798,
+    "title": "Specify topological quantum order and spectral stability",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6798"
+  },
+  {
+    "headRefOid": "108139c0124f6e1ef59ef65f9bfd19fc022220c5",
+    "number": 6794,
+    "title": "Specify modular functors, anomaly correction and genus-zero reconstruction",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6794"
+  },
+  {
+    "headRefOid": "4da4f0bd5e90e78ee7cfc631c8e2effa377c23ff",
+    "number": 6792,
+    "title": "Unipotent character sheaves over finite fields and all pure inner forms",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6792"
+  },
+  {
+    "headRefOid": "04c6b6f8b11c5fa9ebf064b43339599fa0874439",
+    "number": 6789,
+    "title": "General SL_N tensor reconstruction and complex determinant model",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6789"
+  },
+  {
+    "headRefOid": "909aba870da8d6fc82642e20c5354c2cc95cf7bc",
+    "number": 6785,
+    "title": "Accessible tensor towers, localization necessity and compact reconstruction",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6785"
+  },
+  {
+    "headRefOid": "bc6a4c261a3ed852a113264d1dd8bb7bcb3b36e5",
+    "number": 6778,
+    "title": "Add finite type-A VOA realization and quantum W-algebra roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6778"
+  },
+  {
+    "headRefOid": "8853f1a02463cfa39c895815adc47ea4a878555a",
+    "number": 6773,
+    "title": "Specify geometric braided functors and braid semisimplicity",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6773"
+  },
+  {
+    "headRefOid": "7bfbea6e7fbf50bc952c0d81429554a3a7513d02",
+    "number": 6771,
+    "title": "Specify canonical tensor deformations of local systems",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6771"
+  },
+  {
+    "headRefOid": "2428a6a61f612b9ce6b6a3698d2d47262c133398",
+    "number": 6769,
+    "title": "Extend InductionRestriction with finite-index semisimplicity transfer",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6769"
+  },
+  {
+    "headRefOid": "55c9e68c7c6d166a6248311a09abf85b2a6fcd3b",
+    "number": 6766,
+    "title": "Universal abelian tensor factorizations",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6766"
+  },
+  {
+    "headRefOid": "ac909ef4803204be035a8928ad6bee231a563032",
+    "number": 6764,
+    "title": "Constructive tensor endomorphism localizations",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6764"
+  },
+  {
+    "headRefOid": "b92a213305bc9d6e78499862f3a5edfe725d72b0",
+    "number": 6762,
+    "title": "G2 tensor-category reconstruction with corrected small levels",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6762"
+  },
+  {
+    "headRefOid": "833bfafd4ce1ceee797ffc4d8aa2b0b74672f718",
+    "number": 6759,
+    "title": "Cubic braid algebras and G2 path rigidity",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6759"
+  },
+  {
+    "headRefOid": "a62a09960fcda9d2566c7656a8484fce7648f93b",
+    "number": 6755,
+    "title": "Specify polynomial G2 bases, recognition and pivotal deformations",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6755"
+  },
+  {
+    "headRefOid": "b5daf0584c9f05722f1b4940ae0eca604e48fb90",
+    "number": 6738,
+    "title": "Add Deligne skein recognition and deformation roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6738"
+  },
+  {
+    "headRefOid": "d9e233c66d427a75b96d8386ac3b76920b3b8f16",
+    "number": 6729,
+    "title": "Add finite-group lattice anyon roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6729"
+  },
+  {
+    "headRefOid": "56fc70a8c92c7e4e711a6705234bed41e6ac32fd",
+    "number": 6725,
+    "title": "Add graded centres and graph-HQFT comparison roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6725"
+  },
+  {
+    "headRefOid": "0fb6812d1896054b95fba35e0c8b7bc2be534fa9",
+    "number": 6723,
+    "title": "Add SU(d)-type unitary reconstruction roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6723"
+  },
+  {
+    "headRefOid": "31eb8d8814feb855f606bab670ddcfeaf6e1afed",
+    "number": 6721,
+    "title": "Unipotent character sheaves and modular packets: seven sections",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6721"
+  },
+  {
+    "headRefOid": "37baa516283a7c1828709b4fc18f8ca997785b46",
+    "number": 6718,
+    "title": "Specify the Turaev-Viro ribbon-centre TQFT comparison",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6718"
+  },
+  {
+    "headRefOid": "8caf0552029cd09c680472f2e34e8888e5e3bf4f",
+    "number": 6715,
+    "title": "Add crossed-module homotopy state-sum roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6715"
+  },
+  {
+    "headRefOid": "c047a2aee09292a01825f29212e5751c3c64a5fc",
+    "number": 6700,
+    "title": "Add weakly group-theoretical braid-image roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6700"
+  },
+  {
+    "headRefOid": "4e36205229df9909d34bb6e27825595cc553c4ab",
+    "number": 6695,
+    "title": "Add type-A Verlinde fusion reconstruction roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6695"
+  },
+  {
+    "headRefOid": "cc4684538f038c84e6f11c8c122de401e357fe11",
+    "number": 6691,
+    "title": "Specify finite-group central algebras, local modules and characters",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6691"
+  },
+  {
+    "headRefOid": "35749890cbbe387c7fe7467b470917b491bda5f5",
+    "number": 6689,
+    "title": "Specify full centres, algebra Morita classes and categorical modular invariants",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6689"
+  },
+  {
+    "headRefOid": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b",
+    "number": 6687,
+    "title": "Specify finite braid images of twisted doubles and group-theoretical categories",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6687"
+  },
+  {
+    "headRefOid": "708c8cc42d922539c6517a198f0089c15a2340ea",
+    "number": 6681,
+    "title": "Specify Turaev-Viro state sums and projector state spaces",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6681"
+  },
+  {
+    "headRefOid": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+    "number": 6675,
+    "title": "Specify Reshetikhin-Turaev surgery invariants",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6675"
+  },
+  {
+    "headRefOid": "2727390f38b643a25edf4e0fc4d0bff9c7a2aa13",
+    "number": 6631,
+    "title": "Extend finite-tensor Morita theory with induction, duality and Lagrange",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631"
+  },
+  {
+    "headRefOid": "2b5b6de53f957552f21ba95a0b2c1df375b2428d",
+    "number": 6630,
+    "title": "Specify general monoidal strictification and categorical groups",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630"
+  },
+  {
+    "headRefOid": "8f46995ab03ed0dad52b81f7c4e19ecf16c1713b",
+    "number": 6434,
+    "title": "Clarify VOA translation, morphism and weak-module transplant interfaces",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6434"
+  },
+  {
+    "headRefOid": "337296f8efbb324fdead61a9965ed794bd261207",
+    "number": 6420,
+    "title": "Add Drinfeld associators and quantization roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6420"
+  },
+  {
+    "headRefOid": "30018ba5cdc56415590f4f8aa4c865e1a3851d5b",
+    "number": 6419,
+    "title": "Add Deligne interpolation categories roadmap",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419"
+  },
+  {
+    "headRefOid": "55505f699eedf81fcb7f5ab6189d65183e30a1bd",
+    "number": 6418,
+    "title": "Add finite and fusion tensor-category roadmap extensions",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418"
+  },
+  {
+    "headRefOid": "36fcc05877e7a9c82ed2ba9c0bc2cef70f232375",
+    "number": 5469,
+    "title": "Specify finite-group double modular data and rank-bounded finiteness",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/5469"
+  }
+]

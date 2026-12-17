@@ -16,48 +16,142 @@
     "BraidedFusionAndModularData 4.1: Vafa determinant equations, exponent-matrix full-rank target, common finite level"
   ],
   "unmerged_suppliers": [
-    {"roadmap": "RepresentationTheory/InductionRestriction", "sections": ["5.4"], "pr": 6769},
-    {"roadmap": "CanonicalTensorDeformationsOfLocalSystems", "sections": ["0.1","2.1","2.2","3.1","3.2","4.1"], "pr": 6771}
+    {
+      "roadmap": "RepresentationTheory/InductionRestriction",
+      "sections": [
+        "5.4"
+      ],
+      "pr": 6769
+    },
+    {
+      "roadmap": "CanonicalTensorDeformationsOfLocalSystems",
+      "sections": [
+        "0.1",
+        "2.1",
+        "2.2",
+        "3.1",
+        "3.2",
+        "4.1"
+      ],
+      "pr": 6771
+    }
   ],
   "source": "Godfard 2507.06318v2 and 2406.07459v2 original TeX; EGNO 2015 7.21,8.18,9.1 as construction references",
   "vafa_original_book_proof_independently_reread": false,
   "new_admitted_native_signatures": 2,
   "finite_exact_integer_controls": {
-    "script":"check-vafa-exponent-controls.cjs",
-    "results":[
-      {"fusion_rules":"Fibonacci","equations":19,"rank":2,"chosen_minor_abs_det":5},
-      {"fusion_rules":"Semion","equations":19,"rank":2,"chosen_minor_abs_det":4},
-      {"fusion_rules":"Ising","equations":85,"rank":3,"chosen_minor_abs_det":16}
+    "script": "check-vafa-exponent-controls.cjs",
+    "results": [
+      {
+        "fusion_rules": "Fibonacci",
+        "equations": 19,
+        "rank": 2,
+        "chosen_minor_abs_det": 5
+      },
+      {
+        "fusion_rules": "Semion",
+        "equations": 19,
+        "rank": 2,
+        "chosen_minor_abs_det": 4
+      },
+      {
+        "fusion_rules": "Ising",
+        "equations": 85,
+        "rank": 3,
+        "chosen_minor_abs_det": 16
+      }
     ],
-    "claim":"Known twist phases satisfy every exponent relation and the selected determinant exponent; not a general theorem or Lean proof"
+    "claim": "Known twist phases satisfy every exponent relation and the selected determinant exponent; not a general theorem or Lean proof"
   },
   "local_lean_run": false,
   "git_diff_check": true,
   "lean_elaboration_claimed": false,
   "proof_claimed": false,
-  "requested_and_observed_labels": ["awaiting-review","awaiting-dependencies"],
-  "label_comments": [7783172292,7783173725],
+  "requested_and_observed_labels": [
+    "awaiting-review",
+    "awaiting-dependencies"
+  ],
+  "label_comments": [
+    7783172292,
+    7783173725
+  ],
   "previous_head_checks": {
     "head": "9a423469d81e008a74535930e05355b902861a98",
-    "build": {"status":"IN_PROGRESS","job":153732821130},
-    "validate": {"status":"IN_PROGRESS","job":153732820880},
-    "sections": {"status":"COMPLETED","conclusion":"FAILURE","job":153732821515,
-      "unresolved":11,"cycles":0,"other_format_errors":0,
-      "unmerged_supplier_references":10,
-      "genuine_missing_supplier":"BraidedFusionAndModularData 4.1"}
+    "build": {
+      "status": "IN_PROGRESS",
+      "job": 153732821130
+    },
+    "validate": {
+      "status": "IN_PROGRESS",
+      "job": 153732820880
+    },
+    "sections": {
+      "status": "COMPLETED",
+      "conclusion": "FAILURE",
+      "job": 153732821515,
+      "unresolved": 11,
+      "cycles": 0,
+      "other_format_errors": 0,
+      "unmerged_supplier_references": 10,
+      "genuine_missing_supplier": "BraidedFusionAndModularData 4.1"
+    }
   },
   "supplier_fix": {
-    "head":"167492b6dd4b20a0559a3fcb54c718fd20b029dd",
-    "comment":7783296779,
-    "change":"Supply Vafa 4.1 in same PR, with native integer determinant signature and Fibonacci/pointed controls",
-    "checks":"New-head log read: Vafa missing-supplier error gone, ten unmerged supplier references remain"
+    "head": "167492b6dd4b20a0559a3fcb54c718fd20b029dd",
+    "comment": 7783296779,
+    "change": "Supply Vafa 4.1 in same PR, with native integer determinant signature and Fibonacci/pointed controls",
+    "checks": "New-head log read: Vafa missing-supplier error gone, ten unmerged supplier references remain"
   },
   "checks": {
-    "build":{"status":"IN_PROGRESS","job":153736145864},
-    "validate":{"status":"COMPLETED","conclusion":"SUCCESS","job":153735945792},
-    "sections":{"status":"COMPLETED","conclusion":"FAILURE","job":153735945228,
-      "changed_readmes":3,"unresolved":10,"cycles":0,"other_format_errors":0,
-      "finding":"All ten references to unmerged #6769 and #6771; actual new-head log independently read"}
+    "build": {
+      "status": "IN_PROGRESS",
+      "job": 153736145864
+    },
+    "validate": {
+      "status": "COMPLETED",
+      "conclusion": "SUCCESS",
+      "job": 153735945792
+    },
+    "sections": {
+      "status": "COMPLETED",
+      "conclusion": "FAILURE",
+      "job": 153735945228,
+      "changed_readmes": 3,
+      "unresolved": 10,
+      "cycles": 0,
+      "other_format_errors": 0,
+      "finding": "All ten references to unmerged #6769 and #6771; actual new-head log independently read"
+    }
   },
-  "disclosure":"aided by Muse Spark and Codex"
+  "disclosure": "aided by Muse Spark and Codex",
+  "latestUpdate": {
+    "head": "8853f1a02463cfa39c895815adc47ea4a878555a",
+    "change": "Duplicate Vafa/spherical-cover supplier edits moved into #6418; explicit unmerged consumer contract",
+    "comment": 7790631095,
+    "observedUTCMinus6": "2026-12-16 18:40:59 UTC-6",
+    "CI": "new head pending",
+    "historicalPublicationFields": "Preserved; earlier counts/checks belong to their recorded heads"
+  },
+  "latestVerifiedBuild": {
+    "head": "8853f1a02463cfa39c895815adc47ea4a878555a",
+    "job": 153934557238,
+    "conclusion": "success",
+    "startUTCMinus6": "2026-12-16 18:35:18",
+    "finishUTCMinus6": "2026-12-16 18:35:37",
+    "validate": "success",
+    "sections": {
+      "job": 153934557208,
+      "unresolved": 11,
+      "cycles": 0,
+      "otherFormatErrors": 0,
+      "suppliers": [
+        6418,
+        6769,
+        6771
+      ],
+      "limits": "Actual diagnostics read, all are declared unmerged suppliers"
+    },
+    "observedUTCMinus6": "2026-12-16 18:44:38 UTC-6",
+    "proofs": "Admitted signatures, not roadmap theorem proofs"
+  }
 }

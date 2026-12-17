@@ -1,0 +1,133 @@
+{
+  "controls": [
+    {
+      "group": "trivial",
+      "order": 1,
+      "classThroughThree": 0,
+      "steps": [
+        {
+          "n": 0,
+          "K": 1,
+          "H": 1,
+          "categoryDimension": 1
+        },
+        {
+          "n": 1,
+          "K": 1,
+          "H": 1,
+          "categoryDimension": 1,
+          "pointedDimension": 1
+        },
+        {
+          "n": 2,
+          "K": 1,
+          "H": 1,
+          "categoryDimension": 1
+        },
+        {
+          "n": 3,
+          "K": 1,
+          "H": 1,
+          "categoryDimension": 1
+        }
+      ]
+    },
+    {
+      "group": "C3",
+      "order": 3,
+      "classThroughThree": 1,
+      "steps": [
+        {
+          "n": 0,
+          "K": 3,
+          "H": 1,
+          "categoryDimension": 9
+        },
+        {
+          "n": 1,
+          "K": 1,
+          "H": 3,
+          "categoryDimension": 1,
+          "pointedDimension": 9
+        },
+        {
+          "n": 2,
+          "K": 1,
+          "H": 3,
+          "categoryDimension": 1
+        },
+        {
+          "n": 3,
+          "K": 1,
+          "H": 3,
+          "categoryDimension": 1
+        }
+      ]
+    },
+    {
+      "group": "S3",
+      "order": 6,
+      "classThroughThree": null,
+      "steps": [
+        {
+          "n": 0,
+          "K": 6,
+          "H": 1,
+          "categoryDimension": 36
+        },
+        {
+          "n": 1,
+          "K": 3,
+          "H": 1,
+          "categoryDimension": 18,
+          "pointedDimension": 2
+        },
+        {
+          "n": 2,
+          "K": 3,
+          "H": 1,
+          "categoryDimension": 18
+        },
+        {
+          "n": 3,
+          "K": 3,
+          "H": 1,
+          "categoryDimension": 18
+        }
+      ]
+    },
+    {
+      "group": "D8",
+      "order": 8,
+      "classThroughThree": 2,
+      "steps": [
+        {
+          "n": 0,
+          "K": 8,
+          "H": 1,
+          "categoryDimension": 64
+        },
+        {
+          "n": 1,
+          "K": 2,
+          "H": 2,
+          "categoryDimension": 8,
+          "pointedDimension": 8
+        },
+        {
+          "n": 2,
+          "K": 1,
+          "H": 8,
+          "categoryDimension": 1
+        },
+        {
+          "n": 3,
+          "K": 1,
+          "H": 8,
+          "categoryDimension": 1
+        }
+      ]
+    }
+  ],
+  "limits": "Four groups of at most eight elements; exact subgroup-series and quotient-centre recurrence controls, not general categorical proofs"
+}
