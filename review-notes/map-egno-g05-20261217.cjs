@@ -1,0 +1,66 @@
+const fs=require('fs'),assert=require('assert');
+const root='/private/tmp/tauceti-egno-roadmaps-20261215',notes=root+'/review-notes';
+const nodes=fs.readFileSync('/private/tmp/egno-g05-34-summaries-20261217.jsonl','utf8').trim().split('\n').map(JSON.parse);
+const native=(scope,module,checked=false)=>({scope,provider:'Mathlib',module,stage:checked?'native_source_checked':'native_candidate',proofStatus:'not_counted_here'});
+const owner=(scope,name,sections,pr=null)=>({scope,provider:'TauCetiRoadmap',roadmap:name,sections,stage:pr?'open_pr_specification':'main_roadmap_specification',pr,url:pr?'https://github.com/TauCetiProject/TauCetiRoadmap/pull/'+pr:null,proofStatus:'not_counted_here'});
+const mono=(scope,sections)=>owner(scope,'MonoidGradedMonoidalCategories',sections,6884);
+const morita=(scope,sections)=>owner(scope,'TensorMoritaAndCentres',sections,6631);
+const finite=(scope,sections)=>owner(scope,'FiniteTensorAndExactModuleCategories',sections);
+const gr=(scope,sections)=>owner(scope,'GrCategoriesAndCrossedModules',sections,6630);
+const concrete=(scope,sections)=>owner(scope,'ConcreteFusionCategories',sections);
+const rows={};
+const put=(n,p,r=[])=>rows[n]={providers:p,remainingSourceQuestions:r};
+put('2.3.1',[native('Cartesian product in sets and structured-set categories','Mathlib.CategoryTheory.Monoidal.OfHasFiniteProducts')],['Match finite sets, groups and topological spaces separately; a generic finite-product construction is not a wordwise book comparison.']);
+put('2.3.2',[native('Finite biproduct/direct-sum tensor via product comparison','Mathlib.CategoryTheory.Monoidal.OfHasFiniteProducts')],['Make the biproduct tensor, zero unit and associator component comparison explicit under the additive hypothesis.']);
+put('2.3.3',[native('All k-vector spaces and R-modules, ordinary tensor','Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic',true),mono('Finite-total k-vector spaces at the trivial monoid',['0.2'])],['The arbitrary commutative-ring finite-type subcategory is a separate native candidate; the field-only new roadmap does not replace it.']);
+put('2.3.4',[native('All and finite-dimensional discrete group representations with diagonal action','Mathlib.Algebra.Category.Rep.Monoidal')],['Check actual current all/fd Rep signatures and the distinction between these two categories.']);
+put('2.3.5',[native('Lie algebra representation via universal enveloping modules','Mathlib.Algebra.Lie.UniversalEnveloping'),owner('Flat Hopf comodules and affine groupoid representations','TannakianCategories',['1.1','2.1'])],['Rational/algebraic representations of affine/proalgebraic groups are not ordinary abstract-group representations. A precise provider for each of the proalgebraic and Lie module-tensor comparisons still needs source qualification.']);
+put('2.3.6',[mono('Scalar skeleton, all/fd monoid grading and non-full scalar inclusion',['0.1','0.2','1.1','1.2'])]);
+put('2.3.7',[gr('Nontrivial group action on the scalar endomorphism group',['0.2','1.1'])],['Preserve tensor scalar a·g(b), not the trivial-action scalar skeleton of #6884.']);
+put('2.3.8',[mono('All/fd unnormalized group-cocycle graded models',['3.1']),owner('Normalized rigid finite-projective group model','PivotalSpherical',['8.1'])]);
+put('2.3.9',[mono('Actual nonidentity unitors for unnormalized cocycles',['3.1'])]);
+put('2.3.10',[mono('Explicit normalization/gauge transports',['3.1','3.2']),owner('Normalized group-cohomology equivalence','PivotalSpherical',['8.1'])]);
+put('2.3.11',[gr('General categorical groups and their cocycle models',['0.1','0.2','1.1','1.3'])]);
+put('2.3.12',[morita('Source-ordered all endofunctors and additive/exact restrictions',['0.3']),native('Native reversed-composition endofunctor tensor','Mathlib.CategoryTheory.Monoidal.End',true)]);
+put('2.3.13',[morita('Associative algebra bimodules and tensor/endofunctor comparison',['0.1','0.3'])],['QCoh on schemes, the affine comparison, coherent sheaves on noetherian schemes, vector bundles and local systems are distinct geometric cases. The bimodule provider does not cover them.']);
+put('2.3.14',[],['Geometric unframed tangle embeddings/isotopy/composition need a dedicated qualified source and actual geometry provider; an abstract ribbon/Temperley–Lieb diagram category is insufficient.']);
+put('2.3.15',[],['Well-defined geometric tangle tensor, associator and empty unit depend on the preceding actual embedding/isotopy model.']);
+put('2.5.1',[native('Forgetful, subgroup restriction and group-homomorphism pullback of representations','Mathlib.Algebra.Category.Rep.Monoidal')],['Read and match the current strong monoidal functor signatures; ordinary underlying restriction is insufficient.']);
+put('2.5.2',[mono('Pushforward along arbitrary monoid maps, including trivial target',['2.1'])]);
+put('2.5.3',[morita('Bimodule V tensoring on left A-modules into source End',['0.3'])]);
+put('2.5.4',[morita('Finite-dimensional k-linear right-exact Eilenberg–Watts',['0.3'])],['Explicit k-linearity is essential; right-exact is not exact. Current TauCeti Eilenberg–Watts exists but is absent at the roadmap pin.']);
+put('2.5.5',[morita('All modules with inductive-limit/colimit preservation',['0.3'])],['Do not conclude the unrestricted theorem from right exactness alone.']);
+put('2.5.6',[mono('All monoidal identity endomorphisms S →* k, including zeros',['2.2','2.3'])]);
+put('7.4.1',[finite('Regular category action and restriction/transport',['1.1'])],['Match the explicit regular action and subcategory restriction constraints against the source, rather than relying only on a generic carrier.']);
+put('7.4.2',[finite('Finite Deligne product carrier',['0.4']),morita('Bimodule/category-action tensor product and source tensor reversal',['2.1'])],['Make the left-right regular action (X,Y,Z) ↦ X⊗Z⊗Y and extension from decomposables explicit. Tensor reversal must not reverse arrows.']);
+put('7.4.3',[morita('Bimodule categories as actions of C⊠D^rev',['2.1']),finite('Deligne product and linear module functors',['0.4','1.1'])]);
+put('7.4.4',[morita('Opposite/dual bimodule and action reversal in the Morita interface',['2.1','2.2'])],['Audit M∨ and the two transported actions; arrow opposite and reversed tensor are different operations.']);
+put('7.4.5',[morita('Multitensor component exchange',['2.4']),finite('Projectivity and components',['2.1'])],['The regular off-diagonal block actions need their own explicit component formulas; general exchange alone is not a source-shaped example.']);
+put('7.4.6',[morita('Source End and finite k-linear Eilenberg–Watts at A=k',['0.3']),finite('Module actions and functor transport',['1.1'])],['The historical summary writes an ambiguous End_C(M). Verify the actual book notation and action↔fibre-functor bijection; do not certify that subscript from the retained summary.']);
+put('7.4.7',[finite('Transport/restriction of module actions along tensor functors',['1.1']),morita('Source composition order for left tensoring',['0.3'])],['Spell out action F(X)⊗Y, tensorator and unit maps.']);
+put('7.4.8',[finite('Actual coherence in transported actions',['1.1'])],['Record the associativity scalar/map and unit constraint, including their orientation, not merely existence of an action.']);
+put('7.4.9',[owner('Native projective multiplier and twisted group algebra','InductionRestriction',['7.2','7.3']),concrete('Finite pointed-module/Morita comparison context',['1.1','1.2']),morita('Morita transport between Rep(G) and Vec_G',['2.2'])],['The explicit Rep(G)-action on projective Repψ(L) and exhaustion must preserve the source field/semisimplicity assumptions and multiplier convention.']);
+put('7.4.10',[owner('Weak discrete actions and equivariant objects','TensorGroupActionsAndEquivariantization',['0.1','1.1']),concrete('Stabilizer/cocycle reconstruction of pointed module categories',['1.1','1.2'])],['The direct coinduced cocycle/Shapiro presentation should be matched separately; an alternative algebra-object proof is not literally the same presentation.']);
+put('7.4.11',[concrete('Corrected subgroup-conjugacy and cohomology criterion',['1.2'])],['For L′=gLg⁻¹ the cocycle on L′ is ψ(g⁻¹xg,g⁻¹yg). The retained summary has ambiguous domains; do not copy its expression as a checked book quote.']);
+put('7.4.12',[morita('Morita explanation of the two parametrizations',['2.2']),concrete('Pointed subgroup/cocycle parametrization',['1.2'])]);
+put('7.4.13',[native('Tensoring finite-dimensional vectors with all vector spaces','Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic',true)],['Write the actual restriction action and coherence on the all-dimensional target; finite-category roadmaps do not supply its finiteness and must not assume it.']);
+assert.equal(nodes.length,34);assert.equal(Object.keys(rows).length,34);
+for(const n of nodes){assert(rows[n.number],n.number);}
+const records=nodes.map(n=>({...n,...rows[n.number],sourceStatus:'historical_summary_and_locator; primary_book_not_reread',semanticCertification:'not_claimed',translationRelation:'provider_scope_mapping_only',proofCompletion:'not_assessed'}));
+const cp=require('child_process'), supplierContracts=[];
+const seen=new Set();
+for(const n of records)for(const p of n.providers.filter(p=>p.provider==='TauCetiRoadmap')) {
+ const key=p.roadmap;if(seen.has(key))continue;seen.add(key);
+ const file='TauCetiRoadmap/'+key+'/README.md';
+ const content=cp.execFileSync('git',['show','HEAD:'+file],{cwd:root,encoding:'utf8'});
+ const ids=new Set([...content.matchAll(/^### (\d+\.\d+[a-z]?)\b/gm)].map(m=>m[1]));
+ const required=[...new Set(records.flatMap(r=>r.providers.filter(q=>q.roadmap===key).flatMap(q=>q.sections)))];
+ for(const id of required)assert(ids.has(id),key+' missing '+id);
+ supplierContracts.push({roadmap:key,path:file,sections:required,source:'aggregate HEAD original/main scopes',missing:0});
+}
+const counts={};for(const n of records){const s=n.number.split('.').slice(0,2).join('.');counts[s]=(counts[s]||0)+1;}
+const now=new Date().toISOString();const result={schemaVersion:1,goalStatus:'active',observedAtUtc:now,observedAtUtcMinus6:new Date(Date.parse(now)-6*3600e3).toISOString().replace('T',' ').slice(0,19)+' UTC−6',sourceId:'EGNO-AMS-2015-PRINT',sourceScope:'Retained historical chapter ledgers; current supplier scopes checked where cited',counts,supplierContracts,records,
+ summary:{total:34,withMappedProvider:records.filter(r=>r.providers.length).length,withoutMappedProvider:records.filter(r=>!r.providers.length).map(r=>r.number),primaryStatementsCertified:0,proofsCounted:0},
+ caveat:'Provider presence means a native candidate or roadmap specification, not exact EGNO equality, full-case coverage, elaboration or a proof. Remaining questions may be comparison details rather than absent general mathematics.'};
+fs.writeFileSync(notes+'/egno-g05-item-mapping-20261217.json',JSON.stringify(result,null,2)+'\n');
+console.log(JSON.stringify({counts,summary:result.summary}));

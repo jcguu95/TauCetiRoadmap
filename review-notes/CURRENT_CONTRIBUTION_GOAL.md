@@ -174,6 +174,16 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Next concrete work queue
 
+The elementary G05 inventory is now [itemized for all 34 nodes](egno-g05-item-mapping-20261217.json):
+15 in §2.3, six in §2.5 and 13 in §7.4. Thirty-two have a related native
+candidate or main/proposed roadmap provider; geometric tangle Examples
+2.3.14–2.3.15 have no qualified provider in this pass. Every record retains
+its historical source locator and distinguishes provider scope from primary
+statement fidelity and proof completion. Multi-case examples still include
+unqualified geometric/proalgebraic branches. Continue qualifying those
+branches and explicit module-action comparison details, instead of treating
+the 32 provider mappings as completed translations.
+
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
 2. Finish new-head CI/review for #6884/#6879/#6871/#6418/#6631. Repaired #6873 and #6876

@@ -478,3 +478,12 @@ failures or absent builds. Repaired #6873 and #6876 builds finished
 at 22:12:02 and 22:11:12 UTC−6 respectively. #6876 retains only its
 six declared unmerged supplier section findings. This is interface
 elaboration evidence, not completed proofs.
+
+G05 now has [34 individual scope records](egno-g05-item-mapping-20261217.json),
+with original printed/PDF locators, kind and historical summary. Subsection
+counts are 15 (§2.3), six (§2.5), and 13 (§7.4). Thirty-two records have
+related providers; 2.3.14–2.3.15 remain without a qualified geometric-tangle
+provider. All cited roadmap headings are checked against the aggregate's
+actual source. Native candidates remain separate from sources checked this
+round. The mapping counts no proofs or primary-source-certified statements,
+and explicitly retains unresolved cases inside multi-case examples.

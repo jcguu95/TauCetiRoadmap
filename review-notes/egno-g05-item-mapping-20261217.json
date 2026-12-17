@@ -1,0 +1,1246 @@
+{
+  "schemaVersion": 1,
+  "goalStatus": "active",
+  "observedAtUtc": "2026-12-17T04:16:42.537Z",
+  "observedAtUtcMinus6": "2026-12-16 22:16:42 UTC−6",
+  "sourceId": "EGNO-AMS-2015-PRINT",
+  "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
+  "counts": {
+    "2.3": 15,
+    "2.5": 6,
+    "7.4": 13
+  },
+  "records": [
+    {
+      "id": "EGNO-2.3.1",
+      "number": "2.3.1",
+      "kind": "example",
+      "title": "Sets under Cartesian product",
+      "source": {
+        "printed_page": 26,
+        "pdf_page": 43,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "The category Sets of sets is monoidal under Cartesian product, with a one-element set as unit object and the evident structure morphisms a, ι, l, r. The same holds for finite sets, and more generally for sets equipped with structure, such as groups or topological spaces. Footnote 5 explains that boldface denotes the absence of a finiteness condition and Roman type its presence.",
+      "providers": [
+        {
+          "scope": "Cartesian product in sets and structured-set categories",
+          "provider": "Mathlib",
+          "module": "Mathlib.CategoryTheory.Monoidal.OfHasFiniteProducts",
+          "stage": "native_candidate",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Match finite sets, groups and topological spaces separately; a generic finite-product construction is not a wordwise book comparison."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.2",
+      "number": "2.3.2",
+      "kind": "example",
+      "title": "Additive categories under direct sum",
+      "source": {
+        "printed_page": 26,
+        "pdf_page": 43,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "Any additive category (Definition 1.2.1) is monoidal, with the direct-sum functor ⊕ as tensor product and the zero object as unit object.",
+      "providers": [
+        {
+          "scope": "Finite biproduct/direct-sum tensor via product comparison",
+          "provider": "Mathlib",
+          "module": "Mathlib.CategoryTheory.Monoidal.OfHasFiniteProducts",
+          "stage": "native_candidate",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Make the biproduct tensor, zero unit and associator component comparison explicit under the additive hypothesis."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.3",
+      "number": "2.3.3",
+      "kind": "example",
+      "title": "Vector spaces and modules",
+      "source": {
+        "printed_page": 26,
+        "pdf_page": 43,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "The category k-**Vec** of all k-vector spaces is monoidal, with tensor product ⊗ₖ, unit object k, and the evident structure morphisms a, ι, l, r. The same holds for the category k-Vec of finite-dimensional vector spaces. More generally, for a commutative unital ring R, both R-**mod** of all R-modules and R-mod of finite-type R-modules are monoidal in the same way.",
+      "providers": [
+        {
+          "scope": "All k-vector spaces and R-modules, ordinary tensor",
+          "provider": "Mathlib",
+          "module": "Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Finite-total k-vector spaces at the trivial monoid",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "MonoidGradedMonoidalCategories",
+          "sections": [
+            "0.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6884,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "The arbitrary commutative-ring finite-type subcategory is a separate native candidate; the field-only new roadmap does not replace it."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.4",
+      "number": "2.3.4",
+      "kind": "example",
+      "title": "Representations of groups",
+      "source": {
+        "printed_page": 26,
+        "pdf_page": 43,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "For a group G, the category **Rep**ₖ(G) of all representations over k is monoidal under tensor product, with ρ_{V ⊗ W}(g) := ρ_V(g) ⊗ ρ_W(g) and unit the trivial representation 1 = k. The same holds for the category Repₖ(G) of finite-dimensional representations.",
+      "providers": [
+        {
+          "scope": "All and finite-dimensional discrete group representations with diagonal action",
+          "provider": "Mathlib",
+          "module": "Mathlib.Algebra.Category.Rep.Monoidal",
+          "stage": "native_candidate",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Check actual current all/fd Rep signatures and the distinction between these two categories."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.5",
+      "number": "2.3.5",
+      "kind": "example",
+      "title": "Algebraic-group and Lie-algebra representations",
+      "source": {
+        "printed_page": 27,
+        "pdf_page": 44,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "For an affine (pro)algebraic group G over k, the categories **Rep**(G) and Rep(G) of all and finite-dimensional algebraic representations are monoidal. For a Lie algebra 𝔤 over k, **Rep**(𝔤) and Rep(𝔤) are likewise monoidal, with ρ_{V ⊗ W}(a) = ρ_V(a) ⊗ id_W + id_V ⊗ ρ_W(a), and unit the one-dimensional representation with zero action. Footnote 6 defines affine algebraic and proalgebraic groups and gives G(k[[t]]) as a typical non-algebraic proalgebraic example.",
+      "providers": [
+        {
+          "scope": "Lie algebra representation via universal enveloping modules",
+          "provider": "Mathlib",
+          "module": "Mathlib.Algebra.Lie.UniversalEnveloping",
+          "stage": "native_candidate",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Tannakian and rational algebraic representation context",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TannakianCategories",
+          "sections": [
+            "4.4"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Rational/algebraic representations of affine/proalgebraic groups are not ordinary abstract-group representations. A precise provider for each of the proalgebraic and Lie module-tensor comparisons still needs source qualification."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.6",
+      "number": "2.3.6",
+      "kind": "example",
+      "title": "Monoid-graded categories and vector spaces",
+      "source": {
+        "printed_page": 27,
+        "pdf_page": 44,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "Let G be a monoid and A an abelian group. The category C_G(A) has objects δ_g, endomorphism group A at each δ_g, no morphisms between differently indexed objects, δ_g ⊗ δ_h = δ_{gh}, and a ⊗ b = ab; it is monoidal with identity associator and unit 1 ∈ G, so tensor products need not commute. For a field k, the linear version k-Vec_G consists of G-graded vector spaces, with (V ⊗ W)_g = ⨁_{xy=g} V_x ⊗ W_y and unit concentrated in degree 1; its finite-dimensional subcategory is k-Vec_G. The objects δ_g form a basis in the sense that every graded vector space is a direct sum of them, and C_G(kˣ) is their non-full monoidal subcategory. The notation is abbreviated to Vec_G when k is understood.",
+      "providers": [
+        {
+          "scope": "Scalar skeleton, all/fd monoid grading and non-full scalar inclusion",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "MonoidGradedMonoidalCategories",
+          "sections": [
+            "0.1",
+            "0.2",
+            "1.1",
+            "1.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6884,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.7",
+      "number": "2.3.7",
+      "kind": "exercise",
+      "title": "Twisting morphism tensors by a group action",
+      "source": {
+        "printed_page": 27,
+        "pdf_page": 44,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "Let G be a group and A an abelian group with an action ρ : G → Aut(A). Define C_G(A, ρ) as C_G(A), except that for a : δ_g → δ_g and b : δ_h → δ_h the tensor product is a ⊗ b = a g(b), where g(b) = ρ(g)b. Show that C_G(A, ρ) is a monoidal category.",
+      "providers": [
+        {
+          "scope": "Nontrivial group action on the scalar endomorphism group",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "sections": [
+            "0.2",
+            "1.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6630,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Preserve tensor scalar a·g(b), not the trivial-action scalar skeleton of #6884."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.8",
+      "number": "2.3.8",
+      "kind": "example",
+      "title": "Twisting associativity by a 3-cocycle",
+      "source": {
+        "printed_page": 28,
+        "pdf_page": 45,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "This generalizes Example 2.3.6. Let G be a group, A an abelian group, and ω : G × G × G → A a 3-cocycle satisfying ω(g₁g₂,g₃,g₄)ω(g₁,g₂,g₃g₄) = ω(g₁,g₂,g₃)ω(g₁,g₂g₃,g₄)ω(g₂,g₃,g₄). The category C_G^ω(A) has the category, tensor product, and unit (1, ι) of C_G(A), but associator a^ω_{δ_g,δ_h,δ_m} = ω(g,h,m) id_{δ_{ghm}}; the cocycle equation is the pentagon. For a field k and ω valued in kˣ, additive extension to direct sums gives k-Vec_G^ω and its finite-dimensional monoidal subcategory Vec_G^ω.",
+      "providers": [
+        {
+          "scope": "All/fd unnormalized group-cocycle graded models",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "MonoidGradedMonoidalCategories",
+          "sections": [
+            "3.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6884,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Normalized rigid finite-projective group model",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "PivotalSpherical",
+          "sections": [
+            "8.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.9",
+      "number": "2.3.9",
+      "kind": "exercise",
+      "title": "Exercise 2.3.9",
+      "source": {
+        "printed_page": 28,
+        "pdf_page": 45,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "In Vec_G^ω, verify on one-dimensional spaces that l_{δ_g} = ω(1, 1, g)⁻¹ id_{δ_g} and r_{δ_g} = ω(g, 1, 1) id_{δ_g}. The triangle axiom is ω(g, 1, h) = ω(g, 1, 1)ω(1, 1, h). Hence all unit morphisms are identities exactly when ω(g, 1, 1) = ω(1, 1, g) = 1 for every g, equivalently when ω(g, 1, h) = 1 for all g, h; such a cocycle is normalized.",
+      "providers": [
+        {
+          "scope": "Actual nonidentity unitors for unnormalized cocycles",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "MonoidGradedMonoidalCategories",
+          "sections": [
+            "3.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6884,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.10",
+      "number": "2.3.10",
+      "kind": "remark",
+      "title": "Remark 2.3.10",
+      "source": {
+        "printed_page": 28,
+        "pdf_page": 45,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "Proposition 2.6.1 will show that cohomologically equivalent 3-cocycles ω give rise to equivalent monoidal categories.",
+      "providers": [
+        {
+          "scope": "Explicit normalization/gauge transports",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "MonoidGradedMonoidalCategories",
+          "sections": [
+            "3.1",
+            "3.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6884,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Normalized group-cohomology equivalence",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "PivotalSpherical",
+          "sections": [
+            "8.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.11",
+      "number": "2.3.11",
+      "kind": "remark",
+      "title": "Remark 2.3.11",
+      "source": {
+        "printed_page": 28,
+        "pdf_page": 45,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "Section 2.11 considers monoidal categories generalizing Examples 2.3.6 and 2.3.8 and Exercise 2.3.7: the so-called Gr-categories, or categorical groups.",
+      "providers": [
+        {
+          "scope": "General categorical groups and their cocycle models",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "GrCategoriesAndCrossedModules",
+          "sections": [
+            "0.1",
+            "0.2",
+            "1.1",
+            "1.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6630,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.12",
+      "number": "2.3.12",
+      "kind": "example",
+      "title": "Endofunctors under composition",
+      "source": {
+        "printed_page": 28,
+        "pdf_page": 45,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "Let C be a category. The category End(C) of all endofunctors of C is monoidal under composition, with identity associator, the identity functor as unit, and the evident structure morphisms. If C is abelian, its additive, left exact, right exact, and exact endofunctors each form monoidal categories.",
+      "providers": [
+        {
+          "scope": "Source-ordered all endofunctors and additive/exact restrictions",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native reversed-composition endofunctor tensor",
+          "provider": "Mathlib",
+          "module": "Mathlib.CategoryTheory.Monoidal.End",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.13",
+      "number": "2.3.13",
+      "kind": "example",
+      "title": "Bimodules and sheaves",
+      "source": {
+        "printed_page": 29,
+        "pdf_page": 46,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "For an associative unital ring A, the category of A-bimodules is monoidal under tensor product over A, with A as unit. If A is commutative, A-modules form a full monoidal subcategory. More generally QCoh(X) is monoidal, and for affine X with A = O_X it is A-mod. Finite-dimensional A-bimodules, coherent sheaves Coh(X) on a Noetherian scheme, vector bundles VB(X), and finite-dimensional local systems Loc(X) give further natural monoidal categories.",
+      "providers": [
+        {
+          "scope": "Associative algebra bimodules and tensor/endofunctor comparison",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.1",
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "QCoh on schemes, the affine comparison, coherent sheaves on noetherian schemes, vector bundles and local systems are distinct geometric cases. The bimodule provider does not cover them."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.14",
+      "number": "2.3.14",
+      "kind": "example",
+      "title": "The category of tangles",
+      "source": {
+        "printed_page": 29,
+        "pdf_page": 46,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "A tangle is a smooth embedding of a disjoint union of circles and intervals into ℝ² × [0,1], taking boundary to boundary and interior to interior. Let T_{p,q} be isotopy classes of tangles with p inputs and q outputs on the line y = 0. Concatenation defines T_{p,q} × T_{q,r} → T_{p,r}, yielding a category T with nonnegative integers as objects, Hom_T(p,q) = T_{p,q}, and p vertical intervals as id_p. It is monoidal with m ⊗ n = m + n and tensor product of morphisms induced by side-by-side disjoint union.",
+      "providers": [],
+      "remainingSourceQuestions": [
+        "Geometric unframed tangle embeddings/isotopy/composition need a dedicated qualified source and actual geometry provider; an abstract ribbon/Temperley–Lieb diagram category is insufficient."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.3.15",
+      "number": "2.3.15",
+      "kind": "exercise",
+      "title": "The monoidal category of tangles",
+      "source": {
+        "printed_page": 29,
+        "pdf_page": 46,
+        "section": "2.3 First examples of monoidal categories"
+      },
+      "summary": "Check that the tensor product t₁ ⊗ t₂ of tangles is well defined and makes ⊗ a bifunctor, and that the evident associativity isomorphism turns the category 𝒯 of tangles into a monoidal category whose unit object is the empty tangle.",
+      "providers": [],
+      "remainingSourceQuestions": [
+        "Well-defined geometric tangle tensor, associator and empty unit depend on the preceding actual embedding/isotopy model."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.5.1",
+      "number": "2.5.1",
+      "kind": "example",
+      "title": "Forgetful, restriction, and pullback functors",
+      "source": {
+        "printed_page": 32,
+        "pdf_page": 49,
+        "section": "2.5 Examples of monoidal functors"
+      },
+      "summary": "Forgetful functors, including Rep(G) ⥤ Vec, carry evident monoidal structures. If H ⊂ G, restriction gives a monoidal functor Rep(G) ⥤ Rep(H); more generally, a homomorphism f : H → G induces a monoidal pullback functor f* : Rep(G) ⥤ Rep(H).",
+      "providers": [
+        {
+          "scope": "Forgetful, subgroup restriction and group-homomorphism pullback of representations",
+          "provider": "Mathlib",
+          "module": "Mathlib.Algebra.Category.Rep.Monoidal",
+          "stage": "native_candidate",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Read and match the current strong monoidal functor signatures; ordinary underlying restriction is insufficient."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.5.2",
+      "number": "2.5.2",
+      "kind": "example",
+      "title": "Example 2.5.2",
+      "source": {
+        "printed_page": 32,
+        "pdf_page": 49,
+        "section": "2.5 Examples of monoidal functors"
+      },
+      "summary": "For a group homomorphism f : H → G, pushforward of the grading makes every H-graded vector space naturally G-graded and defines a natural monoidal functor f_* : Vec_H → Vec_G. If G is trivial, this is the forgetful functor Vec_H → Vec.",
+      "providers": [
+        {
+          "scope": "Pushforward along arbitrary monoid maps, including trivial target",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "MonoidGradedMonoidalCategories",
+          "sections": [
+            "2.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6884,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.5.3",
+      "number": "2.5.3",
+      "kind": "example",
+      "title": "Example 2.5.3",
+      "source": {
+        "printed_page": 32,
+        "pdf_page": 49,
+        "section": "2.5 Examples of monoidal functors"
+      },
+      "summary": "For a unital algebra A over a field k and C = A-mod, tensoring with a bimodule defines the naturally monoidal functor F : M ↦ (M ⊗_A -) from A-bimod to End(C), equation (2.29). The same construction restricts to the finite-dimensional categories when A is finite dimensional over k.",
+      "providers": [
+        {
+          "scope": "Bimodule V tensoring on left A-modules into source End",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.5.4",
+      "number": "2.5.4",
+      "kind": "proposition",
+      "title": "Proposition 2.5.4",
+      "source": {
+        "printed_page": 32,
+        "pdf_page": 49,
+        "section": "2.5 Examples of monoidal functors"
+      },
+      "summary": "The functor (2.29) takes values in the full monoidal subcategory End_re(C) of right exact endofunctors of C and defines an equivalence of monoidal categories A-bimod ≃ End_re(C).",
+      "providers": [
+        {
+          "scope": "Finite-dimensional k-linear right-exact Eilenberg–Watts",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Explicit k-linearity is essential; right-exact is not exact. Current TauCeti Eilenberg–Watts exists but is absent at the roadmap pin."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.5.5",
+      "number": "2.5.5",
+      "kind": "remark",
+      "title": "Inductive-limit variant without finite dimensionality",
+      "source": {
+        "printed_page": 32,
+        "pdf_page": 49,
+        "section": "2.5 Examples of monoidal functors"
+      },
+      "summary": "A statement similar to Proposition 2.5.4 remains valid without the finite-dimensionality assumption, provided the right exact functors are required to commute with inductive limits.",
+      "providers": [
+        {
+          "scope": "All modules with inductive-limit/colimit preservation",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Do not conclude the unrestricted theorem from right exactness alone."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-2.5.6",
+      "number": "2.5.6",
+      "kind": "example",
+      "title": "A noninvertible morphism of monoidal functors",
+      "source": {
+        "printed_page": 33,
+        "pdf_page": 50,
+        "section": "2.5 Examples of monoidal functors"
+      },
+      "summary": "For C = Vec_S, morphisms η : id_C ⟶ id_C of monoidal functors correspond to monoid homomorphisms η : S → k, with k regarded as a monoid under multiplication. Since η(s) may be zero, such a morphism need not be an isomorphism.",
+      "providers": [
+        {
+          "scope": "All monoidal identity endomorphisms S →* k, including zeros",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "MonoidGradedMonoidalCategories",
+          "sections": [
+            "2.2",
+            "2.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6884,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.1",
+      "number": "7.4.1",
+      "kind": "example",
+      "title": "Any (multi)tensor category C is a module category over itself",
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 153,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Any (multi)tensor category C is a module category over itself: the module product is the tensor product of C and m = a is the associativity constraint of C. This module category can be considered as a categorification of the regular representation of an algebra. More generally, if D ⊂ C is a (multi)tensor subcategory of C then C is a D-module category.",
+      "providers": [
+        {
+          "scope": "Regular category action and restriction/transport",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "sections": [
+            "1.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Match the explicit regular action and subcategory restriction constraints against the source, rather than relying only on a generic carrier."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.2",
+      "number": "7.4.2",
+      "kind": "example",
+      "title": "Let C be a multitensor category",
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 153,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Let C be a multitensor category. Then one considers M = C as a module category over C ⊠ Cᵒᵖ via (X ⊠ Y) ⊗ Z := X ⊗ Z ⊗ Y. (This can be extended to the entire category C ⊠ Cᵒᵖ by resolving objects of this category by injective ⊠-decomposable objects). The associativity and unit constraints for this category are defined using associativity and unit constraints in C. This module category corresponds to the algebra considered as a bimodule over itself.",
+      "providers": [
+        {
+          "scope": "Finite Deligne product carrier",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "sections": [
+            "0.4"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Bimodule/category-action tensor product and source tensor reversal",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "2.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Make the left-right regular action (X,Y,Z) ↦ X⊗Z⊗Y and extension from decomposables explicit. Tensor reversal must not reverse arrows."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.3",
+      "number": "7.4.3",
+      "kind": "exercise",
+      "title": "Let C, D be multitensor categories.",
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 153,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Let C, D be multitensor categories. A (C, D)-bimodule category is a module category over Deligne’s tensor product C ⊠ Dᵒᵖ.",
+      "providers": [
+        {
+          "scope": "Bimodule categories as actions of C⊠D^rev",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "2.1"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Deligne product and linear module functors",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "sections": [
+            "0.4",
+            "1.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.4",
+      "number": "7.4.4",
+      "kind": "exercise",
+      "title": "The dual of a bimodule category",
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 153,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Let M be a (C, D)-bimodule category. Show that the dual category M∨ is a (D, C)-bimodule category. (The left and right module category structures on M∨ were defined in Remark 7.1.5).",
+      "providers": [
+        {
+          "scope": "Opposite/dual bimodule and action reversal in the Morita interface",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "2.1",
+            "2.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Audit M∨ and the two transported actions; arrow opposite and reversed tensor are different operations."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.5",
+      "number": "7.4.5",
+      "kind": "example",
+      "title": "Components as bimodule categories",
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 153,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Let C be a multitensor category and let C = ⨁ᵢ,ⱼ Cᵢⱼ be its decomposition into components (see Remark 4.3.4). Then obviously Cᵢⱼ is a (Cᵢᵢ, Cⱼⱼ)-bimodule category.",
+      "providers": [
+        {
+          "scope": "Multitensor component exchange",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "2.4"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Projectivity and components",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "sections": [
+            "2.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "The regular off-diagonal block actions need their own explicit component formulas; general exchange alone is not a source-shaped example."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.6",
+      "number": "7.4.6",
+      "kind": "example",
+      "title": "Module-category structures on Vec",
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 153,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Let us study when the simplest category M = Vec is a module category over a tensor category C. Obviously End_C(M) = Vec as a tensor category. Hence by Proposition 7.1.3 the structures of the module category over C on M are in a natural bijection with tensor functors F : C → Vec, that is, with fiber functors. Thus the theory of module categories can be considered as an extension of the theory of fiber functors.",
+      "providers": [
+        {
+          "scope": "Source End and finite k-linear Eilenberg–Watts at A=k",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Module actions and functor transport",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "sections": [
+            "1.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "The historical summary writes an ambiguous End_C(M). Verify the actual book notation and action↔fibre-functor bijection; do not certify that subscript from the retained summary."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.7",
+      "number": "7.4.7",
+      "kind": "example",
+      "title": "Let F : C → D be a tensor functor",
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 153,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Let F : C → D be a tensor functor. Then M = D has a structure of a module category over C with X ⊗ Y := F(X) ⊗ Y.",
+      "providers": [
+        {
+          "scope": "Transport/restriction of module actions along tensor functors",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "sections": [
+            "1.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Source composition order for left tensoring",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Spell out action F(X)⊗Y, tensorator and unit maps."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.8",
+      "number": "7.4.8",
+      "kind": "exercise",
+      "title": "Define the associativity and unit constraints",
+      "source": {
+        "printed_page": 136,
+        "pdf_page": 153,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Define the associativity and unit constraints in Example 7.4.7 using the tensor structure of the functor F and verify the axioms.",
+      "providers": [
+        {
+          "scope": "Actual coherence in transported actions",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "sections": [
+            "1.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Record the associativity scalar/map and unit constraint, including their orientation, not merely existence of an action."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.9",
+      "number": "7.4.9",
+      "kind": "example",
+      "title": "Projective representations as Rep(G)-module categories",
+      "source": {
+        "printed_page": 136,
+        "printed_page_end": 137,
+        "pdf_page": 153,
+        "pdf_page_end": 154,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Let G be a finite group and L ⊂ G a subgroup. Restriction Res : Rep(G) → Rep(L) makes Rep(L) a module category over C = Rep(G) by Example 7.4.7. More generally, for a 2-cocycle ψ ∈ Z²(L, k×), let Rep_ψ(L) be the abelian category of projective representations ρ : L → GL(V) satisfying ρ(g) ◦ ρ(h) = ψ(g, h)ρ(gh), equivalently representations of the twisted group algebra kL_ψ with g · h = ψ(g, h)gh. The usual tensor product, associativity, and unit constraints make Rep_ψ(L) a Rep(G)-module category. Every semisimple indecomposable Rep(G)-module category is of this form (Corollary 7.12.20).",
+      "providers": [
+        {
+          "scope": "Native projective multiplier and twisted group algebra",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "InductionRestriction",
+          "sections": [
+            "7.2",
+            "7.3"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Finite pointed-module/Morita comparison context",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "ConcreteFusionCategories",
+          "sections": [
+            "1.1",
+            "1.2"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Morita transport between Rep(G) and Vec_G",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "2.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "The explicit Rep(G)-action on projective Repψ(L) and exhaustion must preserve the source field/semisimplicity assumptions and multiplier convention."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.10",
+      "number": "7.4.10",
+      "kind": "example",
+      "title": "Let C = Vec_G, where G is a group.",
+      "source": {
+        "printed_page": 137,
+        "pdf_page": 154,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Let C = Vec_G. A module category M over C is an abelian category with autoequivalences F_g : M ↦ δ_g ⊗ M and isomorphisms η_{g,h} : F_g ∘ F_h → F_{gh} for g,h ∈ G satisfying η_{gh,k} ∘ η_{g,h} = η_{g,hk} ∘ η_{h,k} as natural isomorphisms F_g ∘ F_h ∘ F_k → F_{ghk} for all g,h,k ∈ G; equivalently, G acts on M. For an indecomposable semisimple module category, the simple objects form X = G/L. Identifying Fun(G/L,k×) with Coind_L^G k×, the associator m defines Ψ : G × G → Coind_L^G k× by Ψ(x,y,b) = m_{x,y,y⁻¹x⁻¹b}; the pentagon gives Ψ ∈ Z²(G,Coind_L^G k×). Restriction Ψ ↦ ψ induces Shapiro's isomorphism H²(G,Coind_L^G k×) ≅ H²(L,k×), so the category is determined by (L,ψ) and denoted M(L,ψ).",
+      "providers": [
+        {
+          "scope": "Weak discrete actions and equivariant objects",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorGroupActionsAndEquivariantization",
+          "sections": [
+            "0.1",
+            "1.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Stabilizer/cocycle reconstruction of pointed module categories",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "ConcreteFusionCategories",
+          "sections": [
+            "1.1",
+            "1.2"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "The direct coinduced cocycle/Shapiro presentation should be matched separately; an alternative algebra-object proof is not literally the same presentation."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.11",
+      "number": "7.4.11",
+      "kind": "exercise",
+      "title": "Equivalence criterion for M(L, ψ)",
+      "source": {
+        "printed_page": 137,
+        "pdf_page": 154,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Show that the Vec_G-module categories M(L, ψ) and M(L′, ψ′) are equivalent if and only if there is g ∈ G such that L′ = gLg⁻¹ and ψ′ is cohomologous to ψᵍ in H²(L′, k×), where ψᵍ(x, y) := ψ(gxg⁻¹, gyg⁻¹) for all x, y ∈ L. Here ψ and ψ′ are identified, by abuse of notation, with cocycles representing their cohomology classes.",
+      "providers": [
+        {
+          "scope": "Corrected subgroup-conjugacy and cohomology criterion",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "ConcreteFusionCategories",
+          "sections": [
+            "1.2"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "For L′=gLg⁻¹ the cocycle on L′ is ψ(g⁻¹xg,g⁻¹yg). The retained summary has ambiguous domains; do not copy its expression as a checked book quote."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.12",
+      "number": "7.4.12",
+      "kind": "remark",
+      "title": "Shared parametrization for Rep(G) and Vec_G module categories",
+      "source": {
+        "printed_page": 137,
+        "pdf_page": 154,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Note that indecomposable Rep(G)-module categories in Example 7.4.9 and indecomposable Vec_G-module categories in Example 7.4.10 are parametrized by the same set of data. We will see in Section 7.16 below that this is not merely a coincidence.",
+      "providers": [
+        {
+          "scope": "Morita explanation of the two parametrizations",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "2.2"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Pointed subgroup/cocycle parametrization",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "ConcreteFusionCategories",
+          "sections": [
+            "1.2"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "EGNO-7.4.13",
+      "number": "7.4.13",
+      "kind": "example",
+      "title": "A pathological module category over Vec",
+      "source": {
+        "printed_page": 137,
+        "pdf_page": 154,
+        "section": "7.4 Examples of module categories"
+      },
+      "summary": "Here is an example which we consider as somewhat pathological with respect to finiteness properties: let C = Vec and let M = Vec be the category of all (possibly infinite dimensional) vector spaces. Then the usual tensor product and the usual associativity and unit constraints determine the structure of a module category over C on M.",
+      "providers": [
+        {
+          "scope": "Tensoring finite-dimensional vectors with all vector spaces",
+          "provider": "Mathlib",
+          "module": "Mathlib.Algebra.Category.ModuleCat.Monoidal.Basic",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        }
+      ],
+      "remainingSourceQuestions": [
+        "Write the actual restriction action and coherence on the all-dimensional target; finite-category roadmaps do not supply its finiteness and must not assume it."
+      ],
+      "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
+      "semanticCertification": "not_claimed",
+      "translationRelation": "provider_scope_mapping_only",
+      "proofCompletion": "not_assessed"
+    }
+  ],
+  "summary": {
+    "total": 34,
+    "withMappedProvider": 32,
+    "withoutMappedProvider": [
+      "2.3.14",
+      "2.3.15"
+    ],
+    "primaryStatementsCertified": 0,
+    "proofsCounted": 0
+  },
+  "caveat": "Provider presence means a native candidate or roadmap specification, not exact EGNO equality, full-case coverage, elaboration or a proof. Remaining questions may be comparison details rather than absent general mathematics."
+}
