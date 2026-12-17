@@ -1,0 +1,127 @@
+{
+  "goalStatus": "active",
+  "observedAtUTCMinus6": "2026-12-16 20:10:52 UTC-6",
+  "pr": 6862,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862",
+  "intention": 6861,
+  "head": "93fc6e5609083cc0ccbdc183f55bb411cdd8b8e9",
+  "base": "0d4dfa08a2e76bd41d49e933277ef19a6a183f66",
+  "branch": "jcguu95/pointed-picard-20261217",
+  "audit": {
+    "newSections": [
+      "ConcreteFusionCategories 2.3",
+      "ConcreteFusionCategories 2.4",
+      "FusionExtensionsAndBrauerPicard 1.7",
+      "FusionExtensionsAndBrauerPicard 1.8",
+      "FusionExtensionsAndBrauerPicard 1.9",
+      "FusionExtensionsAndBrauerPicard 1.10"
+    ],
+    "newInternalEdges": 9,
+    "cycles": 0,
+    "labelsChecked": 26,
+    "sourceSha256": "175929b906a12bbc687cd1cf8dbc832dc29d73c95370b3cea144baf9f80f3049",
+    "controls": {
+      "c4": {
+        "n": 4,
+        "rootOrder": 4,
+        "qExponent": 1,
+        "R": [
+          0,
+          2
+        ],
+        "O": [
+          1,
+          3
+        ],
+        "P": [
+          0,
+          1
+        ],
+        "boundaryImage": [
+          1,
+          3
+        ],
+        "cokernelOrder": 1
+      },
+      "svec": {
+        "n": 2,
+        "rootOrder": 2,
+        "qExponent": 1,
+        "R": [
+          0,
+          1
+        ],
+        "O": [
+          1
+        ],
+        "P": [
+          0,
+          1
+        ],
+        "boundaryImage": [
+          1
+        ],
+        "cokernelOrder": 1
+      },
+      "symmetricC4": {
+        "n": 4,
+        "rootOrder": 4,
+        "qExponent": 2,
+        "R": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "O": [
+          1,
+          3
+        ],
+        "P": [
+          0
+        ],
+        "boundaryImage": [
+          1
+        ],
+        "cokernelOrder": 2
+      }
+    },
+    "sourceCorrections": {
+      "cokernel": "C4 q(a)=i^(a²) has trivial cokernel but Hom(A/R,R) has order two",
+      "symmetricBranch": "sVec P has order two for a direct-summand q; symmetric C4 P is trivial for a nonsummand q"
+    },
+    "definitions": [
+      "pointedDiamond",
+      "pointedTriangular"
+    ],
+    "theorems": [
+      "pointedDiamond_assoc",
+      "pointedDiamond_zero",
+      "pointedTriangular_comp",
+      "zmod_four_boundary_surjective"
+    ],
+    "completedProofs": 0,
+    "leanCompiled": false,
+    "scope": "Static source/heading/DAG checks and tiny exact cyclic controls; not complete upstream graph or Lean elaboration."
+  },
+  "suppliers": [
+    {
+      "pr": 6860,
+      "head": "b6fbffa8ed79179560134604073677cac54460f4",
+      "scope": "Finite Picard/centre and crossed-module targets"
+    },
+    {
+      "pr": 6631,
+      "head": "2727390f38b643a25edf4e0fc4d0bff9c7a2aa13",
+      "scope": "General alpha-induction"
+    }
+  ],
+  "sourceScope": "Original TeX §§5.1–5.5 fully read; public arXiv lists v1 only; no PDF/images, journal text or original external Carnovale proof read",
+  "correctionNote": "POINTED_PICARD_SOURCE_CORRECTIONS.md",
+  "ci": "Initial checks pending; no elaboration success claimed",
+  "comment": 7792539301,
+  "recordedOriginalHeadsChecked": 50,
+  "overlappingNewSectionIds": 0,
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "assistance": "aided by Muse Spark and Codex"
+}

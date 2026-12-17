@@ -1,5 +1,11 @@
 [
   {
+    "number": 6862,
+    "title": "roadmap: explicit pointed Picard crossed module and cokernel quotients",
+    "headRefOid": "93fc6e5609083cc0ccbdc183f55bb411cdd8b8e9",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862"
+  },
+  {
     "headRefOid": "b6fbffa8ed79179560134604073677cac54460f4",
     "number": 6860,
     "title": "roadmap: finite braided Picard crossed module and centre comparison",
@@ -264,7 +270,7 @@
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631"
   },
   {
-    "headRefOid": "f9ef2afc2f36f85d908b659b7062a268e4af300a",
+    "headRefOid": "4ecd7ef01ed70fd07ac84ef9ab472cd07b25424e",
     "number": 6630,
     "title": "Specify general monoidal strictification and categorical groups",
     "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6630"

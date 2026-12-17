@@ -1,0 +1,97 @@
+{
+  "newSections": [
+    "ConcreteFusionCategories 2.3",
+    "ConcreteFusionCategories 2.4",
+    "FusionExtensionsAndBrauerPicard 1.7",
+    "FusionExtensionsAndBrauerPicard 1.8",
+    "FusionExtensionsAndBrauerPicard 1.9",
+    "FusionExtensionsAndBrauerPicard 1.10"
+  ],
+  "newInternalEdges": 9,
+  "cycles": 0,
+  "labelsChecked": 26,
+  "sourceSha256": "175929b906a12bbc687cd1cf8dbc832dc29d73c95370b3cea144baf9f80f3049",
+  "controls": {
+    "c4": {
+      "n": 4,
+      "rootOrder": 4,
+      "qExponent": 1,
+      "R": [
+        0,
+        2
+      ],
+      "O": [
+        1,
+        3
+      ],
+      "P": [
+        0,
+        1
+      ],
+      "boundaryImage": [
+        1,
+        3
+      ],
+      "cokernelOrder": 1
+    },
+    "svec": {
+      "n": 2,
+      "rootOrder": 2,
+      "qExponent": 1,
+      "R": [
+        0,
+        1
+      ],
+      "O": [
+        1
+      ],
+      "P": [
+        0,
+        1
+      ],
+      "boundaryImage": [
+        1
+      ],
+      "cokernelOrder": 1
+    },
+    "symmetricC4": {
+      "n": 4,
+      "rootOrder": 4,
+      "qExponent": 2,
+      "R": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "O": [
+        1,
+        3
+      ],
+      "P": [
+        0
+      ],
+      "boundaryImage": [
+        1
+      ],
+      "cokernelOrder": 2
+    }
+  },
+  "sourceCorrections": {
+    "cokernel": "C4 q(a)=i^(a²) has trivial cokernel but Hom(A/R,R) has order two",
+    "symmetricBranch": "sVec P has order two for a direct-summand q; symmetric C4 P is trivial for a nonsummand q"
+  },
+  "definitions": [
+    "pointedDiamond",
+    "pointedTriangular"
+  ],
+  "theorems": [
+    "pointedDiamond_assoc",
+    "pointedDiamond_zero",
+    "pointedTriangular_comp",
+    "zmod_four_boundary_surjective"
+  ],
+  "completedProofs": 0,
+  "leanCompiled": false,
+  "scope": "Static source/heading/DAG checks and tiny exact cyclic controls; not complete upstream graph or Lean elaboration."
+}

@@ -70,5 +70,17 @@
   "sourceBoundary": "Derived positive-ring interfaces; literal EGNO weak-based-ring definition still not checked. Original finite-category TeX supplies dual/projective construction context, not these exact new statements.",
   "execution": "No local Lean, Lake or Python. Small Node static/finite algebra checks only. No OD job or heavy result stored locally.",
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
-  "disclosure": "aided by Muse Spark and Codex"
+  "disclosure": "aided by Muse Spark and Codex",
+  "verifiedCi": {
+    "head": "c41bff44e1bf349e3bc1d3301f51b4508506a4c6",
+    "run": 49950928596,
+    "buildJob": 153962377391,
+    "conclusion": "success",
+    "startedUTCMinus6": "2026-12-16 19:28:46 UTC-6",
+    "completedUTCMinus6": "2026-12-16 20:05:25 UTC-6",
+    "validate": "success",
+    "sections": "success",
+    "comment": 7792539735,
+    "meaning": "Elaboration/repository build, not proof completion; seven admitted goals remain"
+  }
 }

@@ -4,6 +4,31 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Explicit pointed Picard computation #6862](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6862)
+  adds six sections under ConcreteFusionCategories and
+  FusionExtensionsAndBrauerPicard: nonsymmetric bilinear module coordinates,
+  centre Q/character duality, invertibility and boundary, P(A,q)'s diamond
+  group law, the typed crossed-module action, and actual kernel/cokernel
+  quotients. Two genuine native formulas and four admitted signatures
+  accompany the complete finite-coordinate specification. Nine internal
+  edges and 26 TeX labels pass static checks. Exact C4/sVec controls
+  contradict two v1 source assertions, recorded in
+  [the source audit](POINTED_PICARD_SOURCE_CORRECTIONS.md); the roadmap
+  retains the real quadratic conditions instead of copying those assertions.
+  [Receipt](pointed-picard-publication-20261217.json). Head 93fc6e56 is
+  published with native/global CI pending, not proved categorical results.
+
+  The unified 51-PR CI inventory found 47 successful builds. Four PRs
+  required verification: #6862/#6860/#6854 were running, while #6630
+  just failed on four coherence-label type errors. Its original branch is
+  now updated at 4ecd7ef0 with explicit quotient objects and `(1 : H)`;
+  all unit/associator/unitor conditions remain. New-head CI is pending.
+  [Inventory](own-pr-ci-inventory-20261217.json) records the observed heads,
+  including the historical failed f9ef2afc2 rather than disguising it.
+  #6418 now has a successful exact-head build at c41bff44e, finished
+  2026-12-16 20:05:25 UTC−6; validate and sections also passed. Its
+  seven admitted goals and literal weak-based-ring source boundary remain.
+
 - [Finite braided Picard and centre comparison #6860](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6860)
   adds six sections to the existing FusionExtensionsAndBrauerPicard owner,
   without semisimplicity: finite invertibility/Azumaya, tensor boundary,
@@ -35,11 +60,16 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
    PRs, fixing original branches and reporting their exact tested heads.
 2. Check #6860's global section graph and native signatures against CI;
    distinguish its explicit unmerged #6845/#6631 suppliers from new defects.
-3. Audit DN's pointed braided Picard computation against existing
-   ConcreteFusionCategories and fusion/Picard sections. Extract only the
-   absent subgroup/bilinear-form and crossed-module comparisons, with
-   exact original-source hypotheses and ownership.
-4. Continue the EGNO tensor-category gap matrix. Published roadmaps,
+3. The DN pointed audit and absent coordinate targets are now published
+   in #6862. Finish its native/global CI and reviewer corrections, preserving
+   the verified C4/sVec source corrections rather than importing false
+   source assertions.
+4. Reconcile the complete G01–G18 gap matrix with actual published heads;
+   inspect the known SU(2) numerical modular-invariant classification for
+   the remaining G13 scope, first checking its source and existing owners.
+   General numerical realization/classification is not an unconditional
+   theorem for arbitrary modular categories.
+5. Continue the EGNO tensor-category gap matrix. Published roadmaps,
    elaborated admitted statements and completed proofs remain separate
    quantities; none of the present batches exhausts the full goal.
 
@@ -69,7 +99,7 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   items have an itemized reply. The targeted audit checks 16 based-ring
   targets and 35 direct internal edges without a missing target or cycle.
   Exact ℤ[x]/(x²−2) and rank-two action controls pass. At c41bff44e,
-  sections and validate passed; build remains in progress. These are admitted
+  sections, validate and the exact-head build passed. These are admitted
   signatures, not proofs, and do not close the literal EGNO weak-based-ring
   source comparison. [Receipt](positive-ring-and-quadratic-review-publication-20261217.json).
 
