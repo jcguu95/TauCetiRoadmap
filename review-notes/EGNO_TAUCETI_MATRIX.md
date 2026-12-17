@@ -505,3 +505,16 @@ At 2026-12-16 22:25:24 UTC−6, 57 open author PRs have 53 successful
 current-head builds and four pending, without build failures or absent
 builds. Repaired Taft #6879 and E(n) #6871 finished at 22:23:56 and
 22:20:39 UTC−6. New #6630 does not reuse its superseded build success.
+
+Native action audit: pinned Mathlib already proves the regular action,
+source-ordered `curriedActionMop` monoidal data and its inverse action
+construction. Original #6631 now directly aliases these at e1741fa4,
+removing the admitted replacement monoidal instance and adding the actual
+tensor-functor restriction action with its inverse-tensorator/unit maps.
+G05 records 7.4.1, 7.4.7 and 7.4.8 now cite these checked native shapes,
+separately from the remaining geometric and finite-category comparisons.
+[Receipt](eilenberg-watts-native-actions-update-20261217.json).
+This is reuse of existing proofs, not a new proof count. The latest
+57-PR snapshot at 22:31:49 UTC−6 has 54 successful current-head builds
+and three pending, without build failures or missing builds; original
+#6418 now has exact-head build success for the skew-primitive extension.

@@ -22,10 +22,11 @@
     ]
   ],
   "cycles": 0,
-  "nativeDefinitions": 1,
-  "nativeAliases": 1,
+  "nativeDefinitions": 0,
+  "nativeAliases": 3,
   "admittedTheorems": 2,
-  "admittedMonoidalInstances": 1,
+  "admittedMonoidalInstances": 0,
+  "nativeMonoidalInstances": 1,
   "nativeSources": [
     {
       "name": "MathlibEnd",
@@ -36,6 +37,11 @@
       "name": "MathlibMonoidalOpposite",
       "bytes": 17573,
       "sha256": "22d133f3ed2c9d89911e2934719047dba917c3abd3814e820dff430e59ff2b75"
+    },
+    {
+      "name": "MathlibActionsAsEnd",
+      "bytes": 8580,
+      "sha256": "a6010d3149ef3b740ea86348599478ba3517abe332b009831d9dd8a2be5218d6"
     },
     {
       "name": "TauCetiEilenbergWatts",

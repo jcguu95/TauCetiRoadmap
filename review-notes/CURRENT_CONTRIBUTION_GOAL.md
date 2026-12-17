@@ -30,10 +30,14 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   the native monoidal opposite of endofunctors, retaining source tensor
   order. Current Tau Ceti has Eilenberg–Watts, while the roadmap's pinned
   dependency does not; specialize its existing API shape without changing
-  the pin. One native alias, one functor, two admitted signatures and one
-  admitted monoidal instance accompany 16 tensor/64 associator controls
-  and a right-exact but nonexact dual-number example. Head aaac2d5a needs
-  fresh build and review. [Receipt](eilenberg-watts-source-publication-20261217.json).
+  the pin. Three native aliases, two admitted component signatures and
+  an inferred existing monoidal instance accompany 16 tensor/64 associator controls
+  and a right-exact but nonexact dual-number example. Head e1741fa4 reuses
+  pinned Mathlib's source-ordered regular action and its proved coherence,
+  removing the admitted replacement instance. The restricted-action
+  alias records F(X)⊗Y with inverse tensorator/unit formulas.
+  Fresh build and review remain required.
+  [Receipt](eilenberg-watts-native-actions-update-20261217.json).
 
 - [Taft convention and tensor comparisons #6879](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6879)
   adds §§7.3a–7.3b to HopfologicalAlgebra while preserving all 20 old ids.
@@ -139,8 +143,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   seven declared unmerged references; these are not proved categorical results.
 
   The refreshed [56-PR inventory](own-pr-ci-inventory-latest-20261217.json)
-  at 2026-12-16 22:25:24 UTC−6 has 53 successful builds, four pending
-  (#6884/#6418/#6631/#6630), no current-head failures and no missing build.
+  at 2026-12-16 22:31:49 UTC−6 has 54 successful builds, three pending
+  (#6884/#6631/#6630), no current-head failures and no missing build.
   #6418 has a new native head, so its older success is not counted again.
   The historical 51/52/53/54/55-PR snapshots are retained separately. #6630's intermediate
   4ecd7ef0 failed on three identities wrongly typed in H; the native
@@ -196,7 +200,9 @@ the 34 provider mappings as completed translations.
 
 1. Prioritize new reviewer requests and actual CI diagnostics on published
    PRs, fixing original branches and reporting their exact tested heads.
-2. Finish new-head CI/review for #6884/#6630/#6418/#6631. Repaired #6871/#6879 now
+2. Finish new-head CI/review for #6884/#6630/#6631. The skew-primitive
+   extension #6418 now has a successful exact-head native build.
+   Repaired #6871/#6879 now
    have successful native builds, finished 22:20:39/22:23:56 UTC−6. Repaired #6873 and #6876
    now have successful exact-head builds. #6419, #6630, #6860 and #6854 now
    have successful repaired native builds; retain #6860's explicit

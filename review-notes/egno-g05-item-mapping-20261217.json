@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "goalStatus": "active",
-  "observedAtUtc": "2026-12-17T04:26:27.212Z",
-  "observedAtUtcMinus6": "2026-12-16 22:26:27 UTC−6",
+  "observedAtUtc": "2026-12-17T04:32:02.756Z",
+  "observedAtUtcMinus6": "2026-12-16 22:32:02 UTC−6",
   "sourceId": "EGNO-AMS-2015-PRINT",
   "sourceScope": "Retained historical chapter ledgers; current supplier scopes checked where cited",
   "counts": {
@@ -852,7 +852,26 @@
       "summary": "Any (multi)tensor category C is a module category over itself: the module product is the tensor product of C and m = a is the associativity constraint of C. This module category can be considered as a categorification of the regular representation of an algebra. More generally, if D ⊂ C is a (multi)tensor subcategory of C then C is a D-module category.",
       "providers": [
         {
-          "scope": "Regular category action and restriction/transport",
+          "scope": "Regular action with actual tensor objects/maps, associator and unit",
+          "provider": "Mathlib",
+          "module": "Mathlib.CategoryTheory.Monoidal.Action.Basic",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Native source-ordered restriction of the regular action along tensor functors",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "TensorMoritaAndCentres",
+          "sections": [
+            "0.3"
+          ],
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Linear module-functor theory",
           "provider": "TauCetiRoadmap",
           "roadmap": "FiniteTensorAndExactModuleCategories",
           "sections": [
@@ -865,7 +884,7 @@
         }
       ],
       "remainingSourceQuestions": [
-        "Match the explicit regular action and subcategory restriction constraints against the source, rather than relying only on a generic carrier."
+        "Canonical native unit data use the equivalent packaged action convention; this is not a claim of wordwise identity with the first book definition."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
@@ -1098,19 +1117,14 @@
       "summary": "Let F : C → D be a tensor functor. Then M = D has a structure of a module category over C with X ⊗ Y := F(X) ⊗ Y.",
       "providers": [
         {
-          "scope": "Transport/restriction of module actions along tensor functors",
-          "provider": "TauCetiRoadmap",
-          "roadmap": "FiniteTensorAndExactModuleCategories",
-          "sections": [
-            "1.1"
-          ],
-          "stage": "main_roadmap_specification",
-          "pr": null,
-          "url": null,
+          "scope": "Native inverse action construction from source-ordered endofunctor functors",
+          "provider": "Mathlib",
+          "module": "Mathlib.CategoryTheory.Monoidal.Action.End",
+          "stage": "native_source_checked",
           "proofStatus": "not_counted_here"
         },
         {
-          "scope": "Source composition order for left tensoring",
+          "scope": "Explicit native actionThroughTensorFunctor alias, with F(X)⊗Y and inverse tensorator/unit formulas",
           "provider": "TauCetiRoadmap",
           "roadmap": "TensorMoritaAndCentres",
           "sections": [
@@ -1120,11 +1134,21 @@
           "pr": 6631,
           "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
           "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Linear module-functor theory",
+          "provider": "TauCetiRoadmap",
+          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "sections": [
+            "1.1"
+          ],
+          "stage": "main_roadmap_specification",
+          "pr": null,
+          "url": null,
+          "proofStatus": "not_counted_here"
         }
       ],
-      "remainingSourceQuestions": [
-        "Spell out action F(X)⊗Y, tensorator and unit maps."
-      ],
+      "remainingSourceQuestions": [],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
       "translationRelation": "provider_scope_mapping_only",
@@ -1143,20 +1167,27 @@
       "summary": "Define the associativity and unit constraints in Example 7.4.7 using the tensor structure of the functor F and verify the axioms.",
       "providers": [
         {
-          "scope": "Actual coherence in transported actions",
+          "scope": "Native associator and unit of the tensor-functor restriction action",
+          "provider": "Mathlib",
+          "module": "Mathlib.CategoryTheory.Monoidal.Action.End",
+          "stage": "native_source_checked",
+          "proofStatus": "not_counted_here"
+        },
+        {
+          "scope": "Displayed inverse-tensorator associator and inverse-unit constraint",
           "provider": "TauCetiRoadmap",
-          "roadmap": "FiniteTensorAndExactModuleCategories",
+          "roadmap": "TensorMoritaAndCentres",
           "sections": [
-            "1.1"
+            "0.3"
           ],
-          "stage": "main_roadmap_specification",
-          "pr": null,
-          "url": null,
+          "stage": "open_pr_specification",
+          "pr": 6631,
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631",
           "proofStatus": "not_counted_here"
         }
       ],
       "remainingSourceQuestions": [
-        "Record the associativity scalar/map and unit constraint, including their orientation, not merely existence of an action."
+        "The new alias is pending exact-head CI; no new proof is counted for reusing existing native coherence."
       ],
       "sourceStatus": "historical_summary_and_locator; primary_book_not_reread",
       "semanticCertification": "not_claimed",
