@@ -44,5 +44,31 @@ remain a source-review task. They must not be supplied by guessing an
 involution or imposing the fusion trace law on an arbitrary finite
 tensor-category Grothendieck ring.
 
+## Derived interfaces now published, without closing the literal-source gap
+
+Original PR #6418 at `c41bff44e` adds BasedRingsAndFusionGradings 0.3
+and 2.3. The single-unit dual-positive data include a basis-permuting
+anti-automorphism and positive unit coefficients in both dual products,
+without involutivity or the Kronecker trace law. Associativity and
+positivity imply both transitivity directions; native character uniqueness
+gives dual invariance. Ordinary finite tensor categories supply these data
+through their actual evaluation/coevaluation and exact duality comparisons.
+
+The positive-module bound uses only a finite positive ring with its
+unit-sum identity. For the squared basis-sum coefficient bound N, it gives
+rank at most N and entries at most N². The proof plan keeps coordinate
+irreducibility, nonzero rank, support paths and the positive Perron vector
+explicit; it does not presume a ring trace or module transpose law.
+
+The ring ℤ[x]/(x²−2) satisfies the weak positivity hypotheses but disproves
+the fusion regular-element formula and the usual character-weighted
+formal-codegree vanishing formula under these hypotheses. Its rank-two
+positive action is an exact matrix control for the bound.
+
+These are declared derived mathematical targets, not faithful quotations
+of the uninspected EGNO §3.8 definition. G04 remains a partial source
+comparison. New theorem signatures are admitted and pending elaboration.
+[Publication receipt](positive-ring-and-quadratic-review-publication-20261217.json).
+
 No PDFs/images or local Lean/Lake/Python were used. Author: Jin-Cheng Guu
 <jcguu95@gmail.com>; aided by Muse Spark and Codex.

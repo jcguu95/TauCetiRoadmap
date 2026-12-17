@@ -4,6 +4,18 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Original #6418 positive-ring and quadratic review revision](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418)
+  adds two derived targets, dual-positive transitivity (0.3) and positive-module
+  finiteness without a based trace law (2.3), with explicit rank ≤ N and
+  entry ≤ N² bounds. The quadratic Witt reviewer request is addressed with
+  a real Witt relation and three native theorem signatures; all nine review
+  items have an itemized reply. The targeted audit checks 16 based-ring
+  targets and 35 direct internal edges without a missing target or cycle.
+  Exact ℤ[x]/(x²−2) and rank-two action controls pass. At c41bff44e,
+  sections passed; build and validate remain in progress. These are admitted
+  signatures, not proofs, and do not close the literal EGNO weak-based-ring
+  source comparison. [Receipt](positive-ring-and-quadratic-review-publication-20261217.json).
+
 - [DiagonalNicholsAlgebrasAndPointedGeneration #6822](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6822)
   publishes sixteen targets for complete diagonal finite-root presentation,
   pre-Nichols rigidity and the graded-dual abelian pointed-generation theorem.

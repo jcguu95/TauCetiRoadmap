@@ -1,0 +1,29 @@
+{
+  "goalStatus": "active",
+  "observedUTCMinus6": "2026-12-16 19:31:12 UTC-6",
+  "pr": 6418,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418",
+  "head": "c41bff44e1bf349e3bc1d3301f51b4508506a4c6",
+  "commits": [
+    {"head": "2d097c89a", "change": "Address quadratic Witt and braided core reviewer feedback on the original PR"},
+    {"head": "c41bff44e", "change": "Add dual-positive ring transitivity and explicit positive-module bounds"}
+  ],
+  "newMathematicalTargets": ["BasedRingsAndFusionGradings 0.3", "BasedRingsAndFusionGradings 2.3"],
+  "nativeSignatures": {"positiveRingDeclarations": 9, "quadraticDeclarations": 4, "admittedTheoremGoals": 7},
+  "review": {
+    "quadraticSourceHead": "772865c09b829f500cc4d88a9e9ae63872e41abe",
+    "quadraticComment": 7788423227,
+    "quadraticItems": ["F01", "C01", "C02", "N01", "N02", "N03"],
+    "braidedSourceHead": "ce8b216e4afcb516f99a7cec51b52a4ef38ec6f5",
+    "braidedReview": 6378562502,
+    "braidedItems": ["C01", "C02", "N01"],
+    "reply": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418#issuecomment-7791717773",
+    "state": "Corrected and replied; not yet reapproved"
+  },
+  "staticAudit": {"targets": 16, "directInternalEdges": 35, "missingTargets": 0, "cycles": 0, "exactControls": ["Quadratic-field regular-element counterexample", "Other-character value -1", "Rank-two action M_x squared equals 2I", "P squared at most 3P"]},
+  "newHeadCI": {"build": "IN_PROGRESS", "buildRun": 49950928596, "buildJob": 153962377391, "validate": "IN_PROGRESS", "sections": "SUCCESS", "sectionsJob": 153962377952, "buildStartedUTCMinus6": "2026-12-16 19:28:46 UTC-6", "buildFinishedUTCMinus6": null},
+  "sourceBoundary": "Derived positive-ring interfaces; literal EGNO weak-based-ring definition still not checked. Original finite-category TeX supplies dual/projective construction context, not these exact new statements.",
+  "execution": "No local Lean, Lake or Python. Small Node static/finite algebra checks only. No OD job or heavy result stored locally.",
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "disclosure": "aided by Muse Spark and Codex"
+}
