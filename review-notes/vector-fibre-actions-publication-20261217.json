@@ -69,5 +69,30 @@
   "completedProofs": 0,
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "aiDisclosure": "aided by Muse Spark and Codex",
-  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7797003459"
+  "reviewHandoff": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6631#issuecomment-7797003459",
+  "currentCi": {
+    "head": "82b64ea6bbb4880b3a68caf0e775fdeef06c7788",
+    "checks": [
+      {
+        "name": "build",
+        "status": "QUEUED",
+        "conclusion": ""
+      },
+      {
+        "name": "validate",
+        "status": "IN_PROGRESS",
+        "conclusion": ""
+      },
+      {
+        "name": "sections",
+        "status": "COMPLETED",
+        "conclusion": "FAILURE"
+      }
+    ]
+  },
+  "currentSectionsDiagnostic": [
+    "2026-12-17T06:11:04.5943814Z UNRESOLVED: TauCetiRoadmap/TensorMoritaAndCentres/README.md:562: FiniteTensorAndExactModuleCategories §0.6: not in the README",
+    "2026-12-17T06:11:04.5945441Z check_sections: new against HEAD^1 in 2 changed READMEs: 0 CYCLE, 1 UNRESOLVED, 0 HELD, 0 NO-NEEDS, 0 UNSECTIONED, 0 SLUG; 1 error."
+  ],
+  "currentSectionsInterpretation": "Exactly one declared unmerged #6418 unit-block prerequisite, zero cycles or other findings; not a passing sections check."
 }

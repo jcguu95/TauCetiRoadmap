@@ -1,0 +1,2821 @@
+{
+  "schemaVersion": 1,
+  "goalStatus": "active",
+  "observedAtUtc": "2026-12-17T06:15:13.721Z",
+  "observedAtUtcMinus6": "2026-12-17 00:15:13 UTC−6",
+  "scope": "Current reconciliation superseding stale G01–G18 work queues; exact README content checked, not primary theorem/proof audit",
+  "records": [
+    {
+      "id": "G01",
+      "scope": "Native category conventions",
+      "status": "comparison_specified",
+      "providers": [
+        {
+          "pr": 6418,
+          "head": "a584646c73e038504c4aff2e384dba3efe44730a",
+          "path": "TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/a584646c73e038504c4aff2e384dba3efe44730a/TauCetiRoadmap/FiniteTensorAndExactModuleCategories/README.md",
+          "sha256": "d48799b7f05d9197bfbd0eb37202ddfd777b79e313fee5b054a633d9d2fc7ecb",
+          "readmeSummary": "# Roadmap: finite tensor categories and exact module categories\n\n**Summary.** This roadmap builds the finite, not necessarily semisimple,\nmodule-category infrastructure of tensor categories. Over an algebraically\nclosed field, an exact module category is one in which a projective object\nof the acting tensor category sends every object to a projective object.\nIts internal Homs are representable, and a suitable generator identifies\nit with right modules over its internal endomorphism algebra. The development\nalso treats finite module categories that are not exact, with the explicit\nhypotheses needed for reconstruction.\n\nPivotalSpherical supplie",
+          "numberedHeadingCount": 13,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: finite tensor categories and exact module categories"
+            },
+            {
+              "line": 25,
+              "text": "## Conventions"
+            },
+            {
+              "line": 90,
+              "text": "## Layer 0: finite categories and tensor exactness"
+            },
+            {
+              "line": 99,
+              "text": "### 0.1 Finite algebra models: supplier comparisons"
+            },
+            {
+              "line": 250,
+              "text": "### 1.2 Algebra-object modules"
+            },
+            {
+              "line": 260,
+              "text": "### 2.1 Projectivity and components"
+            },
+            {
+              "line": 270,
+              "text": "### 2.2 Exactness of module functors"
+            },
+            {
+              "line": 283,
+              "text": "### 3.1 Representability and internal end"
+            },
+            {
+              "line": 307,
+              "text": "### 3.2 Reconstruction with its two hypotheses"
+            },
+            {
+              "line": 326,
+              "text": "### 3.3 Comparing the action conventions"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6630,
+          "head": "1f8c39e7ca06228fe0a19a41ad3c577db81dc2f7",
+          "path": "TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/1f8c39e7ca06228fe0a19a41ad3c577db81dc2f7/TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
+          "sha256": "6469bf0e3f3834d5d60ba8bf1fb9fa45f14d687bc9bb2cd5bca008ef9aa7e013",
+          "readmeSummary": "# Roadmap: Gr-categories, their invariants and crossed modules\n\n**Summary.** A Gr-category is a monoidal groupoid in which every object is\ntensor-invertible. Its equivalence class is determined by a group G of\nobject classes, an abelian group A of automorphisms of the unit, the action\nof G on A, and a cohomology class in H³(G,A). This roadmap constructs the\ninvariants, the skeletal model attached to a cocycle, and the classification,\nincluding monoidal functors and their natural isomorphisms. It also equips\nthe quotient groupoid of a crossed module with its monoidal structure and\ncompares its invariants with this classification.\n\nMathlib supp",
+          "numberedHeadingCount": 7,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Gr-categories, their invariants and crossed modules"
+            },
+            {
+              "line": 21,
+              "text": "## Conventions"
+            },
+            {
+              "line": 69,
+              "text": "## Layer 0: categorical groups and intrinsic invariants"
+            },
+            {
+              "line": 71,
+              "text": "### 0.1 Invertibility and equivalences"
+            },
+            {
+              "line": 100,
+              "text": "### 0.2 Components, unit automorphisms and their action"
+            },
+            {
+              "line": 126,
+              "text": "### 1.1 Normalized cocycles and model categories"
+            },
+            {
+              "line": 153,
+              "text": "### 1.2 Functors, changes of cocycle and natural isomorphisms"
+            },
+            {
+              "line": 175,
+              "text": "### 1.3 Extracting the cocycle and Sính's classification"
+            },
+            {
+              "line": 204,
+              "text": "### 2.1 The monoidal quotient groupoid"
+            },
+            {
+              "line": 245,
+              "text": "### 2.2 Group objects in groupoids and the extracted class"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        }
+      ],
+      "remaining": "A1–A3, common-image Abelian and strict/weak 2-category comparisons are explicit. No fresh primary-book certification or new proof is counted.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G02",
+      "scope": "Monoidal strictification",
+      "status": "specification_published",
+      "providers": [
+        {
+          "pr": 6630,
+          "head": "1f8c39e7ca06228fe0a19a41ad3c577db81dc2f7",
+          "path": "TauCetiRoadmap/DiagrammaticCoherence/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/1f8c39e7ca06228fe0a19a41ad3c577db81dc2f7/TauCetiRoadmap/DiagrammaticCoherence/README.md",
+          "sha256": "fdf6a7b14724ce74b6d221638e28c7b9465e10bb6971026fa8cc1a8593dc744d",
+          "readmeSummary": "# Roadmap: diagrammatic coherence for monoidal categories and duality\n\n**Summary.** String diagrams are a calculus for monoidal categories. A\nmorphism is drawn as strands joining labelled boxes; composition stacks\npictures from bottom to top, and the tensor product sets them side by side.\nA coherence theorem says which deformations of a picture leave the morphism\nunchanged in every category of the given kind. This roadmap proves such\ntheorems for six structures, the rows of this table.\n\n| Structure | Diagrams are identified up to | Classical result |\n| --- | --- | --- |\n| Monoidal | Planar isotopy of progressive diagrams | Joyal–Street; struc",
+          "numberedHeadingCount": 20,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: diagrammatic coherence for monoidal categories and duality"
+            },
+            {
+              "line": 78,
+              "text": "## How to read the build"
+            },
+            {
+              "line": 90,
+              "text": "## Conventions"
+            },
+            {
+              "line": 165,
+              "text": "## Layer 0: signatures, syntax, congruences and interpretations (C0)"
+            },
+            {
+              "line": 1126,
+              "text": "### 7.1 Framed tangles and the ribbon comparison"
+            },
+            {
+              "line": 1213,
+              "text": "### 8.1 Evaluation and target functoriality"
+            },
+            {
+              "line": 1246,
+              "text": "### 8.2 Closure, mirrors and scalar normalization"
+            },
+            {
+              "line": 1344,
+              "text": "### 9.1 The geometric category on nonnegative integers"
+            },
+            {
+              "line": 1389,
+              "text": "### 9.2 Side-by-side tensor and its coherence"
+            },
+            {
+              "line": 1425,
+              "text": "### 9.3 Forget orientation and framing from the ribbon model"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        }
+      ],
+      "remaining": "Actual strictification and comparison targets are specified; this is distinct from the native free-category coherence theorem.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G03",
+      "scope": "Categorical groups and crossed modules",
+      "status": "specification_published",
+      "providers": [
+        {
+          "pr": 6630,
+          "head": "1f8c39e7ca06228fe0a19a41ad3c577db81dc2f7",
+          "path": "TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/1f8c39e7ca06228fe0a19a41ad3c577db81dc2f7/TauCetiRoadmap/GrCategoriesAndCrossedModules/README.md",
+          "sha256": "6469bf0e3f3834d5d60ba8bf1fb9fa45f14d687bc9bb2cd5bca008ef9aa7e013",
+          "readmeSummary": "# Roadmap: Gr-categories, their invariants and crossed modules\n\n**Summary.** A Gr-category is a monoidal groupoid in which every object is\ntensor-invertible. Its equivalence class is determined by a group G of\nobject classes, an abelian group A of automorphisms of the unit, the action\nof G on A, and a cohomology class in H³(G,A). This roadmap constructs the\ninvariants, the skeletal model attached to a cocycle, and the classification,\nincluding monoidal functors and their natural isomorphisms. It also equips\nthe quotient groupoid of a crossed module with its monoidal structure and\ncompares its invariants with this classification.\n\nMathlib supp",
+          "numberedHeadingCount": 7,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Gr-categories, their invariants and crossed modules"
+            },
+            {
+              "line": 21,
+              "text": "## Conventions"
+            },
+            {
+              "line": 69,
+              "text": "## Layer 0: categorical groups and intrinsic invariants"
+            },
+            {
+              "line": 71,
+              "text": "### 0.1 Invertibility and equivalences"
+            },
+            {
+              "line": 100,
+              "text": "### 0.2 Components, unit automorphisms and their action"
+            },
+            {
+              "line": 126,
+              "text": "### 1.1 Normalized cocycles and model categories"
+            },
+            {
+              "line": 153,
+              "text": "### 1.2 Functors, changes of cocycle and natural isomorphisms"
+            },
+            {
+              "line": 175,
+              "text": "### 1.3 Extracting the cocycle and Sính's classification"
+            },
+            {
+              "line": 204,
+              "text": "### 2.1 The monoidal quotient groupoid"
+            },
+            {
+              "line": 245,
+              "text": "### 2.2 Group objects in groupoids and the extracted class"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        }
+      ],
+      "remaining": "Native Brown–Spencer equivalence signature and coherence targets are specified; review requests concern older repaired commits.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G04",
+      "scope": "Weak based rings",
+      "status": "source_gap_with_derived_targets",
+      "providers": [
+        {
+          "pr": 6418,
+          "head": "a584646c73e038504c4aff2e384dba3efe44730a",
+          "path": "TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/a584646c73e038504c4aff2e384dba3efe44730a/TauCetiRoadmap/BasedRingsAndFusionGradings/README.md",
+          "sha256": "c573fed739e5d2778114e0fa357c47d74c9049c2350598fd922ddd3150519729",
+          "readmeSummary": "# Roadmap: based rings, positive modules and fusion gradings\n\n**Summary.** This roadmap develops finite based rings and their positive modules before assuming a categorification. It constructs the Frobenius–Perron character, regular eigenvectors, positive-module dimensions, faithful gradings, the adjoint subring and universal grading group. It proves the square-class grading of weakly integral fusion rings and the character theory of complexified based rings.\n\nTau Ceti supplies semisimple Grothendieck rings and fusion-rule carriers; PivotalSpherical supplies dimension comparisons. FiniteTensorAndExactModuleCategories supplies nonsemisimple Gr",
+          "numberedHeadingCount": 16,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: based rings, positive modules and fusion gradings"
+            },
+            {
+              "line": 7,
+              "text": "## Conventions"
+            },
+            {
+              "line": 16,
+              "text": "## Layer 0: ring data and Grothendieck comparisons"
+            },
+            {
+              "line": 18,
+              "text": "### 0.1 Data, morphisms and components"
+            },
+            {
+              "line": 126,
+              "text": "### 3.3 Square classes and weak integrality"
+            },
+            {
+              "line": 136,
+              "text": "### 3.4 Commutator closure and upper/lower nilpotence"
+            },
+            {
+              "line": 147,
+              "text": "### 3.5 Universal grading acts on adjoint-module components"
+            },
+            {
+              "line": 156,
+              "text": "### 3.6 Integer dimension-square ratios in nilpotent based modules"
+            },
+            {
+              "line": 169,
+              "text": "### 4.1 Positive trace and semisimplicity"
+            },
+            {
+              "line": 177,
+              "text": "### 4.2 Formal codegrees and categorical characters"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        }
+      ],
+      "remaining": "Dual-positive/transitivity and positive-module bounds are derived targets. The literal EGNO weak-based-ring definition remains uninspected; do not impose involutivity or a fusion trace law.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G05",
+      "scope": "Concrete examples",
+      "status": "itemized_provider_mapping",
+      "providers": [
+        {
+          "pr": 6631,
+          "head": "82b64ea6bbb4880b3a68caf0e775fdeef06c7788",
+          "path": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/82b64ea6bbb4880b3a68caf0e775fdeef06c7788/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+          "sha256": "9d57fad5c266f97d4b008210b3fed60b2e5dec319e56559c56bd4e4a800096f9",
+          "readmeSummary": "# Roadmap: tensor Morita equivalence and braided centres\n\n**Summary.** Two finite tensor categories are categorically Morita equivalent\nexactly when their Drinfeld centres are equivalent as braided tensor categories.\nThis roadmap builds the module-functor and bimodule infrastructure, the dual\ncategory and double-centralizer theorem, and the two directions of that criterion.\nIt includes relative tensor products with a balanced universal property, so\nMorita equivalence has an explicit composition law. It also constructs the\ntwo induction functors of a braided action, duality for tensor functors on\nfaithful exact modules, and the algebraic-integ",
+          "numberedHeadingCount": 20,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: tensor Morita equivalence and braided centres"
+            },
+            {
+              "line": 29,
+              "text": "## Conventions"
+            },
+            {
+              "line": 48,
+              "text": "## Layer 0: tensoring over algebras and module functors"
+            },
+            {
+              "line": 50,
+              "text": "### 0.1 Relative algebra tensor products"
+            },
+            {
+              "line": 465,
+              "text": "### 4.1 The regular left-right action through the Deligne product"
+            },
+            {
+              "line": 503,
+              "text": "### 4.2 The opposite-dual of a bimodule category"
+            },
+            {
+              "line": 544,
+              "text": "### 4.3 Restricted actions on the multitensor blocks"
+            },
+            {
+              "line": 573,
+              "text": "### 4.4 The projective subgroup representation action"
+            },
+            {
+              "line": 617,
+              "text": "### 4.5 Simple-object associators and the Shapiro presentation"
+            },
+            {
+              "line": 676,
+              "text": "### 4.6 Vector-space actions and fibre functors"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "IN_PROGRESS",
+              "conclusion": ""
+            },
+            {
+              "name": "validate",
+              "status": "IN_PROGRESS",
+              "conclusion": ""
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6873,
+          "head": "1e4c222b1eaeae61d6089595ea4436767f6c5af0",
+          "path": "TauCetiRoadmap/TensorGroupActionsAndEquivariantization/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/1e4c222b1eaeae61d6089595ea4436767f6c5af0/TauCetiRoadmap/TensorGroupActionsAndEquivariantization/README.md",
+          "sha256": "27280e481df0afe7ca579310e9c20eda8956b402a0e928f5b0090415f8443cbb",
+          "readmeSummary": "# Roadmap: tensor group actions, equivariantization and de-equivariantization\n\n**Summary.** This roadmap builds coherent finite-group actions on tensor\ncategories, their categories of equivariant objects and crossed products, and\nthe inverse de-equivariantization construction. Over an algebraically closed\nfield of characteristic zero, a fusion category with a central embedding of\nRep(G), fully faithful after forgetting the centre, is the equivariantization\nof a fusion category with a G-action. In the braided setting the correct\ninverse object is a braided G-crossed category; an ordinary braiding on the\ninverse is obtained when Rep(G) lies in ",
+          "numberedHeadingCount": 13,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: tensor group actions, equivariantization and de-equivariantization"
+            },
+            {
+              "line": 38,
+              "text": "## Conventions"
+            },
+            {
+              "line": 68,
+              "text": "## Layer 0: coherent actions and transport"
+            },
+            {
+              "line": 70,
+              "text": "### 0.1 Action objects, morphisms and equivalences"
+            },
+            {
+              "line": 365,
+              "text": "### 1.2 Simple objects and stabilizer cocycles"
+            },
+            {
+              "line": 382,
+              "text": "### 1.3 Crossed products and the Morita comparison"
+            },
+            {
+              "line": 398,
+              "text": "### 2.1 Central regular algebras and balanced tensor products"
+            },
+            {
+              "line": 413,
+              "text": "### 2.2 The recovered action and inverse equivalences"
+            },
+            {
+              "line": 427,
+              "text": "### 3.1 Definition and equivariantization"
+            },
+            {
+              "line": 450,
+              "text": "### 3.2 De-equivariantization of a braided category"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6890,
+          "head": "4fc3cfbcd3a689f5ce3abb362d84933213cc8aa7",
+          "path": "TauCetiRoadmap/TannakianCategories/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/4fc3cfbcd3a689f5ce3abb362d84933213cc8aa7/TauCetiRoadmap/TannakianCategories/README.md",
+          "sha256": "d7b1eb1e17fd32fd0858cafb1e146ceb8f48e6feb964c0eb55998e54d68e3462",
+          "readmeSummary": "# Roadmap: Tannakian categories over general bases\n\n**Summary.** A neutral Tannakian category over a field `k` is the category of finite-dimensional\nrepresentations of an affine group scheme, recovered as the tensor automorphisms of a fiber functor\nto `k`-vector spaces. Many Tannakian categories that occur in practice have no such fiber functor\n(motives over a field that is not algebraically closed, local systems on a variety without a\nrational point, categories descended from a field extension), and many fiber functors of interest\ntake values in modules over a ring rather than in vector spaces over `k` (fiber functors at points\nof a family, ",
+          "numberedHeadingCount": 25,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Tannakian categories over general bases"
+            },
+            {
+              "line": 59,
+              "text": "## Conventions"
+            },
+            {
+              "line": 89,
+              "text": "## Layer 0: fiber functors and their stack"
+            },
+            {
+              "line": 91,
+              "text": "### 0.1 Fiber functors over commutative algebras"
+            },
+            {
+              "line": 691,
+              "text": "### 5.1 Tensor derivations and the Lie algebra of the fundamental groupoid"
+            },
+            {
+              "line": 711,
+              "text": "### 5.2 Lifts of fiber functors to dual numbers"
+            },
+            {
+              "line": 734,
+              "text": "### 5.3 First-order deformations of the group"
+            },
+            {
+              "line": 760,
+              "text": "### 6.1 Rational actions and native comodules, with both size conventions"
+            },
+            {
+              "line": 826,
+              "text": "### 6.2 Inverse affine groups, finite-stage descent and jet groups"
+            },
+            {
+              "line": 879,
+              "text": "### 6.3 Finite-dimensional local systems and the stalk tensor comparison"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6892,
+          "head": "d1fb8d15fb3bef6016f25ff19cf58cd39cc95851",
+          "path": "TauCetiRoadmap/HopfBraidingAndDoubles/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/d1fb8d15fb3bef6016f25ff19cf58cd39cc95851/TauCetiRoadmap/HopfBraidingAndDoubles/README.md",
+          "sha256": "b473ce324557c4e8b1ee6d1f95dbd7782bd237ef5dafbe3f098758a6c9fd5699",
+          "readmeSummary": "# Roadmap: Hopf algebra braidings, ribbon structures and doubles\n\n**Summary.** This roadmap connects algebraic R-matrices with braidings on\nrepresentation categories. A quasitriangular Hopf algebra gives a braiding;\na compatible ribbon element gives a ribbon structure. For a finite-dimensional\nHopf algebra, its Drinfeld double has a factorizable R-matrix and its finite\nrepresentation category is braided equivalent to the centre of the original\nrepresentation category. None of these assertions assumes semisimplicity.\n\nQuantumGroups supplies finite Hopf-module tensor products and duals;\nHopfologicalAlgebra supplies finite Hopf structure results",
+          "numberedHeadingCount": 11,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Hopf algebra braidings, ribbon structures and doubles"
+            },
+            {
+              "line": 26,
+              "text": "## Conventions"
+            },
+            {
+              "line": 53,
+              "text": "## Layer 0: representations and finite dual comparisons"
+            },
+            {
+              "line": 55,
+              "text": "### 0.1 Underlying tensor and rigid categories"
+            },
+            {
+              "line": 129,
+              "text": "### 2.1 The Drinfeld element and pivotal action"
+            },
+            {
+              "line": 144,
+              "text": "### 2.2 The ribbon dictionary"
+            },
+            {
+              "line": 166,
+              "text": "### 3.1 Categorical and coordinate constructions"
+            },
+            {
+              "line": 203,
+              "text": "### 3.2 Braided equivalence and factorizability"
+            },
+            {
+              "line": 221,
+              "text": "### 4.1 Native Lie modules and enveloping modules, in both sizes"
+            },
+            {
+              "line": 280,
+              "text": "### 4.2 Restriction, forgetting and the rational integration boundary"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6894,
+          "head": "fcb2591841e43a9db714f0c3a3089ad57fca489a",
+          "path": "TauCetiRoadmap/AlgebraicVectorBundles/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/fcb2591841e43a9db714f0c3a3089ad57fca489a/TauCetiRoadmap/AlgebraicVectorBundles/README.md",
+          "sha256": "b696af81591478b5508c1185b7433d144606417b2121f9624fbf7acf8f6e0a37",
+          "readmeSummary": "# Roadmap: algebraic vector bundles\n\n**Summary.** A morphism of ringed spaces `f : Y → X` pulls an `𝒪_X`-module `G` back to an\n`𝒪_Y`-module `f^* G`, and on stalks this is extension of scalars along the maps of local rings\n`𝒪_{X,f(y)} → 𝒪_{Y,y}`. From this computation, the roadmap shows that pullback commutes with\ntensor products, with symmetric and exterior powers and, along flat morphisms, with internal Hom\nout of a finitely presented module. On schemes it then constructs the determinant of a short exact\nsequence of vector bundles, and it recognises linear schemes among module schemes over the affine\nline. No separatedness, Noetherian or",
+          "numberedHeadingCount": 12,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: algebraic vector bundles"
+            },
+            {
+              "line": 55,
+              "text": "## How to read the build"
+            },
+            {
+              "line": 102,
+              "text": "## Conventions"
+            },
+            {
+              "line": 164,
+              "text": "## Layer 1: pullback along morphisms of ringed spaces"
+            },
+            {
+              "line": 521,
+              "text": "### 3.2 The determinant of an extension"
+            },
+            {
+              "line": 618,
+              "text": "### 3.3 Affine comparison with graded lines"
+            },
+            {
+              "line": 659,
+              "text": "### 4.1 The weight grading and the recognition theorem"
+            },
+            {
+              "line": 693,
+              "text": "### 4.2 Relative Spec as a right adjoint"
+            },
+            {
+              "line": 731,
+              "text": "### 5.1 Quasi-coherent tensor categories and the chosen affine equivalence"
+            },
+            {
+              "line": 782,
+              "text": "### 5.2 Coherent and vector-bundle restrictions, with their hypotheses"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        }
+      ],
+      "remaining": "All 44 retained nodes have a provider mapping, not literal semantic certification. Section 4.6 now distinguishes ordinary End(Vec) from C-module End. Historical 7.4.6 notation remains unverified.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G06",
+      "scope": "Tensor-functor duality and categorical Lagrange",
+      "status": "specification_published",
+      "providers": [
+        {
+          "pr": 6631,
+          "head": "82b64ea6bbb4880b3a68caf0e775fdeef06c7788",
+          "path": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/82b64ea6bbb4880b3a68caf0e775fdeef06c7788/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+          "sha256": "9d57fad5c266f97d4b008210b3fed60b2e5dec319e56559c56bd4e4a800096f9",
+          "readmeSummary": "# Roadmap: tensor Morita equivalence and braided centres\n\n**Summary.** Two finite tensor categories are categorically Morita equivalent\nexactly when their Drinfeld centres are equivalent as braided tensor categories.\nThis roadmap builds the module-functor and bimodule infrastructure, the dual\ncategory and double-centralizer theorem, and the two directions of that criterion.\nIt includes relative tensor products with a balanced universal property, so\nMorita equivalence has an explicit composition law. It also constructs the\ntwo induction functors of a braided action, duality for tensor functors on\nfaithful exact modules, and the algebraic-integ",
+          "numberedHeadingCount": 20,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: tensor Morita equivalence and braided centres"
+            },
+            {
+              "line": 29,
+              "text": "## Conventions"
+            },
+            {
+              "line": 48,
+              "text": "## Layer 0: tensoring over algebras and module functors"
+            },
+            {
+              "line": 50,
+              "text": "### 0.1 Relative algebra tensor products"
+            },
+            {
+              "line": 465,
+              "text": "### 4.1 The regular left-right action through the Deligne product"
+            },
+            {
+              "line": 503,
+              "text": "### 4.2 The opposite-dual of a bimodule category"
+            },
+            {
+              "line": 544,
+              "text": "### 4.3 Restricted actions on the multitensor blocks"
+            },
+            {
+              "line": 573,
+              "text": "### 4.4 The projective subgroup representation action"
+            },
+            {
+              "line": 617,
+              "text": "### 4.5 Simple-object associators and the Shapiro presentation"
+            },
+            {
+              "line": 676,
+              "text": "### 4.6 Vector-space actions and fibre functors"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "IN_PROGRESS",
+              "conclusion": ""
+            },
+            {
+              "name": "validate",
+              "status": "IN_PROGRESS",
+              "conclusion": ""
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        }
+      ],
+      "remaining": "Duality keeps both restricted-action exactness hypotheses; algebraically integral index is distinct from an integer conclusion requiring weak integrality.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G07",
+      "scope": "General braided module categories",
+      "status": "specification_published",
+      "providers": [
+        {
+          "pr": 6631,
+          "head": "82b64ea6bbb4880b3a68caf0e775fdeef06c7788",
+          "path": "TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/82b64ea6bbb4880b3a68caf0e775fdeef06c7788/TauCetiRoadmap/TensorMoritaAndCentres/README.md",
+          "sha256": "9d57fad5c266f97d4b008210b3fed60b2e5dec319e56559c56bd4e4a800096f9",
+          "readmeSummary": "# Roadmap: tensor Morita equivalence and braided centres\n\n**Summary.** Two finite tensor categories are categorically Morita equivalent\nexactly when their Drinfeld centres are equivalent as braided tensor categories.\nThis roadmap builds the module-functor and bimodule infrastructure, the dual\ncategory and double-centralizer theorem, and the two directions of that criterion.\nIt includes relative tensor products with a balanced universal property, so\nMorita equivalence has an explicit composition law. It also constructs the\ntwo induction functors of a braided action, duality for tensor functors on\nfaithful exact modules, and the algebraic-integ",
+          "numberedHeadingCount": 20,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: tensor Morita equivalence and braided centres"
+            },
+            {
+              "line": 29,
+              "text": "## Conventions"
+            },
+            {
+              "line": 48,
+              "text": "## Layer 0: tensoring over algebras and module functors"
+            },
+            {
+              "line": 50,
+              "text": "### 0.1 Relative algebra tensor products"
+            },
+            {
+              "line": 465,
+              "text": "### 4.1 The regular left-right action through the Deligne product"
+            },
+            {
+              "line": 503,
+              "text": "### 4.2 The opposite-dual of a bimodule category"
+            },
+            {
+              "line": 544,
+              "text": "### 4.3 Restricted actions on the multitensor blocks"
+            },
+            {
+              "line": 573,
+              "text": "### 4.4 The projective subgroup representation action"
+            },
+            {
+              "line": 617,
+              "text": "### 4.5 Simple-object associators and the Shapiro presentation"
+            },
+            {
+              "line": 676,
+              "text": "### 4.6 Vector-space actions and fibre functors"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "IN_PROGRESS",
+              "conclusion": ""
+            },
+            {
+              "name": "validate",
+              "status": "IN_PROGRESS",
+              "conclusion": ""
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6860,
+          "head": "b6fbffa8ed79179560134604073677cac54460f4",
+          "path": "TauCetiRoadmap/FusionExtensionsAndBrauerPicard/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/b6fbffa8ed79179560134604073677cac54460f4/TauCetiRoadmap/FusionExtensionsAndBrauerPicard/README.md",
+          "sha256": "0cd8ba49cc57ce3316a7bba1fbdf8437fafe917e688e85eeadd76e16c5648c30",
+          "readmeSummary": "# Roadmap: fusion extensions and the Brauer–Picard categorical 2-group\n\n**Summary.** This roadmap constructs the Brauer–Picard categorical 2-group\nof a fusion category and classifies its faithful finite-group graded\nextensions by invertible bimodule categories and two successive\ncohomological obstructions. Over an algebraically closed field of\ncharacteristic zero, BrPic(C) is isomorphic to the group of braided tensor\nautoequivalences of Z(C). A proposed homomorphism G→BrPic(C) admits\nsystems of products precisely when its O₃ class vanishes; a chosen system\nadmits a pentagon-coherent associator precisely when its O₄ class vanishes.\nThe choices",
+          "numberedHeadingCount": 18,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: fusion extensions and the Brauer–Picard categorical 2-group"
+            },
+            {
+              "line": 43,
+              "text": "## Conventions"
+            },
+            {
+              "line": 87,
+              "text": "## Layer 0: invertible bimodules and categorical 2-groups"
+            },
+            {
+              "line": 89,
+              "text": "### 0.1 Invertibility and transport"
+            },
+            {
+              "line": 364,
+              "text": "### 2.2 O₃ and systems of products"
+            },
+            {
+              "line": 385,
+              "text": "### 3.1 O₄ and coherence"
+            },
+            {
+              "line": 402,
+              "text": "### 3.2 Classification and change of data"
+            },
+            {
+              "line": 419,
+              "text": "### 3.3 Quadratic variation of O₄"
+            },
+            {
+              "line": 438,
+              "text": "### 4.1 Braided G-crossed extensions"
+            },
+            {
+              "line": 456,
+              "text": "### 4.2 Crossed products and Tambara–Yamagami extensions"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6862,
+          "head": "93fc6e5609083cc0ccbdc183f55bb411cdd8b8e9",
+          "path": "TauCetiRoadmap/FusionExtensionsAndBrauerPicard/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/93fc6e5609083cc0ccbdc183f55bb411cdd8b8e9/TauCetiRoadmap/FusionExtensionsAndBrauerPicard/README.md",
+          "sha256": "285a3a9bc9d9cd6753e47ffe4b420695bfd85c86b90c074358add9bcd1828bd9",
+          "readmeSummary": "# Roadmap: fusion extensions and the Brauer–Picard categorical 2-group\n\n**Summary.** This roadmap constructs the Brauer–Picard categorical 2-group\nof a fusion category and classifies its faithful finite-group graded\nextensions by invertible bimodule categories and two successive\ncohomological obstructions. Over an algebraically closed field of\ncharacteristic zero, BrPic(C) is isomorphic to the group of braided tensor\nautoequivalences of Z(C). A proposed homomorphism G→BrPic(C) admits\nsystems of products precisely when its O₃ class vanishes; a chosen system\nadmits a pentagon-coherent associator precisely when its O₄ class vanishes.\nThe choices",
+          "numberedHeadingCount": 16,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: fusion extensions and the Brauer–Picard categorical 2-group"
+            },
+            {
+              "line": 38,
+              "text": "## Conventions"
+            },
+            {
+              "line": 66,
+              "text": "## Layer 0: invertible bimodules and categorical 2-groups"
+            },
+            {
+              "line": 68,
+              "text": "### 0.1 Invertibility and transport"
+            },
+            {
+              "line": 287,
+              "text": "### 2.2 O₃ and systems of products"
+            },
+            {
+              "line": 308,
+              "text": "### 3.1 O₄ and coherence"
+            },
+            {
+              "line": 325,
+              "text": "### 3.2 Classification and change of data"
+            },
+            {
+              "line": 342,
+              "text": "### 3.3 Quadratic variation of O₄"
+            },
+            {
+              "line": 361,
+              "text": "### 4.1 Braided G-crossed extensions"
+            },
+            {
+              "line": 379,
+              "text": "### 4.2 Crossed products and Tambara–Yamagami extensions"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        }
+      ],
+      "remaining": "General induction precedes invertibility; finite and pointed Picard comparisons are additional scopes, not replacements for arbitrary braided modules.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G08",
+      "scope": "Finite quadratic Witt ownership",
+      "status": "ownership_specified",
+      "providers": [
+        {
+          "pr": 6418,
+          "head": "a584646c73e038504c4aff2e384dba3efe44730a",
+          "path": "TauCetiRoadmap/FiniteQuadraticModuleWittTheory/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/a584646c73e038504c4aff2e384dba3efe44730a/TauCetiRoadmap/FiniteQuadraticModuleWittTheory/README.md",
+          "sha256": "76a6ae8ea8fcfafc591226917f0d486f11c8cdc6fc1e309bab2443701105a5d8",
+          "readmeSummary": "# Roadmap: the Witt group of finite quadratic modules\n\n**Summary.** Construct the Witt group of nondegenerate finite quadratic\nmodules on Tau Ceti's existing carriers. Develop anisotropic reduction,\nthe quotient and its universal property, the descended Gauss-sign map,\nand the prime-primary classification. Compare this arithmetic group with\nmetric groups over an algebraically closed characteristic-zero field.\nBraidedFusionWittAndCores owns the subsequent map to the categorical Witt\ngroup and Ising computations. This is the successor explicitly named by\nIntegralLattices, which supplies the native quadratic-module vocabulary.\nLayer 0 constructs",
+          "numberedHeadingCount": 5,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: the Witt group of finite quadratic modules"
+            },
+            {
+              "line": 15,
+              "text": "## Conventions"
+            },
+            {
+              "line": 31,
+              "text": "## Layer 0: anisotropic representatives on native carriers"
+            },
+            {
+              "line": 33,
+              "text": "### 0.1 Maximal isotropic reduction and comparison"
+            },
+            {
+              "line": 33,
+              "text": "### 0.1 Maximal isotropic reduction and comparison"
+            },
+            {
+              "line": 63,
+              "text": "### 1.1 Witt equivalence, group operations and universal property"
+            },
+            {
+              "line": 94,
+              "text": "### 1.2 Descent of the Gauss-sign invariant"
+            },
+            {
+              "line": 120,
+              "text": "### 2.1 Prime-primary Witt groups"
+            },
+            {
+              "line": 157,
+              "text": "### 2.2 From additive quadratic forms to metric groups"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6418,
+          "head": "a584646c73e038504c4aff2e384dba3efe44730a",
+          "path": "TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/a584646c73e038504c4aff2e384dba3efe44730a/TauCetiRoadmap/BraidedFusionWittAndCores/README.md",
+          "sha256": "b7f24a93045b7e0341a0364db825ebfc0e2f91d9bf69954c8c0f337a5e0899db",
+          "readmeSummary": "# Roadmap: Witt equivalence and cores of braided fusion categories\n\n**Summary.** This roadmap constructs the Witt group of nondegenerate braided fusion categories over an algebraically closed field of characteristic zero. It proves the local-module and centre characterization of Witt equivalence, existence and uniqueness of a completely anisotropic representative, and the metric-group comparison for pointed categories. It also constructs the core of a braided fusion category from a maximal Tannakian subcategory, proves its independence with the induced symmetry image retained, and classifies weakly group-theoretical cores as pointed or pointe",
+          "numberedHeadingCount": 11,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Witt equivalence and cores of braided fusion categories"
+            },
+            {
+              "line": 7,
+              "text": "## Conventions"
+            },
+            {
+              "line": 18,
+              "text": "## Layer 0: étale algebra theory"
+            },
+            {
+              "line": 20,
+              "text": "### 0.1 Connected étale algebras and modules"
+            },
+            {
+              "line": 66,
+              "text": "### 2.2 Witt reduction by étale algebras"
+            },
+            {
+              "line": 76,
+              "text": "### 3.1 Existence and uniqueness"
+            },
+            {
+              "line": 84,
+              "text": "### 3.2 Pointed Witt classes and Ising examples"
+            },
+            {
+              "line": 98,
+              "text": "### 4.1 Maximal Tannakian subcategories and the core"
+            },
+            {
+              "line": 108,
+              "text": "### 4.2 Independence and anisotropy"
+            },
+            {
+              "line": 118,
+              "text": "### 4.3 Weakly group-theoretical cores and centres"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        }
+      ],
+      "remaining": "Arithmetic quotient/reduction/Gauss invariant has one owner; categorical Witt comparison consumes it. Specifications and admitted signatures are not completed classification proofs.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G09",
+      "scope": "Homotopy and HQFT applications",
+      "status": "specification_with_scope_limits",
+      "providers": [
+        {
+          "pr": 6715,
+          "head": "0d8b1f1596081bce5f51885d8fc371559d6b3348",
+          "path": "TauCetiRoadmap/CrossedModuleHomotopyStateSums/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/0d8b1f1596081bce5f51885d8fc371559d6b3348/TauCetiRoadmap/CrossedModuleHomotopyStateSums/README.md",
+          "sha256": "307ea2571f8fe258520e07b0d572cf287a7edba371d95f8c5fe3eb0b8841fdfc",
+          "readmeSummary": "# Roadmap: crossed-module gradings and homotopy state sums\n\n**Summary.** Construct three-dimensional homotopy quantum field theories\nfrom spherical fusion categories graded by a finite crossed module.\nThe input records degrees of both objects and morphisms, and the output\nis a symmetric strong monoidal functor on oriented bordisms carrying\nmaps to the crossed module's classifying space. Prove independence of\ngeometric skeletons, relative gluing and the cylinder-projector\nconstruction of state spaces. The crossed module 1 → G gives the\nstate-sum HQFT associated with a spherical G-fusion category.\n\nTuraevViroStateSum supplies realized skeletons",
+          "numberedHeadingCount": 8,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: crossed-module gradings and homotopy state sums"
+            },
+            {
+              "line": 23,
+              "text": "## Conventions"
+            },
+            {
+              "line": 59,
+              "text": "## Layer 0: two gradings and the target homotopy type"
+            },
+            {
+              "line": 61,
+              "text": "### 0.1 Hom-graded linear categories and degree-sensitive decompositions"
+            },
+            {
+              "line": 137,
+              "text": "### 0.3 Classifying-space models and labeled geometric skeletons"
+            },
+            {
+              "line": 181,
+              "text": "### 1.1 Graded cyclic spaces, graph grade and spherical evaluation"
+            },
+            {
+              "line": 223,
+              "text": "### 1.2 Full labelings, move completeness and closed state sums"
+            },
+            {
+              "line": 276,
+              "text": "### 2.1 Filtered surface maps and the actual bordism category"
+            },
+            {
+              "line": 310,
+              "text": "### 2.2 Outgoing normalization, projector images and functor laws"
+            },
+            {
+              "line": 352,
+              "text": "### 3.1 Aspherical targets, constant maps and phantom-map controls"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6725,
+          "head": "56fc70a8c92c7e4e711a6705234bed41e6ac32fd",
+          "path": "TauCetiRoadmap/GradedCentresAndHQFTComparison/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/56fc70a8c92c7e4e711a6705234bed41e6ac32fd/TauCetiRoadmap/GradedCentresAndHQFTComparison/README.md",
+          "sha256": "9bded360ccef93f3de39121adb943662faa0d6d22f1f23e2e8d91620e0be75d6",
+          "readmeSummary": "# Roadmap: graded centres and graph-HQFT comparison\n\n**Summary.** Construct the centre of a G-graded tensor category relative\nto its neutral component, its canonical pivotal crossing and crossed\nbraiding, and its graded free objects. For a spherical G-fusion category\nover an algebraically closed field with nonzero neutral dimension, prove\nthat this relative centre is G-modular. Construct the graded graph\nstate-sum and surgery HQFTs and a natural monoidal isomorphism between\nthem, including surface spaces and graph cobordisms. G is an arbitrary\ndiscrete group: finiteness is per component, not global.\n\nTensorGroupActionsAndEquivariantization su",
+          "numberedHeadingCount": 11,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: graded centres and graph-HQFT comparison"
+            },
+            {
+              "line": 22,
+              "text": "## Conventions"
+            },
+            {
+              "line": 63,
+              "text": "## Layer 0: graded and relative carriers"
+            },
+            {
+              "line": 65,
+              "text": "### 0.1 Homogeneous components and native comparisons"
+            },
+            {
+              "line": 261,
+              "text": "### 2.2 Group-extension and infinite-grading examples"
+            },
+            {
+              "line": 293,
+              "text": "### 3.1 G-surfaces, graph tracks and colored ribbon evaluation"
+            },
+            {
+              "line": 321,
+              "text": "### 3.2 Surgery graph invariants and the anomaly-free HQFT"
+            },
+            {
+              "line": 358,
+              "text": "### 3.3 Graded graph state sums and cylinder-image spaces"
+            },
+            {
+              "line": 398,
+              "text": "### 4.1 Graded handle objects and torus vectors"
+            },
+            {
+              "line": 429,
+              "text": "### 4.2 Graph-HQFT equivalence and its restrictions"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6817,
+          "head": "42308638019655e1aec7fd4e9783e42f4b82a4ca",
+          "path": "TauCetiRoadmap/BrauerPicardHomotopyAndExtensionClassification/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/42308638019655e1aec7fd4e9783e42f4b82a4ca/TauCetiRoadmap/BrauerPicardHomotopyAndExtensionClassification/README.md",
+          "sha256": "d8b0cde2fff45e5a2d51182c53076a4d0c7117223e3c7843415d022991fa0c23",
+          "readmeSummary": "# Roadmap: Brauer–Picard homotopy and extension classification\n\n**Summary.** Construct the Brauer–Picard classifying 3-type of a fusion\ncategory over an algebraically closed field of characteristic zero.\nIdentify its homotopy groups with the Brauer–Picard group, invertible\ncentral objects and the multiplicative field group, and identify its\nWhitehead quadratic operation with central self-braiding. For a finite\ngroup, classify extensions with a chosen neutral-component equivalence\nby based homotopy classes of maps from its classifying space. Prove that\nskeletal lifting obstructions, choices and changes are precisely the\nexisting algebraic prod",
+          "numberedHeadingCount": 16,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Brauer–Picard homotopy and extension classification"
+            },
+            {
+              "line": 28,
+              "text": "## Conventions"
+            },
+            {
+              "line": 69,
+              "text": "## Layer 0: concrete categorical groups"
+            },
+            {
+              "line": 71,
+              "text": "### 0.1 The coherent Brauer–Picard bigroupoid"
+            },
+            {
+              "line": 238,
+              "text": "### 2.4 O₄, associator torsors and change of products"
+            },
+            {
+              "line": 259,
+              "text": "### 2.5 Change of marking and free homotopy"
+            },
+            {
+              "line": 280,
+              "text": "### 3.1 Tensor and braided actions"
+            },
+            {
+              "line": 296,
+              "text": "### 3.2 Quasi-trivial extensions and semidirect products"
+            },
+            {
+              "line": 309,
+              "text": "### 3.3 Faithful braided G-crossed extensions"
+            },
+            {
+              "line": 327,
+              "text": "### 3.4 Pointed and trivial-component controls"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        }
+      ],
+      "remaining": "Crossed-module state sums, graded-centre graph comparison and Brauer–Picard homotopy are specified. No classification of all HQFTs is claimed; underlying coherence/proof audits remain targets.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G10",
+      "scope": "Type-A tensor reconstruction",
+      "status": "specification_with_source_limits",
+      "providers": [
+        {
+          "pr": 6695,
+          "head": "4e36205229df9909d34bb6e27825595cc553c4ab",
+          "path": "TauCetiRoadmap/TypeAFusionReconstruction/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/4e36205229df9909d34bb6e27825595cc553c4ab/TauCetiRoadmap/TypeAFusionReconstruction/README.md",
+          "sha256": "9693f18cc0e49d8e0bda93883a0bddd32da789f6d24277fd97dac6b3830d5c45",
+          "readmeSummary": "# Roadmap: reconstruction of fusion categories with type-A Verlinde rules\n\n**Summary.** Classify complex fusion categories whose based fusion ring is\nthe level-k Verlinde ring of SL(N), with N ≥ 2 and k ≥ 0. Every such\ncategory is tensor equivalent to a root-of-unity quantum-group category\nwith a cyclic scalar change of associator. Determine which of these\nmodels admit braidings, classify their braidings, and classify their\nribbon structures. For k ≥ 2, the categorical twist matrix together with\nthe dimension of the fundamental simple object determines the marked\nribbon category. Here a marking identifies simple classes with the\nspecified dom",
+          "numberedHeadingCount": 7,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: reconstruction of fusion categories with type-A Verlinde rules"
+            },
+            {
+              "line": 30,
+              "text": "## Conventions"
+            },
+            {
+              "line": 79,
+              "text": "## Layer 0: labelled rings, quantum models and scalar transport"
+            },
+            {
+              "line": 81,
+              "text": "### 0.1 The Verlinde ring and marked models"
+            },
+            {
+              "line": 114,
+              "text": "### 0.2 Cyclic changes of associator and braiding"
+            },
+            {
+              "line": 143,
+              "text": "### 1.1 Fusion reconstruction from a marked ring"
+            },
+            {
+              "line": 174,
+              "text": "### 1.2 Braiding recognition and enumeration"
+            },
+            {
+              "line": 219,
+              "text": "### 2.1 Spherical structures, twists and a complete invariant"
+            },
+            {
+              "line": 253,
+              "text": "### 2.2 Parameter identifications, modularity and Galois action"
+            },
+            {
+              "line": 299,
+              "text": "### 3.1 Factorization and the residual category"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6723,
+          "head": "aa69ae5b6381a65ef24a9c8778a00290b6afd48e",
+          "path": "TauCetiRoadmap/SUTypeUnitaryReconstruction/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/aa69ae5b6381a65ef24a9c8778a00290b6afd48e/TauCetiRoadmap/SUTypeUnitaryReconstruction/README.md",
+          "sha256": "64a61f7d037fd4bcf277fbd4787e95cb2f790fff0145f9ad55ec4cc661046f3d",
+          "readmeSummary": "# Roadmap: SU(d)-type unitary reconstruction\n\n**Summary.** Classify rigid C*-tensor categories whose fusion semiring is\nthat of the compact group SU(d), for d≥2. These categories have infinitely\nmany simple isomorphism classes, although each object is a finite sum of\nsimples. The reconstruction parameters are a real deformation μ∈(0,1] and\na d-th root of unity ω; the category is unitarily monoidally equivalent to\nthe associator twist Rep(SU_μ(d))^(ω⁻¹). The development constructs the\nHecke action, categorical Markov trace, determinant morphism and full Hom\ncomparison that make this equivalence, and determines when a braiding\nexists. It also p",
+          "numberedHeadingCount": 9,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: SU(d)-type unitary reconstruction"
+            },
+            {
+              "line": 22,
+              "text": "## Conventions"
+            },
+            {
+              "line": 55,
+              "text": "## Layer 0: native analytic and quantum models"
+            },
+            {
+              "line": 57,
+              "text": "### 0.1 SU(d) fusion rules, grading and tensor generation"
+            },
+            {
+              "line": 143,
+              "text": "### 1.2 Standard traces, kernels and full endomorphism algebras"
+            },
+            {
+              "line": 170,
+              "text": "### 2.1 Exterior powers, determinant phase and cyclic twists"
+            },
+            {
+              "line": 206,
+              "text": "### 2.2 Full Hom reconstruction and marked classification"
+            },
+            {
+              "line": 236,
+              "text": "### 3.1 Braiding existence and the unitary distinction"
+            },
+            {
+              "line": 260,
+              "text": "### 3.2 Recognition from explicit projection and determinant relations"
+            },
+            {
+              "line": 298,
+              "text": "### 4.1 Twisted unitary fiber functors and compact realizations"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6789,
+          "head": "04c6b6f8b11c5fa9ebf064b43339599fa0874439",
+          "path": "TauCetiRoadmap/SLTypeTensorReconstruction/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/04c6b6f8b11c5fa9ebf064b43339599fa0874439/TauCetiRoadmap/SLTypeTensorReconstruction/README.md",
+          "sha256": "ef352056e9722c43f96e13cb0ebc5ab95d05df5c0a32be02da59961153617af4",
+          "readmeSummary": "# General SL_N-type tensor reconstruction\n\n## Summary\n\nClassify semisimple rigid complex-linear tensor categories with the\ninfinite based semiring of finite-dimensional SL_N representations,\nwithout assuming a C*-structure, a pivotal structure or an input\nbraiding. Construct the actual Hecke actions, determinant arrows and\nall mixed tensor-word morphisms, then a full tensor equivalence with\na cyclic associator twist of the generic or classical SL_N model.\nInclude parameter transport, changes of marking and ordinary braiding.\n\nThe main reconstruction theorem is Kazhdan–Wenzl, as restated in\nNeshveyev–Yamashita [NY] and Pinzari–Roberts [PR]. Th",
+          "numberedHeadingCount": 16,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# General SL_N-type tensor reconstruction"
+            },
+            {
+              "line": 3,
+              "text": "## Summary"
+            },
+            {
+              "line": 20,
+              "text": "## Conventions and ownership"
+            },
+            {
+              "line": 55,
+              "text": "## Layer 0: marked infinite tensor data"
+            },
+            {
+              "line": 216,
+              "text": "### 3.1 The full faithful tensor equivalence"
+            },
+            {
+              "line": 231,
+              "text": "### 3.2 The general classification and actual parameter comparisons"
+            },
+            {
+              "line": 247,
+              "text": "### 3.3 Ordinary braiding and the squared cyclic obstruction"
+            },
+            {
+              "line": 265,
+              "text": "### 4.1 Native and source determinant adapters"
+            },
+            {
+              "line": 286,
+              "text": "### 4.2 The unitary specialization and compact realizations"
+            },
+            {
+              "line": 301,
+              "text": "### 4.3 Marking changes and functorial invariant API"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6778,
+          "head": "bc6a4c261a3ed852a113264d1dd8bb7bcb3b36e5",
+          "path": "TauCetiRoadmap/FiniteTypeAVOARealization/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/bc6a4c261a3ed852a113264d1dd8bb7bcb3b36e5/TauCetiRoadmap/FiniteTypeAVOARealization/README.md",
+          "sha256": "3d0d147a5c3ce5d5e2bde0ff83012a8f3d7b6498daae334a260b5766528071a8",
+          "readmeSummary": "# Finite type-A VOA realization\n\n## Summary\n\nConstruct moderately rational complex VOAs realizing the finite braided\ntype-A categories O_(u,v)(sl_N), with N≥2, u≥N, v≥1 and gcd(v,uN)=1.\nThe conclusion is a braided equivalence with the actual ordinary-module\ncategory, without a unitarity or CFT-type assumption. Develop the\nadmissible affine and principal-W module interfaces, finite conformal\nextensions, level-rank duality, pointed lattice factors and arithmetic\ninduction as reusable mathematics. This is the finite/truncated\nrealization scope. General infinite SL_N reconstruction and general\neven-N ribbon realization are not conclusions of this",
+          "numberedHeadingCount": 15,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Finite type-A VOA realization"
+            },
+            {
+              "line": 3,
+              "text": "## Summary"
+            },
+            {
+              "line": 22,
+              "text": "## Conventions and ownership"
+            },
+            {
+              "line": 59,
+              "text": "## Layer 0: construction-ready conformal extensions"
+            },
+            {
+              "line": 247,
+              "text": "### 4.2 Realization-preserving diagonal cancellation"
+            },
+            {
+              "line": 269,
+              "text": "### 5.1 Pointed spherical changes on actual lattice VOAs"
+            },
+            {
+              "line": 294,
+              "text": "### 5.2 Base and unit specializations"
+            },
+            {
+              "line": 308,
+              "text": "### 6.1 Finite prime progression and signed rank sequence"
+            },
+            {
+              "line": 325,
+              "text": "### 6.2 Realization induction with actual algebra transport"
+            },
+            {
+              "line": 345,
+              "text": "### 6.3 Finite type-A recognition consumer"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        }
+      ],
+      "remaining": "General nonunitary infinite SL_N is already specified in #6789. Finite Verlinde, unitary infinite and finite VOA scopes are distinct. Independent original KW source audit remains missing; published primary restatements do not count as reading KW.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G11",
+      "scope": "RT/TV and modular functors",
+      "status": "specification_with_scope_limits",
+      "providers": [
+        {
+          "pr": 6675,
+          "head": "b1a974b9eb74c5b6776e8e9f4c813d098abb4b38",
+          "path": "TauCetiRoadmap/ReshetikhinTuraevSurgeryInvariants/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/b1a974b9eb74c5b6776e8e9f4c813d098abb4b38/TauCetiRoadmap/ReshetikhinTuraevSurgeryInvariants/README.md",
+          "sha256": "f4bc288d777e855b9f42113c942e21bca65631418ed482c7048d5bdd25b56e73",
+          "readmeSummary": "# Roadmap: Reshetikhin–Turaev surgery invariants\n\n**Summary.** Construct the Witten–Reshetikhin–Turaev invariant of closed\nconnected oriented 3-manifolds from an actual modular category. Reuse\nframed ribbon-link evaluation, construct Kirby-color sliding and the\nsurgery normalization, and prove independence of surgery presentation.\nExtend the invariant to embedded colored framed links and compare the\ntwo normalizations below. DiagrammaticCoherence supplies framed ribbon-link\nevaluation, GeometricTopology supplies Dehn filling and surgery presentations,\nand BraidedFusionAndModularData supplies the categorical modular identities.\nLayer 0 connect",
+          "numberedHeadingCount": 5,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Reshetikhin–Turaev surgery invariants"
+            },
+            {
+              "line": 15,
+              "text": "## Conventions"
+            },
+            {
+              "line": 36,
+              "text": "## Layer 0: evaluation and the surgery bridge"
+            },
+            {
+              "line": 38,
+              "text": "### 0.1 Weighted ribbon-link evaluation"
+            },
+            {
+              "line": 38,
+              "text": "### 0.1 Weighted ribbon-link evaluation"
+            },
+            {
+              "line": 56,
+              "text": "### 0.2 Integral framed surgery and Kirby moves"
+            },
+            {
+              "line": 88,
+              "text": "### 1.1 Sliding and the modular encircling identity"
+            },
+            {
+              "line": 113,
+              "text": "### 1.2 The surgery invariant and presentation independence"
+            },
+            {
+              "line": 144,
+              "text": "### 2.1 Weight-zero normalization and links inside manifolds"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6681,
+          "head": "708c8cc42d922539c6517a198f0089c15a2340ea",
+          "path": "TauCetiRoadmap/TuraevViroStateSum/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/708c8cc42d922539c6517a198f0089c15a2340ea/TauCetiRoadmap/TuraevViroStateSum/README.md",
+          "sha256": "18252cd9835d572b02bd74a371253133f37435c172086aba00d5536a11e5ddda",
+          "readmeSummary": "# Roadmap: Turaev–Viro state sums and state spaces\n\n**Summary.** Construct the Turaev–Viro–Barrett–Westbury state sum of a\nspherical fusion category and its oriented three-dimensional topological\nquantum field theory. Build the invariant from realized polyhedral\nskeletons, extend it to manifolds with boundary, and obtain surface state\nspaces as images of cylinder projectors. Prove gluing, independence of\nskeletons, and the symmetric monoidal functor laws.\n\nDiagrammaticCoherence supplies pivotal diagram evaluation;\nPivotalSpherical supplies scalar traces, dual bases and split simple\nfamilies; GeometricTopology supplies realized PL manifolds, c",
+          "numberedHeadingCount": 7,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Turaev–Viro state sums and state spaces"
+            },
+            {
+              "line": 17,
+              "text": "## Conventions"
+            },
+            {
+              "line": 41,
+              "text": "## Layer 0: cyclic multiplicity spaces and geometric skeletons"
+            },
+            {
+              "line": 43,
+              "text": "### 0.1 Cyclic spaces, pairings and spherical graph tensors"
+            },
+            {
+              "line": 76,
+              "text": "### 0.2 Realized skeletons and relative move completeness"
+            },
+            {
+              "line": 129,
+              "text": "### 1.1 Basis-independent skeleton state sums"
+            },
+            {
+              "line": 164,
+              "text": "### 1.2 Local identities, move invariance and closed-manifold descent"
+            },
+            {
+              "line": 199,
+              "text": "### 2.1 Boundary tensors and geometric bordism gluing"
+            },
+            {
+              "line": 251,
+              "text": "### 2.2 Cylinder projectors and skeleton-independent state spaces"
+            },
+            {
+              "line": 284,
+              "text": "### 2.3 Symmetric monoidal TQFT and sphere calibration"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6718,
+          "head": "37baa516283a7c1828709b4fc18f8ca997785b46",
+          "path": "TauCetiRoadmap/TuraevViroCentreComparison/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/37baa516283a7c1828709b4fc18f8ca997785b46/TauCetiRoadmap/TuraevViroCentreComparison/README.md",
+          "sha256": "16988105365d8c2c99cf4e1eef7724f415820494746cd0029d474786d36bd795",
+          "readmeSummary": "# Roadmap: the Turaev–Viro and ribbon-centre TQFT comparison\n\n**Summary.** Construct the comparison between the state-sum TQFT of a\nspherical fusion category C and the surgery TQFT of its ribbon centre\nZ(C). The target is a natural monoidal isomorphism on actual oriented\n3-bordisms, also allowing centre-colored ribbon graphs disjoint from\nthe boundary. Closed-manifold equality is a consequence, rather than\na substitute for the surface and bordism comparisons.\n\nTuraevViroStateSum supplies the geometric bordism category, skeleton\ncontractions and cylinder-image state spaces. ReshetikhinTuraevSurgeryInvariants\nsupplies framed surgery, Kirby move",
+          "numberedHeadingCount": 7,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: the Turaev–Viro and ribbon-centre TQFT comparison"
+            },
+            {
+              "line": 19,
+              "text": "## Conventions"
+            },
+            {
+              "line": 48,
+              "text": "## Layer 0: the algebra and surgery functor"
+            },
+            {
+              "line": 50,
+              "text": "### 0.1 The finite centre coend and its scalar normalization"
+            },
+            {
+              "line": 94,
+              "text": "### 0.2 Anomaly-free centre surgery on geometric graph bordisms"
+            },
+            {
+              "line": 136,
+              "text": "### 1.1 Centre-colored links, coupons and the graph state-sum functor"
+            },
+            {
+              "line": 184,
+              "text": "### 1.2 The weighted genus projector comparison"
+            },
+            {
+              "line": 217,
+              "text": "### 2.1 Torus filling vectors, Hopf pairing and the Kirby coefficients"
+            },
+            {
+              "line": 243,
+              "text": "### 2.2 Closed graph values and the weight-zero surgery identity"
+            },
+            {
+              "line": 279,
+              "text": "### 3.1 Filling relations, functor isomorphism and controlled consequences"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6794,
+          "head": "108139c0124f6e1ef59ef65f9bfd19fc022220c5",
+          "path": "TauCetiRoadmap/ModularFunctorsAndAnomalyReconstruction/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/108139c0124f6e1ef59ef65f9bfd19fc022220c5/TauCetiRoadmap/ModularFunctorsAndAnomalyReconstruction/README.md",
+          "sha256": "1f076e966baaf4f9512cf69d40af776a1c30a04b89055c3dff5ecfb49429789e",
+          "readmeSummary": "# Roadmap: modular functors and anomaly reconstruction\n\n**Summary.** Construct the modular functor and the weighted three-dimensional\nribbon-graph TQFT of a modular tensor category, on labeled surfaces of every\ngenus. The construction includes sewing, mapping-class actions, perfect\nduality and, for a unitary category, positive Hermitian forms. Over ℂ, prove that a\nmodular functor is determined up to natural equivalence by its genus-zero\ndata, without assuming duality or unitarity. Keep the genuine scalar and\nsymplectic-character hypotheses of stricter normalization theorems.\n\nPivotalSpherical supplies categorical traces and split simple decom",
+          "numberedHeadingCount": 25,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: modular functors and anomaly reconstruction"
+            },
+            {
+              "line": 22,
+              "text": "## Conventions"
+            },
+            {
+              "line": 63,
+              "text": "## Layer 0: marked surfaces and the central extension"
+            },
+            {
+              "line": 65,
+              "text": "### 0.1 Weighted marked-surface category"
+            },
+            {
+              "line": 448,
+              "text": "### 5.1 Lagrangian-compatible decompositions and basic-data coherence"
+            },
+            {
+              "line": 468,
+              "text": "### 5.2 Curve operators from creation, motion and annihilation"
+            },
+            {
+              "line": 486,
+              "text": "### 5.3 Annulus invertibility and Dehn-twist reconstruction"
+            },
+            {
+              "line": 501,
+              "text": "### 5.4 Punctured-torus S maps and the ordered coordinate formula"
+            },
+            {
+              "line": 527,
+              "text": "### 5.5 Full natural-equivalence determination"
+            },
+            {
+              "line": 547,
+              "text": "### 6.1 Vacuum, handles, semion anomaly and sewing checks"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        }
+      ],
+      "remaining": "Surgery, projector state spaces, centre comparison and anomaly-enriched all-genus modular functors are specified. Walker/Wall/Turaev proof passages are not independently audited in full; no new Lean proofs are claimed.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G12",
+      "scope": "Congruence and Galois theorem",
+      "status": "merged_roadmap",
+      "providers": [
+        {
+          "pr": 5627,
+          "head": "0bcf18cf7115dbae308180c48adba07c7f54bccb",
+          "path": "TauCetiRoadmap/ModularCategoryCongruenceAndGalois/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/0bcf18cf7115dbae308180c48adba07c7f54bccb/TauCetiRoadmap/ModularCategoryCongruenceAndGalois/README.md",
+          "sha256": "cebcd8656457b93a4c124e5d51fea5a29edaff9b62e6c3daebce8f82ff414416",
+          "readmeSummary": "# Roadmap: congruence and Galois laws for modular categories\n\n**Summary.** For every ordinary lift ρ of an actual modular category, prove\nits exact level n = ord(ρ(t)), with N | n | 12N; prove that all matrix\nentries lie in its embedded cyclotomic field ℚ(ζₙ); and prove that the\nsquare Galois action is conjugation by a signed permutation in the same\ncategorical simple-label basis.\nThis supplies the general theorem used by quantum and finite-group\nspecializations. Exact matrix certificates and abstract admissible modular\ndata retain their separate owners: an abstract matrix datum is not thereby\nrealized by a modular category.\n\n## Conventions\n\n",
+          "numberedHeadingCount": 3,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: congruence and Galois laws for modular categories"
+            },
+            {
+              "line": 13,
+              "text": "## Conventions"
+            },
+            {
+              "line": 48,
+              "text": "## Layer 0: actual matrix and normalization comparisons"
+            },
+            {
+              "line": 50,
+              "text": "### 0.1 From the existing braided modular data"
+            },
+            {
+              "line": 50,
+              "text": "### 0.1 From the existing braided modular data"
+            },
+            {
+              "line": 85,
+              "text": "### 0.2 All ordinary lifts"
+            },
+            {
+              "line": 105,
+              "text": "### 0.3 Indicator foundations before congruence"
+            }
+          ],
+          "checks": []
+        }
+      ],
+      "remaining": "Original #5627 is merged at 0bcf18cf. The old existing-unmerged designation is obsolete. Merged specification is distinct from implementation/proof completion.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G13",
+      "scope": "Modular invariants",
+      "status": "specification_with_realization_limit",
+      "providers": [
+        {
+          "pr": 6689,
+          "head": "35749890cbbe387c7fe7467b470917b491bda5f5",
+          "path": "TauCetiRoadmap/FullCentresAndModularInvariants/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/35749890cbbe387c7fe7467b470917b491bda5f5/TauCetiRoadmap/FullCentresAndModularInvariants/README.md",
+          "sha256": "a0730733d64f36cde8dcf734eeb392fcca39c4edd719400d657d6bb5a42f1f67",
+          "readmeSummary": "# Roadmap: full centres and categorical modular invariants\n\n**Summary.** The full centre of an algebra object A is a commutative algebra\nin the Drinfeld centre of the ambient tensor category, characterized by a\nuniversal central map into A. This roadmap develops that universal property,\nits construction in fusion categories, and its invariance under equivalence\nof categories of internal modules. For simple algebras with nondegenerate\ntrace pairing in a modular tensor category over ℂ, it proves the\nKong–Runkel theorem: their full centres are isomorphic as algebras exactly\nwhen the original algebras are Morita equivalent. It then extracts the\nn",
+          "numberedHeadingCount": 6,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: full centres and categorical modular invariants"
+            },
+            {
+              "line": 28,
+              "text": "## Conventions"
+            },
+            {
+              "line": 87,
+              "text": "## Layer 0: universal central maps and existence"
+            },
+            {
+              "line": 89,
+              "text": "### 0.1 The full-centre universal property"
+            },
+            {
+              "line": 89,
+              "text": "### 0.1 The full-centre universal property"
+            },
+            {
+              "line": 123,
+              "text": "### 0.2 Left centres and the adjoint construction"
+            },
+            {
+              "line": 168,
+              "text": "### 1.1 The centre of a module category and Morita transport"
+            },
+            {
+              "line": 204,
+              "text": "### 1.2 The nondegenerate braided product model"
+            },
+            {
+              "line": 233,
+              "text": "### 2.1 The Kong–Runkel classification criterion"
+            },
+            {
+              "line": 272,
+              "text": "### 2.2 The categorical modular-invariant matrix"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6867,
+          "head": "1d49cf0814286c3989db7f0032651cf92cea410d",
+          "path": "TauCetiRoadmap/SU2ModularInvariantClassification/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/1d49cf0814286c3989db7f0032651cf92cea410d/TauCetiRoadmap/SU2ModularInvariantClassification/README.md",
+          "sha256": "44ab3ae1b42b90842b8b5f387a4bf782c3515702519135fa873665c8ba702378",
+          "readmeSummary": "# SU(2) modular invariants: the CIZ A–D–E classification\n\nClassify every nonnegative integer matrix commuting with the SU(2)\nsine modular data and normalized at the vacuum, at every height n ≥ 3.\nDevelop the finite-matrix and arithmetic tools behind Gannon's proof of\nthe Cappelli–Itzykson–Zuber theorem, and compare the result with actual\ncategorical SU(2) modular data and full-centre coefficient matrices.\n\nThis roadmap owns the numerical commutant classification, not the\nclassification of subfactors below index four in Subfactors §9.3.\nFullCentresAndModularInvariants §2.2 owns the general categorical\nconstruction of modular-invariant matrices",
+          "numberedHeadingCount": 15,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# SU(2) modular invariants: the CIZ A–D–E classification"
+            },
+            {
+              "line": 18,
+              "text": "## Conventions"
+            },
+            {
+              "line": 42,
+              "text": "## Layer 0: exact finite data"
+            },
+            {
+              "line": 44,
+              "text": "### 0.1 Labels, simple current and modular matrices"
+            },
+            {
+              "line": 210,
+              "text": "### 2.3 Arithmetic classification of possible vacuum labels"
+            },
+            {
+              "line": 237,
+              "text": "### 3.1 Generic heights and the height-18 fixed-point exception"
+            },
+            {
+              "line": 262,
+              "text": "### 3.2 The height-12 exception"
+            },
+            {
+              "line": 274,
+              "text": "### 3.3 The height-30 exception"
+            },
+            {
+              "line": 289,
+              "text": "### 3.4 Exhaustive classification, cardinality and diagonal multiplicities"
+            },
+            {
+              "line": 318,
+              "text": "### 4.1 SU(2) modular data and necessary full-centre coefficients"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        }
+      ],
+      "remaining": "Full-centre categorical criteria and numerical SU2 CIZ classification are specified. General categorical realization of every numerical modular invariant is not supplied or inferred.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G14",
+      "scope": "Character-sheaf applications",
+      "status": "specification_with_source_limits",
+      "providers": [
+        {
+          "pr": 6721,
+          "head": "31eb8d8814feb855f606bab670ddcfeaf6e1afed",
+          "path": "TauCetiRoadmap/UnipotentCharacterSheavesAndModularPackets/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/31eb8d8814feb855f606bab670ddcfeaf6e1afed/TauCetiRoadmap/UnipotentCharacterSheavesAndModularPackets/README.md",
+          "sha256": "072559083649fbbeb84e7675717ce280e37ff12786fbf9f5138ff50e715e32d5",
+          "readmeSummary": "# Roadmap: unipotent character sheaves and modular packets\n\n**Summary.** Minimal idempotents in equivariant convolution categories of\nunipotent groups produce modular fusion categories. This roadmap constructs\nthe geometric categories and their convolution, closed idempotents and Hecke\nsubcategories, admissible pairs and geometric induction, and the shifted\nperverse packets with their actual braiding, ribbon twist and duals. It proves\nthe packet theorem and its Gauss-sum consequence, the application described\nin EGNO §8.27.12. A perverse packet is not itself the convolution category:\nthe unique shift that puts the idempotent in degree zero is",
+          "numberedHeadingCount": 7,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: unipotent character sheaves and modular packets"
+            },
+            {
+              "line": 20,
+              "text": "## Conventions"
+            },
+            {
+              "line": 51,
+              "text": "## Layer 0: geometric convolution and closed idempotents"
+            },
+            {
+              "line": 53,
+              "text": "### 0.1 Equivariant complexes, convolution and the canonical twist"
+            },
+            {
+              "line": 99,
+              "text": "### 0.2 Closed idempotents and Hecke units"
+            },
+            {
+              "line": 128,
+              "text": "### 1.1 Multiplicative local systems and admissibility"
+            },
+            {
+              "line": 163,
+              "text": "### 1.2 Averaging, unshifted induction and geometric Mackey"
+            },
+            {
+              "line": 195,
+              "text": "### 2.1 Heisenberg packets, their metric kernel and component action"
+            },
+            {
+              "line": 234,
+              "text": "### 2.2 Exhaustion by admissible pairs and shifted modular packets"
+            },
+            {
+              "line": 272,
+              "text": "### 3.1 The duality line and the signed p-power Gauss sum"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6792,
+          "head": "4da4f0bd5e90e78ee7cfc631c8e2effa377c23ff",
+          "path": "TauCetiRoadmap/UnipotentCharacterSheavesOverFiniteFields/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/4da4f0bd5e90e78ee7cfc631c8e2effa377c23ff/TauCetiRoadmap/UnipotentCharacterSheavesOverFiniteFields/README.md",
+          "sha256": "0f6c8517fa3cb1d622c5db6dfe5fc904fd2d0b9070bd54563823afdd9607f370",
+          "readmeSummary": "# Roadmap: Unipotent character sheaves over finite fields\n\n**Summary.** Let G₀ be a perfect unipotent group over a finite field, with no\nconnectedness hypothesis. Geometric character sheaves invariant under Frobenius\ngive an orthonormal basis of the space of class functions on all pure inner\nforms of G₀ together. Within each packet, their trace functions span exactly\nthe same space as the ordinary irreducible characters in that packet. This\nroadmap constructs the arithmetic objects, the trace functions and both\ncomparisons. It includes the weight-zero normalization and its ambiguity,\ncyclotomic bounds over every finite extension, and the conn",
+          "numberedHeadingCount": 18,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Unipotent character sheaves over finite fields"
+            },
+            {
+              "line": 24,
+              "text": "## Conventions"
+            },
+            {
+              "line": 56,
+              "text": "## Layer 0: trace functions and finite-groupoid coefficients"
+            },
+            {
+              "line": 58,
+              "text": "### 0.1 Frobenius structures and alternating traces"
+            },
+            {
+              "line": 320,
+              "text": "### 3.2 Spanning by traces and equality of packet spaces"
+            },
+            {
+              "line": 338,
+              "text": "### 3.3 Orthogonality and the full basis theorem"
+            },
+            {
+              "line": 363,
+              "text": "### 3.4 Choice ambiguity and arithmetic non-existence controls"
+            },
+            {
+              "line": 391,
+              "text": "### 4.1 The connected basis theorem"
+            },
+            {
+              "line": 406,
+              "text": "### 4.2 Easy unipotent groups and single-character packets"
+            },
+            {
+              "line": 425,
+              "text": "### 4.3 Connected packet degree sums"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        }
+      ],
+      "remaining": "Packets, induction, duality and finite-field characters across pure inner forms are specified. Independent original Gabber proof and arbitrary modular-category realizability are not claimed.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G15",
+      "scope": "Physical anyon applications",
+      "status": "specification_with_scope_limits",
+      "providers": [
+        {
+          "pr": 6729,
+          "head": "d9e233c66d427a75b96d8386ac3b76920b3b8f16",
+          "path": "TauCetiRoadmap/FiniteGroupLatticeAnyons/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/d9e233c66d427a75b96d8386ac3b76920b3b8f16/TauCetiRoadmap/FiniteGroupLatticeAnyons/README.md",
+          "sha256": "ab589aa1d6b4365b9175a7d7ed538ac2292de881976cfbc1b576281611199e83",
+          "readmeSummary": "# Roadmap: finite-group lattice anyons\n\n**Summary.** Construct Kitaev's finite-group quantum-double model on finite\ncellulations of closed oriented surfaces. Its Hamiltonian is a sum of commuting\northogonal-projector penalties, and its ground space has an orthonormal basis\nindexed by flat G-connections modulo gauge transformations. On the sphere,\nconstruct the separated-site excitation spaces, local charge algebras and\nprotected fusion spaces, then prove that ribbon transport implements the\nbraiding and fusion of finite double representations. These are statements\nabout a specified finite lattice model, not a classification of physical phases",
+          "numberedHeadingCount": 10,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: finite-group lattice anyons"
+            },
+            {
+              "line": 20,
+              "text": "## Conventions"
+            },
+            {
+              "line": 55,
+              "text": "## Layer 0: finite geometry and operators"
+            },
+            {
+              "line": 57,
+              "text": "### 0.1 Oriented cellulations and local Hilbert algebras"
+            },
+            {
+              "line": 173,
+              "text": "### 2.1 The local double and its native representation model"
+            },
+            {
+              "line": 211,
+              "text": "### 2.2 Incidence triangles and typed ribbon operators"
+            },
+            {
+              "line": 251,
+              "text": "### 3.1 Separated sites, spanning and orthonormal bases"
+            },
+            {
+              "line": 282,
+              "text": "### 3.2 Local commutants and charge-sector fusion spaces"
+            },
+            {
+              "line": 315,
+              "text": "### 4.1 The source R-matrix and native centre convention"
+            },
+            {
+              "line": 345,
+              "text": "### 4.2 Ribbon transport, braiding, fusion and vacuum creation"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6798,
+          "head": "9684c7a93099b54e32f6c79e9ea0ffc175473a9f",
+          "path": "TauCetiRoadmap/TopologicalQuantumOrderAndSpectralStability/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/9684c7a93099b54e32f6c79e9ea0ffc175473a9f/TauCetiRoadmap/TopologicalQuantumOrderAndSpectralStability/README.md",
+          "sha256": "33f93dadb156b684ddc252b1843e0c3154ec744440b91584f8582d9f91547f50",
+          "readmeSummary": "# Roadmap: topological quantum order and spectral stability\n\n**Summary.** Prove stability under small local perturbations for\nfrustration-free commuting quantum-spin Hamiltonians satisfying both local\nindistinguishability and local/global ground-space consistency. Construct\nthe local block-diagonalization and multiscale Hamiltonian flow, prove the\nuniform spectral-band theorem, and transport the isolated low-energy band\nand its logical operators by exact quasi-local spectral flow. Apply the\ntheory to the toric code by proving its actual consistency conditions.\n\nOperatorAlgebraDynamics supplies the native local spin algebras and gains\nthe gene",
+          "numberedHeadingCount": 16,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: topological quantum order and spectral stability"
+            },
+            {
+              "line": 21,
+              "text": "## Conventions"
+            },
+            {
+              "line": 64,
+              "text": "## Layer 0: finite geometry and local Hamiltonians"
+            },
+            {
+              "line": 66,
+              "text": "### 0.1 Cubic blocks, collars and native supports"
+            },
+            {
+              "line": 228,
+              "text": "### 3.4 Multiscale Hamiltonian flow"
+            },
+            {
+              "line": 246,
+              "text": "### 3.5 Full spectral-band theorem and ground-band rank"
+            },
+            {
+              "line": 272,
+              "text": "### 4.1 Isolated-band transport with the corrected generator"
+            },
+            {
+              "line": 288,
+              "text": "### 4.2 Quasi-locality of spectral flow in both directions"
+            },
+            {
+              "line": 305,
+              "text": "### 4.3 Dressed logical algebra and isolated excitation bands"
+            },
+            {
+              "line": 323,
+              "text": "### 5.1 Prove toric consistency and apply stability"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6810,
+          "head": "d1860fdf049f3837c3b7454a6d624c82ea2d8d3d",
+          "path": "TauCetiRoadmap/TopologicalQuantumComputationAndBraidUniversality/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/d1860fdf049f3837c3b7454a6d624c82ea2d8d3d/TauCetiRoadmap/TopologicalQuantumComputationAndBraidUniversality/README.md",
+          "sha256": "ad53c1dd33c5fb7df7676c36ad16d4b6ece876c29c0d80b1a242401919dde10e",
+          "readmeSummary": "# Roadmap: topological quantum computation and braid universality\n\n**Summary.** Construct the mathematical CS5 anyon computer: finite fusion\nHilbert spaces, their unitary braid actions, the actual three-puncture\nqubits and fusion environment, simultaneous six-strand gate compilation,\ncharge measurement, leakage and fresh-ancilla operations. Prove universality\nand the fault-tolerant classical-output simulation for the explicitly\nspecified operational/local-noise model. An abstract braided category, a\ndense braid image and a perturbatively stable Hamiltonian are different\ninputs; none supplies a laboratory measurement or noise assumption.\n\n## C",
+          "numberedHeadingCount": 16,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: topological quantum computation and braid universality"
+            },
+            {
+              "line": 12,
+              "text": "## Conventions and build"
+            },
+            {
+              "line": 38,
+              "text": "## Layer 0: fusion Hilbert spaces and the Jones convention"
+            },
+            {
+              "line": 40,
+              "text": "### 0.1 The positive CS5 theory and labelled surfaces"
+            },
+            {
+              "line": 200,
+              "text": "### 3.1 Charge instruments and computational readout"
+            },
+            {
+              "line": 214,
+              "text": "### 3.2 Quantitative leakage and successful decoding"
+            },
+            {
+              "line": 229,
+              "text": "### 3.3 Erasure flags, fresh ancillas and entropy removal"
+            },
+            {
+              "line": 245,
+              "text": "### 4.1 An explicit anyon computer and noiseless universality"
+            },
+            {
+              "line": 259,
+              "text": "### 4.2 Local-noise bridge and fault-tolerant simulation"
+            },
+            {
+              "line": 281,
+              "text": "### 4.3 Controls and the physical/categorical boundary"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        }
+      ],
+      "remaining": "Finite-group lattice anyons, spectral stability and an explicit braid/circuit computational setting are specified. General physical-phase classification, thermal lifetimes and unrestricted noise assumptions remain outside these charters.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G16",
+      "scope": "Conjectures, braid images and Hopf classification",
+      "status": "specified_subcases_open_questions",
+      "providers": [
+        {
+          "pr": 6687,
+          "head": "1d82da15304fd9ab04ae3cedb4d720388fbb8b9b",
+          "path": "TauCetiRoadmap/BraidImageFiniteness/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/1d82da15304fd9ab04ae3cedb4d720388fbb8b9b/TauCetiRoadmap/BraidImageFiniteness/README.md",
+          "sha256": "8d2426af2e4a6404cc95fadc997daf8133200ab10a3cf61c17fbce1e0d303710",
+          "readmeSummary": "# Roadmap: finite braid-group images from tensor categories\n\n**Summary.** A braided category sends a braid on n identical strands to an\nautomorphism of an n-fold tensor power. Property F asks that the resulting\ngroup be finite for every object and every strand count. This roadmap builds\nthese actual image groups and their transport, proves property F for all\nfinite-dimensional modules of a finite-group twisted double, and deduces it\nfor braided group-theoretical fusion categories. For a finite p-group, it\nalso proves that the pure braid images of twisted-double modules are finite\np-groups. The full braid image need not be a p-group.\n\nThe proo",
+          "numberedHeadingCount": 6,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: finite braid-group images from tensor categories"
+            },
+            {
+              "line": 26,
+              "text": "## Conventions"
+            },
+            {
+              "line": 56,
+              "text": "## Layer 0: actual image groups and finite monomial theory"
+            },
+            {
+              "line": 58,
+              "text": "### 0.1 Tensor-power braid representations and transport"
+            },
+            {
+              "line": 58,
+              "text": "### 0.1 Tensor-power braid representations and transport"
+            },
+            {
+              "line": 101,
+              "text": "### 0.2 Finite-root monomial groups and subquotient bounds"
+            },
+            {
+              "line": 135,
+              "text": "### 1.1 Finite-root cocycle representatives and braided gauge comparison"
+            },
+            {
+              "line": 168,
+              "text": "### 1.2 Finite images for every finite-dimensional double module"
+            },
+            {
+              "line": 210,
+              "text": "### 2.1 Property F for braided group-theoretical fusion categories"
+            },
+            {
+              "line": 237,
+              "text": "### 2.2 The finite p-group theorem for pure braids"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        },
+        {
+          "pr": 6700,
+          "head": "c047a2aee09292a01825f29212e5751c3c64a5fc",
+          "path": "TauCetiRoadmap/WeaklyGroupTheoreticalBraidImages/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/c047a2aee09292a01825f29212e5751c3c64a5fc/TauCetiRoadmap/WeaklyGroupTheoreticalBraidImages/README.md",
+          "sha256": "ebe63f4c2eec129cf9ba5e4bdb64f682f66da0a00eec7add6a806d42fc3cc94e",
+          "readmeSummary": "# Roadmap: braid images of weakly group-theoretical fusion categories\n\n**Summary.** Every weakly group-theoretical braided fusion category over\nan algebraically closed field of characteristic zero has finite braid\nimages for every object and every number of strands. Weakly\ngroup-theoretical means Morita equivalent to a nilpotent fusion category;\nit is a stronger hypothesis than weak integrality. This roadmap proves\nthe finiteness theorem through graded regular objects, their determinants,\ncrossed-category fibre products and the pointed core of a centre.\n\nBraidImageFiniteness supplies the actual braid-image groups, transport\nand the group-theo",
+          "numberedHeadingCount": 6,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: braid images of weakly group-theoretical fusion categories"
+            },
+            {
+              "line": 25,
+              "text": "## Conventions"
+            },
+            {
+              "line": 59,
+              "text": "## Layer 0: determinants and finite-root gauges"
+            },
+            {
+              "line": 61,
+              "text": "### 0.1 Integral determinants and regular-word comparisons"
+            },
+            {
+              "line": 61,
+              "text": "### 0.1 Integral determinants and regular-word comparisons"
+            },
+            {
+              "line": 103,
+              "text": "### 0.2 Crossed determinant data and the corrected gauge exponent"
+            },
+            {
+              "line": 143,
+              "text": "### 1.1 Crossed fibre products and a pointed Lagrangian witness"
+            },
+            {
+              "line": 168,
+              "text": "### 1.2 Integral paired-image transfer"
+            },
+            {
+              "line": 205,
+              "text": "### 2.1 The integral theorem through a pointed core"
+            },
+            {
+              "line": 225,
+              "text": "### 2.2 Square-class reduction and all-object finiteness"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        },
+        {
+          "pr": 6822,
+          "head": "e03c70e543fce0038aa6844e17fbdbae869554a5",
+          "path": "TauCetiRoadmap/DiagonalNicholsAlgebrasAndPointedGeneration/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/e03c70e543fce0038aa6844e17fbdbae869554a5/TauCetiRoadmap/DiagonalNicholsAlgebrasAndPointedGeneration/README.md",
+          "sha256": "cfe12c66892cedb7928335f1cd2a8b2a3e04caa32e6eceade632e4691fe14590",
+          "readmeSummary": "# Roadmap: diagonal Nichols presentations and pointed Hopf generation\n\n**Summary.** Develop Nichols algebras of diagonal braided vector spaces\nwith finite arithmetic root system: Weyl groupoids, convex PBW bases,\nLusztig operators, the complete defining relations and root-order\nHilbert-series calculation. Prove that a finite-dimensional connected\ngraded braided Hopf algebra over a finite abelian group, generated in\ndegree one, is its degree-one Nichols algebra. Apply this to the graded\ndual of a coradical diagram to prove that finite-dimensional pointed Hopf\nalgebras over an algebraically closed characteristic-zero field with\nabelian grouplik",
+          "numberedHeadingCount": 16,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: diagonal Nichols presentations and pointed Hopf generation"
+            },
+            {
+              "line": 29,
+              "text": "## Conventions"
+            },
+            {
+              "line": 58,
+              "text": "## Layer 0: diagonal coordinates and braided calculus"
+            },
+            {
+              "line": 60,
+              "text": "### 0.1 Lattice bicharacters and diagonal realizations"
+            },
+            {
+              "line": 256,
+              "text": "### 3.1 Minimal missing relations are primitive"
+            },
+            {
+              "line": 269,
+              "text": "### 3.2 Finite-dimensional pre-Nichols rigidity"
+            },
+            {
+              "line": 289,
+              "text": "### 3.3 Graded duals and abelian pointed generation"
+            },
+            {
+              "line": 308,
+              "text": "### 4.1 One generator and quantum linear spaces"
+            },
+            {
+              "line": 324,
+              "text": "### 4.2 Rank-two and exceptional presentation controls"
+            },
+            {
+              "line": 342,
+              "text": "### 4.3 Characteristic and lifting distinctions"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "FAILURE"
+            }
+          ]
+        }
+      ],
+      "remaining": "The book conjectures retain their logical status. Braid-image and pointed/Nichols subcases do not solve general property F, unrestricted small-dimensional Hopf classification or nonprincipal ambient-group liftings.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G17",
+      "scope": "Deligne primary-source comparison",
+      "status": "source_gap_with_native_interface",
+      "providers": [
+        {
+          "pr": 6419,
+          "head": "5e204473c8fdb85398aeb1d2affb3b818d0b2e02",
+          "path": "TauCetiRoadmap/DeligneInterpolationCategories/README.md",
+          "url": "https://github.com/TauCetiProject/TauCetiRoadmap/blob/5e204473c8fdb85398aeb1d2affb3b818d0b2e02/TauCetiRoadmap/DeligneInterpolationCategories/README.md",
+          "sha256": "7f072a772641cb6433a458deb305e36126b62a00fb00c97d1c2d15c745cbdc19",
+          "readmeSummary": "# Roadmap: Deligne interpolation categories\n\n**Summary.** This roadmap constructs symmetric rigid categories interpolating symmetric, general linear, orthogonal and symplectic group representations. Their morphisms are partition diagrams, oriented pairings or Brauer diagrams. The scalar parameter is the categorical dimension of a specified generator. Finite direct sums and splitting idempotents produce the completed categories. The development includes diagram presentations, traces, universal properties, generic simple objects, integer and super specializations, and restriction functors.\n\nTemperleyLieb supplies cellular theory and additive/Ka",
+          "numberedHeadingCount": 10,
+          "selectedHeadings": [
+            {
+              "line": 1,
+              "text": "# Roadmap: Deligne interpolation categories"
+            },
+            {
+              "line": 7,
+              "text": "## Conventions"
+            },
+            {
+              "line": 17,
+              "text": "## Layer 0: diagrams and presentations"
+            },
+            {
+              "line": 19,
+              "text": "### 0.1 Partition category"
+            },
+            {
+              "line": 61,
+              "text": "### 2.1 Symmetric-group interpolation"
+            },
+            {
+              "line": 112,
+              "text": "### 2.2 Linear and form interpolation"
+            },
+            {
+              "line": 122,
+              "text": "### 3.1 Symmetric-group labels"
+            },
+            {
+              "line": 132,
+              "text": "### 3.2 General linear and form labels"
+            },
+            {
+              "line": 142,
+              "text": "### 4.1 Integer and super specializations"
+            },
+            {
+              "line": 152,
+              "text": "### 4.2 Restriction and growth"
+            }
+          ],
+          "checks": [
+            {
+              "name": "build",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "validate",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            },
+            {
+              "name": "sections",
+              "status": "COMPLETED",
+              "conclusion": "SUCCESS"
+            }
+          ]
+        }
+      ],
+      "remaining": "Native special Frobenius universal-property interface is specified. Comes–Ostrik original TeX is inspected; the original Deligne 2007 passage is not. Do not label the whole Deligne topic absent or the original source cleared.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    },
+    {
+      "id": "G18",
+      "scope": "Literal book statements and proof coverage",
+      "status": "outside_current_roadmap_completion_claim",
+      "providers": [],
+      "remaining": "The old 1230-node ledger is retained evidence. This contribution goal is roadmap specification, not completion of all book translations/proofs; no node-level exact-equivalence or proof count is certified.",
+      "statementCertification": "not_claimed",
+      "proofCompletion": "not_assessed"
+    }
+  ],
+  "summary": {
+    "items": 18,
+    "withPublishedProvider": 17,
+    "withoutProviderInCurrentProofGoal": [
+      "G18"
+    ],
+    "uninspectedPrimarySources": [
+      "G04 literal weak-based-ring definition",
+      "G05 historical 7.4.6 End subscript",
+      "G10 original KW reconstruction",
+      "G17 original Deligne 2007 passage"
+    ],
+    "proofsCounted": 0,
+    "bookNodesCertified": 0
+  },
+  "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
+  "aiDisclosure": "aided by Muse Spark and Codex"
+}

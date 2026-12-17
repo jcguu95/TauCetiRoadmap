@@ -1,3 +1,5 @@
+Current G01–G18 scopes are reconciled in [EGNO_CURRENT_SCOPES.md](EGNO_CURRENT_SCOPES.md), with exact README headings/revisions in [the JSON evidence](egno-g01-g18-current-scopes-20261217.json). Seventeen historical topics have published providers with explicit limits; G18 is the separate old full-book proof/translation ambition. This is not an all-case mathematics or proof-completion count. Fresh #6418/#6630 heads passed build/validate/sections; #6631 new sections has only its declared unmerged #6418 prerequisite, with no cycles or other findings.
+
 # Tensor-category roadmap contribution goal
 
 Specify the tensor-category mathematics from EGNO and its references that Tau Ceti does not yet cover, using existing native APIs and exact supplier sections, and publish reviewable roadmap contributions. Keep the EGNO ledger as source evidence; it is not a statement of completed formalization. The full goal remains active: publishing a particular charter does not exhaust the remaining tensor-category scopes.

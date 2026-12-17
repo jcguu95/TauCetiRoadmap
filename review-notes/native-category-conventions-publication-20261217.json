@@ -192,5 +192,49 @@
   "ci": "fresh README-only heads pending; earlier heads passed build/validate/sections",
   "author": "Jin-Cheng Guu <jcguu95@gmail.com>",
   "aiDisclosure": "aided by Muse Spark and Codex",
-  "goalStatus": "active"
+  "goalStatus": "active",
+  "latestExactHeadChecks": [
+    {
+      "pr": 6418,
+      "head": "a584646c73e038504c4aff2e384dba3efe44730a",
+      "checks": [
+        {
+          "name": "build",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "validate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "sections",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    },
+    {
+      "pr": 6630,
+      "head": "1f8c39e7ca06228fe0a19a41ad3c577db81dc2f7",
+      "checks": [
+        {
+          "name": "build",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "validate",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        },
+        {
+          "name": "sections",
+          "status": "COMPLETED",
+          "conclusion": "SUCCESS"
+        }
+      ]
+    }
+  ]
 }
