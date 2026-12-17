@@ -4,6 +4,17 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
 
 ## Current concrete outputs
 
+- [Native Lie-representation tensor comparisons #6892](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6892)
+  adds HopfBraidingAndDoubles §§4.1–4.2 on native LieModuleCat/FGLieModuleCat.
+  Existing enveloping action, Hom, submodule, Hopf, tensor and dual theorems
+  are suppliers; the all/finite category equivalences and restriction
+  coherence are the missing targets. Nine old sections and all old code
+  are preserved, with two native aliases and no new admitted proofs.
+  F₅ bracket/dual/restriction controls and the nonsplit Jordan example
+  prevent a false finite-tensor or semisimplicity conclusion. New head
+  69ba0fb0 needs CI/review.
+  [Receipt](lie-tensor-publication-20261217.json).
+
 - [Rational and proalgebraic comparisons #6890](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6890)
   adds TannakianCategories §§6.1–6.2: the all/finite natural-action dictionary,
   finite-stage descent modulo eventual equality, and jet-group comparisons.
@@ -60,7 +71,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   The same graded module has U = P⁻¹, X = DU and tensor action
   X_M⊗U_N + id_M⊗X_N; the parameter also inverts. All 9/16 monomial
   basis vectors and antipode/dual controls pass, including wrong-convention
-  witnesses. Head 414ef6e9 has fresh CI running.
+  witnesses. Head 414ef6e9 passed build, validate and sections; the build
+  finished 2026-12-16 22:23:56 UTC−6.
   [Receipt](taft-convention-publication-20261217.json).
 
 - [Original #6418 skew-primitive extension](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6418)
@@ -72,7 +84,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   Exact S₃ controls check 36 antipode cases and 1296 translations;
   720 wrong-order witnesses and a nontrivial Taft witness pass. Both
   primitive-theorem supplier spellings are corrected. Head 79fab785
-  requires fresh native CI. [Receipt](skew-primitive-publication-20261217.json).
+  passed build, validate and sections at this head; the build finished
+  2026-12-16 22:31:00 UTC−6. [Receipt](skew-primitive-publication-20261217.json).
 
 - [Finite triangular Hopf classification #6876](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6876)
   specifies 19 targets and 60 internal edges, consuming the existing
@@ -84,7 +97,9 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   The coalgebra supplier is explicitly unmerged #6418; Hopf isomorphisms,
   tensor equivalences, finiteness and formal rigidity stay distinct.
   Current head 1cd6dd9b closes the unnamed noncomputable scope and
-  is published with fresh CI pending; mathematical content is unchanged.
+  passed build and validate; six section diagnostics are only the declared
+  unmerged CoalgebraFiltrationsAndChevalley supplier. Mathematical content
+  is unchanged, and the supplier distinction remains explicit.
   [Receipt](triangular-hopf-classification-publication-20261217.json).
 
 - [Arbitrary-group Hopf comparison #6873](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6873)
@@ -95,7 +110,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   and three admitted goals accompany exact ℚ/ℤ matrix controls and the
   existing general discrete equivariant-object supplier. All old ids
   remain. Current head 2638fc6c closes the unnamed scope, with fresh
-  CI running; older validate/sections belong to the previous head.
+  successful build, validate and sections; the build finished
+  2026-12-16 22:12:02 UTC−6.
   [Receipt](arbitrary-hopf-actions-publication-20261217.json).
 
 - [Exterior bosonization tensor categories #6871](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6871)
@@ -108,7 +124,8 @@ Specify the tensor-category mathematics from EGNO and its references that Tau Ce
   The source boundary, unmarked-equivalence distinction and subgroup
   limitation are explicit. Old head 0a504c8b failed on one unnamed-section
   closure, with no other native diagnostic. Head cd2c5445 repairs it and
-  has fresh CI running. No statement, formula or hypothesis changed.
+  passed build, validate and sections, with build finished
+  2026-12-16 22:20:39 UTC−6. No statement, formula or hypothesis changed.
   [Receipt](exterior-bosonization-publication-20261217.json).
 
 - [Original Deligne interface update #6419](https://github.com/TauCetiProject/TauCetiRoadmap/pull/6419)

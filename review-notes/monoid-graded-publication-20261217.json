@@ -145,5 +145,42 @@
     "Tiny exact controls are not proofs",
     "EGNO numbers are retained historical ledger locators; no primary book reread",
     "No global nodewise coverage or semantic certification claimed"
-  ]
+  ],
+  "latestExactHeadChecks": {
+    "number": 6884,
+    "title": "Specify monoid-graded tensor categories and noninvertible transformations",
+    "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6884",
+    "head": "25846d1b2d3f93c57e3cafba42a90b143c005489",
+    "reviewDecision": "REVIEW_REQUIRED",
+    "build": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T04:50:22Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49973969069/job/154038774116",
+      "name": "build",
+      "startedAt": "2026-12-17T04:13:59Z",
+      "status": "COMPLETED",
+      "workflowName": "CI"
+    },
+    "validate": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T04:23:46Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49973969099/job/154038774044",
+      "name": "validate",
+      "startedAt": "2026-12-17T04:21:05Z",
+      "status": "COMPLETED",
+      "workflowName": "Goals"
+    },
+    "sections": {
+      "__typename": "CheckRun",
+      "completedAt": "2026-12-17T04:21:07Z",
+      "conclusion": "SUCCESS",
+      "detailsUrl": "https://github.com/TauCetiProject/TauCetiRoadmap/actions/runs/49973969099/job/154038773772",
+      "name": "sections",
+      "startedAt": "2026-12-17T04:20:40Z",
+      "status": "COMPLETED",
+      "workflowName": "Goals"
+    }
+  }
 }

@@ -1,0 +1,95 @@
+{
+  "goalStatus": "active",
+  "observedAtUtc": "2026-12-17T05:01:24.129Z",
+  "observedAtUtcMinus6": "2026-12-16 23:01:24 UTC−6",
+  "pr": 6892,
+  "url": "https://github.com/TauCetiProject/TauCetiRoadmap/pull/6892",
+  "head": "69ba0fb0f1e593b6be8384ffd413137d8bfd1b87",
+  "intention": 6891,
+  "audit": {
+    "targets": [
+      "4.1",
+      "4.2"
+    ],
+    "preservedNumberedSections": 9,
+    "preservedOldLean": true,
+    "newAliases": 2,
+    "newAdmittedProofs": 0,
+    "directInternalEdges": [
+      [
+        "4.1",
+        "0.1"
+      ],
+      [
+        "4.2",
+        "4.1"
+      ]
+    ],
+    "cycles": 0,
+    "optionalUnmergedSupplier": {
+      "roadmap": "TannakianCategories",
+      "section": "6.1",
+      "pr": 6890
+    },
+    "sources": [
+      {
+        "path": "/private/tmp/tauceti-liemodulecat-basic-pinned-20261217.lean",
+        "bytes": 27307,
+        "sha256": "f10fa47a4bae585fb6f425aa62d2c904ff211fba5bec1acc20038c14a3285634"
+      },
+      {
+        "path": "/private/tmp/tauceti-enveloping-module-pinned-20261217.lean",
+        "bytes": 31072,
+        "sha256": "8b94af41593a216b64f9033815a1d553a25fec012d1b6b29c5f3bb3a8913065a"
+      },
+      {
+        "path": "/private/tmp/tauceti-enveloping-hopf-pinned-20261217.lean",
+        "bytes": 8199,
+        "sha256": "f345bdc01e654b779dfe26eb3437171a8eefcee691a10606e9317a0d6c99f622"
+      },
+      {
+        "path": "/private/tmp/tauceti-enveloping-tensor-pinned-20261217.lean",
+        "bytes": 1815,
+        "sha256": "0742260a995110c543a31320f25ef841c7b7ad470b1aa68eba8c37d56f6497e0"
+      },
+      {
+        "path": "/private/tmp/tauceti-enveloping-dual-pinned-20261217.lean",
+        "bytes": 2258,
+        "sha256": "96fa5d8b864ed1b620afd116b7462b476cb2e291f7adb0904b38dbd80ed3dc51"
+      },
+      {
+        "path": "/private/tmp/tauceti-enveloping-functoriality-pinned-20261217.lean",
+        "bytes": 13544,
+        "sha256": "4eb425adea84a8f9c28b5e5ffadfff79e12a429b605f10a39f55c9a91770cea8"
+      },
+      {
+        "path": "/private/tmp/tauceti-enveloping-abelian-pinned-20261217.lean",
+        "bytes": 20792,
+        "sha256": "a65096a20462b07b4bb76537ccf5d2b827db1f9fb052b089d51fe0f7ff70d941"
+      },
+      {
+        "path": "/private/tmp/tauceti-enveloping-antipode-pinned-20261217.lean",
+        "bytes": 14742,
+        "sha256": "4cde74163a96438d5aba772d4cd691e6c4f5b788a56b659636089cd2cbad81f4"
+      }
+    ],
+    "controls": {
+      "tensorBracket": 144,
+      "dualBracket": 36,
+      "restrictionTensor": 320,
+      "restrictionDual": 80,
+      "dualEvaluation": 27,
+      "nonsplitComplements": 5,
+      "scalarHomControls": 80
+    },
+    "limits": [
+      "Finite controls are not categorical-equivalence or coherence proofs",
+      "No primary EGNO reread or exact-node certification",
+      "No local Lean/Lake/Python",
+      "No individual FiniteComoduleLinearDual file accessed"
+    ]
+  },
+  "ci": "exact new head pending",
+  "authorEmail": "jcguu95@gmail.com",
+  "disclosure": "aided by Muse Spark and Codex"
+}
