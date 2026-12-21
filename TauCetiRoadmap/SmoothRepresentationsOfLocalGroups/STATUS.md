@@ -1,0 +1,43 @@
+<!--tauceti-status:v1 {"roadmap":"SmoothRepresentationsOfLocalGroups","to_sha":"9c8134debbbd9deaa4c9e0b0bf056a122a438d8a","ts":"2026-12-19T06:57:19Z"}-->
+<!--tauceti-coverage:v1 {"layers":[{"id":"Layer SR.0","state":"done"},{"id":"Layer SR.1","remaining":"splitting-level corner equivalence, convolution form of the Hecke-ring comparison, abelian centre, l-adic separatedness, SR.1.4, SR.1.5","state":"partial"},{"id":"Layer SR.0d","remaining":"Grothendieck property and derived category of SmoothRep, K-injectives, derived invariants, dg enhancement, compact generation, derived duality, derived Hecke algebra","state":"partial"},{"id":"Layer SR.2","remaining":"induction in stages, l-sheaf model, Mackey filtration, modulus character, general Jacquet functor, parabolic induction, geometric lemma, most of SR.2.3","state":"partial"},{"id":"Layer SR.3a","remaining":"everything but Schur's lemma: cuspidals, Harish-Chandra compactness, Jacquet subrepresentation, admissibility of irreducibles, uniform admissibility","state":"partial"},{"id":"Layer SR.3","remaining":"only the generalized Steinberg construction exists; its irreducibility and all other SR.3 milestones remain","state":"partial"},{"id":"Layer SR.2a","state":"untouched"},{"id":"Layer SR.4","state":"untouched"},{"id":"Layer SR.5","remaining":"nilpotent exp-log, algebraic composition, Grothendieck monodromy, Frobenius semisimplification, SR.5.1, SR.5.2 families, SR.5.3","state":"partial"},{"id":"Layer SR.6","state":"untouched"}],"readme_sha":"b2190125778d0929e42a8557c5f06e5e291e49a2ab5f51537e0f5c08abc19137","roadmap":"SmoothRepresentationsOfLocalGroups","to_sha":"9c8134debbbd9deaa4c9e0b0bf056a122a438d8a"}-->
+# Status: SmoothRepresentationsOfLocalGroups
+
+This file documents the status of the SmoothRepresentationsOfLocalGroups roadmap up until `9c8134d` (2026-12-19T06:57:19Z). There may have been subsequent updates.
+
+It is generated, and its prose is not security-validated; see
+https://github.com/TauCetiProject/TauCetiProgress for what that means.
+
+## Where this roadmap stands
+
+**At a glance.** Layer SR.0, the smooth category over an arbitrary coefficient ring, is complete. SR.1 and SR.2 are well advanced, SR.0d, SR.3a, SR.3 and SR.5 have early pieces, and SR.2a, SR.4 and SR.6 have not begun.
+
+### Named results
+
+- **Smooth representations as Hecke modules**: if G has a cofinal family of compact open subgroups of invertible pro-order, integrating against a Haar measure gives an equivalence between smooth representations and nondegenerate H(G, A)-modules ([`heckeModuleEquivalence`](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Hecke/Equivalence.html#TauCeti.HaarMeasureWithValues.heckeModuleEquivalence)).
+- **Irreducibles and simple Hecke-corner modules**: over a field, with U of invertible pro-order, V ↦ V^U matches irreducible smooth representations that have U-fixed vectors with simple H(G, U; k)-modules. The invariants [are simple](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Hecke/Corner.html#TauCeti.HeckeAlgebraLevel.isSimpleModule_invariants), every simple module [occurs](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Hecke/Corner.html#TauCeti.HeckeAlgebraLevel.exists_isIrreducible_invariants_equiv), and the invariants [determine the representation](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Hecke/Corner.html#TauCeti.HeckeAlgebraLevel.nonempty_equiv_iff_nonempty_invariants_equiv).
+- **The smooth centre as a limit of Hecke centres**: for a suitable family of compact open subgroups of invertible pro-order, Z(G, A) is the inverse limit of the centres of the level Hecke algebras ([`levelCenterEquiv`](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Center/Level.html#TauCeti.SmoothCenter.levelCenterEquiv)), compatibly with [change of coefficients](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Center/CoefficientChange.html#TauCeti.SmoothCenter.levelCenter_extendScalars).
+- **Exactness of induction**: compact induction is exact from any subgroup ([`exact_map_cIndFunctor`](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Induction/Exact.html#TauCeti.SmoothRep.exact_map_cIndFunctor)). Smooth induction is exact when G/H is compact ([`exact_map_indFunctor_of_compactSpace`](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Induction/Exact.html#TauCeti.SmoothRep.exact_map_indFunctor_of_compactSpace)) or under invertible pro-order ([`exact_map_indFunctor_of_hasUnitProOrder`](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Induction/Exact.html#TauCeti.SmoothRep.exact_map_indFunctor_of_hasUnitProOrder)).
+- **Base change of invariants**: under a compact group of invertible pro-order, taking invariants commutes with every extension of scalars A → B, flat or not ([`invariantsBaseChangeMap_bijective_of_hasUnitProOrder`](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Averaging/BaseChange.html#Representation.invariantsBaseChangeMap_bijective_of_hasUnitProOrder)).
+
+### Notable definitions and infrastructure
+
+- **The convolution Hecke algebra and its modules**: [`HeckeAlgebra`](https://taucetiproject.org/docs/TauCeti/MeasureTheory/Group/HaarMeasureWithValues/Convolution.html#TauCeti.HeckeAlgebra) is H(G, A). Its nondegenerate modules [form a Grothendieck abelian category](https://taucetiproject.org/docs/TauCeti/RingTheory/Idempotented/Grothendieck.html#TauCeti.NondegMod.isGrothendieckAbelian).
+- **Exact duality at fixed level**: for U of invertible pro-order, [`smoothDualInvariantsEquiv`](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Dual/Invariants.html#Representation.smoothDualInvariantsEquiv) identifies (Ṽ)^U with the dual of V^U. This is what makes the smooth dual [exact](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Dual/Exact.html#TauCeti.SmoothRep.shortExact_map_smoothDualFunctor).
+- **The category of Weil–Deligne parameters**: [`WeilDeligneCat`](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/WeilDeligne/Category/Basic.html#TauCeti.WeilDeligneCat) carries every operation on raw parameters that the roadmap lists, including Sp(n).
+
+### Roadmap coverage
+
+- **SR.0 is done**; base change of invariants closed its last gap.
+- **SR.1 is partial.** Done: SR.1.1, permutation Hecke algebras, idempotented algebras, the Hecke-module equivalence, and the Bernstein centre via corners except the abelian case Z(G, Λ) ≅ lim Λ[G/K], which was not found. *Corner-irreducibles* lacks the splitting-level equivalence and *hecke-ring-comparison* the convolution-corner form. *l-adic-separatedness*, SR.1.4 and SR.1.5 are not established.
+- **SR.2 is partial.** Frobenius reciprocity, induced invariants (except the parabolic Iwahori case) and exactness of induction are done. Not established: induction in stages, the l-sheaf model, the Mackey filtration, the modulus character, the general Jacquet functor (only a GL_N torus version exists), parabolic induction and the geometric lemma.
+- **SR.0d, SR.3a and SR.3 are partial, each with one piece**: central characters separate Ext; Schur's lemma for smooth irreducibles; the generalized Steinberg representation, whose irreducibility is unproved.
+- **SR.5 is partial.** Raw Weil–Deligne parameters and their operations are done. Nilpotent exp-log, algebraic composition, Frobenius semisimplification, SR.5.1 and the families remain.
+- **Untouched:** SR.2a, SR.4 and SR.6.
+
+## The frontier
+
+- **Induction in stages and the open-subgroup comparison** (*induction-in-stages*, *compact-induction*): identify c-Ind from an open H with algebraic induction, then compose the induction functors.
+- **The corner equivalence at a splitting level** (*corner-irreducibles*): when the U-invariants generate a direct factor of the category, V ↦ V^U should be an equivalence onto H(G, U; k)-modules. The fully faithful tensor functor is in place.
+- **The Grothendieck property of SmoothRep** (*grothendieck-abelian*): SmoothRep [has all colimits](https://taucetiproject.org/docs/TauCeti/RepresentationTheory/Smooth/Colimits.html#TauCeti.SmoothRep.hasColimitsOfSize), but no Grothendieck structure or derived category was found; the rest of SR.0d waits on this.
+- **The abelian centre and ℓ-adic separatedness** (*bernstein-centre-corners*, *l-adic-separatedness*): Z(G, Λ) ≅ lim Λ[G/K] for abelian G, then separatedness of the Hecke centres and of their limit.
+- **The modulus character and the Jacquet functor** (*modulus-character*, *jacquet-module*): for general P = M ⋉ N these open the parabolic half of SR.2, on which SR.3a's cuspidals depend.
