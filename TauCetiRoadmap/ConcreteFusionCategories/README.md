@@ -480,5 +480,5 @@ zero. Section 2.4 assembles the dual exact sequence and transpose API.
 - [Siehler] J. Siehler, *Braided near-group categories*, arXiv:math/0011037,
   §2.2 for the TY associator table (braiding classification is not a target here).
 
-[finite-duality]: https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/GroupTheory/FiniteAbelian/Duality.lean
-[closed-roots]: https://github.com/leanprover-community/mathlib4/blob/9a422c5b432b4aff2bbb4f8c6a3dd49f0c778e52/Mathlib/RingTheory/RootsOfUnity/AlgebraicallyClosed.lean
+[finite-duality]: https://github.com/leanprover-community/mathlib4/blob/HEAD/Mathlib/GroupTheory/FiniteAbelian/Duality.lean
+[closed-roots]: https://github.com/leanprover-community/mathlib4/blob/HEAD/Mathlib/RingTheory/RootsOfUnity/AlgebraicallyClosed.lean

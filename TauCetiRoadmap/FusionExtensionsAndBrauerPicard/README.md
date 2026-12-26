@@ -142,23 +142,30 @@ Proposition 10.3, Theorem 10.4 and Corollary 10.5 in §§10.1–10.3.
 ### 1.7 Pointed invertibility and the subgroup/bilinear boundary
 
 Let C=C(A,q) for any finite pre-metric group over k, without assuming
-q nondegenerate. Use the modules M(B,β) of ConcreteFusionCategories
+q nondegenerate. Write Pic(C) for the group of equivalence classes of
+invertible one-sided C-modules from §0.3, with balanced product and
+unit the regular module. Use the modules M(B,β) of ConcreteFusionCategories
 §2.3. Prove M(B,β) invertible iff β:B×B→k× is nondegenerate, by
 comparing both α-induction maps and the module-autoequivalence exact
 sequence. Nondegenerate β means b↦β(b,−) is an isomorphism B≃B̂;
 it does not require β symmetric. Construct the invertible bimodule and
 its inverse, not just a counting criterion.
 
-Compute ∂M as the unique g∈O(A,q) satisfying g(a)−a∈B for all a
+Use the tensor boundary ∂_M=(α⁻_M)⁻¹∘α⁺_M of §0.3 and identify
+Aut_br(C) with O(A,q) by braided gauge equivalence. Compute ∂_M as the
+unique g∈O(A,q) satisfying g(a)−a∈B for all a
 and β(b,g(a)−a)=b_q(b,a)⁻¹ for all b∈B,a∈A. Compare this with
 g(B)=B, the identity action on A/B, and β(b,g(c))=β(c,b)⁻¹ on B.
-Prove existence and uniqueness through the actual α-induction
-equivalences and the centre comparison, including its tensor and unit
-maps. Construct the action h(B,β)=(hB,hβ), with
+Prove existence and uniqueness through the α-induction equivalences,
+including the tensor and unit maps. For h∈O(A,q),
+twist the action of C on M by X⋅_h m=h⁻¹(X)⋅m, using a braided
+autoequivalence representing h. Check independence of the representative
+and compatibility with the balanced product. Compute the resulting
+action h(B,β)=(hB,hβ), with
 (hβ)(x,y)=β(h⁻¹x,h⁻¹y), and prove boundary equivariance.
 
 Source: [DN] §5.1, Proposition 5.5, Corollary 5.6 and Remark 5.7.
-*Needs:* §§0.4, 1.5; ConcreteFusionCategories §§2.3–2.4;
+*Needs:* §0.3; ConcreteFusionCategories §§2.1, 2.3;
 Mathlib finite groups and quotient groups.
 
 ### 1.8 Character-dual coordinates and the pointed Picard group law
@@ -170,19 +177,28 @@ Prove these conditions are equivalent to
 α_f(a,φ)=(a+fφ,φ−σ̃fφ) being a Q-isometry fixing A⊕0 pointwise.
 Prove every such Q-isometry has this form uniquely. Compare pointwise
 fixing of the simple labels with an actual tensor trivialization on the
-canonical C-image, using the braided gauge/abelian-cohomology theorem.
-Preserving that subgroup only setwise is a different condition.
+canonical embedding i₊:C→Z(C). For a braided centre autoequivalence F,
+this means a monoidal natural isomorphism F∘i₊≅i₊. Use the braided
+gauge/abelian-cohomology theorem to construct this comparison when F
+fixes the simple labels in i₊(C) pointwise. The group consists of
+autoequivalence classes admitting such an isomorphism.
 
 Prove P is a group with f⋄g=f+g−fσ̃g, identity 0, and inverse
 −f(id_Â−σ̃f)⁻¹=(fσ̃−id_A)⁻¹f. Prove both endomorphisms used here
 invertible, and prove the inverse equals the transpose f* under canonical
-biduality. Establish α_(f⋄g)=α_f∘α_g, then the group isomorphism
-P(A,q)≃Pic(C(A,q)) through §1.4's prescribed centre transport.
-Construct the inverse maps with the balanced product comparison.
+biduality. Establish α_(f⋄g)=α_f∘α_g. For a one-sided module M, apply
+the centre transport Φ of §1.1 to its induced bimodule and compare the
+two centre actions along i₊ to construct the tensor trivialization of
+Φ(M)∘i₊. Conversely use the inverse of that transport and the tensor
+trivialization to recover the one-sided comparison between right and
+left actions. Check its module coherence and unit and independence up to
+module equivalence from the chosen trivialization. With the balanced
+product comparison this gives the group isomorphism P(A,q)≃Pic(C(A,q)).
 
-Source: [DN] §5.3, Proposition 5.11 and equations (72), (76)–(79),
+Source: [DN] Definition 2.1, §4.2, Theorem 4.3 and equations (49)–(54), (56);
+§5.3, Proposition 5.11 and equations (72), (76)–(79),
 Proposition 5.12, Remark 5.13 and Corollary 5.14.
-*Needs:* §1.4; ConcreteFusionCategories §§2.1, 2.4;
+*Needs:* §§0.3, 1.1; ConcreteFusionCategories §§2.1, 2.4;
 Mathlib homomorphisms, additive endomorphisms and finite group isometries.
 
 ### 1.9 The pointed crossed module and symmetric coordinates
@@ -194,10 +210,15 @@ and its nondegenerate β, proving independence of a chosen lift of a
 character. Verify this is the same Φ(M) computed from the central
 functor constraints, rather than an abstract bijection of finite sets.
 
-Compute ∂f=id_A−fσ̃ and the action of h∈O(A,q):
+Restrict α_f to the second central embedding a↦(a,−σ̃(a)).
+Show that this restriction agrees with the α-induction boundary of
+§1.7 as a braided tensor functor, by comparing the two centre actions
+on this embedding. It gives ∂f=id_A−fσ̃. Compute the action of h∈O(A,q):
 {}^h f=h∘f∘h*, where h*:Â→Â is φ↦φ∘h. This is a well-typed
-contravariant character map, not the inverse of h on A. Prove the
-boundary and Peiffer laws and package the crossed-module isomorphism
+contravariant character map, not the inverse of h on A. Identify the
+action with the module twist of §1.7 via conjugation by the centre
+lift of h. Prove boundary equivariance and the Peiffer identity
+(∂f)·g=f⋄g⋄f⁻¹, and package the crossed-module isomorphism
 with the categorical Picard construction using [`TauCeti.CrossedModule`][crossed-module].
 For nondegenerate q recover
 P(A,q)≃O(A,q) with inverse h↦(id_A−h)∘σ̃⁻¹.
@@ -214,30 +235,42 @@ alternating bicharacters and H²(Â,k×). Retain the diagonal condition
 for symmetric non-Tannakian categories, rather than replacing it by
 alternation.
 
-Source: [DN] §§5.3–5.4, Remark 5.15 and equation (84), Example 5.16(i)–(ii)
+Source: [DN] §4.3, Lemmas 4.4 and 4.7 and Corollary 4.9;
+§§5.3–5.4, Remark 5.15 and equation (84), Example 5.16(i)–(ii)
 and equations (85)–(87). In (87) the input on the character group is
 precomposition by h, as follows by conjugating with the displayed lift
 (a,φ)↦(h(a),φ∘h⁻¹). The symmetric presentation uses (76) and biduality.
-*Needs:* §§0.5, 1.5, 1.7–1.8; ConcreteFusionCategories §2.4;
+*Needs:* §§1.7–1.8; ConcreteFusionCategories §2.4;
 CohomologyOfGroups §6.1; Tau Ceti `TauCeti.CrossedModule`.
 
 **Checks.** For sVec, A=C₂ and q(1)=−1, P=C₂ and ∂ is trivial.
-For A=C₄ and q(a)=(−1)^a, P=1. In both cases the condition on
-f(φ)=pφ in cyclic coordinates is p(p−1)=0 mod 2 for sVec and
-p(p−2)=0 mod 4 for C₄. These values contradict the two branches of
+For A=C₄ and q(a)=(−1)^a, P=1. For each cyclic group of order n,
+let χ(a)=ζ^a for a primitive n-th root ζ, set q=χ^(n/2), and write
+f(mχ)=pm in ℤ/nℤ.
+The character condition from §1.8 is pm²≡(n/2)pm mod n for every m.
+For n=2 this holds for both p, since m²≡m mod 2. For n=4, m=1
+forces p≡2p mod 4, hence p=0. In particular p=2 fails since
+χ(fχ)=−1 while q(fχ)=1. These values contradict the two branches of
 [DN] Example 5.16(iii) (v1 p. 29 and journal p. 1399). For an odd cyclic
 Tannakian example P=1.
 
 ### 1.10 Pointed transparent induction and exact cokernel quotients
 
-Let R=rad(b_q). Prove the induction
-j:Pic(C(R,q|_R))→ker ∂ is an isomorphism in these pointed categories.
+Let R=rad(b_q) and C_R=C(R,q|_R), the symmetric centre of C.
+Construct transparent induction j by sending N to C⊠_(C_R)N.
+For N presented by modules over an algebra in C_R, compare the induced
+module with modules over the same algebra in C.
+Prove that induction gives invertible modules and preserves balanced
+products and the unit. Compare the two α-inductions on the induced
+module using transparency to show that j lands in ker ∂, including
+the tensor and unit comparisons. Prove j:Pic(C_R)→ker ∂ is an
+isomorphism in these pointed categories.
 In P coordinates, j is restriction Â→R̂ followed by f_R:R̂→R
 and inclusion in A. Construct its inverse from fσ̃=0: using the
 transpose/inverse identity also prove σ̃f=0. Identify im σ̃=Ann(R)
 by the dual exact sequence and cardinalities, then descend f through
-Â/Ann(R)≃R̂. Prove both comparisons and naturality. This is a pointed
-strengthening of §1.6, not a claim for arbitrary braided categories.
+Â/Ann(R)≃R̂. Prove both comparisons and naturality under braided
+equivalences of the pointed categories.
 
 Construct G=O(A,q), I=im(∂:P→G), and the restriction homomorphism
 ρ:G→O(R,q|_R). Prove I normal and I≤ker ρ. Compute coker ∂=G/I
@@ -275,7 +308,7 @@ Source: [DN] §5.5, Proposition 5.17 and its formula for j, and §4.4,
 equations (61)–(62). The congruence presentation uses Example 2.2 and
 §§1.8–1.9. The C₄ check also contradicts the kernel identification in
 [DN] Proposition 5.18 (v1 pp. 30–31 and journal pp. 1401–1402).
-*Needs:* §§1.6, 1.8–1.9; ConcreteFusionCategories §§2.2, 2.4;
+*Needs:* §§1.7–1.9; ConcreteFusionCategories §§2.2, 2.4;
 Mathlib finite groups, homomorphism kernels/images and quotient groups.
 
 ## Layer 2: product systems and the first obstruction
@@ -461,6 +494,10 @@ and their braided classification for 1.2. Its independent TY construction
 The obstruction-theoretic interpretation is owned only by 4.2 here;
 there is no reverse supplier edge.
 
+Use §§2.3–2.4 for the module parameters, dual exact sequence, centre
+form Q, transpose and canonical embeddings. Convert the scalar
+convention before computing β or the α-induction constraints.
+
 ### From TensorGroupActionsAndEquivariantization
 
 Use §0.1 for coherent actions, §1.3 for crossed products and their
@@ -479,12 +516,6 @@ balanced universal properties, quotient groups, group actions and scalar
 cohomology carriers. New categorical 2-group structures extend this data;
 no placeholder Prop field replaces their pentagon laws.
 
-### From ConcreteFusionCategories
-
-Use §§2.3–2.4 for the module parameters, dual exact sequence, centre
-form Q, transpose and canonical embeddings. Convert the scalar
-convention before computing β or the α-induction constraints.
-
 ## References
 
 - [ENO] P. Etingof, D. Nikshych, V. Ostrik, *Fusion categories and homotopy
@@ -499,4 +530,4 @@ convention before computing β or the α-induction constraints.
   Section and result numbers here follow
   [arXiv:1202.0061v1](https://arxiv.org/abs/1202.0061v1).
 
-[crossed-module]: https://github.com/TauCetiProject/TauCeti/blob/f98bd9c3c208db35fc8f57a4d28b8c152fb83008/TauCeti/Algebra/Group/CrossedModule/Basic.lean
+[crossed-module]: https://github.com/TauCetiProject/TauCeti/blob/HEAD/TauCeti/Algebra/Group/CrossedModule/Basic.lean
