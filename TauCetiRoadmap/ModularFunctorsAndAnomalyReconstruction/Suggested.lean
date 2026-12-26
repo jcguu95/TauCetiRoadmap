@@ -1,6 +1,6 @@
 module
 
-import Mathlib
+public import Mathlib
 
 /-!
 # Modular functors and anomaly reconstruction: target signatures
@@ -24,6 +24,8 @@ combines Mathlib's existing positive/negative inertia indices. At this pin,
 the definitions are root-level `sigPos`/`sigNeg`, despite the source overview
 listing them under `QuadraticForm`.
 -/
+
+public section
 
 open CategoryTheory MonoidalCategory Limits
 
