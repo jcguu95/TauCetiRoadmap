@@ -350,17 +350,19 @@ and 5.1–5.2. At the pins the model and the extraction are
 They are consumed here and not constructed again; this section states
 what is special to rank two in that roadmap's conventions.
 
-Over an algebraically closed field of characteristic zero, prove
-that for the fusion rules X²=1+X the F-symbols are, up to gauge,
+Over any field, prove that for the fusion rules X²=1+X the F-symbols are,
+up to gauge,
 exactly those whose only nontrivial block, for three copies of X with
 output X, is Ostrik's matrix [[a,1],[a,−a]] with a²+a=1.
 `exists_rankTwo_fSymbols` states existence and
 `rankTwo_fSymbols_invariants` states the converse in terms of the
 diagonal entries a,−a and the off-diagonal product a. The Fibonacci
 entry of the supplier's Conventions is the transpose [[a,a],[1,−a]]
-with a=φ⁻¹. Its matching invariants give the same gauge class;
-the two Galois-conjugate roots give distinct gauge classes by §3.2
-of that roadmap.
+with a=φ⁻¹. Its matching invariants give the same gauge class.
+Over an algebraically closed field of characteristic zero, the two roots
+are distinct Galois conjugates and give distinct gauge classes by §3.2
+of that roadmap. In characteristic 5 they coalesce at a=2, so no
+two-class conclusion is asserted there.
 
 Construct Fibonacci and Yang–Lee, their allowed braidings, canonical
 ribbon structures and dimensions φ and 1−φ.
@@ -398,8 +400,8 @@ PivotalSpherical §§6.1, 6.2;
 TensorMoritaAndCentres §§0.2, 1.1, 3.1;
 BraidedFusionAndModularData §§2.3, 3.1, 3.3.
 
-*Check:* For a=φ⁻¹ and λ=e^{3πi/5}, the twist of X is
-θ_X=e^{6πi/5}=e^{−4πi/5}. The inverse braiding gives the inverse twist.
+*Check:* For a=φ⁻¹ and `λ=exp(3πi/5)`, the twist of X is
+`θ_X=exp(6πi/5)=exp(−4πi/5)`. The inverse braiding gives the inverse twist.
 
 References: [O], §§2.1–2.5.
 

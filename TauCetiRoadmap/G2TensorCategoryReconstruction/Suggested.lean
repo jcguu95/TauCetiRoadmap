@@ -2,7 +2,6 @@
 Author: Jin-Cheng Guu; aided by Muse Spark and Codex.
 -/
 import Mathlib.Data.Matrix.Basic
-import Mathlib.FieldTheory.IsAlgClosed.Basic
 import TauCeti.CategoryTheory.Monoidal.FSymbols.Defs
 
 /-!
@@ -77,12 +76,11 @@ theorem exists_rankTwo_fSymbols (a : F) (ha : a ^ 2 + a = 1) :
         P.F 1 1 1 1 ⟨e, i, j⟩ ⟨f, k, l⟩ = rankTwoF a e f := by
   sorry
 
-/-- The gauge-invariant converse in README §4.1, over an algebraically closed
-field of characteristic zero as in Ostrik's §2.5. Rescaling the one-dimensional
+/-- The gauge-invariant converse in README §4.1. Rescaling the one-dimensional
 fusion spaces preserves the two diagonal entries and the product of the
-off-diagonal entries in the block for three copies of `X` with output `X`. -/
-theorem rankTwo_fSymbols_invariants [CharZero F] [IsAlgClosed F]
-    (P : TauCeti.FSymbols F rankTwoRules) :
+off-diagonal entries in the block for three copies of `X` with output `X`.
+The pentagon and triangle equations give this over every field. -/
+theorem rankTwo_fSymbols_invariants (P : TauCeti.FSymbols F rankTwoRules) :
     ∃ a : F, a ^ 2 + a = 1 ∧
       (∀ (e : Fin 2) (i : Fin (rankTwoRules.N 1 1 e)) (j : Fin (rankTwoRules.N e 1 1))
         (k : Fin (rankTwoRules.N 1 1 e)) (l : Fin (rankTwoRules.N 1 e 1)),
