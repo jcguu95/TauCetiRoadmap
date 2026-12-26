@@ -793,7 +793,7 @@ journal pagination.
 
 *Needs:* CA1a, CA2a; RelativisticQuantumFieldTheory §4.6;
 TannakianCategories §§1.2, 2.2, 4.4;
-CompactGroups Layer 0; CompactGroups §§1.2, 2.2, 4.2;
+CompactGroups Layer 0 and CompactGroups §§1.2, 2.2, 4.2;
 TensorGroupActionsAndEquivariantization §§2.1, 3.2;
 Mathlib compact Hausdorff groups and the Stone–Weierstrass theorem.
 
@@ -920,7 +920,7 @@ the left-linear API `CategoryTheory.Functor.LeftLinear.comp`,
 PivotalSpherical Layers 0–6 and 9, the Frobenius–Schur indicators of
 Layer 8 and the twist of Layer 10; Subfactors 5.1, 6.1–6.4 and 7.1–7.2.
 CA2c also needs RelativisticQuantumFieldTheory §4.6,
-CompactGroups Layer 0 and §§1.2, 2.2, 4.2,
+CompactGroups Layer 0 and CompactGroups §§1.2, 2.2, 4.2,
 TannakianCategories §§1.2, 2.2, 4.4 and
 TensorGroupActionsAndEquivariantization §§2.1, 3.2.
 CA2d also needs TensorMoritaAndCentres §§0.1–0.2, 1.1, 2.2,
@@ -3023,6 +3023,15 @@ structure to the actions, modules and bimodules, and CA6 uses that twist.
 
 ## References
 
+- [GRR] C. Galindo, E. C. Rowell, Z. Ruan,
+  [*A proof of the localization conjecture for braided fusion categories*](https://arxiv.org/abs/2611.27972v2),
+  Lemma 8.6 and equation (18) (preprint pp. 36–37), for the
+  complex-linear extension consumed by CA2c.
+- [EGNO] P. Etingof, S. Gelaki, D. Nikshych, V. Ostrik,
+  *Tensor Categories*, Mathematical Surveys and Monographs 205, AMS (2015),
+  Theorem 8.23.3, Definition 8.23.4 (printed p. 250), and Proposition
+  8.23.8 (printed p. 251), for the finite central de-equivariantization
+  comparison in CA2c.
 - Müger, *Galois theory for braided tensor categories and the modular
   closure*, Adv. Math. 150 (2000) 151–201; arXiv:math/9812040v3,
   §3.1 and Definition 3.1 (preprint pp. 10–11), Lemma 3.10

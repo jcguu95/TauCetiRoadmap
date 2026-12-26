@@ -5,8 +5,8 @@ roadmap = "CategoricalOperatorAlgebras"
 kind = "editorial"
 fp_rule = 1
 sections = 14
-digest = "3d0d9f6c63350e0ae148902a1b275caf4cfe1741181e6c8c650d77d817881321"
-note = "Guide, scope, contracts, references and explicit existing suppliers; target unchanged."
+digest = "059fe5a33495e02b54203a21d51c13dc98c0f501fbbad705cab33eafd0d04266"
+note = "Guide, scope, contracts, references, explicit suppliers and a native signature for new CA2d; existing targets unchanged."
 
 [[section]]
 key = "CategoricalOperatorAlgebras.CA10"

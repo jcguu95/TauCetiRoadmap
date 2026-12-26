@@ -55,8 +55,8 @@ UniversalAbelianTensorFactorizations owns the free hull and Serre
 realization. GeometricBraidedFunctorsAndSemisimplicity owns general
 braid-image semisimplicity, including semisimplicity of A_n.
 ModularSchurWeyl owns the place-permutation commutant and its rank.
-OcneanuRigidity §9.2 owns finiteness of tensor-functor classes and the
-central-coefficient vanishing; CategoricalOperatorAlgebras CA2c–CA2d
+OcneanuRigidity §§4.1, 9.1 own the central-coefficient vanishing, and
+§9.2 owns finiteness of tensor-functor classes; CategoricalOperatorAlgebras CA2c–CA2d
 own the analytic reconstruction interfaces. This roadmap owns the
 accessible algebras, the corners and words, the graded Serre
 realization and its finite core, the compact adjoints and the endpoints
@@ -89,8 +89,8 @@ juxtaposition of the tower, and prove compatibility with block braids
 and with the two parenthesizations using the canonical tensor
 constraints. Reducible Y is allowed; A₁ need not equal End(Y).
 
-Source: [GRR] Definition 4.1 (unit degrees and juxtaposition) and
-Proposition 4.2 (Φ₀ and tensor-product injectivity).
+Source: [GRR] §4.1, opening paragraph (unit degrees and tensor-product
+injectivity), and §4.2, opening paragraph (Φ₀).
 
 *Needs:* BraidImageFiniteness §0.1; TensorEndomorphismLocalizations §0.1;
 FiniteTensorAndExactModuleCategories §§0.1–0.2;
@@ -108,8 +108,10 @@ FP trace on the End(Yⁿ) tower and its uniqueness among compatible
 normalized positive traces from TensorEndomorphismLocalizations §0.2,
 and prove here the bounded return shifts: for each simple S of M the
 set {n : Hom(S,Yⁿ)≠0} is nonempty and has bounded gaps, with a bound
-c(S) depending only on S. Matrix traces on individual blocks are
-ordinary traces.
+c(S) depending only on S. More precisely, choose a_S with
+S*⊆Y^(a_S), prove r_(n+a_S)≥dim Hom(S,Yⁿ), and deduce
+dⁿ≤(Σ_S FPdim(S))·max_S r_(n+a_S); this is the inequality used by
+§2.1's limsup argument. Matrix traces on individual blocks are ordinary traces.
 
 Sources: [GRR] §2.1 (isotypic projectors), Definition 4.9 (q_V),
 Proposition 4.5, display (10) (bounded return shifts), and Lemma 2.5
@@ -207,7 +209,8 @@ strand composites; no Kirby colour or pivotal trace is assumed.
 
 Source: [GRR] Lemmas 4.6–4.8, Theorem 4.10 and Theorem 1.4.
 
-*Needs:* §§0.2, 1.1, 2.1; Mathlib normal subgroup representation images
+*Needs:* §§0.2, 1.1, 2.1; BraidedFusionAndModularData §1.2;
+Mathlib normal subgroup representation images
 and finite semisimple block idempotents.
 
 ### 2.3 Central de-equivariantization and preserved braid kernels
@@ -315,12 +318,13 @@ degree use a common auxiliary e for a basis of E_n to show that this
 functor and the total-multiplicity realization have the same Serre
 kernel: both are faithful modules over a finite-dimensional semisimple
 image algebra after adding e. Extend their stage functors through the
-same abelian quotient. For a degree-ℓ object represented at stage t,
-set ν(D)=w^(−ℓ)w_T^(−t) dim Ω_(ℓ,t)(D_t), w_T=dim ω₊(T)>0.
+same abelian quotient. For a degree-ℓ object Q represented at stage t,
+set ν(Q)=w^(−ℓ)w_T^(−t) dim Ω_(ℓ,t)(Q_t), w_T=dim ω₊(T)>0.
 Prove exact stage comparisons, positivity on nonzero objects, additive
 short-exact-sequence and multiplicative tensor laws, and independence
-of presentation. Use the finite-presentation criterion of
-UniversalAbelianTensorFactorizations §1.2 and prove here that every
+of presentation. Use the exact lifts of the stage inclusions from
+UniversalAbelianTensorFactorizations §1.2 and the finitely presented
+hulls of its §0.2, and prove here that every
 object, morphism and isomorphism in a fixed-degree filtered quotient
 is represented at a finite common stage. Transport inverse equations
 to a later common stage. Under stabilization by T prove
@@ -332,8 +336,7 @@ Obtain ν:K₀(D)→ℚ with ν(1)=1 and
 
 Source: [GRR] Proposition 5.6.
 
-*Needs:* §§1.2, 3.3, 4.1; UniversalAbelianTensorFactorizations §§1.1, 2.1;
-UniversalAbelianTensorFactorizations §1.2;
+*Needs:* §§1.2, 3.3, 4.1; UniversalAbelianTensorFactorizations §§0.2, 1.1–1.2, 2.1;
 Mathlib finite-dimensional rank.
 
 ### 4.3 Rigidity by a constructed image, not an assumed dual
@@ -389,15 +392,11 @@ Construct the algebra A=K_(L,L), its commuting left/right actions and
 Z=L*⊗_A L in D₀, with the actual coequalizer, evaluation and tensor
 constraints. Compute F(Z) by balanced matrix units: repeated copies
 of a simple constituent of Y contribute one copy of T_i*⊗T_i,
-not the square of its multiplicity. In sVec prove the free action of
-the transparent fermion f on simples by [EGNO] Proposition 9.15.4(i),
-p. 318, without choosing a balanced structure. For the natural
-Drinfeld isomorphism u_X:X→X** transparency gives
-u_(f⊗X)=u_f⊗u_X, with the coherent double-dual comparison.
-Its double-dual trace is invariant under isomorphism and multiplicative
-on this tensor product; u_f has trace −1. The trace of u_X for simple
-X is nonzero (PivotalSpherical §6.1 and [EGNO] Lemma 8.10.5).
-Thus an isomorphism f⊗X≅X would give T=−T with T≠0 over ℂ.
+not the square of its multiplicity. In sVec take the free action of the
+transparent fermion f on simple classes from FusionArithmeticAndLifting
+§2.2, which proves [EGNO] Proposition 9.15.4(i) over an algebraically
+closed field of characteristic zero without choosing a pivotal or
+balanced structure.
 Retain one representative for the relevant fermion orbits; give the
 full balancing formula and its parity.
 Prove evaluation descends nontrivially to Z→1 and that F(Z) generates
@@ -406,7 +405,8 @@ Z=L*⊗L. Existence of the nonzero map does not yet prove it splits.
 
 Source: [GRR] Lemma 6.1.
 
-*Needs:* §§4.3, 5.1; PivotalSpherical §6.1; TensorMoritaAndCentres §0.1;
+*Needs:* §§4.3, 5.1; FusionArithmeticAndLifting §2.2;
+TensorMoritaAndCentres §0.1;
 Mathlib relative algebra tensor products and finite matrix units.
 
 ### 5.3 Finite invariant Hom model and equivariantization embedding
@@ -490,7 +490,11 @@ Mathlib finite-dimensional C*-algebras and support projections.
 
 ### 6.2 Positive rectangular norms and unitary duality
 
-First prove the generator change of [GRR] Lemma 8.2: choose split
+Assume throughout §§6.2–6.3 that every braid algebra A_n of Y carries
+a C*-structure in which the braid generators are unitary, equivalently
+that every Hom(S,Yⁿ) has a B_n-invariant positive-definite Hermitian
+form, as in [GRR] Theorem 8.1. First prove the generator change of
+[GRR] Lemma 8.2: choose split
 inclusions of each dual simple into a positive power of Y. Bend them
 to inject each simple multiplicity module into a unit-channel module,
 cable each word of simples into a power of Y, and pull back invariant
@@ -517,10 +521,10 @@ Use unitary block braids for the tensor comparisons. Prove complete
 Hom norms, the C*-identity and monoidal adjoints, then take finite
 sums and orthogonal subobjects.
 
-For the summand L_i corresponding to S_i, let D_i⊆L_i⊗L_(i*)
-be selected by P_i. Since ⊗_i D_i is inverted, D_i is invertible.
-Set B_i=L_(i*)⊗D_i⁻¹ and construct the nonzero cup
-v_i:1→L_i⊗B_i and cap u_i=v_i†c_(B_i,L_i). Their realizations
+For the summand L_i corresponding to S_i, let Q_i⊆L_i⊗L_(i*)
+be selected by P_i. Since ⊗_i Q_i is inverted, Q_i is invertible.
+Set R_i=L_(i*)⊗Q_i⁻¹ and construct the nonzero cup
+v_i:1→L_i⊗R_i and cap u_i=v_i†c_(R_i,L_i). Their realizations
 are nonzero scalar multiples of the simple duality maps. Rescale
 the cap and verify both triangles by faithfulness. These duals and
 the inverted Π generate a rigid C*-tensor category U with faithful
@@ -530,12 +534,13 @@ or the algebraic zigzag composites of §4.3 are orthogonal projections.
 
 Source: [GRR] Lemmas 8.2 and 8.4 and Proposition 8.5.
 
-*Needs:* §§0.2, 2.3, 3.3, 5.2, 6.1; InductionRestriction Layer 2;
+*Needs:* §§0.2, 2.2–2.3, 3.3, 5.2, 6.1; InductionRestriction Layer 2;
 CategoricalOperatorAlgebras CA1a, CA2a.
 
 ### 6.3 Recover all morphisms by the symmetric-kernel crossed product
 
-For U and F in §6.2 prove normality: if a simple R has a unit
+Under §6.2's braid-invariant positive-form hypothesis, for U and F
+constructed there prove normality: if a simple R has a unit
 constituent in F(R), then F(R) is a sum of units. Use the monodromy
 defect, bending, simplicity and splitting to show R is transparent.
 Apply symmetric C*-category reconstruction to U′ and prove that an
@@ -581,7 +586,8 @@ b(v,w)=∑_(r∈H\G)b_H(ρ(r)v,ρ(r)w), using right-coset representatives.
 H-invariance removes dependence on representatives; right multiplication
 r↦rg permutes H\G, proving G-invariance. Positivity follows from
 the identity coset and positivity of every summand. Apply this to
-H=PB_n≤B_n, whose index is n!, as in GRR Lemma 8.2. Consume
+H=PB_n≤B_n, whose index is n!, as in GRR Lemma 8.2 and
+`TauCeti.BraidGroup.index_pureSubgroup`. Consume
 InductionRestriction Layer 2's finite-coset carrier, without requiring
 G finite or using a normalized sum over all of G.
 For a compact closure K construct invariant
@@ -668,8 +674,10 @@ PivotalSpherical §6.3; Mathlib finite-group averaging.
 
 ### 7.4 Galois-compact weak integrality with all conjugates
 
-Construct finite coefficient models and scalar-conjugate braided
-categories. Prove that scalar conjugation carries the braid image of
+For σ∈Aut(ℂ), define C^σ to be the model obtained by applying σ
+entrywise to the extracted F- and R-symbols of C, using
+PresentationsOfMonoidalCategories §§0.2, 1.3, 2.2–2.3 and 4.1–4.2.
+Prove that scalar conjugation carries the braid image of
 every object of C in every degree onto the braid image of the
 corresponding object of C^σ, so that a finite image stays finite and
 property F for C gives relatively compact braid images in every C^σ.
@@ -685,6 +693,7 @@ hypothesis or braid-image finiteness.
 Source: [GRR] Remark 8.11.
 
 *Needs:* §6.4; CategoricalOperatorAlgebras CA2a;
+PresentationsOfMonoidalCategories §§0.2, 1.3, 2.2–2.3, 4.1–4.2;
 PivotalSpherical §§6.1–6.3;
 Mathlib scalar extension, algebraic integers and field automorphisms.
 
