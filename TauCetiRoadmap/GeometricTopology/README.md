@@ -971,7 +971,8 @@ quotienting, or identify boundary-pointwise and boundary-basepoint-fixed
 mapping classes.
 
 Construct ordered sewing of two points via an orientation-reversing
-projective-linear map between their tangent circles, smoothing with
+projective-linear map c between their tangent circles satisfying c(v₋)=v₊,
+so the boundary base points match after blow-up, smoothing with
 collars and proving independence up to the specified marked isotopy.
 Build the collapsed nodal surface, the maps n from the unsewn surface and
 q from the sewn surface, and the homology exact comparisons. Prove the
@@ -9742,14 +9743,16 @@ carries the cuffs of one onto the cuffs of the other. Prove:
 Ceti `TauCeti.SmoothCircleEmbedding`, `TauCeti.planarSurface`; Mathlib `SimpleGraph`,
 `SimpleGraph.Connected`.
 
-### 9.3.1 The marked Lego–Teichmüller complex
+### 9.3.8 The marked Lego–Teichmüller complex
 
 For every compact oriented smooth surface with a marked point on each
 boundary component, including closed, disconnected and low-complexity
 surfaces, construct cut systems and parameterizations by standard
 spheres with ordered boundaries. A marking is a cut system with the
-isotopy class of an embedded marking graph and a distinguished edge on
-each genus-zero component. Give the bijection between such markings and
+isotopy class of an embedded marking graph. A genus-zero cut component
+with nonempty boundary has a distinguished edge; for an uncut closed
+sphere the graph is empty and has no distinguished edge. Include that
+case in the parameterization bijection and marking complex. Give the bijection between such markings and
 parameterizations, mapping-class transport, disjoint union and sewing.
 These are Bakalov–Kirillov markings; they are not Walker Lagrangian/ray
 markings or just an undecorated pants decomposition.
@@ -9778,7 +9781,8 @@ extra assumption. Give the resulting uniqueness of transition maps:
 a functor on paths sending every specified relation to identity is
 independent of the path between fixed markings. Prove compatibility
 with mapping-class actions, sewing, disjoint union and the capped-
-homology/Lagrangian adapter of §1.7.3. Keep central/boundary twists
+homology maps of §1.7.3. The Lagrangian construction belongs to the
+modular-functor consumer, §§0.2 and 5.1. Keep central/boundary twists
 visible rather than quotienting them to the closed-torus group.
 
 *Needs:* §§1.7, 1.7.2–1.7.3, 9.3, 11.2.1;
@@ -9790,7 +9794,7 @@ Tau Ceti's van Kampen and fundamental-groupoid APIs for the local move complexes
 the boundary twist. A connected pants graph by itself does not prove
 that two sequences of marking moves give the same transition map.
 
-Source: Bakalov–Kirillov, math/9809057v1, Definitions 2.1, 2.5 and 3.3,
+Source: Bakalov–Kirillov, math/9809057v1, Definitions 2.1, 2.5, 3.1 and 3.3,
 Proposition 3.4, §§4.1 and 4.7, Main Theorems 4.9 and 4.24, §§4.19 and
 4.22 (relations (4.14)–(4.16)), Example 4.23, Theorem 5.1 and Lemma 5.2.
 Its diagrammatic
@@ -9905,7 +9909,7 @@ genus, rank inequality and rank-versus-genus declarations of the supplier contra
 Layers 9.1.1–9.1.3 and 9.4 also need Layer 3.3 (isotopy extension and the disc theorem), Layer 8.1
 (Dehn's lemma and Alexander's theorem), Layer 11.2.1, FreeGroupsAndLimitGroups §4.7 and Tau
 Ceti's two-set van Kampen theorems and graphs of groups; Layer 9.3 needs only Layers 1.7, 1.7.2,
-5.1 and 11.2.1. Section 9.3.1 uses those same inputs, Section 1.7.3 and
+5.1 and 11.2.1. Section 9.3.8 uses those same inputs, Section 1.7.3 and
 Tau Ceti's native fundamental-groupoid/van Kampen APIs for marking moves.
 
 ## Layer 10: foliations of 3-manifolds
@@ -10849,7 +10853,7 @@ Part II, and is no input of this layer.
   It also uses Layer 11.1's polyhedra and, through the smooth triangulations of Layer 11.3, that
   compact smooth manifolds have finite CW type. Nothing of AlgebraicTopology is consumed here.
 - **ModularFunctorsAndAnomalyReconstruction** consumes §1.7.3's marked/rayed
-  surface carrier, capped-homology and topological sewing maps, and §9.3.1's
+  surface carrier, capped-homology and topological sewing maps, and §9.3.8's
   complete Lego–Teichmüller marking complex. It owns the Lagrangian pullback,
   Maslov correction and weighted cobordism specialization built on them.
 - **ClassifyingSpaces** consumes Layer 11.1's polyhedra, their weak topology and the cellular
@@ -12045,7 +12049,7 @@ unit disc, where the gauge is the norm.
 
 - Andersen–Ueno, [Modular functors are determined by their genus zero data](https://arxiv.org/abs/math/0611087v1), Definitions 2.1–2.4 and 2.8, Remarks 2.3–2.4 (marked surfaces and sewing).
 - Andersen–Petersen, [Construction of modular functors from modular tensor categories](https://arxiv.org/abs/1602.04907v2), Proposition 5.1.1 (boundary/point comparison).
-- Bakalov–Kirillov, [On the Lego–Teichmüller game](https://arxiv.org/abs/math/9809057v1), Definitions 2.1, 2.5, 3.3; Proposition 3.4; §§4.1–4.7; Main Theorems 4.9, 4.24; Theorem 5.1 and Lemma 5.2 (marked complexes).
+- Bakalov–Kirillov, [On the Lego–Teichmüller game](https://arxiv.org/abs/math/9809057v1), Definitions 2.1, 2.5, 3.1, 3.3; Proposition 3.4; §§4.1–4.7; Main Theorems 4.9, 4.24; Theorem 5.1 and Lemma 5.2 (marked complexes).
 
 - A. Pyronneau, *The Arf and Rohklin’s invariant*, January 2024,
   [institutional notes](https://web.ma.utexas.edu/SMC/2024/Rokhlin_s_Invariant.pdf),

@@ -71,18 +71,16 @@ source's type or index mistakes are not mathematical conventions.
 Use WrappedFukayaCategoriesDictionary §9.4's inertia index
 τ(λ₁,λ₂,λ₃) for three Lagrangians in a finite-dimensional real
 symplectic vector space. Retain its actual quadratic form, radical and sign
-convention. Prove the rational-to-real scalar-extension comparison needed
-for integral surface homology, invariance under symplectic isomorphisms,
-direct-sum additivity and reversal
-
-    τ_(−ω)(λ₁,λ₂,λ₃)=−τ_ω(λ₁,λ₂,λ₃),
-
-and consume the supplier's alternating, equal-entry vanishing and four-term
-identity. For a symplectic action and fixed L, define
+convention. Consume the supplier's symplectic-isomorphism invariance, direct-sum
+additivity, sign reversal τ_(−ω)=−τ_ω, alternation, equal-entry vanishing
+and four-term identity. Prove the rational-to-real scalar-extension
+comparison needed for integral surface homology. For a symplectic action and fixed L, define
 c(f,g)=τ(L,fL,fgL); derive the normalized cocycle law, the associated
-central extension and change-of-base-Lagrangian isomorphisms. The equality
-with the W-model convention used below is proved here; no second generic
-Maslov carrier is introduced. The four-term theorem remains explicitly
+central extension and change-of-base-Lagrangian isomorphisms. For the Gilmer–Masbaum convention, put W=(λ₁+λ₂)∩λ₃ and
+define B(a,b)=ω(a₂,b₁), where a=a₁+a₂ and b=b₁+b₂ with a_j,b_j∈λ_j.
+Prove this symmetric form well-defined, including its radical, and prove
+μ:=signature(B)=τ(λ₁,λ₂,λ₃). This compares the two actual forms;
+no second generic Maslov carrier is introduced. The four-term theorem remains explicitly
 dependent on WrappedFukayaCategoriesDictionary §9.4's recorded
 Kashiwara–Schapira source boundary.
 
@@ -112,15 +110,19 @@ with its boundary-intersection orientation; do not infer a free-standing
 signature-additivity rule.
 
 *Needs:* TauCetiRoadmap.WrappedFukayaCategoriesDictionary §9.4;
-TauCetiRoadmap.SymplecticGeometry.CotangentLagrangian §2.3;
 TauCetiRoadmap.AlgebraicTopology §§6.3–6.4;
 TauCetiRoadmap.GeometricTopology §§1.1, 1.7, 5.2;
-Tau Ceti's native symplectic tangent-image/Lagrangian predicates and Mathlib
+Tau Ceti's canonical TauCeti.SymplecticForm.IsLagrangian and Mathlib
 quadratic forms, sigPos/sigNeg, homology and groupCohomology.IsCocycle₂.
 
 **Checks.** Repeated equal Lagrangians give zero. Replacing ω by −ω
-negates the correction. Weight-zero surgery on a +1-framed unknot has
-weight +1 in the displayed convention. The central cocycle is normalized:
+negates the correction. Extended surgery on a +1-framed unknot in weight-zero S³ has
+weight signature([1])=+1 (Gilmer–Masbaum Lemma 2.2). For a·b=1 on a torus,
+the ordered meridians a,b,a+b give q(s,t,u)=st−tu−us, with eigenvalues
+1,−½,−½ and signature −1. The W-form is −u² and also has signature −1.
+For the order a,a+b,b both indices are +1. Specify the three attaching
+arcs counterclockwise in the oriented D², with the source's boundary
+identifications, before comparing the four-manifold signature. The central cocycle is normalized:
 c(1,g)=c(g,1)=0.
 
 Source boundary: Gilmer–Masbaum, arXiv:0912.4706v3, §2 equation (1),
@@ -150,27 +152,34 @@ Mathlib categories, isotopy quotients, integer addition and monoidal functors.
 weights. Reversing the surface orientation negates μ, as the displayed
 orientation-reversal rule requires.
 
-Source: Andersen–Ueno §2, Definitions 2.1–2.4 and Remark 2.3;
+Source: Andersen–Ueno §2, Definition 2.5 and Remark 2.3;
 Gilmer–Masbaum §3 equation (2).
 
 ### 0.2 Ordered sewing and factorization surfaces
 
 For two distinct points, retain their order, dual labels i,i*, and an
-orientation-reversing projective-linear gluing map between their tangent
-circles. Use GeometricTopology §1.7.3's actual blow-up and sewing surface.
+orientation-reversing projective-linear gluing map c between their tangent
+circles with c(v₋)=v₊, so the blown-up boundary base points are identified. Use GeometricTopology §1.7.3's actual blow-up and sewing surface.
 For the collapsed nodal surface Σ′, with n:Σ→Σ′ and q:Σ_sewn→Σ′, the new
-Lagrangian is q*⁻¹(n*L). Construct the inverse cut operation when the seam's
+Lagrangian is L_sewn=q*⁻¹(n*L). Prove L_sewn is Lagrangian for the
+integral intersection pairing, componentwise: use the nodal homology exact
+comparisons and surface Poincaré duality to prove isotropy and maximality,
+then compare its rational and real extensions. For a same-component sewing,
+identify ker q* with the new seam generator and include it in L_sewn; for
+a different-component sewing give the direct-sum comparison. Construct the inverse cut operation when the seam's
 homology class lies in L; prove their comparisons, including separating and
 nonseparating cuts, disconnected sources, and commuting disjoint sewings.
 Prove naturality for morphisms, disjoint union, gluing-map isotopy and the
 integer correction. The seam class is retained when a handle is created.
 
 *Needs:* §0.1; TauCetiRoadmap.GeometricTopology §1.7.3;
+TauCetiRoadmap.AlgebraicTopology §§6.3–6.4;
 Mathlib finite sets, submodule images and preimages.
 
 **Check.** Blowing up two points of S² gives an annulus, whose first homology
 has rank one; capping it gives rank zero. The capping map is not an
-isomorphism of their unquotiented first homology groups.
+isomorphism of their unquotiented first homology groups. Sewing the two points of S² produces T²;
+L_sewn is the rank-one seam lattice, although H₁(S²)=0.
 
 Source: Andersen–Ueno §2, gluing construction immediately before Remark 2.3,
 Remark 2.3, Definition 2.8 and Remark 2.4; Andersen–Petersen Proposition 5.1.1.
@@ -215,7 +224,7 @@ do not identify the axioms merely because the theories have the same name.
 *Needs:* §1.1; TauCetiRoadmap.GeometricTopology §1.7.3;
 Mathlib natural transformations, units and equivalences.
 
-Source: Andersen–Petersen Theorem 5.3.1; Andersen–Ueno §2,
+Source: Andersen–Petersen Definition 9.0.1; Andersen–Ueno §2,
 Definitions 2.3–2.11.
 
 ### 1.3 Genus-zero data and choices of vectors
@@ -230,7 +239,7 @@ groupoid actions as part of the data; dimensions and fusion coefficients
 alone do not determine these maps. Prove transport under changes of chosen
 vectors and bases, including multiplicities greater than one.
 
-*Needs:* §§1.1–1.2; TauCetiRoadmap.GeometricTopology §9.3.1;
+*Needs:* §§1.1–1.2; TauCetiRoadmap.GeometricTopology §9.3.8;
 Mathlib bases, finite direct sums and linear equivalences.
 
 Source: Andersen–Ueno Theorem 1.2 and Lemma 3.1;
@@ -259,8 +268,9 @@ Mathlib units, scalar extension, finite-dimensional linear algebra and algebraic
 **Negative controls.** Rep(ℤ/2) has singular S matrix [[1,1],[1,1]],
 and sVec has Δ±=0; neither satisfies this input contract.
 
-Source: Andersen–Petersen Definitions 1.0.1–1.0.2, Definition 4.1.1 and
-Theorem 5.3.1.
+Source: Andersen–Petersen §2 (referring to Turaev Chapter II),
+equation (1) for q_i, and Theorem 5.3.1 for the construction.
+Definitions 1.0.1–1.0.2 concern label characters, used in §4.5.
 
 ### 2.2 Parametrized handle states
 
@@ -297,7 +307,7 @@ no arbitrary graph functional replaces the surgery construction.
 
 *Needs:* §2.2; TauCetiRoadmap.ReshetikhinTuraevSurgeryInvariants §§0.1–0.2, 1.1, 2.1;
 TauCetiRoadmap.DiagrammaticCoherence §§7.1, 8.1–8.2;
-TauCetiRoadmap.GeometricTopology §§9.1; GeometricTopology §1.1 supplies collars;
+TauCetiRoadmap.GeometricTopology §§1.1, 9.1;
 Mathlib finite sums and categorical composition.
 
 Source: Andersen–Petersen §§7.2–7.3; RT surgery's relative-pair contract.
@@ -314,7 +324,7 @@ Maslov projective composition law, using §2.3 and the marking moves. Record
 precisely the scalar when a Lagrangian changes. The boundary radical is
 quotiented before comparing with capped closed homology.
 
-*Needs:* §§0.0, 0.2, 2.1–2.3; TauCetiRoadmap.GeometricTopology §§1.7.3, 9.3.1;
+*Needs:* §§0.0, 0.2, 2.1–2.3; TauCetiRoadmap.GeometricTopology §§1.7.3, 9.3.8;
 Mathlib linear equivalences and finite direct sums.
 
 Source: Andersen–Petersen Definition 5.1.1, Lemmas 5.1.1–5.1.2 and
@@ -380,7 +390,7 @@ the pairing; the handle factor is not inserted on both boundaries.
 TauCetiRoadmap.ReshetikhinTuraevSurgeryInvariants §2.1;
 Mathlib finite projective duality and linear maps.
 
-Source: Andersen–Petersen Definition 9.0.1 and Theorem 9.0.1.
+Source: Andersen–Petersen §7.2.2, the pairing, j and η construction.
 
 ### 3.3 Weight correction and symmetric monoidal functoriality
 
@@ -410,8 +420,8 @@ Source: Andersen–Petersen §§7.2–7.3; Gilmer–Masbaum §2 equation (1),
 Prove natural transport of the weighted TQFT under compatible ribbon
 category equivalences, simple-representative changes and rank choices,
 recording the induced change of κ and all maps. When κ=1, prove descent to
-the ordinary oriented ribbon-graph bordism category. The comparison with
-an independently supplied centre functor is the downstream target of §3.5.
+the ordinary oriented ribbon-graph bordism category. Section 3.5 records the resulting ordinary graph-bordism interface,
+including sewing and closed values, for downstream specializations.
 
 *Needs:* §§1.2, 2.5, 3.3;
 Mathlib natural isomorphisms and quotient categories.
@@ -419,23 +429,20 @@ Mathlib natural isomorphisms and quotient categories.
 **Check.** A semion category has D=√2 and κ=(1+i)/√2, so forgetting the
 integer extension is not justified by categorical modularity alone.
 
-### 3.5 Comparison with the anomaly-free centre functor
+### 3.5 Ordinary graph-bordism interface
 
-For a modular centre with κ=1, construct a monoidal natural isomorphism
-between the descended functor
-of §3.3 and the anomaly-free centre surgery functor of
-TuraevViroCentreComparison §0.2, compatible with every labeled surface,
-sewing map and coupon-decorated graph-bordism map. Equality of closed
-invariants alone is not a TQFT equivalence. TuraevViroCentreComparison owns
-the special centre functor and its TV comparison; this roadmap owns only
-the displayed comparison from its general construction. The graded HQFT
-equivalence retains its existing owner.
+For a modular input with κ=1, expose §3.4's descended symmetric monoidal
+functor on ordinary coupon-decorated ribbon-graph bordisms. Identify its
+boundary modules with §2.5's coherent states, and prove compatibility of
+the boundary sewing maps with this descent and graph-bordism composition.
+For closed graph manifolds retain Z(M,Γ)=τ(M,Γ), including Z(S³)=D⁻¹.
+Give the natural transport of this interface under the choices already
+compared in §3.4, so a downstream specialization consumes the same functor
+and sewing maps. There is no comparison with a separately constructed
+centre functor here.
 
-The centre supplier specializes §§3.1–3.4. This comparison follows that
-specialization and adds no reverse dependency to those sections.
-
-*Needs:* §3.4; TauCetiRoadmap.TuraevViroCentreComparison §0.2;
-Mathlib natural isomorphisms.
+*Needs:* §§0.2, 2.5, 3.3–3.4; Mathlib symmetric monoidal functors,
+natural isomorphisms and linear maps.
 
 ## Layer 4: duality, unitary structures and normalization
 
@@ -473,7 +480,7 @@ pairing transport. Do not claim all such roots exist over arbitrary K.
 
 *Needs:* §§1.2, 2.5, 4.1; Mathlib units, scalar extension and linear equivalences.
 
-Source: Andersen–Petersen Theorem 5.3.1 and its scalar-root proof.
+Source: Andersen–Petersen Definition 9.0.1 and the proof of Theorem 9.0.1.
 
 ### 4.3 Unitary modular functors and sewing norms
 
@@ -556,17 +563,20 @@ decompositions whose cut curves generate the specified Lagrangian,
 including low-complexity components not covered by negative-Euler-
 characteristic pants decompositions. Construct the factorization maps and
 the A, D, F, S transition moves. Compare them with
-GeometricTopology §9.3.1's marked complex and its full relation list,
+GeometricTopology §9.3.8's marked complex and its full relation list,
 adding the weight correction for a move changing L. Prove all-genus
 basic-data reconstruction: genus-zero spaces/actions, F moves and
 punctured-torus S maps determine the functor and its natural sewing maps.
 The proof uses connectedness and simple connectedness, not only the
 connected pants graph. Prove the actual relation diagrams and descent.
 
-*Needs:* §§0.0–0.2, 1.1–1.3; TauCetiRoadmap.GeometricTopology §§1.7.3, 9.3.1;
+*Needs:* §§0.0–0.2, 1.1–1.3; TauCetiRoadmap.GeometricTopology §§1.7.3, 9.3.8;
 Mathlib fundamental groupoids, finite direct sums and natural isomorphisms.
 
-Source: Andersen–Ueno Theorems 1.1–1.2; Bakalov–Kirillov Main Theorem 4.24,
+Source: Andersen–Ueno Definition 3.1 and Lemma 3.1 for full basic-data
+determination. Its lemma cites the unpublished Walker (1991) §5 proof;
+the independent Lego–Teichmüller proof above is this roadmap's target,
+not a claim that Andersen–Ueno supplies that proof. Bakalov–Kirillov Main Theorem 4.24,
 Theorem 5.1 and Lemma 5.2.
 
 ### 5.2 Curve operators from creation, motion and annihilation
@@ -574,10 +584,13 @@ Theorem 5.1 and Lemma 5.2.
 For an oriented simple curve γ and label i, create a dual-labeled pair
 using the normalized two-point sphere, transport one point around γ with
 its projective tangent data, and annihilate the pair by inverse sewing.
-Normalize the annihilating form exactly as Andersen–Ueno do before
-Definition 4.1:
-α_i(Z(B)ζ₁(i*,i,0))=S_(0,i)/S_(0,0). Carry this scalar through the
-annulus matrix C and the coefficients c_i below; “inverse sewing” does not
+Define E_i as the vacuum F coefficient
+F_(0,0)[[i,i*],[i*,i]] of the genus-zero data and normalize
+α_i(Z(B)ζ₁(i*,i,0))=E_(i*). Prove E_(i*)≠0 by the source's pentagon
+calculation. This uses genus-zero data only. Derive
+S_(0,0)E_(i*)=S_(0,i) as a later compatibility identity, reproducing
+Andersen–Ueno's normalization without assuming a torus S row as input.
+Carry this scalar through the annulus matrix C and the coefficients c_i below; “inverse sewing” does not
 mean an unnormalized inverse chosen independently in each label sector.
 Define the resulting actual endomorphism of V(Σ); prove independence of
 creation location and permitted curve isotopy, free-homotopy invariance in
@@ -590,7 +603,10 @@ through the domain/codomain of that composite before writing coordinates.
 *Needs:* §§0.2, 1.1, 1.3; TauCetiRoadmap.GeometricTopology §§1.7.3, 1.7.2;
 Mathlib linear endomorphisms, finite sums and bases.
 
-Source: Andersen–Ueno Definition 4.1 and the explicit composite preceding it.
+Source: Andersen–Ueno Definition 4.1 and the composite preceding it;
+§7's definition of E, Lemma 7.2 and the pentagon calculation proving E≠0.
+The source's displayed coordinate composite has inconsistent output
+indices; the typed maps above determine the intended spaces.
 
 ### 5.3 Annulus invertibility and Dehn-twist reconstruction
 
@@ -600,7 +616,10 @@ sewing argument. Obtain universal coefficients c_i from the annulus twist
 and C⁻¹, and prove V(T_γ)=Σ_i c_i Z(γ,i) on every surface with the stated
 framing and lift. Prove that C and all c_i are determined by genus-zero
 data; include curve orientation, vacuum and boundary-twist comparisons.
-The coefficients are not postulated from a preselected numerical S matrix.
+For label units u_i rescaling α_i, prove C′_(i,j)=u_i C_(i,j),
+c′_i=u_i⁻¹c_i and Z′(γ,i)=u_i Z(γ,i), so the twist sum is invariant.
+The chosen E normalization fixes this gauge from genus zero; the coefficients
+are not postulated from a preselected numerical S matrix.
 
 *Needs:* §§1.3, 5.2; TauCetiRoadmap.GeometricTopology §1.7.2;
 Mathlib finite matrices and linear equivalences.
@@ -612,7 +631,7 @@ Source: Andersen–Ueno Propositions 5.1–5.2.
 On every punctured-torus sector construct the actual extended mapping-
 class lifts S,T,T′ and prove S=T⁻¹(T′)⁻¹T⁻¹ with T′=STS⁻¹ in the source's
 convention. Recover each S(λ) from §5.3's twists and sewing. Prove the
-ordered F/R coordinate expression of Andersen–Ueno Theorem 3.1. Write t_i for
+ordered F/R coordinate expression of Andersen–Ueno Theorem 1.2. Write t_i for
 its source Dehn-twist scalar, which the source calls d_i: it is not the
 categorical dimension d_i of Conventions. With all multiplicity spaces
 and bases as in the source, prove
@@ -628,10 +647,11 @@ Retain the central extension and boundary twist: in the boundary-based
 marking groupoid S⁴=T_boundary⁻¹, not the closed-torus relation S⁴=1;
 compare its lifts and integer corrections in the weighted point model.
 
-*Needs:* §§1.3, 5.2–5.3; TauCetiRoadmap.GeometricTopology §9.3.1;
+*Needs:* §§1.3, 5.2–5.3; TauCetiRoadmap.GeometricTopology §9.3.8;
 Mathlib finite sums, matrix entries and equality of linear maps.
 
-Source: Andersen–Ueno Theorems 3.1 and 6.1;
+Source: Andersen–Ueno Theorem 1.2 (coordinate formula), Theorem 3.1
+(genus-zero determination) and Theorem 6.1 (punctured-torus reduction);
 Bakalov–Kirillov §4.19 and §4.22, relations (4.14)–(4.16).
 
 ### 5.5 Full natural-equivalence determination
@@ -693,14 +713,16 @@ Maslov-to-W-model comparison and weighted geometric cobordisms needed by
 that construction, and full genus-zero determination. Generic surface
 topology and marking-complex coherence belong to GeometricTopology. The
 generic inertia index belongs to WrappedFukayaCategoriesDictionary §9.4;
-the native symplectic tangent-image predicates belong to Tau Ceti and are
-catalogued by CotangentLagrangian §2.3.
+linear Lagrangian subspaces use Tau Ceti's canonical
+TauCeti.SymplecticForm.IsLagrangian in Geometry/Symplectic/Lagrangian/Basic.lean.
 
 ReshetikhinTuraevSurgeryInvariants retains closed-link Kirby calculus and
 the weight-zero invariant. TuraevViroCentreComparison retains its specific
 TV/centre equivalence and GradedCentresAndHQFTComparison its graded HQFT
-comparison. This roadmap provides a general comparison interface without
-restating those equivalences. Numerical modular-data classification,
+comparison. TuraevViroCentreComparison consumes and specializes §§2.3 and 3.1–3.4
+to the centre; it is a downstream consumer, with no reverse dependency
+here. This roadmap supplies the ordinary interface of §3.5 without
+restating the TV/centre or graded equivalences. Numerical modular-data classification,
 nonsemisimple invariants, extended higher-categorical TQFTs, conformal-block
 construction from VOAs and existence of a fundamental symplectic character
 for every modular category are outside scope. The last is a source question,
@@ -711,7 +733,7 @@ not an admitted theorem.
 ### From GeometricTopology
 
 Use §1.7.3 for actual marked/rayed surfaces, capped homology and
-topological sewing, and §9.3.1 for the full Lego–Teichmüller marking
+topological sewing, and §9.3.8 for the full Lego–Teichmüller marking
 complex. Use §1.1 for collars and §9.1 for handlebodies. The existing boundary-pointwise Mod(F)
 and connected pants graph are not aliases for the new groupoid and its
 simply-connected marked complex.
@@ -719,9 +741,10 @@ simply-connected marked complex.
 ### From linear symplectic suppliers
 
 Use WrappedFukayaCategoriesDictionary §9.4 for the actual inertia form,
-signature, alternating and four-term laws. Use CotangentLagrangian §2.3
-and Tau Ceti's native declarations for symplectic orthogonals, Lagrangian
-subspaces and transport. Section 0.0 owns only the comparison, rational
+signature, symplectic-isomorphism invariance, direct sums, sign reversal,
+alternation, equal-entry vanishing and four-term laws. Use Tau Ceti's
+canonical SymplecticForm.IsLagrangian, orthogonal and transport API;
+CotangentLagrangian §2.3's tangent-image isotropy is not an input. Section 0.0 owns only the comparison, rational
 extension, normalized group cocycle and weighted-cobordism specialization.
 
 ### From PivotalSpherical and BraidedFusionAndModularData
@@ -743,12 +766,6 @@ roadmap §§0.1–0.2, 1.1, 2.1 for finite Kirby colors, sliding, the geometric
 surgery bridge and the relative weight-zero link invariant. Coupon graphs
 and boundary-handlebody relative surgery are constructed here.
 
-### From TuraevViroCentreComparison
-
-Section 3.5 compares §3.4's general descended functor with the supplied
-anomaly-free centre functor of §0.2. The supplier consumes §§3.1–3.4;
-none of those sections depends on this comparison or on the centre supplier.
-
 ### From Mathlib and Tau Ceti
 
 Reuse finite direct sums, ModuleCat, finite projective modules, categorical
@@ -760,10 +777,21 @@ The low-degree groupCohomology.IsCocycle₂ convention supplies comparison
 of the resulting central extension with cohomology, not a new assigned
 cocycle substituted for the geometric Maslov form.
 
+## Prototypes at the retained pins
+
+`Suggested.lean` proves only the following statable scalar and character API:
+`signedSignature` and `signedSignature_neg` (§0.0); `weightedScalar` and
+`weightedScalar_add` (§3.3); `handleFactor` and `handleFactor_zero` (§3.2);
+`sewingGauge`, `sewingGauge_dual` and `sewingGauge_strict` (§4.2);
+`FusionLabelCharacter` and `FusionLabelCharacter.mul` (§4.5).
+These eleven names are sanity checks on actual forms, units and categorical
+Hom spaces. They supply neither the missing geometric carriers nor proofs
+of the modular-functor, weighted-TQFT or reconstruction targets.
+
 ## References
 
 - Andersen and Ueno, [Modular functors are determined by their genus zero
-  data](https://arxiv.org/abs/math/0611087v1), §2 Definitions 2.3–2.11,
+  data](https://arxiv.org/abs/math/0611087v1), §2 Definitions 2.3–2.11 (composition in Definition 2.5),
   Theorems 1.1–1.2, Lemma 3.1, Theorem 3.1, Definition 4.1,
   Propositions 5.1–5.2 and Theorem 6.1. This axiom system is not asserted
   equivalent to every convention called a modular functor.
@@ -771,19 +799,19 @@ cocycle substituted for the geometric Maslov form.
   tensor categories](https://arxiv.org/abs/1602.04907v2), Definitions
   1.0.1–1.0.2, 4.1.1, 5.1.1, 9.0.1, 11.0.2, 12.0.1 and 14.0.2;
   Lemmas 5.1.1–5.1.2; Theorems 5.3.1, 9.0.1, 11.2.1, 13.0.1,
-  15.0.1, 15.1.1 and 16.0.2; §§7.2–7.3. The construction review cites Turaev's
+  15.0.1, 15.1.1 and 16.0.2; §7.2.2 (pairing, j and η), §§7.2–7.3. The construction review cites Turaev's
   extended TQFT; the boundary and anomaly maps remain explicit construction
   targets here. Scalar extensions used in its root arguments remain hypotheses.
 - Bakalov and Kirillov, [On the Lego–Teichmüller game](https://arxiv.org/abs/math/9809057v1),
-  Definitions 2.1, 2.5 and 3.3, Proposition 3.4, §§4.1, 4.7, 4.19 and
+  Definitions 2.1, 2.5, 3.1 and 3.3, Proposition 3.4, §§4.1, 4.7, 4.19 and
   4.22, relations (4.14)–(4.16), Example 4.23, Main Theorems 4.9 and
   4.24, Theorem 5.1 and Lemma 5.2.
   Figures are replaced by typed move descriptions and verification of their
   endpoints, not taken as a proof of a relation.
 - Gilmer and Masbaum, [Maslov index, Lagrangians, Mapping Class Groups and
   TQFT](https://arxiv.org/abs/0912.4706v3), §2 equation (1), Lemmas 2.1–2.2,
-  §3 equation (2) and §8 equation (15).
-  Its SO(3)-specific applications are not used as general MTC theorems.
+  §3 equation (2), §8 equation (15) and §8's cyclic handlebody
+  four-manifold comparison. Its SO(3)-specific applications are not used as general MTC theorems.
 - Etingof, Gelaki, Nikshych and Ostrik, Tensor Categories, AMS 2015,
   §8.27.9, for the tensor-category/TQFT survey motivation. This locator is
   not an exact numbered-node completeness or proof claim.
