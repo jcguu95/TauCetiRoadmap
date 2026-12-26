@@ -744,7 +744,7 @@ Use WrappedFukayaCategoriesDictionary §9.4 for the actual inertia form,
 signature, symplectic-isomorphism invariance, direct sums, sign reversal,
 alternation, equal-entry vanishing and four-term laws. Use Tau Ceti's
 canonical SymplecticForm.IsLagrangian, orthogonal and transport API;
-CotangentLagrangian §2.3's tangent-image isotropy is not an input. Section 0.0 owns only the comparison, rational
+Section 0.0 owns only the comparison, rational
 extension, normalized group cocycle and weighted-cobordism specialization.
 
 ### From PivotalSpherical and BraidedFusionAndModularData

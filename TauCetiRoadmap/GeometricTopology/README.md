@@ -10851,7 +10851,9 @@ Part II, and is no input of this layer.
   constructions; the CW structure of a realization and its transport along homeomorphisms, which
   it also uses, are Tau Ceti's at the pin.
   It also uses Layer 11.1's polyhedra and, through the smooth triangulations of Layer 11.3, that
-  compact smooth manifolds have finite CW type. Nothing of AlgebraicTopology is consumed here.
+  compact smooth manifolds have finite CW type. In the other direction, Layer 11.6 consumes
+  AlgebraicTopology §§4.10 and 8.9 (CW approximation and relative obstruction theory); no section
+  of this roadmap needs Layer 11.6.
 - **ModularFunctorsAndAnomalyReconstruction** consumes §1.7.3's marked/rayed
   surface carrier, capped-homology and topological sewing maps, and §9.3.8's
   complete Lego–Teichmüller marking complex. It owns the Lagrangian pullback,
