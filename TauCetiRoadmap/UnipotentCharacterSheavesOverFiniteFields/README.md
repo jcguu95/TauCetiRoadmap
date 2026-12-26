@@ -183,7 +183,7 @@ of x and the associated rational group is C_Γ(x). For Γ=C_p there are p
 torsor classes, even though all the resulting abstract rational groups are
 isomorphic. Keeping only one such group loses p−1 summands.
 
-(Source: [B] §2.3, Remark 2.9, p. 11, §§4.1–4.2, pp. 19–20.)
+(Source: [B] §2.3, Remark 2.9, p. 11, §§4.1–4.2, pp. 18–19.)
 
 ### 1.2 Monoidal transport of equivariant complexes
 
@@ -223,7 +223,7 @@ TauCetiRoadmap.RepresentationTheory.InductionRestriction Layer 2.
 A nontrivial G₀-torsor outside the image has identically zero induced
 trace even when the induced geometric complex is nonzero.
 
-(Source: [B] Proposition 4.12 and Lemma 4.15, pp. 22–23; §A.10, pp. 46–47.)
+(Source: [B] Proposition 4.12 and Lemma 4.15, pp. 22–23; §A.10, p. 48.)
 
 ### 1.4 Equivariant trace on a point and the mass factor
 
@@ -427,7 +427,8 @@ TauCetiRoadmap.RepresentationTheory.CharacterTheory §§4.2, 4.7;
 DeligneWeightsAndPurity §§0.15, 5.5.
 
 **Checks.** At Gₐ over 𝔽_(2^(2s+1)), a weight-zero lift of ℚ̄_ℓ[1]
-has trace at 0 of norm squared 1/q, which cannot be a rational value.
+has trace at 0 of norm squared 1/q, so the trace is not rational: no
+rational λ satisfies λ²=1/q for this odd power of 2.
 For M₀=L₀[1] normalized by a line of scalar λ with λconj(λ)=q,
 t_(M₀)=−λ⁻¹t_(L₀); its unnormalized squared norm is 1.
 
@@ -443,19 +444,41 @@ H¹(𝔽_q,G₀)={1}, transport it through perfection, and prove
 Then the scaled mass product becomes Σ_g f(g)conj(h(g)), without a
 |G₀(𝔽_q)|⁻¹ factor. State the connected orthonormal-basis theorem,
 including the same finite-extension cyclotomic bounds and phase ambiguity.
-For a geometrically minimal arithmetic idempotent e₀, use §2.1 and the
-supplied arithmetic duality line D⁻e₀≅e₀[−2n_e](−n_e), together with
-the unit-to-idempotent Hom line, to prove 1*e₀≅ℚ̄_ℓ[2n_e](n_e)
-and t_(e₀)(1)=q^(−n_e).
+For a geometrically minimal arithmetic idempotent e₀, §2.1 gives an
+admissible pair defined over 𝔽_q on G₀ itself, since connected G₀ has
+no nontrivial pure inner forms. Prove here the arithmetic duality comparison
+D⁻e₀≅e₀[−2n_e](−n_e), not just its geometric base change. Carry the
+Frobenius structure through the geometric supplier's §3.1 trivialization
+for this chosen pair: on an ordinary smooth model use the multiplicative
+local system and its dualizing complex, with K_H₀≅ℚ̄_ℓ[2dim H₀](dim H₀);
+For its normalizer G′₀ put d=dim(G₀/G′₀) and use
+n_e=dim H₀−d. Apply the induction/duality comparison and the
+admissible-pair compact-support-to-ordinary induction isomorphism. Transport these actual
+maps through the supplied perfection comparison and the arithmetic adapters
+of §§0.1 and 1.2–1.3. This is the finite-field form of the proof of [BD]
+Proposition 1.46 used in [B] Lemma 6.26; the geometric line alone leaves
+its Frobenius scalar undetermined.
 
-*Needs:* §§1.1, 1.4, 2.1, 2.4, 3.3–3.4; ReductiveGroupsPartII §RG2.3.7;
-TauCetiRoadmap.UnipotentCharacterSheavesAndModularPackets §3.1.
+Use the closed-idempotent adjunction and the supplied semisimple packet to
+identify geometric RHom(1,e) with RHom(e,e), a coefficient line in degree
+zero with no other cohomology ([B] Proposition 6.3). The geometric supplier's
+connected-unipotent forgetful full faithfulness then gives 1!e₀≅ℚ̄_ℓ in
+the Weil category, with trivial Frobenius fixed by the idempotent arrow 1→e₀.
+Duality at the identity then gives 1*e₀≅ℚ̄_ℓ[2n_e](n_e) and
+t_(e₀)(1)=q^(−n_e). Retain these Frobenius-compatible maps over every
+finite extension, where the identity value is q^(−m n_e) over 𝔽_(qᵐ).
+
+*Needs:* §§0.1, 1.1–1.4, 2.1, 2.4, 3.3–3.4; ReductiveGroupsPartII §RG2.3.7;
+TauCetiRoadmap.UnipotentCharacterSheavesAndModularPackets §§0.1–0.2, 1.2, 2.2, 3.1;
+EtaleDualityAndPerverseSheaves §5.11.
 
 **Checks.** For Gₐ the weight-zero character-sheaf function has norm
 one in this unnormalized product; an ordinary additive character has
 norm squared q. For the trivial group both products agree.
 
-(Source: [B] Theorem 1.8, p. 7; Remark 2.19(a), p. 14.)
+(Source: [B] Theorem 1.8, p. 7; Remark 2.19(a), p. 14; proof of Lemma 6.26,
+p. 38, including notes 29–31; Proposition 6.3, p. 29; [BD] Proposition 1.46 and Remark 1.47, p. 17,
+and §7.12, pp. 62–63, in arXiv:0810.0794v3.)
 
 ### 4.2 Easy unipotent groups and single-character packets
 
@@ -518,8 +541,8 @@ GlobalShtukasAndFunctionFieldLanglands. Arithmetic equivariance comparisons
 for the supplied perfect-unipotent models, and the finite-field admissible-pair
 reduction, are targets here. Existing geometric
 convolution, admissible pairs, Serre duality and ribbon structures retain
-UnipotentCharacterSheavesAndModularPackets ownership. No implementation or
-proof completeness is inferred from these specifications or admitted prototypes.
+UnipotentCharacterSheavesAndModularPackets ownership. The arithmetic duality
+comparison for a pair defined over 𝔽_q belongs to §4.1 here; the geometric duality line retains its supplier ownership.
 
 ## Exact supplier contracts
 
@@ -529,7 +552,10 @@ UnipotentCharacterSheavesAndModularPackets §§0.1–0.2 supply convolution and
 closed idempotents; §§1.1–1.2 supply admissible pairs, induction and geometric
 Mackey; §§2.1–2.2 supply Heisenberg models, exhaustion and the actual
 semisimple perverse packet with all-degree Hom vanishing; §3.1 supplies the
-duality line, n_e and functional dimension. Its geometric exhaustion does
+geometric duality line D⁻e≅e[−2n_e](−n_e)⊗L_e, n_e and functional
+dimension. Its admissible-pair trivialization does not by itself specify
+finite-field Frobenius on L_e. Section 4.1 here constructs the arithmetic
+comparison for a pair defined over 𝔽_q. The geometric exhaustion does
 not supply the arithmetic admissible-pair reduction of §0.4.
 
 ### From RepresentationTheory/CharacterTheory
@@ -568,10 +594,10 @@ perfect schemes, Frobenius, torsors, quotient stacks and their rational-point
 groupoids. GroupSchemesOverABase §§4.1, 4.6–4.8 supply quotients and
 components. ReductiveGroupsPartII §RG2.3.7 supplies Lang surjectivity,
 H¹=1 and rational-point lifting for smooth connected kernels, without a
-reductivity hypothesis. ReductiveGroups Layer 5 supplies unipotent groups;
-§§1.1 and 1.4 supply the perfection adapter and connected unipotent point
-count. GlobalShtukasAndFunctionFieldLanglands §1.4 supplies constructible
-quotient-stack categories. RepresentationTheory/InductionRestriction Layer 2
+reductivity hypothesis. ReductiveGroups Layer 5 supplies unipotent groups.
+Sections 1.1 and 1.4 of this roadmap supply the perfection adapter and
+connected unipotent point count. GlobalShtukasAndFunctionFieldLanglands §1.4
+supplies constructible quotient-stack categories. RepresentationTheory/InductionRestriction Layer 2
 supplies ordinary induced class functions and Frobenius reciprocity, with
 its stated normalization.
 
@@ -583,10 +609,13 @@ its stated normalization.
   All theorem and page locators above refer to the fixed arXiv v3 PDF.
 - **[Bo10]** Mitya Boyarchenko, [Characters of unipotent groups over finite
   fields](https://arxiv.org/abs/0712.2614v4), Selecta Math. (N.S.) 16 (2010),
-  no. 1, 1–74; locators here refer to the fixed arXiv v4 PDF.
+  no. 4, 857–933, DOI [10.1007/s00029-010-0036-9](https://doi.org/10.1007/s00029-010-0036-9);
+  locators here refer to the fixed arXiv v4 PDF.
 - **[BD]** Mitya Boyarchenko and Vladimir Drinfeld, [Character sheaves on
   unipotent groups in positive characteristic: foundations](https://arxiv.org/abs/0810.0794v3).
-  Geometric supplier and source of the minimal-idempotent packet theorem.
+  Geometric supplier and source of the minimal-idempotent packet theorem;
+  Proposition 1.46, Remark 1.47 and §7.12 are read in the fixed arXiv v3,
+  pp. 17 and 62–63, for the chosen-pair duality comparison.
 - **[De]** Tanmay Deshpande, [Heisenberg idempotents on unipotent groups](https://arxiv.org/abs/0907.3344v2).
   Geometric Heisenberg supplier; finite supporting orbits and quasi-equivariance
   are used in [B]'s arithmetic construction.

@@ -606,7 +606,7 @@ the sum of Tr(ρ(γ)φ)/|C_Γ(γF)| over twisted classes equals
 Tr(φ; V^Γ). This trace formula holds for any finite-dimensional
 representation with an F-intertwiner, not just an irreducible.
 
-*Needs:* §§2.2–2.3, 3.1, 3.9;
+*Needs:* §§2.2–2.3, 3.1, 3.9; WeilConjectures §1.7;
 Mathlib semidirect products, finite-order automorphisms and linear traces.
 
 **Checks.** F=id gives ordinary character completeness and the usual
