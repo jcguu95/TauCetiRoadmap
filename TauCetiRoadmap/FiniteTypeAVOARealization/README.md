@@ -109,7 +109,9 @@ D_C=⊕_i X_i*⊠X_i with its multiplication, unit, associativity, the
 dual-basis description and independence of representatives and dual
 bases from PivotalSpherical §6.5 (the internal end in `C ⊠ Cᴹᵒᵖ`), and
 its commutativity in `C ⊠ C^rev` from FullCentresAndModularInvariants
-§1.2; transport it to C^rev⊠C along the factor swap, which is a braided
+§1.2 when C is nondegenerate, and in general from the connected étale
+structure of BraidedFusionWittAndCores §0.2; transport it to C^rev⊠C
+along the factor swap, which is a braided
 equivalence `C ⊠ C^rev ≃ C^rev ⊠ C`. Identify its multiplication
 with the canonical algebra of the tensor functor's right adjoint as
 in BraidedFusionWittAndCores §0.2, taking the two base algebras to be
@@ -289,6 +291,11 @@ modulo uN alone does not suffice (see Checks). A common fusion ring or
 Galois-conjugate S/T is insufficient without the type-A recognition
 hypotheses and their coefficient-model proof.
 
+For positive v,w with gcd(u,v)=gcd(u,w)=1 and v≡w (mod u), construct
+the label-preserving braided equivalence between the degree-zero
+subcategories of `O_(u,v)(sl_N)` and `O_(u,w)(sl_N)`, using CGY
+Proposition 3.2.1 and Corollary 3.2.2.
+
 *Needs:* §1.1; QuantumGroupModularData §§1.2, 1.3, 2.2, 4.1;
 TypeAFusionReconstruction §§1.1, 1.2, 2.1, 2.2.
 
@@ -403,7 +410,7 @@ Hom adjunction. Keep the quotient by simultaneous rotation distinct
 from equality of arbitrary weight labels. These label and Hom
 calculations are used before dimension counting in W-gluing.
 
-*Needs:* §2.1; Mathlib type-A weight and root lattices, cyclic group actions
+*Needs:* §§1.2, 2.1; Mathlib type-A weight and root lattices, cyclic group actions
 and finite semisimple linear categories.
 
 ## Layer 3: gluing and level-rank duality
@@ -518,7 +525,8 @@ of the same V_L. Include the trivial group/rank-zero unit model and
 the reversed metric form needed in §3.2, without imposing a fixed
 rank that might violate the existence theorem.
 
-*Needs:* Tau Ceti IntegralLattice.DiscriminantGroup and discriminantQuadraticModule;
+*Needs:* Tau Ceti `TauCeti.IntegralLattice.DiscriminantGroup` and
+`TauCeti.IntegralLattice.discriminantQuadraticModule`;
 IntegralLattices §§1G, 1H, 5B;
 VertexOperatorAlgebrasAndTensorCategories §§0.3c, 6.3a, 10.2, 10.3;
 ConcreteFusionCategories §§2.1, 2.2; Mathlib finite abelian groups.
@@ -574,7 +582,8 @@ arXiv:1308.0557v1, Proposition 4.1 (shifted Virasoro modes and central
 charge) and Theorems 4.10 and 4.12 (§§4.1–4.2).
 
 *Needs:* §4.1; VertexOperatorAlgebrasAndTensorCategories §§0.2a, 10.4, 0.3c,
-1.1, 1.2b, 6.3a, 10.2; Tau Ceti IntegralLattice.discriminantQuadraticModule.
+1.1, 1.2b, 6.3a, 10.2; Tau Ceti
+`TauCeti.IntegralLattice.discriminantQuadraticModule`.
 
 ### 5.2 Base and unit specializations
 
@@ -728,10 +737,8 @@ category with the same Grothendieck ring follows without them.
   braided fusion categories*, Journal für die reine und angewandte
   Mathematik 677 (2013), 135–177, arXiv:1009.2117: Lemmas 3.11
   and 3.15 and Corollary 3.32.
-- Davydov–Nikshych–Ostrik, *On the structure of the Witt group of braided
-  fusion categories*, arXiv:1109.5558, §3.2, p. 12.
 - McRae, *On rationality for C₂-cofinite vertex operator algebras*,
-  arXiv:2108.01898v3, Lemma 2.8 and Proposition 2.11.
+  arXiv:2108.01898v3, Lemma 2.8.
 - Ostrik–Sun, *Level-rank duality via tensor categories*, Communications
   in Mathematical Physics 326 (2014), 49–61, arXiv:1208.5131, Remark 5.3.
 - Nikulin, *Integral symmetric bilinear forms and some of their
