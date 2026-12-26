@@ -88,15 +88,26 @@ Prove quotient/derivation functoriality, primitive degree-one inclusion
 and the degree-two quantum-symmetrizer comparison. Do not assume the
 pairing symmetric unless q_ij=q_ji or a proved twist supplies it.
 
-For symmetric Cartan data, compare this construction with
-QuantumEnvelopingAlgebras §1.0: its algebra `f` is the corresponding Nichols
-quotient, and its symmetric form and skew derivatives are the symmetric
-specializations of the paired positive/negative form and braided derivatives
-here. In the general diagonal case the two halves remain paired rather than
-being identified by symmetry.
+For a symmetrizable Cartan datum A with positive symmetrizer d_i, use the
+symmetric specialization q_ij=q^(d_i A_ij), q_i=q^d_i. Under the generic
+parameter hypotheses of QuantumEnvelopingAlgebras §§0.2 and 1.0 (q≠0 and
+[n]_(q_i)!≠0 for every i and n≥1), compare its algebra `f`, symmetric form
+and skew derivatives with this Nichols quotient, paired form and braided
+derivatives. Retain the supplier's generator-norm normalization. This Cartan
+comparison has these hypotheses throughout; the general diagonal construction
+and its small-order cases do not acquire them. The two halves in the
+non-symmetric case remain paired rather than being identified by symmetry.
+
+The coordinate signatures `latticeBicharacter`, `latticeBicharacter_add_left`
+and `latticeBicharacter_add_right` in `Suggested.lean` are sanity checks for
+§0.1. Here `quantumInteger` is the polynomial sum 1+q+⋯+q^(n−1), distinct
+from the supplier's symmetric field-valued [n]_q;
+`quantumInteger_geometric`, `quantumInteger_one`, `braidedCommutator` and
+`braidedCommutator_one` check the geometric-sum and homogeneous-commutator
+conventions. They do not state the presentation or rigidity headlines.
 
 *Needs:* §0.1; TauCetiRoadmap.CoalgebraFiltrationsAndChevalley §3.1;
-TauCetiRoadmap.QuantumEnvelopingAlgebras §§1.0, 1.4;
+TauCetiRoadmap.QuantumEnvelopingAlgebras §§0.1–0.2, 1.0;
 TauCetiRoadmap.NonsymmetricTannakaReconstruction §5.4;
 Mathlib tensor algebras, linear maps, graded sums and quotients.
 
@@ -144,8 +155,8 @@ series for unbounded height. Deduce finite-dimensionality exactly when
 every height is finite, and then dim B(V)=∏_α N_α. Prove subspace
 Nichols injections and restriction/root-order comparisons used by
 primitive-relation exclusions. Sources: Angiono Section 1's PBW and
-finite-root comparisons; Kharchenko/Rosso and the cited convex-order
-presentation supply the proof routes, not assumed PBW fields.
+finite-root comparisons, in particular Theorems 1.13 and 1.25; use their
+explicit hyperletter and convex-order constructions.
 
 *Needs:* §§0.1–0.3, 1.1; Mathlib bases, graded modules, formal power
 series, finite products and well-founded word orders.
@@ -174,17 +185,35 @@ Construct T_i and inverse operators on the appropriate reflected
 positive/negative double quotients. Their images of E_j,F_j and K_j,L_j
 are the explicit iterated braided adjoints with the source coefficients.
 Prove relations, inverses, braid/reduced-expression comparisons and
-compatibility with graded Hopf pairings. For symmetric Cartan data, prove
-that these operators specialize to the braid automorphisms and normalized
-root vectors of QuantumEnvelopingAlgebras §2.1, recording the normalization
-between its divided-power formulas and the diagonal iterated adjoints.
+compatibility with graded Hopf pairings. For a symmetrizable Cartan datum
+A with positive symmetrizer d_i, specialize q_ij=q^(d_i A_ij) and q_i=q^d_i,
+with q≠0 and [n]_(q_i)!≠0 for every i and n≥1, exactly as in
+QuantumEnvelopingAlgebras §§0.2 and 2.1. In the finite-root branch prove
+m_ij=−A_ij, so the diagonal and Cartan reflections agree. Compare the
+operators and root vectors with that supplier's fixed braid automorphisms,
+generator by generator, including the divided-power coefficients and all
+sign, scalar and toral normalizations. For the double comparison impose
+L_i=K_i⁻¹ and normalize its negative generator by q_i−q_i⁻¹, which is
+nonzero under these hypotheses; the diagonal and Cartan operators are
+compared only after the corresponding generator scalings. These hypotheses
+apply to this specialization comparison, while the diagonal operators and
+their small-order cases retain their generality.
 Construct normalized root vectors
 and the Cartan-root orbit O(χ). A Cartan vertex p satisfies
 q_pp^(−a_pj)q̃_pj=1 for every j≠p; this condition is part of the
 operator and root-power calculations. Sources: Angiono Section 2 and
 Section 3 before Theorem 3.1; the diagonal Lusztig-operator reference.
 
-*Needs:* §§0.2–0.3, 1.1–1.3; Mathlib algebra equivalences and presentations.
+*Needs:* §§0.2–0.3, 1.1–1.3; TauCetiRoadmap.QuantumEnvelopingAlgebras
+§§0.1–0.2, 1.0, 2.1; Mathlib algebra equivalences and presentations.
+
+**Checks.** In symmetric A₂ at q=−1, q_11=q_22=1 and q_12=q_21=−1.
+Thus q̃_12=1 and m_12=0, while −A_12=1: the diagonal reflection fixes α₂,
+and the Cartan reflection sends it to α₁+α₂. Also q−q⁻¹=0. For B₂ with
+A_12=−2, A_21=−1 and d=(1,2), q=i gives [2]_i=i+i⁻¹=0. These
+parameters fail the supplier's genericity hypotheses and give no Cartan
+braid-operator comparison, even though their diagonal constructions remain
+in scope.
 
 ## Layer 2: the complete finite-root presentation
 
@@ -200,9 +229,12 @@ nonvanishing. Conditional relations are generated only when their exact
 guard holds; no family is erased because it looks nonstandard.
 
 The exhaustive catalogue is below. Indices displayed together are pairwise
-distinct. Here `G_n` denotes primitive nth roots, `G_n'` the source's
-nontrivial nth roots, and every displayed inverse carries its nonvanishing
-hypothesis.
+distinct. Here `G_n` denotes roots of exact order n. In (57), put
+q=q̃_jk=q̃_ij=q_jj⁻¹ and use the explicit order condition
+q∈G_2∪G_4∪G_6, equivalently (q⁴=1 or q⁶=1) and q³≠1. Every displayed
+inverse carries its nonvanishing hypothesis. The primed symbols printed in
+Angiono (57) are not given a definition in v4; no identification of those
+symbols with all nontrivial fourth or sixth roots is assumed here.
 
 | Printed locator | Exact guard | Relation |
 | --- | --- | --- |
@@ -223,7 +255,7 @@ hypothesis.
 | (54) | `q_ii=q̃_ij=−1`, `q_jj=q̃_jk⁻¹≠−1`, `q̃_ik=1` | `[x_ij,x_ijk]_c` |
 | (55) | `q_ii=q_kk=−1`, `q̃_ik=1`, `q̃_ij∈G_3`, `q_jj=−q̃_jk=±q̃_ij` | `[x_i,x_jjk]_c−(1+q_jj²)q_kj⁻¹[x_ijk,x_j]_c−(1+q_jj²)(1+q_jj)q_ijx_jx_ijk` |
 | (56) | `q_jjq̃_ij=q_jjq̃_jk=1`, `q_kk=−1`, `q̃_ik=q̃_il=q̃_jl=1`, `q̃_jk²=q̃_lk⁻¹=q_ll` | `[[[x_ijkl,x_k]_c,x_j]_c,x_k]_c` |
-| (57) | `q̃_jk=q̃_ij=q_jj⁻¹∈G_4'∪G_6'`, `q_ii=q_kk=−1`, `q̃_ik=q̃_il=q̃_jl=1`, `q̃_jk³=q̃_lk` | `[[x_ijk,[x_ijkl,x_k]_c]_c,x_jk]_c` |
+| (57) | `q=q̃_jk=q̃_ij=q_jj⁻¹∈G_2∪G_4∪G_6`, `q_ii=q_kk=−1`, `q̃_ik=q̃_il=q̃_jl=1`, `q̃_jk³=q̃_lk` | `[[x_ijk,[x_ijkl,x_k]_c]_c,x_jk]_c` |
 | (58) | `q_ll=q̃_lk⁻¹=q_kk=q̃_jk⁻¹=q²`, `q̃_ij=q_ii⁻¹=q³`, `q∈kˣ`, `q_jj=−1`, `q̃_ik=q̃_il=q̃_jl=1` | `[[[x_ijk,x_j]_c,[x_ijkl,x_j]_c]_c,x_jk]_c` |
 | (59) | either (a) `q_kk=−1`, `q_ii=q̃_ij⁻¹=q_jj²`, `q̃_kl=q_ll⁻¹=q_jj³`, `q̃_jk=q_jj⁻¹`, `q̃_ik=q̃_il=q̃_jl=1`; or (b) `q_ii=q̃_ij⁻¹=−q_ll⁻¹=−q̃_kl`, `q_jj=q̃_jk=q_kk=−1`, `q̃_ik=q̃_il=q̃_jl=1` | `[[x_ijkl,x_j]_c,x_k]_c−q_jk(q̃_ij⁻¹−q_jj)[[x_ijkl,x_k]_c,x_j]_c` |
 | (60) | `q̃_jk=1`, `q_ii=q̃_ij=−q̃_ik∈G_3` | `[x_i,[x_ij,x_ik]_c]_c+q_jkq_ikq_ji[x_iik,x_ij]_c+q_ijx_ijx_iik` |
@@ -237,18 +269,27 @@ hypothesis.
 | (68) | `q_jj=−1`, `5α_i+4α_j∈Δ⁺`, `a q_ii³q_ij²q_ji³≠0` | `[x_iij,x_(4α_i+3α_j)]_c−(b−(1+q_ii)(1−q_iiζ)(1+ζ+q_iiζ²)q_ii⁶ζ⁴)/(a q_ii³q_ij²q_ji³)x_(3α_i+2α_j)²`, `ζ=q̃_ij`, `a=(1−ζ)(1−q_ii⁴ζ³)−(1−q_iiζ)(1+q_ii)q_iiζ`, `b=(1−ζ)(1−q_ii⁶ζ⁵)−a q_iiζ` |
 
 For (48) and (59), encode every printed alternative as a separate
-constructor rather than hiding it behind prose. The displayed (50) and (67)
-are the unique homogeneous bracketings; they repair the missing comma/inner
-bracket in the TeX source and must be checked against the source derivations.
+constructor rather than hiding it behind prose. The displayed (50) repairs the missing comma. In (67) both brackets use
+the homogeneous braided commutator convention, including the inner one
+whose subscript is absent in the printed statement. Check this convention
+against the reflected-generator calculations in Lemma 3.25(iii)–(iv); homogeneity
+alone does not determine the missing subscript.
 
-Each locator means the equation prefixed eqn: in arXiv:1104.0268v4,
-Theorem 3.1, with its entire immediately preceding guard, not just its
-short table description. Resolve the source's malformed order-3 bracket
-and unmarked inner bracket in the final nested relation using the
-homogeneous braided commutator convention, and prove their compatibility
-with the source derivation rather than silently guessing parentheses.
-The catalogue is an exhaustive relation-construction target; it is not
-an assertion that quantum Serre and root powers alone suffice.
+Each locator is a printed equation of Theorem 3.1 in arXiv:1104.0268v4,
+with its entire immediately preceding guard.
+For (50) and (67), prove compatibility with the source derivations,
+including the braided inner bracket in the reflected images for (67).
+For (57), prove the order-three boundary separately: if q³=1 and q≠1,
+then q̃_lk=q³=1, while q̃_li=q̃_lj=1. Since q_kk=−1, the minimum
+defining m_kl is 0 and (41) gives
+x_kl=[x_k,x_l]_c=0. Consequently x_ijkl=(ad_c x_i)(ad_c x_j)x_kl=0,
+and the displayed (57) is already in the ideal generated by (41). The same
+argument covers q=1. Thus adding the broader fourth/sixth-root branches
+does not change the Nichols ideal, while the nonredundant branch used in
+Lemma 4.8(ii), printed p.48, explicitly retains q³≠1. Establish this
+comparison of generated ideals as well as vanishing, before using the
+lemma in the primitive-relation exclusions. The catalogue includes the
+exceptional relations in addition to quantum Serre and root powers.
 
 *Needs:* §§0.2–0.3, 1.1–1.4; Mathlib homogeneous ideals and presentations.
 
@@ -267,8 +308,8 @@ powers (40), and add the indicated Serre relations at vertices with
 `q_ii^(a_ij)=q_ijq_ji=q_ii`. Prove that this is a braided Hopf pre-Nichols
 algebra with its canonical surjection to B(V); do not call an unspecified
 power-deleted quotient "the" pre-Nichols algebra. Source: Angiono Theorem
-3.1 and the definition and proposition immediately following it (TeX lines
-1200–1237 in arXiv:1104.0268v4).
+3.1, the definition immediately after it and Proposition 3.3, printed
+pages 16–17 of arXiv:1104.0268v4.
 
 *Needs:* §§1.2–1.4, 2.1; Mathlib quotient algebras and Hopf-ideal maps.
 
@@ -282,9 +323,7 @@ by explicit isomorphisms preserving original x_i, not equality of all
 normalized root vectors. Prove that the reflection orbit is finite. For every
 multidegree occurring in §2.1, prove the homogeneous relation in its fixed
 finite-dimensional graded piece and prove that these pieces generate the
-presentation ideal. The exported result is this finite-orbit and
-finite-graded-piece theorem, not an executable verification procedure or an
-appeal to a remote computer algebra calculation.
+presentation ideal.
 
 *Needs:* §§1.2–1.4, 2.1–2.2; Mathlib finite bases and algebra equivalences.
 
@@ -300,6 +339,13 @@ lemma. Compute its multidegree, Γ-weight, character and self-braiding
 explicitly. Source: Angiono Lemma 3.2.
 This uses the full minimal-degree hypothesis, not a claim that every
 missing relation is primitive.
+
+When computing the primitive of multidegree 5α_i+4α_j in Angiono
+Lemma 4.12(v), printed p.50, use Q_33=χ(5α_i+4α_j,5α_i+4α_j)
+=q_ii²⁵ q_ij²⁰ q_ji²⁰ q_jj¹⁶. The exponent 12 on q_ij printed there
+is inconsistent with this bicharacter calculation. Check all the self- and
+cross-braiding exponents from the actual multidegrees before applying the
+classification exclusions.
 
 *Needs:* §§0.1–0.2, 2.1–2.2; Mathlib graded kernels and tensor products.
 
@@ -367,11 +413,11 @@ relations with the chosen normalization. For q a primitive fifth root, construct
 with diagonal (q,−1,q⁻¹), q_12=q⁻¹, q_21=1, q_23=q, q_32=1
 and q_13=q_31=1. Verify its six positive A3 roots: four odd roots of
 height 2 and two even roots of height 5, giving dimension 400. The extra relation
-[x_123,x_2]_c=0 has exactly the relacion vertice -1 guard and degree
+[x_123,x_2]_c=0 has the guard of Theorem 3.1, equation (44), and degree
 α₁+2α₂+α₃, outside those positive roots. Prove that the quotient with
 only the quantum Serre and root-power relations, omitting this relation,
-fails the target PBW/presentation comparison. These are mathematical
-calculations on presented quotients, not relation-name-count tests.
+fails the target PBW/presentation comparison. Compute these statements in
+the presented quotients.
 
 *Needs:* §§1.2–1.4, 2.1–2.3, 3.1–3.2;
 Mathlib roots of unity and finite bases.
@@ -424,9 +470,13 @@ its floor.
 
 HopfologicalAlgebra 7.3 supplies the native bicharacter-braided graded
 ambient and one-generator Nichols/Taft examples.
-QuantumEnvelopingAlgebras §§1.0 and 2.1 supply the symmetric Cartan
-quotient, paired form, skew derivatives and braid-operator normalization
-against which §§0.2 and 1.4 state their specialization comparisons.
+QuantumEnvelopingAlgebras §§0.1–0.2, 1.0 and 2.1 supply the Cartan datum,
+generic symmetric quotient, form, skew derivatives and fixed braid-operator
+normalization. Both comparisons in §§0.2 and 1.4 use q_ij=q^(d_i A_ij),
+q≠0 and [n]_(q_i)!≠0 for every i and n≥1, with q_i=q^d_i. They consume
+the generic results with those hypotheses, including the negative-generator
+and divided-power normalizations; no root-of-unity braid comparison is
+supplied by §2.1.
 NonsymmetricTannakaReconstruction 5.4 supplies general left-left
 Yetter–Drinfeld modules, Hopf objects in that category, Radford projection
 and bosonization. HopfBraidingAndDoubles 3.1 supplies only the finite-double
@@ -451,21 +501,23 @@ Coalgebra.IsSkewPrimitiveElem convention through filtered transport.
   system*, arXiv:math/0412458, Theorem 4 and Figure 1; *Classification of
   arithmetic root systems of rank 3*, arXiv:math/0509145, Theorem 12 and
   Table 2; *Classification of arithmetic root systems*,
-  arXiv:math/0605795, Theorem 16, and Adv. Math. 220 (2009), 59–124.
+  arXiv:math/0605795, Theorems 16 and 19, and Adv. Math. 220 (2009), 59–124.
   The source/table versions and fixed-parameter equivalences are retained
   when combining the rank-two, rank-three and rank≥4 developments.
-- I. Angiono, *A presentation by generators and relations of Nichols
-  algebras of diagonal type and convex orders on root systems*,
-  arXiv:1008.4144; V. Kharchenko, *A quantum analog of the
-  Poincaré–Birkhoff–Witt theorem*, Algebra and Logic 38 (1999), and M.
-  Rosso's quantum-shuffle PBW construction. These supply the specified PBW
-  proof route. The diagonal Lusztig operators use I. Heckenberger,
-  *Lusztig isomorphisms for Drinfel'd doubles of bosonizations of Nichols
-  algebras of diagonal type*, J. Algebra 323 (2010), Lemma 6.5 and Theorem
-  6.12.
-- N. Andruskiewitsch, I. Angiono and A. García Iglesias,
-  arXiv:2411.02304, for the separate odd-dimensional nonabelian pointed
-  case; it is context only and does not weaken the abelian hypothesis.
-- EGNO, *Tensor Categories*, AMS 2015, Sections 5.11 and 8.25.
-  The general conjecture is motivation; the abelian theorem's exact
-  assumptions come from Angiono, not the conjecture's unrestricted Γ.
+- The PBW and convex-order route is Angiono arXiv:1104.0268v4,
+  Theorems 1.13 and 1.25, which state the hyperletter basis and the convex
+  presentation. The former quotes V. Kharchenko, *A quantum analog of the
+  Poincaré–Birkhoff–Witt theorem*, Algebra and Logic 38 (1999).
+  For the diagonal Lusztig operators use Angiono Theorem 2.9 and
+  I. Heckenberger, *Lusztig isomorphisms for Drinfel'd doubles of bosonizations
+  of Nichols algebras of diagonal type*, arXiv:0710.4521v2, Lemma 6.5 and
+  Theorem 6.11 (the isomorphism statement). The published J. Algebra 323
+  (2010) numbering cited by Angiono is Lemma 6.5/Theorem 6.12; arXiv v2
+  instead has Setting 6.12, so those two numberings are not interchanged.
+- N. Andruskiewitsch, I. Heckenberger and L. Vendramin,
+  *Pointed Hopf algebras of odd dimension and Nichols algebras over solvable
+  groups*, arXiv:2411.02304v1, Theorem 1.1, printed p.1, for the
+  separate odd-dimensional nonabelian pointed case; it is context only and does not weaken the abelian hypothesis.
+- Angiono arXiv:1104.0268v4, Conjecture 1 in the introduction, for the
+  general pointed-generation motivation. The abelian theorem's exact
+  assumptions are those of Theorem 4.15, not the conjecture's unrestricted Γ.
