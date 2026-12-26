@@ -615,14 +615,41 @@ Tau Ceti `CategoryTheory.Functor.LeftLinear.comp`,
 `CategoryTheory.ObjectProperty.fullSubcategoryMonoidalLeftAction`;
 Subfactors 5.1, 6.1–6.4, 7.1–7.2.
 
+### CA2d. Automatic unitarity of braidings
+
+For a unitary fusion category C equipped with any braiding c, prove that
+every component `c_(X,Y)` is unitary, equivalently
+`c_(X,Y)† = c_(X,Y)⁻¹`. Preserve the actual given braiding rather than
+choose a different unitarily equivalent braiding. This is Galindo,
+Theorem 3.2 (preprint p. 4), with the corrected proof in
+arXiv:1209.2022v3.
+
+Make the corrected centre argument explicit. Regard `(X,c_(−,X))` as an
+object of the ordinary centre, use the equivalence from the unitary centre
+to the ordinary centre to choose an isomorphic object `(Y,τ_(−,Y))` with
+unitary half-braiding, and use naturality to identify `τ_(−,Y)` with the
+given `c_(−,Y)`. Replace the underlying isomorphism `X≅Y` by its unitary
+part and conjugate `c_(S,Y)` to obtain `c_(S,X)` for every S. Do not use
+the original proof's identification of the ordinary and unitary centres as
+equal subcategories; Galindo's v3 revision replaces precisely that step.
+
+**Check.** In sVec the odd simple f has
+`c_(f,f) = −flip`; this component and the flip components involving the unit
+are unitary. The theorem concerns this supplied braiding itself, not the
+existence of some other unitary braiding.
+
+*Needs:* CA1a, CA2a; Mathlib `HalfBraiding`, `Center`; the unitary-centre
+equivalence and unitary replacement used in Galindo, Theorem 3.2.
+
 ### Examples
 
-The Checks of CA2a and CA2b compute the signs of the antiunitary
+The Checks of CA2a, CA2b and CA2d compute the signs of the antiunitary
 self-dualities on ℂ and ℂ², their comparison with the second
 Frobenius–Schur indicator on ℂ² and in `Hilb(ℤ/2)`, the grading characters
 of `Hilb(ℤ/2)` and of
 `End†(Hilb_fd⊕Hilb_fd)` with their spherical states, the bipartite-graph
-triple with nonsimple `1₊`, and the Temperley–Lieb Gram matrix.
+triple with nonsimple `1₊`, the Temperley–Lieb Gram matrix, and automatic
+unitarity of the supplied braiding.
 
 ### Dependencies
 
@@ -2695,6 +2722,10 @@ structure to the actions, modules and bimodules, and CA6 uses that twist.
 
 ## References
 
+- Galindo, [*On braided and ribbon unitary fusion categories*](https://arxiv.org/abs/1209.2022v3),
+  Theorem 3.2 (preprint p. 4), for automatic unitarity of every given
+  braiding on a unitary fusion category. Use v3's corrected centre proof,
+  not the original proof through Proposition 3.1.
 - Jones–Penneys, [*Operator algebras in rigid C*-tensor categories*](https://arxiv.org/abs/1611.04620),
   §§2–5, Theorems 3.8 (p. 22), 3.20 (p. 27), 3.24 (p. 29), 4.18 (p. 35),
   4.28 (p. 39) and 5.15 (p. 51), for internal algebra/module comparisons,
