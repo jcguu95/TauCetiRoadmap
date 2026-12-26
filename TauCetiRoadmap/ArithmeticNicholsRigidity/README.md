@@ -27,11 +27,22 @@ Source: X Lemma 2.2.
 
 ### 0.2 Minimal kernels and primitive enlargement
 
-Extend DiagonalNicholsAlgebrasAndPointedGeneration §3.1 from diagonal braidings to finite-group Yetter–Drinfeld modules. Construct Rel(V), the first kernel E_n and its quotient map from Rel(V)(n). Prove primitiveness by injectivity of lower tensor-degree components. If B(V) has top degree h, prove 2≤n≤h+1. For a positive-degree graded primitive subobject W⊂R construct its word-length Hopf filtration, identify its degree-one piece and the Nichols quotient of its associated graded. Prove dim B(W)∣dim R using bosonizations, Hopf subalgebra/quotient dimension divisibility and the finite dual; include the required finite-dimensional Hopf freeness theorem. Apply this to V⊕E_n. This construction remains valid when the two summands have different original tensor degrees.
+Extend DiagonalNicholsAlgebrasAndPointedGeneration §3.1 from diagonal braidings to finite-group
+Yetter–Drinfeld modules. Construct Rel(V), the first kernel E_n and its quotient map from Rel(V)(n).
+Prove primitiveness by injectivity of lower tensor-degree components. If B(V) has top degree h,
+prove 2≤n≤h+1. For a positive-degree graded primitive subobject W⊂R construct its word-length Hopf
+filtration, identify its degree-one piece and the Nichols quotient of its associated graded. Prove
+dim B(W)∣dim R using bosonizations and the finite-Hopf freeness target of
+TensorCategorySemisimplificationFunctoriality §4.3: for a finite-dimensional Hopf algebra H over a
+field k and a Hopf subalgebra K, H is free as both a left and a right K-module, of finite rank d
+with dim H=d dim K. For a Hopf quotient H→L apply it to L*⊂H*, obtaining dim L∣dim H. Apply these
+subalgebra and quotient divisibilities to the bosonizations and cancel the common factor |G| in the
+integer dimensions. Apply this to V⊕E_n. This construction remains valid when the two summands have
+different original tensor degrees.
 
 Source: X (2.1), (2.2), Lemma 2.1, (2.4).
 
-*Needs:* CoalgebraFiltrationsAndChevalley §§3.1, 3.3; DiagonalNicholsAlgebrasAndPointedGeneration §3.1; NonsymmetricTannakaReconstruction §§2.4, 5.4; Mathlib graded quotients, finite duals and filtered algebras.
+*Needs:* TensorCategorySemisimplificationFunctoriality §4.3 (finite-Hopf freeness); CoalgebraFiltrationsAndChevalley §§3.1, 3.3; DiagonalNicholsAlgebrasAndPointedGeneration §3.1; NonsymmetricTannakaReconstruction §§2.4, 5.4; Mathlib graded quotients, finite duals and filtered algebras.
 
 ### 0.3 Canonical twist and the fixed-relation criterion
 
@@ -87,15 +98,40 @@ Source: X Theorem 4.1, (4.1), (4.2), Corollary 4.2.
 
 ### 2.3 Diagonal admissible weights and torsion injection
 
-For fixed diagonal characteristic-zero data define E(V_K) as weights γ=(g,χ) with χ(g)≠1 and finite B(V_K⊕K_γ). Prove HH²(B_K,K)_(n,γ*)=0 for these weights using the complete minimal relation families of the diagonal supplier. Include X's appendix refinements for relations (48), (54), (63), (64), (65), checking zero minimal classes and every small-order parameter branch instead of assuming every displayed relation is minimal. For any first kernel in characteristic p with p∤dim R use §§0.2 and 1.2 to put its weights in E(V_K), then construct the weight-preserving injection into the direct sum of Tor₁ᴰ(HH³_D_(n,γ*),k). Preserve γ*=(g⁻¹,χ⁻¹).
+For fixed diagonal characteristic-zero data define E(V_K) as weights γ=(g,χ) with χ(g)≠1 and finite
+B(V_K⊕K_γ). Prove HH²(B_K,K)_(n,γ*)=0 for these weights using the complete minimal relation families
+of the diagonal supplier. Include X Appendix A's refinements of Angiono, Theorem 3.1, relations
+(48), (54), (63), (64), (65), checking zero minimal classes and every small-order parameter branch
+instead of assuming every displayed relation is minimal. For any first kernel in characteristic p
+with p∤dim R use §§0.2 and 1.2 to put its weights in E(V_K), then construct the weight-preserving
+injection into the direct sum of Tor₁ᴰ(HH³_D_(n,γ*),k). Preserve γ*=(g⁻¹,χ⁻¹).
+
+The residue extension k/κ need not be algebraically closed. Construct the
+weight projectors and the canonical cohomological map over k. Extend to an
+algebraic closure k̄ to apply §1.2 and X Theorem 4.6: use
+NicholsObstructionsAndIntegralReduction §0.2 for scalar extension of Nichols
+algebras and their degreewise ideals, and hence of the first kernels and their
+dimensions. The split cyclotomic weights retain their labels. In every internal
+degree, finite projective scalar cochain terms, their cohomology, the twist and
+weight projectors, and the Tor term commute with the flat extension k→k̄,
+using HochschildHomologyAndHKR §§10.1–10.3. Identify the extended canonical map
+with the algebraically closed construction. Faithful flatness then detects its
+injectivity and descends vanishing of the first kernel; no algebraic-closure
+hypothesis is imposed on the original residue extension.
 
 Source: X Proposition 4.5, Appendix A, Theorem 4.6, (4.12).
 
-*Needs:* §§0.1–0.2, 1.2–1.3, 2.1; DiagonalNicholsAlgebrasAndPointedGeneration §§2.1–2.3, 3.1–3.2; HochschildHomologyAndHKR §§10.1–10.3; Mathlib weight projectors.
+*Needs:* §§0.1–0.2, 1.2–1.3, 2.1; DiagonalNicholsAlgebrasAndPointedGeneration §§2.1–2.3, 3.1–3.2; HochschildHomologyAndHKR §§10.1–10.3; NicholsObstructionsAndIntegralReduction §0.2 (scalar extension of Nichols ideals); Mathlib weight projectors and faithful flatness.
 
 ### 2.4 Finite exceptional sets and local tests
 
-For each fixed model, form the finite sum of the relevant HH³ components in degrees 2,…,h+1 and its torsion submodule. Prove finite support and finiteness of the corresponding rational residue primes, including group-order and localization exclusions. Outside that set, prove the pre-Nichols rigidity implications of §§2.2–2.3. Give the local criterion when the specified HH³ components are torsion-free. A torsion-supported prime is a possible exception; it is not evidence that a proper finite pre-Nichols algebra exists there.
+For each fixed model, form the finite sum of the relevant HH³ components in degrees 2,…,h+1 and its
+torsion submodule. Prove finite support and finiteness of the corresponding rational residue primes,
+including group-order and localization exclusions. Outside that set, prove the pre-Nichols rigidity
+implications of §§2.2–2.3 for every residue-field extension k/κ, using §2.3's algebraic-closure
+comparison and faithful-flat descent for the diagonal implication. Give the local criterion when the
+specified HH³ components are torsion-free. A torsion-supported prime is a possible exception; it is
+not evidence that a proper finite pre-Nichols algebra exists there.
 
 Source: X (4.13), (4.14), Theorem 4.7, Corollary 4.8.
 
@@ -142,21 +178,48 @@ Source: X Theorem 5.4, (5.2), (5.3), (5.4).
 
 ### 3.4 Odd-order uniformity without a rank bound
 
-For odd-order G, nonmodular algebraically closed k and finite B(V) with dimension nonzero in k, bound each eigenspace of g on V_g by the constant-braiding multiplicity theorem, excluding q=1 by dimension divisibility. Construct the multiplicity bound through §1.2 and the characteristic-zero Cartan calculation: for constant odd-order q of order N, the off-diagonal Cartan entries are −(N−2); rank at least three has an infinite root system. Prove dim V≤2∑_(g∈G)(ord g−1)≤2|G|². For finite centralizers, take the dimension-preserving nonmodular correspondence from RepresentationTheory.ModularCharactersAndBlocks §§1.1, 2.3–2.4. The simple corresponding to an ordinary character χ is the one on which the reduction of the central idempotent e_χ acts as the identity. Transfer the characteristic-zero divisibility of irreducible degrees by the group order using RepresentationTheory.CharacterTheory §§4.3 and 4.5. Each homogeneous component of a simple summand is a centralizer irreducible on which the group degree acts as a scalar. Its dimension is at most two by the eigenspace bound above and is odd by degree divisibility, so it is a line. Prove distinct supports commute using the rank-two obstruction, and that each noncentral support summand is absolutely simple over its support subgroup with dimension ≥5. Obtain §3.3's structural decomposition and the finite set S_odd(G)=S_str(G,2|G|²). Conclude all finite pre-Nichols R of dimension prime to p are Nichols outside S_odd(G), and the characteristic-zero statement. This does not assert that G itself is abelian.
+For odd-order G, nonmodular algebraically closed k and finite B(V) with dimension nonzero in k,
+bound each eigenspace of g on V_g by the constant-braiding multiplicity theorem, excluding q=1 by
+dimension divisibility. Construct the multiplicity bound through §1.2 and the characteristic-zero
+Cartan calculation: for constant odd-order q of order N, the off-diagonal Cartan entries are −(N−2);
+rank at least three has an infinite root system. Prove dim V≤2∑_(g∈G)(ord g−1)≤2|G|². For finite
+centralizers, take the dimension-preserving nonmodular correspondence from
+RepresentationTheory.ModularCharactersAndBlocks §§1.1, 2.3–2.4. The simple corresponding to an
+ordinary character χ is the one on which the reduction of the central idempotent e_χ acts as the
+identity. Transfer the characteristic-zero fact that each irreducible degree divides the group order
+using RepresentationTheory.CharacterTheory §§4.3 and 4.5. Each homogeneous component of a simple
+summand is a centralizer irreducible on which the group degree acts as a scalar. Its dimension is at
+most two by the eigenspace bound above and is odd by degree divisibility, so it is a line. Prove
+distinct supports commute using the rank-two obstruction, and that each noncentral support summand
+is absolutely simple over its support subgroup with dimension ≥5. Obtain §3.3's structural
+decomposition and the finite set S_odd(G)=S_str(G,2|G|²). Conclude all finite pre-Nichols R of
+dimension prime to p are Nichols outside S_odd(G), and the characteristic-zero statement. This does
+not assert that G itself is abelian.
 
 Source: X Lemma 5.5, Theorem 5.6; Graña, Proposition 3.2.
 
-*Needs:* §§0.2, 1.2, 3.2–3.3; NicholsObstructionsAndIntegralReduction §§2.1–2.2; RepresentationTheory.ModularCharactersAndBlocks §§1.1, 2.3–2.4, 4.2; RepresentationTheory.CharacterTheory §§4.3, 4.5; Mathlib finite-group representations and roots of unity.
+*Needs:* TensorCategorySemisimplificationFunctoriality §4.3 (finite-Hopf freeness); §§0.2, 1.2, 3.2–3.3; NicholsObstructionsAndIntegralReduction §§2.1–2.2; RepresentationTheory.ModularCharactersAndBlocks §§1.1, 2.3–2.4, 4.2; RepresentationTheory.CharacterTheory §§4.3, 4.5; Mathlib finite-group representations and roots of unity.
 
 ## Layer 4: pointed Hopf and category generation
 
 ### 4.1 Graded-dual diagrams and filtered generation
 
-For finite-dimensional pointed H take the diagram gr H=Q#kG with P(Q)=Q(1) from CoalgebraFiltrationsAndChevalley §3.2. Extend DiagonalNicholsAlgebrasAndPointedGeneration §3.3 from abelian to arbitrary finite grouplike groups by constructing the graded left dual Q*, with reversed tensor products in multiplication and coproduct, and prove it is pre-Nichols when P(Q)=Q(1). Use Hopf dimension divisibility to obtain p∤|G| and p∤dim Q* from p∤dim H. Apply §0.3's fixed-twist criterion, §3.1's bounded abelian criterion or §§3.3–3.4's structural/odd criterion with their exact hypotheses; check those hypotheses survive the left dual. Deduce Q=B(V_H), apply filtered generation from CoalgebraFiltrationsAndChevalley §3.3 and its degree-one description in §1.1. The signature `pointed_generation_odd` states the resulting odd-order theorem. No generation premise on Q is inserted into this argument.
+For finite-dimensional H, use `IsPointed` to mean that every nonzero subcoalgebra contains a
+group-like element; over a field this is equivalent to every simple subcoalgebra being
+one-dimensional. For pointed H take the diagram gr H=Q#kG with P(Q)=Q(1) from
+CoalgebraFiltrationsAndChevalley §3.2. Extend DiagonalNicholsAlgebrasAndPointedGeneration §3.3 from
+abelian to arbitrary finite grouplike groups by constructing the graded left dual Q*, with reversed
+tensor products in multiplication and coproduct, and prove it is pre-Nichols when P(Q)=Q(1). Use
+Hopf dimension divisibility to obtain p∤|G| and p∤dim Q* from p∤dim H. Apply §0.3's fixed-twist
+criterion, §3.1's bounded abelian criterion or §§3.3–3.4's structural/odd criterion with their exact
+hypotheses; check those hypotheses survive the left dual. Deduce Q=B(V_H), apply filtered generation
+from CoalgebraFiltrationsAndChevalley §3.3 and its degree-one description in §1.1. The signature
+`pointed_generation_odd` states the resulting odd-order theorem. No generation premise on Q is
+inserted into this argument.
 
 Source: X Theorem 1.2, Lemma 6.1 and Corollaries 6.2–6.5.
 
-*Needs:* §§0.3, 2.2, 3.1, 3.3–3.4; CoalgebraFiltrationsAndChevalley §§1.1, 3.1–3.3; DiagonalNicholsAlgebrasAndPointedGeneration §3.3; NonsymmetricTannakaReconstruction §§2.4, 5.4; Mathlib finite Hopf duals and skew-primitive elements.
+*Needs:* TensorCategorySemisimplificationFunctoriality §4.3 (finite-Hopf freeness); §§0.3, 2.2, 3.1, 3.3–3.4; CoalgebraFiltrationsAndChevalley §§1.1, 3.1–3.3; DiagonalNicholsAlgebrasAndPointedGeneration §3.3; NonsymmetricTannakaReconstruction §§2.4, 5.4; Mathlib finite Hopf duals and skew-primitive elements.
 
 ### 4.2 Length-two generation with a fiber functor
 
@@ -172,7 +235,7 @@ Over an algebraically closed field k of characteristic p>0, let H be finite-dime
 
 Source: X Corollary 6.7.
 
-*Needs:* §§0.2, 3.1, 3.4, 4.1; CoalgebraFiltrationsAndChevalley §1.1; Mathlib group averaging, finite Hopf subalgebras and filtrations.
+*Needs:* TensorCategorySemisimplificationFunctoriality §4.3 (finite-Hopf freeness); §§0.2, 3.1, 3.4, 4.1; CoalgebraFiltrationsAndChevalley §1.1; Mathlib group averaging, finite Hopf subalgebras and filtrations.
 
 ## Layer 5: spreading cocycle deformation
 
@@ -231,9 +294,20 @@ The former's §§0.1, 1.1 and 3.1–3.3 supply Loewy/coradical, Nichols diagrams
 
 Sections 0.2–0.3 and 3.2–3.3 supply the characteristic-zero principal cleft/cocycle lifting theorem. In §5.1 G is abelian, so the specified diagonal realization is principal. No theorem for arbitrary nonprincipal ambient G is imported.
 
+### From TensorCategorySemisimplificationFunctoriality
+
+Section 4.3 owns the finite-Hopf Nichols–Zoeller freeness target over any
+field, without an involutivity hypothesis: both left and right K-module
+structures on a finite-dimensional Hopf algebra H are free, with
+finite rank d and dim H=d dim K. Sections 0.2, 3.4, 4.1 and 4.3 consume
+this single target for subalgebra dimension divisibility. Section 0.2
+supplies the finite-dual adapter for Hopf quotients and the bosonization
+comparison. The spherical restriction/coinduction consequence of the supplier
+is not used here. Its freeness target remains owned by that roadmap.
+
 ### From Mathlib and Tau Ceti
 
-Use native `LinearMap.trace`, finite-dimensional modules, `HopfAlgebra`, `MonoidAlgebra`, group characters, tensor products, graded quotients, Dedekind localization and number-field integers. Mathlib `PrimeSpectrum.isConstructible_comap_image` supplies affine Chevalley for finite presentations; finite-type coordinate schemes and geometric-point lifting are constructed in §5.1. Reuse native Hochschild complexes and skew-primitive carriers. Finite Hopf freeness and the odd-root multiplicity and rank-transfer arguments are explicit prerequisites of the rigidity proofs.
+Use native `LinearMap.trace`, finite-dimensional modules, `HopfAlgebra`, `MonoidAlgebra`, group characters, tensor products, graded quotients, Dedekind localization and number-field integers. Mathlib `PrimeSpectrum.isConstructible_comap_image` supplies affine Chevalley for finite presentations; finite-type coordinate schemes and geometric-point lifting are constructed in §5.1. Reuse native Hochschild complexes and skew-primitive carriers. Finite Hopf freeness is supplied by TensorCategorySemisimplificationFunctoriality §4.3; the odd-root multiplicity and rank-transfer arguments are targets here.
 
 ## References
 

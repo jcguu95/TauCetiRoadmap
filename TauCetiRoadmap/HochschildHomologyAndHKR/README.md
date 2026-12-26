@@ -1984,16 +1984,27 @@ bijectivity (§9.1); Tau Ceti's bijectivity of the Kronecker map and projectivit
 For a complex C of projective modules over a principal ideal domain, take the natural
 tensor universal coefficient sequence from Tau Ceti’s cochain Künneth sequence, using
 a coefficient module concentrated in degree zero. The projectivity of the cycles
-and their termwise quotients comes from the principal ideal ring instances. For an
+and their termwise quotients comes from the principal ideal ring instances. The named
+`HomologicalComplex.homologyToTor_naturality` is a chain-complex result. Transfer it to the cochain sequence by constructing the regrading
+natural isomorphisms, including the tensor and homology comparisons and
+compatibility of the first and connecting maps. For an
 ℕ-indexed C supply the reindexing and the comparison of cohomology at every n,
 including n=0. Specialise to a discrete valuation ring D with uniformizer ϖ,
-residue field κ and field extension k/κ. This gives the natural exact sequence
+residue field κ and field extension ℓ/κ. This gives the natural exact sequence
 
-`0 → Hⁿ(C) ⊗_D k → Hⁿ(C ⊗_D k) → Tor₁ᴰ(Hⁿ⁺¹(C),k) → 0`.
+`0 → Hⁿ(C) ⊗_D ℓ → Hⁿ(C ⊗_D ℓ) → Tor₁ᴰ(Hⁿ⁺¹(C),ℓ) → 0`.
 
-Prove k-linearity by naturality in the degree-zero coefficient module with respect
-to multiplication by elements of k. Identify `Tor₁ᴰ(H,k) ≅ H[ϖ] ⊗_κ k` using
-the length-one free resolution of κ followed by flat extension to k. Prove
+Prove ℓ-linearity by naturality in the degree-zero coefficient module with respect
+to multiplication by elements of ℓ. The library sequence initially has
+`Tor₁ᴰ(ℓ,H)` with tensor derived in its second variable. Use symmetry and
+`CategoryTheory.torOneIsoTor'OneOfHasProjectiveDimensionLEOne`
+(`TauCeti/CategoryTheory/Monoidal/Tor/Balance.lean`) to identify it with
+`Tor₁ᴰ(H,ℓ)` in the displayed order; modules over the principal ideal domain
+have projective dimension at most one and projectives are flat. Prove that
+these identifications are natural in the coefficient module, so that the
+linearity argument applies also to the connecting map.
+Identify `Tor₁ᴰ(H,ℓ) ≅ H[ϖ] ⊗_κ ℓ` using
+the length-one free resolution of κ followed by flat extension to ℓ. Prove
 compatibility with internal direct-sum gradings and commuting cochain projectors.
 For a finite projective augmented D-algebra apply this to normalised cochains with
 coefficients in D through the augmentation, using the base-change isomorphism of
@@ -2004,7 +2015,9 @@ Hochschild application.
 `CategoryTheory.Tor`; Tau Ceti `CochainComplex.homologyKunnethShortComplex_shortExact`,
 `HomologicalComplex.free_cycles_of_isPrincipalIdealRing`,
 `HomologicalComplex.free_cokernel_iCycles_of_isPrincipalIdealRing` and
-`HomologicalComplex.homologyToTor_naturality`.
+`HomologicalComplex.homologyToTor_naturality` (chain complexes, transported
+by the cochain regrading adapter) and
+`CategoryTheory.torOneIsoTor'OneOfHasProjectiveDimensionLEOne`.
 
 **Check.** For the free complex D→D with differential multiplication by a
 uniformizer in degrees n,n+1, Hⁿ=0 and Hⁿ⁺¹=κ, but the reduced differential is
@@ -2043,8 +2056,9 @@ Let B=T(V)/J be a connected graded algebra over a field k with
 finite-dimensional V in degree one and J concentrated in degrees at least two.
 Construct the natural isomorphism
 `HH²(B,k)_n ≅ (J/(T₊J+JT₊))_n*` in each internal degree n≥2
-(Xiong, Proposition 3.2). The coefficients are k with its bimodule action
-through the augmentation. Use the normalised left bar resolution to identify
+(by the proof of Xiong, Proposition 3.2; the proposition is stated for Nichols
+algebras, and its proof applies to this graded presentation). The coefficients
+are k with its bimodule action through the augmentation. Use the normalised left bar resolution to identify
 scalar Hochschild cohomology with `Ext²_B(k,k)`. Use
 `0 → B₊ → B → k → 0` and `0 → Z → B⊗V → B₊ → 0` to shift twice.
 Splitting tensor words at the last letter identifies Z with J/JT₊.
@@ -2484,7 +2498,14 @@ canonical map, and the determinant map is identified as `n!` times it.
 
 - **Tensor universal coefficients.**
   `CochainComplex.homologyKunnethShortComplex_shortExact` and
-  `HomologicalComplex.homologyToTor_naturality` give exactness and naturality.
+  `HomologicalComplex.homologyToTor_naturality` supply cochain exactness and
+  chain naturality, respectively. Section 10.1 constructs the natural regrading
+  comparisons to transport the latter to the cochain sequence, including
+  coefficient-module naturality. It also uses
+  `CategoryTheory.torOneIsoTor'OneOfHasProjectiveDimensionLEOne`
+  (`TauCeti/CategoryTheory/Monoidal/Tor/Balance.lean`) to match the Tor order;
+  these adapters, and their compatibility with the connecting map, are targets
+  of the cochain sequence.
   Over a principal ideal domain the projectivity comes from
   `HomologicalComplex.free_cycles_of_isPrincipalIdealRing` and
   `HomologicalComplex.free_cokernel_iCycles_of_isPrincipalIdealRing` (§10.1).
