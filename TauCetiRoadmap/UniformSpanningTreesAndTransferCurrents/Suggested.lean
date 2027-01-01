@@ -76,8 +76,8 @@ tree `T` of the graph of `N` the mass `w(T) / ∑_{T'} w(T')`, where `w(T) = ∏
 a probability measure exactly when `N` is connected, and the zero measure otherwise. -/
 def ust (N : ElectricalNetwork V) : Measure (Finset (Sym2 V)) :=
   ∑ T ∈ N.graph.spanningTrees,
-    ENNReal.ofReal (forestWeight N.edgeCond T /
-      ∑ T' ∈ N.graph.spanningTrees, forestWeight N.edgeCond T') • Measure.dirac T
+    ENNReal.ofReal (SimpleGraph.forestWeight N.edgeCond T /
+      ∑ T' ∈ N.graph.spanningTrees, SimpleGraph.forestWeight N.edgeCond T') • Measure.dirac T
 
 /-- 1.1 The transfer current `Y(e, f)` between ordered pairs `e` and `f`: Tau Ceti's unit current
 `TauCeti.ElectricalNetwork.current` from `e.1` to `e.2`, evaluated across `f` from `f.1` to `f.2`,
@@ -112,8 +112,8 @@ theorem voltage_eq_sum_rootedForests_div (N : ElectricalNetwork V) {a z : V} (ha
     N.voltage a z x =
       (∑ F ∈ (N.graph.rootedForests {a, z}).filter (fun F : Finset (Sym2 V) =>
           (fromEdgeSet (F : Set (Sym2 V))).Reachable x a),
-          forestWeight N.edgeCond F) /
-        ∑ T ∈ N.graph.spanningTrees, forestWeight N.edgeCond T := by
+          SimpleGraph.forestWeight N.edgeCond F) /
+        ∑ T ∈ N.graph.spanningTrees, SimpleGraph.forestWeight N.edgeCond T := by
   sorry
 
 open Classical in
@@ -209,8 +209,8 @@ at `(r', T')` to `c(r') w(T')`. -/
 theorem sum_cond_mul_forestWeight_treeStep (N : ElectricalNetwork V) (r' : V)
     {T' : Finset (Sym2 V)} (hT' : T' ∈ N.graph.spanningTrees) :
     ∑ r, ∑ T ∈ N.graph.spanningTrees with treeStep T r r' = T',
-        N.cond r r' * forestWeight N.edgeCond T =
-      N.weight r' * forestWeight N.edgeCond T' := by
+        N.cond r r' * SimpleGraph.forestWeight N.edgeCond T =
+      N.weight r' * SimpleGraph.forestWeight N.edgeCond T' := by
   sorry
 
 open Classical in

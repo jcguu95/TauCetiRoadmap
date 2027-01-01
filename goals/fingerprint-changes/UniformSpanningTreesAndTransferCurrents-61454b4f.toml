@@ -1,0 +1,18 @@
+# Qualify the existing roadmap-local forestWeight after the pinned library adds a namesake.
+# Its product-of-conductances definition and both mathematical requirements are unchanged.
+
+[[section]]
+key = "UniformSpanningTreesAndTransferCurrents.2.1"
+from_fp = "6f950e634d49"
+to_fp = "5c4135b807f7"
+fp_rule = 1
+kind = "editorial"
+note = "Explicitly name the original local product weight in the voltage formula; the hypotheses and conclusion are unchanged."
+
+[[section]]
+key = "UniformSpanningTreesAndTransferCurrents.4.1"
+from_fp = "9ae0cf272292"
+to_fp = "28032d07e002"
+fp_rule = 1
+kind = "editorial"
+note = "Explicitly name the original local product weight in the stationarity identity; the hypotheses and conclusion are unchanged."
