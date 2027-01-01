@@ -450,7 +450,7 @@ constant and its relation to the Kirchhoff index of graphs.
 
 ### From Tau Ceti
 
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw`;
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw`;
   `markovChainLaw_map_prefix_apply_singleton` (for every initial `ν`, the mass of the word
   `w_0, …, w_n` is `ν {w_0} Π κ (w_i) {w_(i+1)}`);
   `hasLaw_markovChainLaw_iff_prefixLaw_singleton` (for a finite `ν` and a countable state space, a

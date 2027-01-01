@@ -693,7 +693,7 @@ Loynes' theorem; the Pollaczek–Khinchine formula).
 
 ### From Tau Ceti
 
-- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/MarkovChain.lean`): the path
+- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/Markov/Chain.lean`): the path
   law on `ℕ → S` of a Markov kernel from an initial measure.
 - `TauCeti.Probability.markovChainLaw_map_prefix_apply_singleton` (same file): for an s-finite
   initial measure and measurable singletons, the mass of a finite path is the initial mass times

@@ -2921,7 +2921,7 @@ extending a cited result are assigned explicitly in the relevant topic.
 [tc-mates]: https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/CategoryTheory/Monoidal/Rigid/Mate.lean
 [tc-dual-functors]: https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/CategoryTheory/Monoidal/Rigid/DualFunctor.lean
 [tc-pivotal]: https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/CategoryTheory/Monoidal/Pivotal/Basic.lean
-[tc-traces]: https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/CategoryTheory/Monoidal/Pivotal/Trace.lean
+[tc-traces]: https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/CategoryTheory/Monoidal/Pivotal/Trace/Basic.lean
 [tc-graded]: https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/Algebra/Category/GradedModuleCat/Basic.lean
 [tc-graded-shift]: https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/Algebra/Category/GradedModuleCat/Shift.lean
 [tc-graded-abelian]: https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/Algebra/Category/GradedModuleCat/Abelian.lean

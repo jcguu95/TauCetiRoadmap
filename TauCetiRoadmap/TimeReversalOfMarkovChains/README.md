@@ -640,7 +640,7 @@ queueing networks and output theorems; and every simulation procedure.
   `dysonSeries p t * p t` at every `t`); `eq_mul_dysonSeries` (every `f` with `f′ = f p` on `ℝ` is
   `f 0 * dysonSeries p t`); `eq_of_hasDerivAt_mul` (two solutions of `f′ = f p` on `ℝ` agreeing at
   one time agree). `Suggested.lean` imports this module.
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw` (the law on
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw` (the law on
   `ℕ → α` of the homogeneous chain with initial law `ν` and Markov kernel `κ`, the trajectory
   measure of the kernels that step by `κ` from the last state). `Suggested.lean` does not import
   this module.

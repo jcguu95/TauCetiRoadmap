@@ -594,7 +594,7 @@ non-reversible chains.
   with measurable singletons, the kernel whose row at `x` is the measure of the mass function
   `p x`), its instance `IsMarkovKernel`, and `ProbabilityTheory.Kernel.ofPMF_apply_singleton`
   (`ofPMF p x {y} = p x y`).
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw ν κ`, the
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw ν κ`, the
   Ionescu–Tulcea path law on `ℕ → α` of the chain with initial measure `ν` and Markov kernel `κ`.
 - `TauCeti/Probability/MarkovChain/MarkovProperty.lean`:
   `MeasureTheory.Measure.markovChainLaw_map_prefix_shift_iterate_eq_compProd` (for a finite initial

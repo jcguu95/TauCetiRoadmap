@@ -1,6 +1,6 @@
 import Mathlib
-import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace
-import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace.Basic
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 import TauCeti.CategoryTheory.Monoidal.Pivotal.Balanced
 import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
 import TauCeti.CategoryTheory.Monoidal.Braided.Ribbon.Basic

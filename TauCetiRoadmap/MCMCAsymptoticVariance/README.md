@@ -555,7 +555,7 @@ Left to other roadmaps and to the libraries:
   restriction is Markov exactly when the set is closed); used in 3.2.
 - `TauCeti/Probability/MarkovChain/Period.lean`: `ProbabilityTheory.Kernel.IsAperiodic` (every
   state has period `1`).
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw ν κ` (the
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw ν κ` (the
   path law on `ℕ → S`, a probability measure when `ν` is);
   `TauCeti.Probability.markovChainLaw_map_prefix_apply_singleton` (with measurable singletons and
   an s-finite `ν`, the path `w 0, …, w n` has mass `ν {w 0} · Π_i κ (w i) {w (i + 1)}`);

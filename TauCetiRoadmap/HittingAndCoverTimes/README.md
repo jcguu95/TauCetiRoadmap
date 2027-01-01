@@ -526,7 +526,7 @@ continuous-time chains and countable state spaces beyond 1.2.
 
 ### From Tau Ceti
 
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw ν κ`, the
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw ν κ`, the
   path law on `ℕ → α` of the chain with initial measure `ν` and Markov kernel `κ`, and
   `MeasureTheory.Measure.markovChainLaw_eq_comp` (the path law is the mixture over `ν` of the path
   laws started at fixed states, for every initial measure).

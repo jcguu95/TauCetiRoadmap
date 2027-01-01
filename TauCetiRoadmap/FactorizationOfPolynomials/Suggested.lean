@@ -1,5 +1,5 @@
 import Mathlib
-import TauCeti.Analysis.InnerProductSpace.GramSchmidt.LLL
+import TauCeti.Analysis.InnerProductSpace.GramSchmidt.LLL.Basic
 import TauCeti.FieldTheory.Finite.Frobenius
 import TauCeti.FieldTheory.Finite.ProdXSubC
 

@@ -726,7 +726,7 @@ on matroid bases and negative dependence, and Layer 4 for random constructions o
   finite path, for every initial measure `ν`, with `[MeasurableSingletonClass α]`),
   `MeasureTheory.Measure.markovChainLaw_eq_comp` (the path law is the mixture of the laws from
   fixed states) and `markovChainLaw_dirac_ae_apply_zero`, in
-  `TauCeti/Probability/Process/MarkovChain.lean`; used in 4.2.
+  `TauCeti/Probability/Process/Markov/Chain.lean`; used in 4.2.
 - `ProbabilityTheory.Kernel.existsUnique_invariant_probability` (for `[Finite α]`, `[Nonempty α]`,
   `[MeasurableSingletonClass α]` and a Markov kernel `κ` with `IsIrreducible Measure.count κ`,
   exactly one invariant probability), in `TauCeti/Probability/MarkovChain/Invariant.lean`; it

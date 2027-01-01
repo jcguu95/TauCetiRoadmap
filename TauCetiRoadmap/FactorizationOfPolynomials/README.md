@@ -761,7 +761,7 @@ The definitions of the Gram–Schmidt coefficients and of LLL-reduced families a
 for reduced bases are those of [GeometryOfNumbersAndQuadraticArithmetic] 5.1.1–5.1.4; Tau Ceti
 has them as `InnerProductSpace.lllCoefficient`, `InnerProductSpace.IsLLLReduced` and
 `InnerProductSpace.IsLLLReduced.norm_sq_le_two_pow_mul_norm_sq`
-(`TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL.lean`), and this roadmap uses them in that
+(`TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL/Basic.lean`), and this roadmap uses them in that
 form. This layer proves what the algorithm does to a basis (open account: Lenstra–Lenstra–Lovász,
 (1.15)–(1.25), pp. 518–522).
 
@@ -889,7 +889,7 @@ forms of the initial segments. That extension is not relied on.
 ### Dependencies
 
 Mathlib Gram–Schmidt orthogonalization and Gram matrices; Tau Ceti
-`TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL.lean` (the definitions of
+`TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL/Basic.lean` (the definitions of
 [GeometryOfNumbersAndQuadraticArithmetic] Layer 5), `GramSchmidt/Unitriangular.lean`,
 `GramSchmidt/Ortho.lean` and `Gram/Integral.lean` under `TauCeti/Analysis/InnerProductSpace/`.
 
@@ -995,7 +995,7 @@ vector, so `c = ± 1`.
 ### Dependencies
 
 4.4 and 5.1 for the prose steps of 7.3; Tau Ceti
-`TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL.lean` (the short-vector inequality of
+`TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL/Basic.lean` (the short-vector inequality of
 [GeometryOfNumbersAndQuadraticArithmetic] 5.1.4) and
 `TauCeti/Analysis/InnerProductSpace/Gram/Hadamard.lean`. The theorems of 7.3 assume a
 reduced basis; its existence is 6.3.
@@ -1175,7 +1175,7 @@ Hadamard's bound for the resultant, the common-factor lemma, `Polynomial.factorL
   the Gram–Schmidt norms and the short-vector inequality are
   [GeometryOfNumbersAndQuadraticArithmetic] 5.1.1–5.1.4, which states properties of reduced
   bases only. Tau Ceti implements them in
-  `TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL.lean`, and `Suggested.lean` uses the Tau
+  `TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL/Basic.lean`, and `Suggested.lean` uses the Tau
   Ceti declarations.
   HKZAndSlideReducedBases 2.1 proves the existence of Hermite–Korkine–Zolotarev reduced bases, a
   different and stronger notion of reduction; 6.3 is the existence statement for the notion of
@@ -1284,7 +1284,7 @@ Hadamard's bound for the resultant, the common-factor lemma, `Polynomial.factorL
   (`TauCeti/NumberTheory/Multiquadratic/Prime/GaloisGroup.lean`): the field generated over `ℚ` by
   the square roots of finitely many distinct primes has `2^k` automorphisms (5.3).
 - `InnerProductSpace.lllCoefficient` and `InnerProductSpace.IsLLLReduced`
-  (`TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL.lean`): the coefficient
+  (`TauCeti/Analysis/InnerProductSpace/GramSchmidt/LLL/Basic.lean`): the coefficient
   `⟨bᵢ, b*ⱼ⟩/‖b*ⱼ‖²`, and the structure of a linearly independent family `b : Fin n → E` with
   `|μᵢⱼ| ≤ 1/2` for `j < i` and the Lovász condition `(3/4 − μᵢⱼ²) ‖b*ⱼ‖² ≤ ‖b*ᵢ‖²` for
   `j + 1 = i` (Layers 6 and 7; the definitions of [GeometryOfNumbersAndQuadraticArithmetic]

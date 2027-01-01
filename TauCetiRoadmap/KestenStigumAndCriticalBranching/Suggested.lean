@@ -1,7 +1,7 @@
 import Mathlib
 import TauCeti.MeasureTheory.Group.Convolution.Power
 import TauCeti.MeasureTheory.Measure.Weighted
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # The Kesten–Stigum theorem and critical branching: target signatures

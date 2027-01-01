@@ -131,6 +131,22 @@ digest = "22e3efa8fe11c68feaa59ed578f57d55899fed59b4cd4565039ebeee853da316"
 note = "Update pinned library names, source paths and availability notes, and adapt Lean elaboration to the same carriers and mathematical statements; no roadmap requirement is weakened or strengthened."
 
 [[roadmap]]
+roadmap = "FactorizationOfPolynomials"
+kind = "editorial"
+fp_rule = 1
+sections = 8
+digest = "6a548a8e883164620af12c50556e24ed0bc0f9fcc75a5dc3c4a67f370749412f"
+note = "Align source-file citations with the pinned module moves; the mathematical statements and required results are unchanged."
+
+[[roadmap]]
+roadmap = "FractionalIntegralsAndAbelIntegralEquations"
+kind = "editorial"
+fp_rule = 1
+sections = 30
+digest = "f8220f054081016ffda68c7b24521a323383895c3d410da6b90e14bfeb3b0b42"
+note = "Align source-file citations with the pinned module moves; the mathematical statements and required results are unchanged."
+
+[[roadmap]]
 roadmap = "GeneralEllipticBoundaryProblems"
 kind = "editorial"
 fp_rule = 1

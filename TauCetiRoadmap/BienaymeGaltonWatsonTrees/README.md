@@ -1323,7 +1323,7 @@ bijection between plane trees and noncrossing partitions; 1.2 compares its plane
   (the probability of a finite path is the product of the transition weights) and
   `TauCeti.Probability.hasLaw_markovChainLaw_iff_prefixLaw_singleton` (on a countable state space a
   process has the path law of the chain exactly when its finite paths have these probabilities)
-  (`TauCeti/Probability/Process/MarkovChain.lean`).
+  (`TauCeti/Probability/Process/Markov/Chain.lean`).
 - `MeasureTheory.Measure.weighted` (`μ.weighted w = (∫⁻ w dμ)⁻¹ • μ.withDensity w`, a probability
   measure when `0 < ∫⁻ w dμ < ∞`) and `MeasureTheory.Measure.isProbabilityMeasure_weighted`
   (`TauCeti/MeasureTheory/Measure/Weighted.lean`).

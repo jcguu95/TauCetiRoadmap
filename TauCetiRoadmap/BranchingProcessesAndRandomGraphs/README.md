@@ -663,7 +663,7 @@ extended on the right in the tree) and take nothing from these developments.
 
 - `MeasureTheory.Measure.convolutionPower` and `Measure.convolutionPower_add`
   (`TauCeti/MeasureTheory/Group/Convolution/Power.lean`, for s-finite measures).
-- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/MarkovChain.lean`, for a
+- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/Markov/Chain.lean`, for a
   Markov kernel), `Measure.markovChainLaw_prefixLaw_singleton` (s-finite initial law, measurable
   singletons) and `TauCeti.Probability.hasLaw_markovChainLaw_iff_prefixLaw_singleton` (finite
   initial law, countable state space with measurable singletons, almost everywhere measurable

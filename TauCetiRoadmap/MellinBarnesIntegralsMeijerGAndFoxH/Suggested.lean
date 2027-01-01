@@ -1,6 +1,6 @@
 import Mathlib
 import TauCeti.Analysis.Contour.Residue.Basic
-import TauCeti.Analysis.MellinTransform.Convolution
+import TauCeti.Analysis.MellinTransform.Convolution.Basic
 
 /-!
 # Mellin–Barnes integrals, the Meijer `G`-function and the Fox `H`-function: target signatures

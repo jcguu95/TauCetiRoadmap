@@ -1,5 +1,5 @@
 import Mathlib
-import TauCeti.Analysis.SpecialFunctions.Dawson
+import TauCeti.Analysis.SpecialFunctions.Dawson.Basic
 import TauCeti.Analysis.SpecialFunctions.Struve.Basic
 import TauCeti.Analysis.SpecialFunctions.Bessel.Y
 import TauCeti.Analysis.SpecialFunctions.IncompleteGamma.ExpIntegralE

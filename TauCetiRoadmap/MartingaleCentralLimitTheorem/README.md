@@ -495,7 +495,7 @@ for mixing sequences.
 
 ### From Tau Ceti
 
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw ν κ` (the
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw ν κ` (the
   Ionescu–Tulcea path law on `ℕ → S` of the chain with initial law `ν` and kernel `κ`, a
   probability measure when `ν` is).
 - `TauCeti/Probability/MarkovChain/MarkovProperty.lean`:

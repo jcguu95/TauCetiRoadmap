@@ -771,7 +771,7 @@ models and chemical reaction networks; phylogenetics; and all statistical questi
   (`TauCeti/Probability/Distributions/Geometric/Basic.lean`).
 - `TauCeti.Probability.markovChainLaw ν κ`, the path law on `ℕ → α` of the chain with initial
   law `ν` and Markov kernel `κ`, and `MeasureTheory.Measure.markovChainLaw_map_eval` (the state
-  at time `n` has law `(κ ^ n) ∘ₘ ν`) (`TauCeti/Probability/Process/MarkovChain.lean`);
+  at time `n` has law `(κ ^ n) ∘ₘ ν`) (`TauCeti/Probability/Process/Markov/Chain.lean`);
   `MeasureTheory.Measure.condExp_shift_iterate_markovChainLaw` (for a finite initial measure and
   an integrable function of the future path, its conditional expectation given the first
   `n + 1` coordinates is its integral against the path law started at the `n`th coordinate)

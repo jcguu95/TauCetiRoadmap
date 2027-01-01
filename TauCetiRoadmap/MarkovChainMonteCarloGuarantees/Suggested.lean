@@ -1,6 +1,6 @@
 import Mathlib
 import TauCeti.Probability.Kernel.Matrix.Basic
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Error guarantees for Markov chain Monte Carlo on finite state spaces: target signatures

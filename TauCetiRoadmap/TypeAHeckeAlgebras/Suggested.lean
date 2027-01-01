@@ -7,7 +7,7 @@ import Mathlib
 import TauCeti.Algebra.TypeAHeckeAlgebra.Finite
 import TauCeti.Algebra.TypeAHeckeAlgebra.OcneanuTrace.Basic
 import TauCeti.Algebra.TypeAHeckeAlgebra.SignedCheckedR
-import TauCeti.Algebra.TypeAHeckeAlgebra.Star
+import TauCeti.Algebra.TypeAHeckeAlgebra.Star.Basic
 import TauCeti.Algebra.TypeAHeckeAlgebra.UnitaryStar
 import TauCeti.KnotTheory.Jimbo.Basic
 import TauCeti.KnotTheory.Jimbo.Trace

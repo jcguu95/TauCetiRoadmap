@@ -529,7 +529,7 @@ approximations of random graphs.
   `ν` and Markov kernel `κ`, and `markovChainLaw_map_prefix_apply_singleton` (the law of the first
   `n + 1` coordinates gives a path the product of the initial mass and the transition masses)
   and `Measure.markovChainLaw_map_eval` (the law of the `n`-th coordinate is the `n`-th power of
-  the kernel applied to the initial law) (`TauCeti/Probability/Process/MarkovChain.lean`);
+  the kernel applied to the initial law) (`TauCeti/Probability/Process/Markov/Chain.lean`);
   `MeasureTheory.Measure.condExp_shift_iterate_markovChainLaw` (the Markov property: the
   conditional expectation of an integrable function of the future path given the first `n + 1`
   coordinates is its integral against the path law started at the `n`-th coordinate)

@@ -740,7 +740,7 @@ temperature.
 
 ### From Tau Ceti
 
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw ν κ`, the
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw ν κ`, the
   path law on `ℕ → α` with initial measure `ν` and Markov kernel `κ`, and
   `MeasureTheory.Measure.markovChainLaw_eq_comp` (the path law is the mixture over `ν` of the path
   laws started at fixed states).

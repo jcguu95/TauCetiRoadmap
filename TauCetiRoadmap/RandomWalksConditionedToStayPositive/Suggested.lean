@@ -2,7 +2,7 @@ import Mathlib
 import TauCeti.MeasureTheory.Measure.CharacteristicFunction.Lattice.Law
 import TauCeti.Probability.Distributions.Chi.Basic
 import TauCeti.Probability.IndependentSeries.PartialSum
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 import TauCeti.Probability.Renewal.Measure
 
 /-!

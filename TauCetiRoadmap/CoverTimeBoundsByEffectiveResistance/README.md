@@ -442,7 +442,7 @@ through resistance.
   `TauCeti.ElectricalNetwork.flowEnergy` and `TauCeti.ElectricalNetwork.effResistance_le_flowEnergy`
   (every unit flow from `a` to `z` has energy at least `R(a ↔ z)`, no further hypotheses). Used
   in 2.1.
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw ν κ`, the
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw ν κ`, the
   path law on `ℕ → α` of the chain with initial measure `ν` and Markov kernel `κ`.
 - `TauCeti/Probability/MarkovChain/StrongMarkov/Basic.lean`:
   `MeasureTheory.Measure.markovChainLaw_restrict_map_stoppedValue_shift_iterate_eq_smul`: for every

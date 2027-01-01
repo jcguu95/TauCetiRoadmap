@@ -1,6 +1,6 @@
 import Mathlib
 import TauCeti.Probability.MarkovChain.FundamentalMatrix
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Lumpability and Kemeny's constant: target signatures

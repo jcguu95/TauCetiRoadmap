@@ -2,7 +2,7 @@ import Mathlib
 import TauCeti.MeasureTheory.Group.Convolution.Power
 import TauCeti.Probability.Distributions.Poisson.Mixed.Basic
 import TauCeti.Probability.GeneratingFunction
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Mathematical population dynamics: target signatures

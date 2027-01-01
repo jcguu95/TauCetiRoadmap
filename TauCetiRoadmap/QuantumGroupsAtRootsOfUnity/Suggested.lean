@@ -7,8 +7,8 @@ import TauCeti.LinearAlgebra.RootSystem.Weyl.Sign
 import TauCeti.LinearAlgebra.RootSystem.Weyl.Vector
 import TauCeti.LinearAlgebra.RootSystem.KostantPartition.Multiplicity
 import TauCeti.QuantumGroups.QuantumInteger.Laurent.Basic
-import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace
-import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace.Basic
+import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical.Basic
 import TauCeti.CategoryTheory.Monoidal.Pivotal.Balanced
 import TauCeti.CategoryTheory.Semisimple.Basic
 import TauCeti.CategoryTheory.Semisimple.GrothendieckRing

@@ -1,6 +1,6 @@
 import Mathlib
 import TauCeti.MeasureTheory.Group.Convolution.Power
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Branching processes and random graphs: target signatures

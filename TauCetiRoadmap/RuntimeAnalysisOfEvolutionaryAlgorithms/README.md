@@ -676,7 +676,7 @@ and no-free-lunch theorems for optimization or for learning.
 
 ### From Tau Ceti
 
-- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/MarkovChain.lean`), with
+- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/Markov/Chain.lean`), with
   `TauCeti.Probability.markovChainLaw_map_prefix_apply_singleton` (measurable singletons: the
   mass of a finite path is the initial weight times the product of transition weights) and
   `MeasureTheory.Measure.markovChainLaw_eq_comp` (the path law is the path-law kernel integrated

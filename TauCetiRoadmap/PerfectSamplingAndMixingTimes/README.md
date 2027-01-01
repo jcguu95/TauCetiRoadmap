@@ -544,7 +544,7 @@ are MarkovChainMixing's.
 
 ### From Tau Ceti
 
-- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/MarkovChain.lean`): the law
+- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/Markov/Chain.lean`): the law
   on `ℕ → S` of the chain with a given initial law and Markov kernel.
 
 ### From TauCetiRoadmap.MarkovChainMixing

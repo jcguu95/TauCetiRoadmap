@@ -1,5 +1,5 @@
 import Mathlib
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 import TauCeti.Probability.Process.PathLaw.Basic
 
 /-!

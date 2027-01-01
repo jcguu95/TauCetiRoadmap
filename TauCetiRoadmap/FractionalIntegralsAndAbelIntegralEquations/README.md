@@ -88,7 +88,7 @@ same standing, stated in prose.
 - **Mellin transforms** are Mathlib's `mellin`, with `MellinConvergent f s` for `f ∈ X_{Re s}`
   and `HasMellin f s m` for convergence with value `m`, as in MellinTransformOnWeightedSpaces §1.1.
   The Mellin convolution `(F ⋆ k)(x) = ∫_0^∞ F(y) k(x/y) dy/y` and its convolution theorem are
-  Tau Ceti's (`TauCeti/Analysis/MellinTransform/Convolution.lean`).
+  Tau Ceti's (`TauCeti/Analysis/MellinTransform/Convolution/Basic.lean`).
 - **The Erdélyi–Kober integrals** follow Rubin (2.6.1)–(2.6.2), p. 64 (`η` complex here), and the
   quadratic operators `I^α_{±,2}` follow Rubin (2.6.8)–(2.6.9), p. 65. `D` denotes
   `(2t)⁻¹ d/dt` in Layer 6.
@@ -824,7 +824,7 @@ Not owned here:
   `[c₀, ∞)` and zero right of `M`), `TauCeti.eqOn_of_eqOn_weylFractionalIntegral` (injectivity)
   and `TauCeti.exists_weylFractionalIntegral_eqOn` (surjectivity onto smooth functions).
 - By path, used only in routes (not imported by `Suggested.lean`):
-  - `TauCeti/Analysis/MellinTransform/Convolution.lean`: the Mellin convolution and the
+  - `TauCeti/Analysis/MellinTransform/Convolution/Basic.lean`: the Mellin convolution and the
     convolution theorem under absolute convergence at `Re s` (5.1);
   - `TauCeti/Analysis/MellinTransform/Uniqueness.lean`: uniqueness of Mellin transforms on one
     vertical line (the injectivity target of 5.1);

@@ -2,7 +2,7 @@ import Mathlib
 import TauCeti.Combinatorics.ElectricalNetwork.Flow
 import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
 import TauCeti.Combinatorics.SimpleGraph.RootedForest
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 import TauCeti.LinearAlgebra.ExteriorPower.Plucker
 
 /-!

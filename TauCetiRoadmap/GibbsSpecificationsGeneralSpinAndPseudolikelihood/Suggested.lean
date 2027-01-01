@@ -5,7 +5,7 @@ public import TauCeti.LinearAlgebra.Matrix.PerronFrobenius.Positive
 public import TauCeti.MeasureTheory.Measure.ProjectiveLimit.StandardBorel
 public import TauCeti.Probability.Distributions.ChiSquared.Basic
 public import TauCeti.Probability.Moments.Covariance.Basic
-public import TauCeti.Probability.Process.MarkovChain
+public import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Gibbs specifications with general spins, and pseudolikelihood: target signatures

@@ -817,7 +817,7 @@ Out of scope:
     `MeasureTheory.stoppedProcess` (`Mathlib/Probability/Process/Stopping.lean`) and
     `MeasureTheory.hittingAfter` (`Mathlib/Probability/Process/HittingTime.lean`).
 - Tau Ceti:
-  - `TauCeti.Probability.markovChainLaw ν κ` (`TauCeti/Probability/Process/MarkovChain.lean`), the
+  - `TauCeti.Probability.markovChainLaw ν κ` (`TauCeti/Probability/Process/Markov/Chain.lean`), the
     law on `ℕ → S` of the homogeneous Markov chain with initial law `ν` and Markov kernel `κ`;
     `MeasureTheory.Measure.eq_markovChainLaw` (same file): for finite `ν`, a measure on paths whose
     time-zero marginal is `ν` and whose prefix laws satisfy the one-step recursion with `κ` is

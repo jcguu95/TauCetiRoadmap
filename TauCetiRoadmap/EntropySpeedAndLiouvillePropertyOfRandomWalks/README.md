@@ -664,7 +664,7 @@ the free-group example.
 
 ### From Tau Ceti
 
-- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/MarkovChain.lean`): the path
+- `TauCeti.Probability.markovChainLaw` (`TauCeti/Probability/Process/Markov/Chain.lean`): the path
   law of the chain with an initial law and a Markov kernel. Used throughout.
 - `TauCeti.Probability.hasLaw_randomizedChain` (`TauCeti/Probability/MarkovChain/Simulation.lean`):
   independent noises with a common law, passed through measurable initial and transition maps whose

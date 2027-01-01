@@ -1078,7 +1078,7 @@ Out of scope:
     `α` with measurable singletons, the kernel whose row at `a` is the measure of `p a`, with
     its instance `IsMarkovKernel (Kernel.ofPMF p)` and `Kernel.ofPMF_apply_singleton`
     (`Kernel.ofPMF p a {b} = p a b` when `β` has measurable singletons);
-  - `TauCeti.Probability.markovChainLaw ν κ` (`TauCeti/Probability/Process/MarkovChain.lean`),
+  - `TauCeti.Probability.markovChainLaw ν κ` (`TauCeti/Probability/Process/Markov/Chain.lean`),
     the law on `ℕ → α` of the homogeneous Markov chain with initial measure `ν` and Markov
     kernel `κ` on a measurable space `α`, a probability measure when `ν` is; from the same file
     `TauCeti.Probability.markovChainLaw_map_eval_zero` (the time-zero marginal is `ν`),

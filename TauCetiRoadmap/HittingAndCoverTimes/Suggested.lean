@@ -1,7 +1,7 @@
 import Mathlib
 import TauCeti.Probability.Kernel.Matrix.Basic
 import TauCeti.Probability.Kernel.PMF
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Hitting and cover times of finite Markov chains: target signatures

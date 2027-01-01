@@ -438,7 +438,7 @@ examples of monotone systems; countable state spaces in Layer 3; and continuous-
   `markovChainLaw ν κ`, for a Markov kernel `κ`)
   (`TauCeti/Probability/MarkovChain/Simulation.lean`).
 - `TauCeti.Probability.markovChainLaw` and `MeasureTheory.Measure.markovChainLaw_map_eval` (the
-  state at time `n` has law `(κ ^ n) ∘ₘ ν`) (`TauCeti/Probability/Process/MarkovChain.lean`).
+  state at time `n` has law `(κ ^ n) ∘ₘ ν`) (`TauCeti/Probability/Process/Markov/Chain.lean`).
 - `TauCeti.IsCoupling` (`TauCeti/MeasureTheory/OptimalTransport/Coupling.lean`).
 
 ### From TauCetiRoadmap.MarkovChainMixing

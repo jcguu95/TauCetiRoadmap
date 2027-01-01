@@ -1,6 +1,6 @@
 import Mathlib
 import TauCeti.Probability.Kernel.PMF
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Electrical networks and random walks: target signatures

@@ -665,7 +665,7 @@ differ from PaperLib's.
 - `ProbabilityTheory.Kernel.tsum_pow_apply_singleton_self`,
   `ProbabilityTheory.Kernel.tsum_pow_comp_apply_singleton`
   (`TauCeti/Probability/MarkovChain/Visits.lean`) and `TauCeti.Probability.markovChainLaw`
-  (`TauCeti/Probability/Process/MarkovChain.lean`): the path law;
+  (`TauCeti/Probability/Process/Markov/Chain.lean`): the path law;
   `G(y, y) = (1 − P_y(return to y))⁻¹`, and the expected visits to `y` from an initial law `ν`
   are `P_ν(hit y at a time ≥ 0) · G(y, y)`.
 - `TauCeti.LocallyFiniteTree`, `TauCeti.LocallyFiniteTree.finite_setOf_isVertex_length`,

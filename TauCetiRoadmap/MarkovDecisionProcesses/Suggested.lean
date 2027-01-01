@@ -1,6 +1,6 @@
 import Mathlib
 import TauCeti.Probability.Kernel.PMF
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Markov decision processes, dynamic programming and Q-learning: target signatures

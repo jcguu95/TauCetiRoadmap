@@ -496,7 +496,7 @@ walks on groups other than `ℤ^d`.
   (the beta law `betaMeasure (1/2) (1/2)` on `ℝ`) and its instance `IsProbabilityMeasure`.
   `TauCeti/Probability/Distributions/Arcsine/Cdf.lean`: `TauCeti.Probability.cdf_arcsineMeasure_eq`
   (`cdf arcsineMeasure x = 2/π · arcsin (√x)` for every real `x`).
-- `TauCeti/Probability/Process/MarkovChain.lean`: `TauCeti.Probability.markovChainLaw ν κ` (the
+- `TauCeti/Probability/Process/Markov/Chain.lean`: `TauCeti.Probability.markovChainLaw ν κ` (the
   path law on `ℕ → α` of the chain with initial measure `ν` and Markov kernel `κ`);
   `TauCeti.Probability.hasLaw_markovChainLaw_iff_prefixLaw_singleton` (on a countable space with
   measurable singletons, a coordinatewise almost everywhere measurable process has path law

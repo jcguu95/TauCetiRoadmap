@@ -1,5 +1,5 @@
 import Mathlib
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Martingale central limit theorems: target signatures

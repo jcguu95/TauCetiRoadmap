@@ -1,5 +1,5 @@
 import Mathlib
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 import TauCeti.Probability.Process.PathLaw.Basic
 import TauCeti.Probability.Process.Tail.Basic
 import TauCeti.InformationTheory.CondExpPartitionEntropy.Countable

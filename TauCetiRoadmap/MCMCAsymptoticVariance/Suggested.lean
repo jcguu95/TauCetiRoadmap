@@ -1,7 +1,7 @@
 import Mathlib
 import TauCeti.Probability.Kernel.Matrix.Basic
 import TauCeti.Probability.MarkovChain.Period
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Asymptotic variance of finite Markov chains: target signatures

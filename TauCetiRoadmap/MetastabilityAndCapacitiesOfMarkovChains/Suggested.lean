@@ -4,7 +4,7 @@ import TauCeti.Combinatorics.ElectricalNetwork.HitBefore
 import TauCeti.Combinatorics.ElectricalNetwork.RandomWalk
 import TauCeti.Probability.MarkovChain.DirichletForm
 import TauCeti.Probability.MarkovChain.MeanHittingTime.LinearSystem
-import TauCeti.Probability.Process.MarkovChain
+import TauCeti.Probability.Process.Markov.Chain
 
 /-!
 # Metastability and capacities of Markov chains: target signatures

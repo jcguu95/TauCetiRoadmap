@@ -776,7 +776,7 @@ Monte Carlo.
   with measurable singletons, `(κ ^ n) x {y} > 0` for all large `n`)
   (`TauCeti/Probability/MarkovChain/Period.lean`).
 - `TauCeti.Probability.markovChainLaw` and `MeasureTheory.Measure.markovChainLaw_map_eval` (the
-  state at time `n` has law `(κ ^ n) ∘ₘ ν`) (`TauCeti/Probability/Process/MarkovChain.lean`);
+  state at time `n` has law `(κ ^ n) ∘ₘ ν`) (`TauCeti/Probability/Process/Markov/Chain.lean`);
   `TauCeti.Probability.hasLaw_randomizedChain` (a chain driven by independent identically
   distributed noise through a measurable update map has law `markovChainLaw`)
   (`TauCeti/Probability/MarkovChain/Simulation.lean`).
