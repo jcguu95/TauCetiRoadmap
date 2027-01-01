@@ -465,4 +465,3 @@ fp_rule = 1
 sections = 16
 digest = "acfa7dd34e1c974dcfad14053602472d4bfd656451eb6331dcbc9e996ba4f808"
 note = "Update pinned library names, source paths and availability notes, and adapt Lean elaboration to the same carriers and mathematical statements; no roadmap requirement is weakened or strengthened."
-
