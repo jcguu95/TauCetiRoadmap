@@ -3,7 +3,7 @@ import TauCeti.CategoryTheory.Monoidal.Pivotal.Trace
 import TauCeti.CategoryTheory.Monoidal.Pivotal.Spherical
 import TauCeti.CategoryTheory.Monoidal.Pivotal.Balanced
 import TauCeti.CategoryTheory.Monoidal.Pivotal.GlobalDim
-import TauCeti.CategoryTheory.Monoidal.Braided.Ribbon
+import TauCeti.CategoryTheory.Monoidal.Braided.Ribbon.Basic
 import TauCeti.CategoryTheory.Monoidal.Center.Abelian
 import TauCeti.CategoryTheory.Monoidal.Center.Pivotal
 import TauCeti.CategoryTheory.Monoidal.Center.Rigid

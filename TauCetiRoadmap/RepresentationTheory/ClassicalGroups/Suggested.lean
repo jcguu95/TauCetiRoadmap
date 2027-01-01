@@ -65,7 +65,7 @@ theorem nonempty_schurFunctor_iso_rationalWeylFDRep (n : ℕ) (μ : YoungDiagram
 /-- The character of every Schur image on the diagonal torus is its Schur
 polynomial, including shapes taller than the dimension, when both sides vanish. -/
 theorem schur_character (n : ℕ) (μ : YoungDiagram) (t : Fin n → ℂˣ) :
-    (TauCeti.schurFunctor n μ).character (TauCeti.diagGL t) =
+    (TauCeti.schurFunctor n μ).character (Matrix.GeneralLinearGroup.diagonal t) =
       MvPolynomial.eval (fun i => (t i : ℂ))
         (TauCeti.diagramSchurPoly n ℂ μ) := sorry
 

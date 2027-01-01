@@ -1,5 +1,5 @@
 import Mathlib
-import TauCeti.Combinatorics.Young.SkewTableau
+import TauCeti.Combinatorics.Young.SkewTableau.Basic
 
 /-!
 # Nonintersecting paths and the Lindström–Gessel–Viennot lemma: target signatures
