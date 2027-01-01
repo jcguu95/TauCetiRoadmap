@@ -6,7 +6,7 @@ defaultTargets = ["TauCetiRoadmap", "Completed"]
 [[require]]
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti"
-rev = "main"
+rev = "0cd6d2dfa0234c34a906974f211ac745f8479110"
 
 # Human-owned roadmaps: markdown plus Lean target signatures. `sorry` is allowed here
 # (these are goals, not proofs), so this library builds without `warningAsError`. Glob all

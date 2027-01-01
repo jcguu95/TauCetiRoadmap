@@ -68,8 +68,8 @@ spanning tree `T` of the graph of `N` the mass `w(T) / ∑_{T'} w(T')`, where
 measure otherwise. -/
 def ust (N : ElectricalNetwork V) : Measure (Finset (Sym2 V)) :=
   ∑ T ∈ N.graph.spanningTrees,
-    ENNReal.ofReal (forestWeight N.edgeCond T /
-      ∑ T' ∈ N.graph.spanningTrees, forestWeight N.edgeCond T') • Measure.dirac T
+    ENNReal.ofReal (SimpleGraph.forestWeight N.edgeCond T /
+      ∑ T' ∈ N.graph.spanningTrees, SimpleGraph.forestWeight N.edgeCond T') • Measure.dirac T
 
 open Classical in
 /-- 1.1 (copied verbatim from UniformSpanningTreesAndTransferCurrents 2.2, to be replaced by that
